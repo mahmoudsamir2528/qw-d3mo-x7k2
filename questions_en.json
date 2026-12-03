@@ -37798,5 +37798,605 @@
       "d": "Classicism"
     },
     "explanation": "Classicism imitates Greek and Roman models, valuing order and clarity."
+  },
+  {
+    "id": "history_0182",
+    "language": "en",
+    "question": "What is the long period before writing was invented called?",
+    "options": {
+      "a": "The Renaissance",
+      "b": "The modern era",
+      "c": "Prehistory",
+      "d": "The Middle Ages"
+    },
+    "explanation": "Prehistory precedes written records and is studied through remains."
+  },
+  {
+    "id": "history_0183",
+    "language": "en",
+    "question": "Which discipline studies the remains of ancient people?",
+    "options": {
+      "a": "Economics",
+      "b": "Astronomy",
+      "c": "Psychology",
+      "d": "Archaeology"
+    },
+    "explanation": "Archaeology excavates sites and analyses remains."
+  },
+  {
+    "id": "history_0184",
+    "language": "en",
+    "question": "What is the ancient script pressed into clay tablets in Iraq called?",
+    "options": {
+      "a": "Cuneiform",
+      "b": "The alphabet",
+      "c": "Hieroglyphics",
+      "d": "Latin"
+    },
+    "explanation": "Cuneiform began in Sumer, in Mesopotamia."
+  },
+  {
+    "id": "history_0185",
+    "language": "en",
+    "question": "Which stone carried three scripts and helped decode Egyptian writing?",
+    "options": {
+      "a": "The Thebes Stone",
+      "b": "The Giza Stone",
+      "c": "The Aswan Stone",
+      "d": "The Rosetta Stone"
+    },
+    "explanation": "The Rosetta Stone carries hieroglyphic, demotic and Greek text."
+  },
+  {
+    "id": "history_0186",
+    "language": "en",
+    "question": "What ancient trade route linked China with the Mediterranean?",
+    "options": {
+      "a": "The Silk Road",
+      "b": "The Hejaz Road",
+      "c": "The Incense Route",
+      "d": "The Salt Road"
+    },
+    "explanation": "The Silk Road carried silk and spices from China toward Europe."
+  },
+  {
+    "id": "history_0187",
+    "language": "en",
+    "question": "Who writes and analyses the record of past events?",
+    "options": {
+      "a": "A calligrapher",
+      "b": "A philosopher",
+      "c": "A geographer",
+      "d": "A historian"
+    },
+    "explanation": "A historian draws on documents and evidence to tell events."
+  },
+  {
+    "id": "history_0188",
+    "language": "en",
+    "question": "What is the gold coin minted by Muslims called?",
+    "options": {
+      "a": "The fils",
+      "b": "The riyal",
+      "c": "The dinar",
+      "d": "The dirham"
+    },
+    "explanation": "The dinar was gold, the dirham silver."
+  },
+  {
+    "id": "history_0189",
+    "language": "en",
+    "question": "What was the first city Muslims built in Egypt after the conquest?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Fustat",
+      "c": "Mansoura",
+      "d": "Cairo"
+    },
+    "explanation": "Amr ibn al-As founded Fustat after the conquest in 641 AD."
+  },
+  {
+    "id": "history_0190",
+    "language": "en",
+    "question": "Which mosque did Egypt's conqueror build in his new city?",
+    "options": {
+      "a": "The Amr ibn al-As Mosque",
+      "b": "The Sultan Hassan Mosque",
+      "c": "Al-Azhar Mosque",
+      "d": "The Ibn Tulun Mosque"
+    },
+    "explanation": "The Amr ibn al-As Mosque in Fustat is among Egypt's oldest."
+  },
+  {
+    "id": "history_0191",
+    "language": "en",
+    "question": "Which city did the Fatimids build as their capital in Egypt?",
+    "options": {
+      "a": "Cairo",
+      "b": "Fustat",
+      "c": "Al-Qatai",
+      "d": "Alexandria"
+    },
+    "explanation": "Jawhar built Cairo in 969 as the Fatimid capital."
+  },
+  {
+    "id": "history_0192",
+    "language": "en",
+    "question": "Which register did Umar ibn al-Khattab set up to organise soldiers' stipends?",
+    "options": {
+      "a": "The army register",
+      "b": "The market-inspection register",
+      "c": "The land-tax register",
+      "d": "The postal register"
+    },
+    "explanation": "The army register listed fighters and their shares of stipends."
+  },
+  {
+    "id": "history_0193",
+    "language": "en",
+    "question": "Which European movement rediscovered Greek and Roman learning?",
+    "options": {
+      "a": "The Middle Ages",
+      "b": "The Industrial Revolution",
+      "c": "The Enlightenment",
+      "d": "The Renaissance"
+    },
+    "explanation": "The Renaissance began in Italy and revived classical art and science."
+  },
+  {
+    "id": "history_0194",
+    "language": "en",
+    "question": "What religious movement did Martin Luther launch in 1517?",
+    "options": {
+      "a": "The French Revolution",
+      "b": "The Crusades",
+      "c": "The Renaissance",
+      "d": "The Protestant Reformation"
+    },
+    "explanation": "Luther's theses of 1517 began the Protestant Reformation."
+  },
+  {
+    "id": "history_0195",
+    "language": "en",
+    "question": "What economic shift began in 18th-century Britain with factories and machines?",
+    "options": {
+      "a": "The Industrial Revolution",
+      "b": "The Agricultural Revolution",
+      "c": "The Commercial Revolution",
+      "d": "The Renaissance"
+    },
+    "explanation": "The Industrial Revolution moved production into factories."
+  },
+  {
+    "id": "history_0196",
+    "language": "en",
+    "question": "What was the major economic crisis that began in America in 1929?",
+    "options": {
+      "a": "The oil crisis",
+      "b": "Hyperinflation",
+      "c": "The food crisis",
+      "d": "The Great Depression"
+    },
+    "explanation": "The 1929 Wall Street crash began the Great Depression."
+  },
+  {
+    "id": "history_0197",
+    "language": "en",
+    "question": "Which body tried to regulate international relations in the 1920s and failed?",
+    "options": {
+      "a": "The European Union",
+      "b": "The United Nations",
+      "c": "NATO",
+      "d": "The League of Nations"
+    },
+    "explanation": "The League of Nations (1920) was replaced by the UN after 1945."
+  },
+  {
+    "id": "history_0198",
+    "language": "en",
+    "question": "Which ancient people developed the alphabet later passed to Greece?",
+    "options": {
+      "a": "The Phoenicians",
+      "b": "The Egyptians",
+      "c": "The Romans",
+      "d": "The Persians"
+    },
+    "explanation": "The Phoenician alphabet passed to Greece and then Europe."
+  },
+  {
+    "id": "history_0199",
+    "language": "en",
+    "question": "What process did ancient Egyptians use to preserve a body?",
+    "options": {
+      "a": "Wrapping",
+      "b": "Mummification",
+      "c": "Sand burial",
+      "d": "Shrouding"
+    },
+    "explanation": "Mummification removed organs and dried the body with salts."
+  },
+  {
+    "id": "history_0200",
+    "language": "en",
+    "question": "What is rule passing down within one family called?",
+    "options": {
+      "a": "Hereditary monarchy",
+      "b": "Democracy",
+      "c": "Federalism",
+      "d": "A republic"
+    },
+    "explanation": "Hereditary monarchy hands rule to an heir within the family."
+  },
+  {
+    "id": "history_0201",
+    "language": "en",
+    "question": "Which South American civilisation is known for its stone cities in Peru?",
+    "options": {
+      "a": "The Maya",
+      "b": "The Inca",
+      "c": "The Olmec",
+      "d": "The Aztec"
+    },
+    "explanation": "The Inca of Peru are known for stone cities such as Machu Picchu."
+  },
+  {
+    "id": "history_0202",
+    "language": "en",
+    "question": "Which caliph ordered the Quran collected into a single codex?",
+    "options": {
+      "a": "Uthman ibn Affan",
+      "b": "Umar ibn al-Khattab",
+      "c": "Abu Bakr",
+      "d": "Ali ibn Abi Talib"
+    },
+    "explanation": "Uthman united the community on one authoritative codex."
+  },
+  {
+    "id": "history_0203",
+    "language": "en",
+    "question": "Which caliph established the Hijri calendar starting from the migration?",
+    "options": {
+      "a": "Abu Bakr",
+      "b": "Muawiya",
+      "c": "Uthman ibn Affan",
+      "d": "Umar ibn al-Khattab"
+    },
+    "explanation": "Umar set the Hijra as the start of the Islamic calendar."
+  },
+  {
+    "id": "history_0204",
+    "language": "en",
+    "question": "To which city did Ali ibn Abi Talib move his seat of rule?",
+    "options": {
+      "a": "Kufa",
+      "b": "Medina",
+      "c": "Damascus",
+      "d": "Basra"
+    },
+    "explanation": "Ali moved his capital to Kufa."
+  },
+  {
+    "id": "history_0205",
+    "language": "en",
+    "question": "What is the battle between Ali and Muawiya by the Euphrates called?",
+    "options": {
+      "a": "Siffin",
+      "b": "Al-Jamal",
+      "c": "Nahrawan",
+      "d": "Uhud"
+    },
+    "explanation": "Siffin took place in 37 AH on the Euphrates."
+  },
+  {
+    "id": "history_0206",
+    "language": "en",
+    "question": "Which citadel did Saladin build in Cairo?",
+    "options": {
+      "a": "Saladin's Citadel",
+      "b": "Babylon Fort",
+      "c": "Rosetta Fort",
+      "d": "Qaitbay Citadel"
+    },
+    "explanation": "Saladin's Citadel of the Mountain housed Egypt's rulers for centuries."
+  },
+  {
+    "id": "history_0207",
+    "language": "en",
+    "question": "Which document limited the English king's power in 1215?",
+    "options": {
+      "a": "The Act of Rights",
+      "b": "Magna Carta",
+      "c": "The Peace of Westphalia",
+      "d": "The Bill of Rights"
+    },
+    "explanation": "Magna Carta bound the king to law and shaped later constitutions."
+  },
+  {
+    "id": "history_0208",
+    "language": "en",
+    "question": "Which ship carried English settlers to North America in 1620?",
+    "options": {
+      "a": "The Santa Maria",
+      "b": "The Titanic",
+      "c": "The Pinta",
+      "d": "The Mayflower"
+    },
+    "explanation": "The Mayflower brought about a hundred settlers to Massachusetts."
+  },
+  {
+    "id": "history_0209",
+    "language": "en",
+    "question": "Which two sides fought in America between 1861 and 1865?",
+    "options": {
+      "a": "Britain and France",
+      "b": "North and South",
+      "c": "Mexico and Canada",
+      "d": "East and West"
+    },
+    "explanation": "The 1861-65 war pitted Northern against Southern states over slavery and union."
+  },
+  {
+    "id": "history_0210",
+    "language": "en",
+    "question": "Which empire did Alexander the Great's conquests create?",
+    "options": {
+      "a": "The Macedonian Empire",
+      "b": "The Roman Empire",
+      "c": "The Byzantine Empire",
+      "d": "The Persian Empire"
+    },
+    "explanation": "Alexander's conquests built a Macedonian empire from Greece to India."
+  },
+  {
+    "id": "history_0211",
+    "language": "en",
+    "question": "In which year was the Egyptian University that became Cairo University founded?",
+    "options": {
+      "a": "1908",
+      "b": "1945",
+      "c": "1925",
+      "d": "1899"
+    },
+    "explanation": "It was founded in 1908 and became Cairo University in 1925."
+  },
+  {
+    "id": "history_0212",
+    "language": "en",
+    "question": "Which congress redrew Europe's map after Napoleon's defeat?",
+    "options": {
+      "a": "The Yalta Conference",
+      "b": "The Berlin Conference",
+      "c": "The Paris Conference",
+      "d": "The Congress of Vienna"
+    },
+    "explanation": "The Congress of Vienna (1814-15) reorganised Europe."
+  },
+  {
+    "id": "history_0213",
+    "language": "en",
+    "question": "Which conference divided most of Africa among European powers in 1884?",
+    "options": {
+      "a": "The Berlin Conference",
+      "b": "The Algeciras Conference",
+      "c": "The Congress of Vienna",
+      "d": "The Bandung Conference"
+    },
+    "explanation": "The Berlin Conference of 1884-85 set rules for carving up Africa."
+  },
+  {
+    "id": "history_0214",
+    "language": "en",
+    "question": "Which revolution toppled the Shah of Iran in 1979?",
+    "options": {
+      "a": "The Bolshevik Revolution",
+      "b": "The Turkish Revolution",
+      "c": "The Iranian Revolution",
+      "d": "The 1920 Revolution"
+    },
+    "explanation": "The 1979 revolution ended the monarchy and set up an Islamic republic."
+  },
+  {
+    "id": "history_0215",
+    "language": "en",
+    "question": "In which year was the wall dividing Berlin built?",
+    "options": {
+      "a": "1949",
+      "b": "1961",
+      "c": "1975",
+      "d": "1955"
+    },
+    "explanation": "The Berlin Wall went up in 1961 and fell in 1989."
+  },
+  {
+    "id": "history_0216",
+    "language": "en",
+    "question": "Which secret 1916 deal divided Arab eastern regions between Britain and France?",
+    "options": {
+      "a": "The Treaty of Lausanne",
+      "b": "Camp David",
+      "c": "The San Remo Agreement",
+      "d": "Sykes-Picot"
+    },
+    "explanation": "Sykes-Picot (1916) mapped British and French zones of influence."
+  },
+  {
+    "id": "history_0217",
+    "language": "en",
+    "question": "Which 1917 British declaration promised a Jewish national home in Palestine?",
+    "options": {
+      "a": "The Treaty of Sevres",
+      "b": "The Treaty of Lausanne",
+      "c": "Resolution 242",
+      "d": "The Balfour Declaration"
+    },
+    "explanation": "The Balfour Declaration came in a 1917 letter from Britain's foreign secretary."
+  },
+  {
+    "id": "history_0218",
+    "language": "en",
+    "question": "What is the treaty between Ramesses II and the Hittites after Qadesh called?",
+    "options": {
+      "a": "The Abu Simbel Peace",
+      "b": "The Treaty of Qadesh",
+      "c": "The Thebes Treaty",
+      "d": "The Old Kadesh Pact"
+    },
+    "explanation": "The Qadesh treaty of about 1259 BC is among the oldest written peace treaties."
+  },
+  {
+    "id": "history_0219",
+    "language": "en",
+    "question": "Which dynasty first ruled a unified Egypt?",
+    "options": {
+      "a": "The Eighteenth Dynasty",
+      "b": "The First Dynasty",
+      "c": "The Twelfth Dynasty",
+      "d": "The Fourth Dynasty"
+    },
+    "explanation": "The First Dynasty began around 3100 BC after unification."
+  },
+  {
+    "id": "history_0220",
+    "language": "en",
+    "question": "What was Athens' system where citizens shared in decisions called?",
+    "options": {
+      "a": "Tyranny",
+      "b": "Oligarchy",
+      "c": "Monarchy",
+      "d": "Athenian democracy"
+    },
+    "explanation": "Athenian democracy gathered citizens to debate and vote."
+  },
+  {
+    "id": "history_0221",
+    "language": "en",
+    "question": "What European period followed the fall of Western Rome and preceded the Renaissance?",
+    "options": {
+      "a": "The modern era",
+      "b": "Classical antiquity",
+      "c": "The Stone Age",
+      "d": "The Middle Ages"
+    },
+    "explanation": "The Middle Ages ran from Rome's fall in 476 to the Renaissance."
+  },
+  {
+    "id": "history_0222",
+    "language": "en",
+    "question": "Which alliance of Britain, France and Russia faced Germany in 1914?",
+    "options": {
+      "a": "NATO",
+      "b": "The Warsaw Pact",
+      "c": "The Holy Alliance",
+      "d": "The Triple Entente"
+    },
+    "explanation": "The Triple Entente of Britain, France and Russia fought Germany and Austria."
+  },
+  {
+    "id": "history_0223",
+    "language": "en",
+    "question": "Which US programme funded Western Europe's rebuilding from 1948?",
+    "options": {
+      "a": "The Brzezinski plan",
+      "b": "The Marshall Plan",
+      "c": "The five-year plan",
+      "d": "The Dawes Plan"
+    },
+    "explanation": "The Marshall Plan funded Western Europe's rebuilding from 1948."
+  },
+  {
+    "id": "history_0224",
+    "language": "en",
+    "question": "What crisis followed Egypt's nationalisation of the Suez Canal in 1956?",
+    "options": {
+      "a": "The Berlin Crisis",
+      "b": "The Lebanon Crisis",
+      "c": "The Suez Crisis",
+      "d": "The Cuban Crisis"
+    },
+    "explanation": "The July 1956 nationalisation led to the Suez Crisis and the tripartite attack."
+  },
+  {
+    "id": "history_0225",
+    "language": "en",
+    "question": "Which language, besides Sumerian, was written in Mesopotamian cuneiform?",
+    "options": {
+      "a": "Akkadian",
+      "b": "Phoenician",
+      "c": "Coptic",
+      "d": "Aramaic"
+    },
+    "explanation": "Akkadian, a Semitic language, used cuneiform in Babylon and Assyria."
+  },
+  {
+    "id": "history_0226",
+    "language": "en",
+    "question": "Which war did the United States fight in Vietnam, ending in 1975?",
+    "options": {
+      "a": "The Korean War",
+      "b": "The Afghanistan War",
+      "c": "The Gulf War",
+      "d": "The Vietnam War"
+    },
+    "explanation": "US involvement ran through the 1960s until withdrawal in 1973 and Saigon's fall in 1975."
+  },
+  {
+    "id": "history_0227",
+    "language": "en",
+    "question": "Which civilisation flourished on Crete before the Greeks?",
+    "options": {
+      "a": "The Sumerian civilisation",
+      "b": "The Mycenaean civilisation",
+      "c": "The Minoan civilisation",
+      "d": "The Phoenician civilisation"
+    },
+    "explanation": "The Minoans thrived on Crete around 2000 BC with great palaces."
+  },
+  {
+    "id": "history_0228",
+    "language": "en",
+    "question": "Which king is credited with uniting Upper and Lower Egypt at history's start?",
+    "options": {
+      "a": "Thutmose III",
+      "b": "Menes",
+      "c": "Amenhotep III",
+      "d": "Ramesses II"
+    },
+    "explanation": "Tradition credits Menes (Narmer) with unification around 3100 BC."
+  },
+  {
+    "id": "history_0229",
+    "language": "en",
+    "question": "Which Greek city led the side opposing Athens in the Peloponnesian War?",
+    "options": {
+      "a": "Corinth",
+      "b": "Thebes",
+      "c": "Argos",
+      "d": "Sparta"
+    },
+    "explanation": "Sparta led the Peloponnesian League against Athens, 431-404 BC."
+  },
+  {
+    "id": "history_0230",
+    "language": "en",
+    "question": "Which prison did Parisian revolutionaries storm in 1789?",
+    "options": {
+      "a": "Les Invalides",
+      "b": "The Louvre",
+      "c": "The Vendome",
+      "d": "The Bastille"
+    },
+    "explanation": "Storming the Bastille on 14 July 1789 marked the revolution's start."
+  },
+  {
+    "id": "history_0231",
+    "language": "en",
+    "question": "Which treaty ended Ottoman rule and founded modern Turkey in 1923?",
+    "options": {
+      "a": "The Treaty of Versailles",
+      "b": "The San Remo Agreement",
+      "c": "The Treaty of Sevres",
+      "d": "The Treaty of Lausanne"
+    },
+    "explanation": "Lausanne (1923) recognised modern Turkey and its borders."
   }
 ]

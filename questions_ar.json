@@ -107791,5 +107791,1755 @@
     "tags": [
       "schools"
     ]
+  },
+  {
+    "id": "history_0182",
+    "category_id": "history",
+    "subcategory_id": "concepts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الفترة الطويلة التي سبقت اختراع الكتابة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عصر النهضة"
+      },
+      {
+        "id": "b",
+        "text": "العصر الحديث"
+      },
+      {
+        "id": "c",
+        "text": "ما قبل التاريخ"
+      },
+      {
+        "id": "d",
+        "text": "العصور الوسطى"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ما قبل التاريخ هو ما سبق تدوين الأحداث بالكتابة، ويُدرس من الآثار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "concepts"
+    ]
+  },
+  {
+    "id": "history_0183",
+    "category_id": "history",
+    "subcategory_id": "sciences",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العلم الذي يدرس بقايا الإنسان القديم وآثاره؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "علم الاقتصاد"
+      },
+      {
+        "id": "b",
+        "text": "علم الفلك"
+      },
+      {
+        "id": "c",
+        "text": "علم النفس"
+      },
+      {
+        "id": "d",
+        "text": "علم الآثار"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "علم الآثار يحفر المواقع ويحلل المخلفات لفهم حياة القدماء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sciences"
+    ]
+  },
+  {
+    "id": "history_0184",
+    "category_id": "history",
+    "subcategory_id": "writing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الكتابة القديمة التي كانت تُنقش بأعواد على ألواح الطين في العراق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكتابة المسمارية"
+      },
+      {
+        "id": "b",
+        "text": "الأبجدية"
+      },
+      {
+        "id": "c",
+        "text": "الهيروغليفية"
+      },
+      {
+        "id": "d",
+        "text": "اللاتينية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكتابة المسمارية نشأت في سومر ببلاد الرافدين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "writing"
+    ]
+  },
+  {
+    "id": "history_0185",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حجر حمل ثلاث كتابات ساعد في فك رموز المصرية القديمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حجر طيبة"
+      },
+      {
+        "id": "b",
+        "text": "حجر الجيزة"
+      },
+      {
+        "id": "c",
+        "text": "حجر أسوان"
+      },
+      {
+        "id": "d",
+        "text": "حجر رشيد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "حجر رشيد يحمل كتابة هيروغليفية وديموطيقية ويونانية، وفكّه شامبليون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0186",
+    "category_id": "history",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الطريق التجاري القديم الذي ربط الصين بالبحر المتوسط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "طريق الحرير"
+      },
+      {
+        "id": "b",
+        "text": "درب الحجاز"
+      },
+      {
+        "id": "c",
+        "text": "طريق البخور"
+      },
+      {
+        "id": "d",
+        "text": "طريق الملح"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "طريق الحرير ربط الصين بآسيا الوسطى وأوروبا وحمل الحرير والتوابل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "history_0187",
+    "category_id": "history",
+    "subcategory_id": "sciences",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم من يكتب تاريخ الأحداث ويحللها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخطاط"
+      },
+      {
+        "id": "b",
+        "text": "الفيلسوف"
+      },
+      {
+        "id": "c",
+        "text": "الجغرافي"
+      },
+      {
+        "id": "d",
+        "text": "المؤرخ"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المؤرخ يعتمد على الوثائق والشواهد ليروي الأحداث.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sciences"
+    ]
+  },
+  {
+    "id": "history_0188",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العملة الذهبية التي سكّها المسلمون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفلس"
+      },
+      {
+        "id": "b",
+        "text": "الريال"
+      },
+      {
+        "id": "c",
+        "text": "الدينار"
+      },
+      {
+        "id": "d",
+        "text": "الدرهم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الدينار عملة ذهبية إسلامية، والدرهم عملة فضية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0189",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أول مدينة بناها المسلمون في مصر بعد الفتح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "الفسطاط"
+      },
+      {
+        "id": "c",
+        "text": "المنصورة"
+      },
+      {
+        "id": "d",
+        "text": "القاهرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "عمرو بن العاص بنى الفسطاط بعد فتح مصر عام 641م.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0190",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المسجد الذي بناه قائد فتح مصر في مدينته الأولى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جامع عمرو بن العاص"
+      },
+      {
+        "id": "b",
+        "text": "مسجد السلطان حسن"
+      },
+      {
+        "id": "c",
+        "text": "جامع الأزهر"
+      },
+      {
+        "id": "d",
+        "text": "جامع ابن طولون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "جامع عمرو بن العاص بالفسطاط من أقدم مساجد مصر وإفريقيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0191",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة بناها الفاطميون لتكون عاصمتهم في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القاهرة"
+      },
+      {
+        "id": "b",
+        "text": "الفسطاط"
+      },
+      {
+        "id": "c",
+        "text": "القطائع"
+      },
+      {
+        "id": "d",
+        "text": "الإسكندرية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "جوهر الصقلي بنى القاهرة عام 969م لتكون عاصمة الفاطميين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0192",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الديوان الذي أنشأه عمر بن الخطاب لتنظيم عطاء المقاتلين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ديوان الجند"
+      },
+      {
+        "id": "b",
+        "text": "ديوان الحسبة"
+      },
+      {
+        "id": "c",
+        "text": "ديوان الخراج"
+      },
+      {
+        "id": "d",
+        "text": "ديوان البريد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ديوان الجند سجل أسماء المقاتلين وأنصبتهم من العطاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0193",
+    "category_id": "history",
+    "subcategory_id": "europe",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحركة الفكرية الأوروبية التي أعادت اكتشاف علوم الإغريق والرومان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العصور الوسطى"
+      },
+      {
+        "id": "b",
+        "text": "الثورة الصناعية"
+      },
+      {
+        "id": "c",
+        "text": "عصر التنوير"
+      },
+      {
+        "id": "d",
+        "text": "عصر النهضة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عصر النهضة بدأ في إيطاليا وأعاد الاهتمام بالفن والعلوم الكلاسيكية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "europe"
+    ]
+  },
+  {
+    "id": "history_0194",
+    "category_id": "history",
+    "subcategory_id": "europe",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحركة الدينية التي أطلقها مارتن لوثر عام 1517؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثورة الفرنسية"
+      },
+      {
+        "id": "b",
+        "text": "الحروب الصليبية"
+      },
+      {
+        "id": "c",
+        "text": "عصر النهضة"
+      },
+      {
+        "id": "d",
+        "text": "الإصلاح البروتستانتي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "لوثر نشر اعتراضاته عام 1517 فبدأت حركة الإصلاح البروتستانتي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "europe"
+    ]
+  },
+  {
+    "id": "history_0195",
+    "category_id": "history",
+    "subcategory_id": "europe",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم التحول الاقتصادي الذي بدأ في بريطانيا في القرن الثامن عشر بالمصانع والآلات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثورة الصناعية"
+      },
+      {
+        "id": "b",
+        "text": "الثورة الزراعية"
+      },
+      {
+        "id": "c",
+        "text": "الثورة التجارية"
+      },
+      {
+        "id": "d",
+        "text": "عصر النهضة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الثورة الصناعية نقلت الإنتاج من الورش اليدوية إلى المصانع والآلات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "europe"
+    ]
+  },
+  {
+    "id": "history_0196",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الأزمة الاقتصادية الكبرى التي بدأت في أمريكا عام 1929؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أزمة النفط"
+      },
+      {
+        "id": "b",
+        "text": "التضخم الجامح"
+      },
+      {
+        "id": "c",
+        "text": "أزمة الغذاء"
+      },
+      {
+        "id": "d",
+        "text": "الكساد الكبير"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "انهيار بورصة نيويورك عام 1929 بدأ الكساد الكبير في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0197",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الهيئة التي حاولت تنظيم العلاقات الدولية في عشرينيات القرن الماضي وفشلت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاتحاد الأوروبي"
+      },
+      {
+        "id": "b",
+        "text": "الأمم المتحدة"
+      },
+      {
+        "id": "c",
+        "text": "حلف الناتو"
+      },
+      {
+        "id": "d",
+        "text": "عصبة الأمم"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عصبة الأمم تأسست عام 1920 وحلّت محلها الأمم المتحدة بعد 1945.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0198",
+    "category_id": "history",
+    "subcategory_id": "writing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي شعب قديم يُنسب إليه تطوير الأبجدية التي انتقلت إلى اليونان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفينيقيون"
+      },
+      {
+        "id": "b",
+        "text": "المصريون"
+      },
+      {
+        "id": "c",
+        "text": "الرومان"
+      },
+      {
+        "id": "d",
+        "text": "الفرس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أبجدية الفينيقيين انتقلت إلى اليونان ثم إلى لغات أوروبا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "writing"
+    ]
+  },
+  {
+    "id": "history_0199",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العملية التي كان المصريون القدماء يحفظون بها جسد الميت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التغليف"
+      },
+      {
+        "id": "b",
+        "text": "التحنيط"
+      },
+      {
+        "id": "c",
+        "text": "الدفن الرملي"
+      },
+      {
+        "id": "d",
+        "text": "التكفين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التحنيط إزالة الأحشاء وتجفيف الجسد بالأملاح قبل لفه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0200",
+    "category_id": "history",
+    "subcategory_id": "concepts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي نظام الحكم الذي ينتقل فيه العرش داخل أسرة واحدة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الملكية الوراثية"
+      },
+      {
+        "id": "b",
+        "text": "الديمقراطية"
+      },
+      {
+        "id": "c",
+        "text": "الفدرالية"
+      },
+      {
+        "id": "d",
+        "text": "الجمهورية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الملكية الوراثية تنقل الحكم من الأب إلى الابن أو الوريث.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "concepts"
+    ]
+  },
+  {
+    "id": "history_0201",
+    "category_id": "history",
+    "subcategory_id": "americas",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حضارة أمريكية جنوبية اشتهرت بمدنها الحجرية في بيرو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المايا"
+      },
+      {
+        "id": "b",
+        "text": "الإنكا"
+      },
+      {
+        "id": "c",
+        "text": "الأولمك"
+      },
+      {
+        "id": "d",
+        "text": "الأزتك"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الإنكا حضارة بيرو الشهيرة بمدنها الحجرية مثل ماتشو بيتشو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "americas"
+    ]
+  },
+  {
+    "id": "history_0202",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي خليفة أمر بجمع القرآن في مصحف واحد بعد انتشار القراءات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عثمان بن عفان"
+      },
+      {
+        "id": "b",
+        "text": "عمر بن الخطاب"
+      },
+      {
+        "id": "c",
+        "text": "أبو بكر الصديق"
+      },
+      {
+        "id": "d",
+        "text": "علي بن أبي طالب"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "عثمان بن عفان جمع المسلمين على مصحف إمام واحد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0203",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي خليفة وضع التقويم الهجري وبدأه من سنة الهجرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أبو بكر الصديق"
+      },
+      {
+        "id": "b",
+        "text": "معاوية بن أبي سفيان"
+      },
+      {
+        "id": "c",
+        "text": "عثمان بن عفان"
+      },
+      {
+        "id": "d",
+        "text": "عمر بن الخطاب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عمر بن الخطاب جعل الهجرة بداية التقويم الإسلامي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0204",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "إلى أي مدينة انتقل علي بن أبي طالب مقر حكمه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكوفة"
+      },
+      {
+        "id": "b",
+        "text": "المدينة المنورة"
+      },
+      {
+        "id": "c",
+        "text": "دمشق"
+      },
+      {
+        "id": "d",
+        "text": "البصرة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "علي بن أبي طالب انتقل إلى الكوفة وجعلها مركز خلافته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0205",
+    "category_id": "history",
+    "subcategory_id": "islamic",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المعركة التي وقعت بين علي بن أبي طالب ومعاوية عند الفرات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صفين"
+      },
+      {
+        "id": "b",
+        "text": "الجمل"
+      },
+      {
+        "id": "c",
+        "text": "النهروان"
+      },
+      {
+        "id": "d",
+        "text": "أحد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "معركة صفين وقعت عام 37 هـ على ضفاف الفرات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "history_0206",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم القلعة التي بناها صلاح الدين في القاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قلعة صلاح الدين"
+      },
+      {
+        "id": "b",
+        "text": "حصن بابليون"
+      },
+      {
+        "id": "c",
+        "text": "قلعة رشيد"
+      },
+      {
+        "id": "d",
+        "text": "قلعة قايتباي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "قلعة الجبل بناها صلاح الدين في القرن السادس الهجري وحكم منها سلاطين مصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0207",
+    "category_id": "history",
+    "subcategory_id": "europe",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الوثيقة التي حدّت من سلطة ملك إنجلترا عام 1215؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قانون الحقوق"
+      },
+      {
+        "id": "b",
+        "text": "الماجنا كارتا"
+      },
+      {
+        "id": "c",
+        "text": "معاهدة وستفاليا"
+      },
+      {
+        "id": "d",
+        "text": "وثيقة الحقوق"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الماجنا كارتا ألزمت الملك بقانون وأثرت في الدساتير لاحقًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "europe"
+    ]
+  },
+  {
+    "id": "history_0208",
+    "category_id": "history",
+    "subcategory_id": "americas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم السفينة التي أقلّت المهاجرين الإنجليز إلى أمريكا الشمالية عام 1620؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سانتا ماريا"
+      },
+      {
+        "id": "b",
+        "text": "تيتانيك"
+      },
+      {
+        "id": "c",
+        "text": "بينتا"
+      },
+      {
+        "id": "d",
+        "text": "مايفلاور"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سفينة مايفلاور نقلت نحو مئة مهاجر إلى ماساتشوستس عام 1620.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "americas"
+    ]
+  },
+  {
+    "id": "history_0209",
+    "category_id": "history",
+    "subcategory_id": "americas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الطرفان المتحاربان في أمريكا بين 1861 و1865؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بريطانيا وفرنسا"
+      },
+      {
+        "id": "b",
+        "text": "الشمال والجنوب"
+      },
+      {
+        "id": "c",
+        "text": "المكسيك وكندا"
+      },
+      {
+        "id": "d",
+        "text": "الشرق والغرب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "حرب 1861-1865 دارت بين ولايات الشمال وولايات الجنوب حول العبودية والاتحاد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "americas"
+    ]
+  },
+  {
+    "id": "history_0210",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الإمبراطورية التي أسسها الإسكندر الأكبر بفتوحاته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإمبراطورية المقدونية"
+      },
+      {
+        "id": "b",
+        "text": "الإمبراطورية الرومانية"
+      },
+      {
+        "id": "c",
+        "text": "الإمبراطورية البيزنطية"
+      },
+      {
+        "id": "d",
+        "text": "الإمبراطورية الفارسية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فتوحات الإسكندر أنشأت إمبراطورية مقدونية امتدت من اليونان إلى الهند.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0211",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام أُنشئت الجامعة المصرية التي صارت جامعة القاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1908"
+      },
+      {
+        "id": "b",
+        "text": "1945"
+      },
+      {
+        "id": "c",
+        "text": "1925"
+      },
+      {
+        "id": "d",
+        "text": "1899"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أُنشئت الجامعة المصرية عام 1908 ثم أصبحت جامعة القاهرة عام 1925.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0212",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المؤتمر الذي رسم خريطة أوروبا بعد هزيمة نابليون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مؤتمر يالطا"
+      },
+      {
+        "id": "b",
+        "text": "مؤتمر برلين"
+      },
+      {
+        "id": "c",
+        "text": "مؤتمر باريس"
+      },
+      {
+        "id": "d",
+        "text": "مؤتمر فيينا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مؤتمر فيينا 1814-1815 أعاد تنظيم أوروبا بعد نابليون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0213",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المؤتمر الذي قسّم معظم إفريقيا بين القوى الأوروبية عام 1884؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مؤتمر برلين"
+      },
+      {
+        "id": "b",
+        "text": "مؤتمر الجزيرة الخضراء"
+      },
+      {
+        "id": "c",
+        "text": "مؤتمر فيينا"
+      },
+      {
+        "id": "d",
+        "text": "مؤتمر باندونغ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مؤتمر برلين 1884-1885 وضع قواعد تقسيم إفريقيا بين الدول الأوروبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0214",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الثورة التي أطاحت بالشاه في إيران عام 1979؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثورة البلشفية"
+      },
+      {
+        "id": "b",
+        "text": "الثورة التركية"
+      },
+      {
+        "id": "c",
+        "text": "الثورة الإيرانية"
+      },
+      {
+        "id": "d",
+        "text": "ثورة العشرين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الثورة الإيرانية 1979 أنهت الملكية وأقامت الجمهورية الإسلامية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0215",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام بُني الجدار الذي قسم مدينة برلين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1949"
+      },
+      {
+        "id": "b",
+        "text": "1961"
+      },
+      {
+        "id": "c",
+        "text": "1975"
+      },
+      {
+        "id": "d",
+        "text": "1955"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "بُني جدار برلين عام 1961 واستمر حتى سقوطه عام 1989.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0216",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الاتفاق السري عام 1916 الذي قسم مناطق الشرق العربي بين بريطانيا وفرنسا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معاهدة لوزان"
+      },
+      {
+        "id": "b",
+        "text": "اتفاقية كامب ديفيد"
+      },
+      {
+        "id": "c",
+        "text": "اتفاقية سان ريمو"
+      },
+      {
+        "id": "d",
+        "text": "اتفاق سايكس بيكو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سايكس بيكو 1916 رسم مناطق النفوذ البريطاني والفرنسي في الشرق العربي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0217",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الإعلان البريطاني عام 1917 الذي وعد بإقامة وطن قومي لليهود في فلسطين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معاهدة سيفر"
+      },
+      {
+        "id": "b",
+        "text": "اتفاق لوزان"
+      },
+      {
+        "id": "c",
+        "text": "قرار 242"
+      },
+      {
+        "id": "d",
+        "text": "وعد بلفور"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "وعد بلفور 1917 صدر في رسالة من وزير الخارجية البريطاني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0218",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المعاهدة التي وُقعت بين رمسيس الثاني والحيثيين بعد معركة قادش؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صلح أبو سمبل"
+      },
+      {
+        "id": "b",
+        "text": "معاهدة قادش"
+      },
+      {
+        "id": "c",
+        "text": "معاهدة طيبة"
+      },
+      {
+        "id": "d",
+        "text": "معاهدة كادش القديمة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "معاهدة قادش نحو 1259 ق.م من أقدم معاهدات السلام المكتوبة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0219",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول أسرة ملكية حكمت مصر بعد توحيدها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأسرة الثامنة عشرة"
+      },
+      {
+        "id": "b",
+        "text": "الأسرة الأولى"
+      },
+      {
+        "id": "c",
+        "text": "الأسرة الثانية عشرة"
+      },
+      {
+        "id": "d",
+        "text": "الأسرة الرابعة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأسرة الأولى بدأت نحو 3100 ق.م بعد توحيد القطرين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0220",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم نظام الحكم في أثينا القديمة الذي شارك فيه المواطنون في القرار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطغيان"
+      },
+      {
+        "id": "b",
+        "text": "الأوليغارشية"
+      },
+      {
+        "id": "c",
+        "text": "الملكية"
+      },
+      {
+        "id": "d",
+        "text": "الديمقراطية الأثينية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الديمقراطية الأثينية جمعت المواطنين في مجلس للتشاور والتصويت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0221",
+    "category_id": "history",
+    "subcategory_id": "europe",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الفترة الأوروبية التي تلت سقوط روما الغربية وسبقت عصر النهضة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العصر الحديث"
+      },
+      {
+        "id": "b",
+        "text": "العصر الكلاسيكي"
+      },
+      {
+        "id": "c",
+        "text": "العصر الحجري"
+      },
+      {
+        "id": "d",
+        "text": "العصور الوسطى"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العصور الوسطى امتدت من سقوط روما 476م إلى بدايات عصر النهضة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "europe"
+    ]
+  },
+  {
+    "id": "history_0222",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي تحالف ضم بريطانيا وفرنسا وروسيا ضد ألمانيا في 1914؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حلف الناتو"
+      },
+      {
+        "id": "b",
+        "text": "حلف وارسو"
+      },
+      {
+        "id": "c",
+        "text": "الحلف المقدس"
+      },
+      {
+        "id": "d",
+        "text": "الوفاق الثلاثي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الوفاق الثلاثي ضم بريطانيا وفرنسا وروسيا ضد ألمانيا والنمسا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0223",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي برنامج أمريكي موّل إعادة بناء أوروبا الغربية بدءًا من 1948؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مشروع بريجينسكي"
+      },
+      {
+        "id": "b",
+        "text": "مشروع مارشال"
+      },
+      {
+        "id": "c",
+        "text": "الخطة الخمسية"
+      },
+      {
+        "id": "d",
+        "text": "خطة دوز"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مشروع مارشال قُدم عام 1948 لتمويل إعادة بناء أوروبا الغربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0224",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الأزمة التي شهدت إغلاق الممر المائي المصري عام 1956 بعد تأميمه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أزمة برلين"
+      },
+      {
+        "id": "b",
+        "text": "أزمة لبنان"
+      },
+      {
+        "id": "c",
+        "text": "أزمة السويس"
+      },
+      {
+        "id": "d",
+        "text": "أزمة كوبا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تأميم قناة السويس في يوليو 1956 أدى إلى أزمة السويس والعدوان الثلاثي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0225",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم اللغة التي كُتبت بها نصوص بلاد الرافدين القديمة إلى جانب السومرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأكادية"
+      },
+      {
+        "id": "b",
+        "text": "الفينيقية"
+      },
+      {
+        "id": "c",
+        "text": "القبطية"
+      },
+      {
+        "id": "d",
+        "text": "الآرامية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الأكادية لغة سامية كتبت بالمسمارية واستخدمت في بابل وآشور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0226",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الحرب التي خاضتها الولايات المتحدة في فيتنام وانتهت عام 1975؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحرب الكورية"
+      },
+      {
+        "id": "b",
+        "text": "حرب أفغانستان"
+      },
+      {
+        "id": "c",
+        "text": "حرب الخليج"
+      },
+      {
+        "id": "d",
+        "text": "حرب فيتنام"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تدخلت أمريكا في فيتنام من الستينيات حتى انسحابها عام 1973 وسقوط سايغون 1975.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0227",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الحضارة التي ازدهرت في جزيرة كريت قبل الحضارة اليونانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحضارة السومرية"
+      },
+      {
+        "id": "b",
+        "text": "الحضارة الميسينية"
+      },
+      {
+        "id": "c",
+        "text": "الحضارة المينوية"
+      },
+      {
+        "id": "d",
+        "text": "الحضارة الفينيقية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الحضارة المينوية ازدهرت في كريت نحو 2000 ق.م وعُرفت بقصورها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0228",
+    "category_id": "history",
+    "subcategory_id": "egypt",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الملك الذي يُنسب إليه توحيد مصر العليا والسفلى في بداية التاريخ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تحتمس الثالث"
+      },
+      {
+        "id": "b",
+        "text": "مينا"
+      },
+      {
+        "id": "c",
+        "text": "أمنحتب الثالث"
+      },
+      {
+        "id": "d",
+        "text": "رمسيس الثاني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التقليد المصري ينسب التوحيد إلى الملك مينا (نارمر) نحو 3100 ق.م.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "history_0229",
+    "category_id": "history",
+    "subcategory_id": "ancient",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مدينة يونانية قادت المعسكر المقابل لأثينا في الحرب البيلوبونيزية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كورنث"
+      },
+      {
+        "id": "b",
+        "text": "طيبة"
+      },
+      {
+        "id": "c",
+        "text": "أرغوس"
+      },
+      {
+        "id": "d",
+        "text": "إسبرطة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "إسبرطة قادت حلف البيلوبونيز ضد أثينا في حرب 431-404 ق.م.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ancient"
+    ]
+  },
+  {
+    "id": "history_0230",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم السجن الذي اقتحمه الثوار في باريس عام 1789؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأنفاليد"
+      },
+      {
+        "id": "b",
+        "text": "اللوفر"
+      },
+      {
+        "id": "c",
+        "text": "الفاندام"
+      },
+      {
+        "id": "d",
+        "text": "الباستيل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اقتحام الباستيل في 14 يوليو 1789 رمز لبدء الثورة الفرنسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "history_0231",
+    "category_id": "history",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المعاهدة التي أنهت الحكم العثماني وأسست تركيا الحديثة عام 1923؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معاهدة فرساي"
+      },
+      {
+        "id": "b",
+        "text": "معاهدة سان ريمو"
+      },
+      {
+        "id": "c",
+        "text": "معاهدة سيفر"
+      },
+      {
+        "id": "d",
+        "text": "معاهدة لوزان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "معاهدة لوزان 1923 اعترفت بتركيا الحديثة ورسمت حدودها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
   }
 ]
