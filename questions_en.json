@@ -28198,5 +28198,605 @@
    "d": "49"
   },
   "explanation": "49 is not prime (7 x 7), while 47 is prime."
+ },
+ {
+  "id": "geography_0121",
+  "language": "en",
+  "question": "What is the capital of Belgium?",
+  "options": {
+   "a": "Vienna",
+   "b": "Amsterdam",
+   "c": "Brussels",
+   "d": "Berlin"
+  },
+  "explanation": "Brussels is the capital of Belgium and the seat of the European Union."
+ },
+ {
+  "id": "geography_0122",
+  "language": "en",
+  "question": "What is the capital of Sweden?",
+  "options": {
+   "a": "Stockholm",
+   "b": "Oslo",
+   "c": "Helsinki",
+   "d": "Copenhagen"
+  },
+  "explanation": "Stockholm is the capital of Sweden, built on islands linked by bridges."
+ },
+ {
+  "id": "geography_0123",
+  "language": "en",
+  "question": "What is the capital of India?",
+  "options": {
+   "a": "Dhaka",
+   "b": "Beijing",
+   "c": "New Delhi",
+   "d": "Mumbai"
+  },
+  "explanation": "New Delhi is the official capital of India."
+ },
+ {
+  "id": "geography_0124",
+  "language": "en",
+  "question": "What is the capital of China?",
+  "options": {
+   "a": "Seoul",
+   "b": "Shanghai",
+   "c": "Beijing",
+   "d": "Tokyo"
+  },
+  "explanation": "Beijing is the capital of China, while Shanghai is its largest city."
+ },
+ {
+  "id": "geography_0125",
+  "language": "en",
+  "question": "What is the capital of the United States?",
+  "options": {
+   "a": "New York",
+   "b": "Los Angeles",
+   "c": "Chicago",
+   "d": "Washington, D.C."
+  },
+  "explanation": "Washington, D.C. is the federal capital, not New York as many think."
+ },
+ {
+  "id": "geography_0126",
+  "language": "en",
+  "question": "What is the capital of Iran?",
+  "options": {
+   "a": "Ankara",
+   "b": "Tehran",
+   "c": "Baghdad",
+   "d": "Kabul"
+  },
+  "explanation": "Tehran is the capital and largest city of Iran."
+ },
+ {
+  "id": "geography_0127",
+  "language": "en",
+  "question": "In which country is the Ganges, the sacred river of Hindus?",
+  "options": {
+   "a": "India",
+   "b": "Bangladesh",
+   "c": "Pakistan",
+   "d": "Nepal"
+  },
+  "explanation": "The Ganges is India's holiest river, flowing through its north."
+ },
+ {
+  "id": "geography_0128",
+  "language": "en",
+  "question": "The Gobi Desert stretches between Mongolia and which other country?",
+  "options": {
+   "a": "India",
+   "b": "Kazakhstan",
+   "c": "Russia",
+   "d": "China"
+  },
+  "explanation": "The Gobi is a cold desert spanning southern Mongolia and northern China."
+ },
+ {
+  "id": "geography_0129",
+  "language": "en",
+  "question": "What is the largest island in the Caribbean Sea region?",
+  "options": {
+   "a": "Cuba",
+   "b": "Haiti",
+   "c": "Puerto Rico",
+   "d": "Jamaica"
+  },
+  "explanation": "Cuba is the largest Caribbean island in area and population."
+ },
+ {
+  "id": "geography_0130",
+  "language": "en",
+  "question": "Which sea does the Saudi city of Jeddah overlook?",
+  "options": {
+   "a": "The Mediterranean Sea",
+   "b": "The Red Sea",
+   "c": "The Arabian Gulf",
+   "d": "The Arabian Sea"
+  },
+  "explanation": "Jeddah is a major Saudi port on the Red Sea coast."
+ },
+ {
+  "id": "geography_0131",
+  "language": "en",
+  "question": "Which ocean is known as the smallest of the world's oceans?",
+  "options": {
+   "a": "The Atlantic Ocean",
+   "b": "The Arctic Ocean",
+   "c": "The Indian Ocean",
+   "d": "The Southern Ocean"
+  },
+  "explanation": "The Arctic Ocean is the smallest and shallowest of the oceans."
+ },
+ {
+  "id": "geography_0132",
+  "language": "en",
+  "question": "On which continent are the Alps located?",
+  "options": {
+   "a": "Asia",
+   "b": "Europe",
+   "c": "Africa",
+   "d": "South America"
+  },
+  "explanation": "The Alps stretch across several European countries such as Switzerland, France and Austria."
+ },
+ {
+  "id": "geography_0133",
+  "language": "en",
+  "question": "What is the capital of Ireland?",
+  "options": {
+   "a": "Cardiff",
+   "b": "Dublin",
+   "c": "Edinburgh",
+   "d": "London"
+  },
+  "explanation": "Dublin is the capital of the Republic of Ireland."
+ },
+ {
+  "id": "geography_0134",
+  "language": "en",
+  "question": "What is the capital of Finland?",
+  "options": {
+   "a": "Oslo",
+   "b": "Helsinki",
+   "c": "Tallinn",
+   "d": "Stockholm"
+  },
+  "explanation": "Helsinki is the capital of Finland, on the Gulf of Finland."
+ },
+ {
+  "id": "geography_0135",
+  "language": "en",
+  "question": "The Vatican is the smallest country in the world; in which city is it located?",
+  "options": {
+   "a": "Rome",
+   "b": "Bern",
+   "c": "Monaco",
+   "d": "Valletta"
+  },
+  "explanation": "Vatican City is entirely surrounded by the Italian city of Rome."
+ },
+ {
+  "id": "geography_0136",
+  "language": "en",
+  "question": "Into which sea does the Jordan River flow?",
+  "options": {
+   "a": "The Arabian Gulf",
+   "b": "The Mediterranean Sea",
+   "c": "The Red Sea",
+   "d": "The Dead Sea"
+  },
+  "explanation": "The Jordan River ends in the Dead Sea, the lowest point on land."
+ },
+ {
+  "id": "geography_0137",
+  "language": "en",
+  "question": "What is the capital of Palestine?",
+  "options": {
+   "a": "Gaza",
+   "b": "Ramallah",
+   "c": "Nablus",
+   "d": "Jerusalem"
+  },
+  "explanation": "Jerusalem is the declared capital of the State of Palestine."
+ },
+ {
+  "id": "geography_0138",
+  "language": "en",
+  "question": "What is the capital of Mexico?",
+  "options": {
+   "a": "Cancun",
+   "b": "Mexico City",
+   "c": "Monterrey",
+   "d": "Guadalajara"
+  },
+  "explanation": "Mexico City is one of the world's largest cities and the capital of Mexico."
+ },
+ {
+  "id": "geography_0139",
+  "language": "en",
+  "question": "The famous island of Bali belongs to which country?",
+  "options": {
+   "a": "Malaysia",
+   "b": "Thailand",
+   "c": "Indonesia",
+   "d": "Philippines"
+  },
+  "explanation": "Bali is an Indonesian island famous worldwide for tourism."
+ },
+ {
+  "id": "geography_0140",
+  "language": "en",
+  "question": "What is the capital of Cuba?",
+  "options": {
+   "a": "Santo Domingo",
+   "b": "Havana",
+   "c": "Kingston",
+   "d": "San Juan"
+  },
+  "explanation": "Havana is the capital of Cuba, famous for its classic cars."
+ },
+ {
+  "id": "geography_0141",
+  "language": "en",
+  "question": "What is the capital of Ukraine?",
+  "options": {
+   "a": "Minsk",
+   "b": "Warsaw",
+   "c": "Kyiv",
+   "d": "Budapest"
+  },
+  "explanation": "Kyiv is the capital of Ukraine, on the Dnieper River."
+ },
+ {
+  "id": "geography_0142",
+  "language": "en",
+  "question": "What is the capital of the Czech Republic?",
+  "options": {
+   "a": "Prague",
+   "b": "Bratislava",
+   "c": "Budapest",
+   "d": "Ljubljana"
+  },
+  "explanation": "Prague is the capital of the Czech Republic, nicknamed the City of a Hundred Spires."
+ },
+ {
+  "id": "geography_0143",
+  "language": "en",
+  "question": "What is the capital of Pakistan?",
+  "options": {
+   "a": "Delhi",
+   "b": "Karachi",
+   "c": "Islamabad",
+   "d": "Lahore"
+  },
+  "explanation": "Islamabad is the capital, while Karachi is the largest city."
+ },
+ {
+  "id": "geography_0144",
+  "language": "en",
+  "question": "What is the capital of Romania?",
+  "options": {
+   "a": "Belgrade",
+   "b": "Bucharest",
+   "c": "Budapest",
+   "d": "Sofia"
+  },
+  "explanation": "Bucharest is the capital and largest city of Romania."
+ },
+ {
+  "id": "geography_0145",
+  "language": "en",
+  "question": "What is the longest river in Western Europe, passing through Germany and the Netherlands?",
+  "options": {
+   "a": "The Volga",
+   "b": "The Danube",
+   "c": "The Rhine",
+   "d": "The Seine"
+  },
+  "explanation": "The Rhine is Western Europe's longest river and its most important for navigation."
+ },
+ {
+  "id": "geography_0146",
+  "language": "en",
+  "question": "Which Turkish inland sea connects the Bosphorus to the Dardanelles?",
+  "options": {
+   "a": "Adriatic",
+   "b": "Black Sea",
+   "c": "Aegean",
+   "d": "Marmara"
+  },
+  "explanation": "Turkey's Sea of Marmara is the smallest sea in the world by area."
+ },
+ {
+  "id": "geography_0147",
+  "language": "en",
+  "question": "What is the largest of North America's Great Lakes?",
+  "options": {
+   "a": "Superior",
+   "b": "Ontario",
+   "c": "Michigan",
+   "d": "Huron"
+  },
+  "explanation": "Lake Superior is the largest Great Lake and the world's largest freshwater lake by area."
+ },
+ {
+  "id": "geography_0148",
+  "language": "en",
+  "question": "The High Atlas mountain range is located in which Arab country?",
+  "options": {
+   "a": "Tunisia",
+   "b": "Morocco",
+   "c": "Algeria",
+   "d": "Libya"
+  },
+  "explanation": "The High Atlas stretches across Morocco and holds North Africa's highest peaks."
+ },
+ {
+  "id": "geography_0149",
+  "language": "en",
+  "question": "Which strait connects the Arabian Gulf to the Gulf of Oman?",
+  "options": {
+   "a": "Malacca",
+   "b": "Hormuz",
+   "c": "Tiran",
+   "d": "Bab el-Mandeb"
+  },
+  "explanation": "The Strait of Hormuz is the Arabian Gulf's only sea outlet."
+ },
+ {
+  "id": "geography_0150",
+  "language": "en",
+  "question": "What is the largest Greek island?",
+  "options": {
+   "a": "Rhodes",
+   "b": "Crete",
+   "c": "Corfu",
+   "d": "Mykonos"
+  },
+  "explanation": "Crete is the largest Greek island and the cradle of the ancient Minoan civilization."
+ },
+ {
+  "id": "geography_0151",
+  "language": "en",
+  "question": "Which country ranks second after Russia in land area?",
+  "options": {
+   "a": "Brazil",
+   "b": "United States",
+   "c": "Canada",
+   "d": "China"
+  },
+  "explanation": "Canada is second, followed by China in third place."
+ },
+ {
+  "id": "geography_0152",
+  "language": "en",
+  "question": "Which country is known as the longest in the world from north to south?",
+  "options": {
+   "a": "Brazil",
+   "b": "Chile",
+   "c": "Argentina",
+   "d": "Russia"
+  },
+  "explanation": "Chile stretches about 4,300 kilometers from north to south."
+ },
+ {
+  "id": "geography_0153",
+  "language": "en",
+  "question": "The Mekong crosses five Asian countries and flows into...?",
+  "options": {
+   "a": "The South China Sea",
+   "b": "The Arabian Sea",
+   "c": "The Indian Ocean",
+   "d": "The Sea of Japan"
+  },
+  "explanation": "The Mekong crosses several Asian countries and empties into the South China Sea."
+ },
+ {
+  "id": "geography_0154",
+  "language": "en",
+  "question": "What is the driest desert in the world, located in Chile?",
+  "options": {
+   "a": "Gobi",
+   "b": "Kalahari",
+   "c": "Mojave",
+   "d": "Atacama"
+  },
+  "explanation": "Some parts of the Atacama have seen barely any rain for decades."
+ },
+ {
+  "id": "geography_0155",
+  "language": "en",
+  "question": "What is the capital of Nigeria?",
+  "options": {
+   "a": "Abuja",
+   "b": "Ibadan",
+   "c": "Kano",
+   "d": "Lagos"
+  },
+  "explanation": "Abuja has been the capital since 1991, while Lagos is the former capital and largest city."
+ },
+ {
+  "id": "geography_0156",
+  "language": "en",
+  "question": "The artificial Lake Nasser behind the Aswan High Dam stretches between which two countries?",
+  "options": {
+   "a": "Egypt and Ethiopia",
+   "b": "Sudan and Chad",
+   "c": "Egypt and Libya",
+   "d": "Egypt and Sudan"
+  },
+  "explanation": "Lake Nasser formed behind the Aswan High Dam and stretches between Egypt and Sudan."
+ },
+ {
+  "id": "geography_0157",
+  "language": "en",
+  "question": "What is the capital of Azerbaijan?",
+  "options": {
+   "a": "Baku",
+   "b": "Tashkent",
+   "c": "Tbilisi",
+   "d": "Yerevan"
+  },
+  "explanation": "Baku is the capital of Azerbaijan, on the Caspian Sea coast."
+ },
+ {
+  "id": "geography_0158",
+  "language": "en",
+  "question": "What is the capital of Mongolia?",
+  "options": {
+   "a": "Ulaanbaatar",
+   "b": "Astana",
+   "c": "Bishkek",
+   "d": "Dushanbe"
+  },
+  "explanation": "Ulaanbaatar is the capital of Mongolia and one of the world's coldest capitals."
+ },
+ {
+  "id": "geography_0159",
+  "language": "en",
+  "question": "What is the world's busiest strait for shipping, separating Malaysia from Indonesian Sumatra?",
+  "options": {
+   "a": "Lombok",
+   "b": "Hormuz",
+   "c": "Malacca",
+   "d": "Gibraltar"
+  },
+  "explanation": "About a quarter of the world's seaborne trade passes through the Strait of Malacca."
+ },
+ {
+  "id": "geography_0160",
+  "language": "en",
+  "question": "The small country of San Marino is entirely surrounded by which country?",
+  "options": {
+   "a": "France",
+   "b": "Switzerland",
+   "c": "Italy",
+   "d": "Austria"
+  },
+  "explanation": "San Marino is one of the world's oldest republics and is surrounded by Italy on all sides."
+ },
+ {
+  "id": "geography_0161",
+  "language": "en",
+  "question": "What is the largest river delta in the world?",
+  "options": {
+   "a": "The Danube Delta",
+   "b": "The Ganges-Brahmaputra Delta",
+   "c": "The Mississippi Delta",
+   "d": "The Nile Delta"
+  },
+  "explanation": "The Ganges-Brahmaputra Delta in Bangladesh and India is the world's largest."
+ },
+ {
+  "id": "geography_0162",
+  "language": "en",
+  "question": "What is the most populous island in the world?",
+  "options": {
+   "a": "Sumatra",
+   "b": "Honshu",
+   "c": "Borneo",
+   "d": "Java"
+  },
+  "explanation": "Indonesia's Java is home to more than 140 million people."
+ },
+ {
+  "id": "geography_0163",
+  "language": "en",
+  "question": "Which river is known as the 'Yellow River' in China?",
+  "options": {
+   "a": "Mekong",
+   "b": "Huang He",
+   "c": "Yangtze",
+   "d": "Pearl River"
+  },
+  "explanation": "The Huang He was named Yellow for the yellow silt it carries."
+ },
+ {
+  "id": "geography_0164",
+  "language": "en",
+  "question": "To which mountain range does the famous K2 peak belong?",
+  "options": {
+   "a": "Andes",
+   "b": "Himalayas",
+   "c": "Karakoram",
+   "d": "Alps"
+  },
+  "explanation": "K2 lies in the Karakoram range on the Pakistan-China border."
+ },
+ {
+  "id": "geography_0165",
+  "language": "en",
+  "question": "Tanganyika is the second-deepest lake on Earth; on which continent is it found?",
+  "options": {
+   "a": "Europe",
+   "b": "Africa",
+   "c": "Asia",
+   "d": "South America"
+  },
+  "explanation": "Tanganyika is in Africa, surpassed in depth only by Lake Baikal."
+ },
+ {
+  "id": "geography_0166",
+  "language": "en",
+  "question": "Which country has the longest coastline in the world?",
+  "options": {
+   "a": "Indonesia",
+   "b": "Russia",
+   "c": "Canada",
+   "d": "Australia"
+  },
+  "explanation": "Canada's coastline exceeds 200,000 km thanks to its many northern islands."
+ },
+ {
+  "id": "geography_0167",
+  "language": "en",
+  "question": "The Strait of Tiran connects the Gulf of Aqaba to which body of water?",
+  "options": {
+   "a": "The Mediterranean Sea",
+   "b": "The Arabian Sea",
+   "c": "The Gulf of Aden",
+   "d": "The Red Sea"
+  },
+  "explanation": "The Strait of Tiran links the Gulf of Aqaba with the Red Sea at the entrance to Sharm el-Sheikh."
+ },
+ {
+  "id": "geography_0168",
+  "language": "en",
+  "question": "Which Arab country has both an Atlantic Ocean coast and a Mediterranean coast?",
+  "options": {
+   "a": "Egypt",
+   "b": "Morocco",
+   "c": "Mauritania",
+   "d": "Algeria"
+  },
+  "explanation": "Morocco alone overlooks the Atlantic to the west and the Mediterranean to the north."
+ },
+ {
+  "id": "geography_0169",
+  "language": "en",
+  "question": "Juba is the capital of which country?",
+  "options": {
+   "a": "Sudan",
+   "b": "South Sudan",
+   "c": "Ethiopia",
+   "d": "Chad"
+  },
+  "explanation": "Juba is the capital of South Sudan, the world's newest country, independent in 2011."
+ },
+ {
+  "id": "geography_0170",
+  "language": "en",
+  "question": "Which island is divided among three countries: Indonesia, Malaysia and Brunei?",
+  "options": {
+   "a": "Borneo",
+   "b": "Timor",
+   "c": "Sumatra",
+   "d": "New Guinea"
+  },
+  "explanation": "Borneo is the world's third-largest island, shared by the three countries."
  }
 ]

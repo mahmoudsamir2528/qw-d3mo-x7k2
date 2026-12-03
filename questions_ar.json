@@ -79791,5 +79791,1755 @@
   "tags": [
    "number-theory"
   ]
+ },
+ {
+  "id": "geography_0121",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة بلجيكا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فيينا"
+   },
+   {
+    "id": "b",
+    "text": "أمستردام"
+   },
+   {
+    "id": "c",
+    "text": "بروكسل"
+   },
+   {
+    "id": "d",
+    "text": "برلين"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "بروكسل عاصمة بلجيكا ومقر الاتحاد الأوروبي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0122",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة السويد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ستوكهولم"
+   },
+   {
+    "id": "b",
+    "text": "أوسلو"
+   },
+   {
+    "id": "c",
+    "text": "هلسنكي"
+   },
+   {
+    "id": "d",
+    "text": "كوبنهاغن"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "ستوكهولم عاصمة السويد وتُبنى على جزر متصلة بجسور.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0123",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة الهند؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "دكا"
+   },
+   {
+    "id": "b",
+    "text": "بكين"
+   },
+   {
+    "id": "c",
+    "text": "نيودلهي"
+   },
+   {
+    "id": "d",
+    "text": "مومباي"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "نيودلهي هي العاصمة الرسمية للهند.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0124",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة الصين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سيول"
+   },
+   {
+    "id": "b",
+    "text": "شنغهاي"
+   },
+   {
+    "id": "c",
+    "text": "بكين"
+   },
+   {
+    "id": "d",
+    "text": "طوكيو"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "بكين عاصمة الصين، أما شنغهاي فأكبر مدنها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0125",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة الولايات المتحدة الأمريكية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "نيويورك"
+   },
+   {
+    "id": "b",
+    "text": "لوس أنجلوس"
+   },
+   {
+    "id": "c",
+    "text": "شيكاغو"
+   },
+   {
+    "id": "d",
+    "text": "واشنطن"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "واشنطن العاصمة الفيدرالية، وليست نيويورك كما يظن كثيرون.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0126",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة إيران؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أنقرة"
+   },
+   {
+    "id": "b",
+    "text": "طهران"
+   },
+   {
+    "id": "c",
+    "text": "بغداد"
+   },
+   {
+    "id": "d",
+    "text": "كابول"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "طهران عاصمة إيران وأكبر مدنها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0127",
+  "category_id": "geography",
+  "subcategory_id": "rivers",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "في أي دولة يقع نهر الغانج، النهر المقدس لدى الهندوس؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الهند"
+   },
+   {
+    "id": "b",
+    "text": "بنغلاديش"
+   },
+   {
+    "id": "c",
+    "text": "باكستان"
+   },
+   {
+    "id": "d",
+    "text": "نيبال"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الغانج أقدس أنهار الهند ويجري في شمالها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "rivers"
+  ]
+ },
+ {
+  "id": "geography_0128",
+  "category_id": "geography",
+  "subcategory_id": "deserts",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "صحراء غوبي تمتد بين منغوليا وأي دولة أخرى؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الهند"
+   },
+   {
+    "id": "b",
+    "text": "كازاخستان"
+   },
+   {
+    "id": "c",
+    "text": "روسيا"
+   },
+   {
+    "id": "d",
+    "text": "الصين"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "غوبي صحراء باردة تمتد بين جنوب منغوليا وشمال الصين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "deserts"
+  ]
+ },
+ {
+  "id": "geography_0129",
+  "category_id": "geography",
+  "subcategory_id": "islands",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما أكبر جزيرة في منطقة البحر الكاريبي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "كوبا"
+   },
+   {
+    "id": "b",
+    "text": "هايتي"
+   },
+   {
+    "id": "c",
+    "text": "بورتوريكو"
+   },
+   {
+    "id": "d",
+    "text": "جامايكا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "كوبا أكبر جزر الكاريبي مساحة وسكانًا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "islands"
+  ]
+ },
+ {
+  "id": "geography_0130",
+  "category_id": "geography",
+  "subcategory_id": "seas",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما البحر الذي تطل عليه مدينة جدة السعودية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البحر المتوسط"
+   },
+   {
+    "id": "b",
+    "text": "البحر الأحمر"
+   },
+   {
+    "id": "c",
+    "text": "الخليج العربي"
+   },
+   {
+    "id": "d",
+    "text": "بحر العرب"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "جدة ميناء سعودي رئيسي على ساحل البحر الأحمر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "seas"
+  ]
+ },
+ {
+  "id": "geography_0131",
+  "category_id": "geography",
+  "subcategory_id": "oceans",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي محيط يحيط بالقطب الشمالي ويُعد الأصغر مساحة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الأطلسي"
+   },
+   {
+    "id": "b",
+    "text": "المتجمد الشمالي"
+   },
+   {
+    "id": "c",
+    "text": "الهندي"
+   },
+   {
+    "id": "d",
+    "text": "الجنوبي"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "المحيط المتجمد الشمالي هو الأصغر والأقل عمقًا بين المحيطات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "oceans"
+  ]
+ },
+ {
+  "id": "geography_0132",
+  "category_id": "geography",
+  "subcategory_id": "mountains",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "في أي قارة تقع جبال الألب؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "آسيا"
+   },
+   {
+    "id": "b",
+    "text": "أوروبا"
+   },
+   {
+    "id": "c",
+    "text": "إفريقيا"
+   },
+   {
+    "id": "d",
+    "text": "أمريكا الجنوبية"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "جبال الألب تمتد عبر عدة دول أوروبية مثل سويسرا وفرنسا والنمسا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "mountains"
+  ]
+ },
+ {
+  "id": "geography_0133",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة أيرلندا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "كارديف"
+   },
+   {
+    "id": "b",
+    "text": "دبلن"
+   },
+   {
+    "id": "c",
+    "text": "أدنبرة"
+   },
+   {
+    "id": "d",
+    "text": "لندن"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "دبلن عاصمة جمهورية أيرلندا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0134",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة فنلندا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أوسلو"
+   },
+   {
+    "id": "b",
+    "text": "هلسنكي"
+   },
+   {
+    "id": "c",
+    "text": "تالين"
+   },
+   {
+    "id": "d",
+    "text": "ستوكهولم"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "هلسنكي عاصمة فنلندا الواقعة على خليج فنلندا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0135",
+  "category_id": "geography",
+  "subcategory_id": "countries",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "الفاتيكان هي الأصغر عالميًا بين الدول؛ في أي مدينة تقع؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "روما"
+   },
+   {
+    "id": "b",
+    "text": "برن"
+   },
+   {
+    "id": "c",
+    "text": "موناكو"
+   },
+   {
+    "id": "d",
+    "text": "فاليتا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "دولة الفاتيكان محاطة بالكامل بمدينة روما الإيطالية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "countries"
+  ]
+ },
+ {
+  "id": "geography_0136",
+  "category_id": "geography",
+  "subcategory_id": "rivers",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "نهر الأردن يصب في أي بحر؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الخليج العربي"
+   },
+   {
+    "id": "b",
+    "text": "البحر المتوسط"
+   },
+   {
+    "id": "c",
+    "text": "البحر الأحمر"
+   },
+   {
+    "id": "d",
+    "text": "البحر الميت"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "نهر الأردن ينتهي في البحر الميت، أخفض بقعة على اليابسة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "rivers"
+  ]
+ },
+ {
+  "id": "geography_0137",
+  "category_id": "geography",
+  "subcategory_id": "arab-world",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة فلسطين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "غزة"
+   },
+   {
+    "id": "b",
+    "text": "رام الله"
+   },
+   {
+    "id": "c",
+    "text": "نابلس"
+   },
+   {
+    "id": "d",
+    "text": "القدس"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "القدس هي العاصمة المعلنة لدولة فلسطين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-world"
+  ]
+ },
+ {
+  "id": "geography_0138",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة المكسيك؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "كانكون"
+   },
+   {
+    "id": "b",
+    "text": "مكسيكو سيتي"
+   },
+   {
+    "id": "c",
+    "text": "مونتيري"
+   },
+   {
+    "id": "d",
+    "text": "غوادالاخارا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "مكسيكو سيتي من أكبر مدن العالم وعاصمة المكسيك.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0139",
+  "category_id": "geography",
+  "subcategory_id": "islands",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "جزيرة بالي الشهيرة تتبع أي دولة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ماليزيا"
+   },
+   {
+    "id": "b",
+    "text": "تايلاند"
+   },
+   {
+    "id": "c",
+    "text": "إندونيسيا"
+   },
+   {
+    "id": "d",
+    "text": "الفلبين"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "بالي جزيرة إندونيسية مشهورة عالميًا بالسياحة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "islands"
+  ]
+ },
+ {
+  "id": "geography_0140",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عاصمة كوبا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سانتو دومينغو"
+   },
+   {
+    "id": "b",
+    "text": "هافانا"
+   },
+   {
+    "id": "c",
+    "text": "كينغستون"
+   },
+   {
+    "id": "d",
+    "text": "سان خوان"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "هافانا عاصمة كوبا وتشتهر بسياراتها الكلاسيكية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0141",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما عاصمة أوكرانيا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "مينسك"
+   },
+   {
+    "id": "b",
+    "text": "وارسو"
+   },
+   {
+    "id": "c",
+    "text": "كييف"
+   },
+   {
+    "id": "d",
+    "text": "بودابست"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "كييف عاصمة أوكرانيا على نهر الدنيبر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0142",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما عاصمة التشيك؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "براغ"
+   },
+   {
+    "id": "b",
+    "text": "براتيسلافا"
+   },
+   {
+    "id": "c",
+    "text": "بودابست"
+   },
+   {
+    "id": "d",
+    "text": "ليوبليانا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "براغ عاصمة التشيك وتُلقَّب بمدينة المئة برج.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0143",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما عاصمة باكستان؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "دلهي"
+   },
+   {
+    "id": "b",
+    "text": "كراتشي"
+   },
+   {
+    "id": "c",
+    "text": "إسلام آباد"
+   },
+   {
+    "id": "d",
+    "text": "لاهور"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "إسلام آباد هي العاصمة، أما كراتشي فأكبر المدن.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0144",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما عاصمة رومانيا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بلغراد"
+   },
+   {
+    "id": "b",
+    "text": "بوخارست"
+   },
+   {
+    "id": "c",
+    "text": "بودابست"
+   },
+   {
+    "id": "d",
+    "text": "صوفيا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "بوخارست عاصمة رومانيا وأكبر مدنها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0145",
+  "category_id": "geography",
+  "subcategory_id": "rivers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما أطول أنهار أوروبا الغربية، ويمر بألمانيا وهولندا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفولغا"
+   },
+   {
+    "id": "b",
+    "text": "الدانوب"
+   },
+   {
+    "id": "c",
+    "text": "الراين"
+   },
+   {
+    "id": "d",
+    "text": "السين"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "نهر الراين أطول أنهار أوروبا الغربية وأكثرها أهمية للملاحة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "rivers"
+  ]
+ },
+ {
+  "id": "geography_0146",
+  "category_id": "geography",
+  "subcategory_id": "seas",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما البحر التركي الداخلي الذي يصل البوسفور بالدردنيل؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الأدرياتيكي"
+   },
+   {
+    "id": "b",
+    "text": "الأسود"
+   },
+   {
+    "id": "c",
+    "text": "إيجه"
+   },
+   {
+    "id": "d",
+    "text": "مرمرة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "بحر مرمرة التركي هو أصغر بحار العالم مساحة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "seas"
+  ]
+ },
+ {
+  "id": "geography_0147",
+  "category_id": "geography",
+  "subcategory_id": "lakes",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما أكبر البحيرات العظمى في أمريكا الشمالية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سوبيريور"
+   },
+   {
+    "id": "b",
+    "text": "أونتاريو"
+   },
+   {
+    "id": "c",
+    "text": "ميشيغان"
+   },
+   {
+    "id": "d",
+    "text": "هورون"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "بحيرة سوبيريور هي أكبر البحيرات العظمى وأكبر بحيرة عذبة في العالم بالمساحة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "lakes"
+  ]
+ },
+ {
+  "id": "geography_0148",
+  "category_id": "geography",
+  "subcategory_id": "mountains",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "سلسلة جبال الأطلس الكبير تقع في أي دولة عربية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "تونس"
+   },
+   {
+    "id": "b",
+    "text": "المغرب"
+   },
+   {
+    "id": "c",
+    "text": "الجزائر"
+   },
+   {
+    "id": "d",
+    "text": "ليبيا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "الأطلس الكبير يمتد في المغرب وفيه أعلى قمم شمال إفريقيا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "mountains"
+  ]
+ },
+ {
+  "id": "geography_0149",
+  "category_id": "geography",
+  "subcategory_id": "straits",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي مضيق يربط الخليج العربي بخليج عمان؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ملقا"
+   },
+   {
+    "id": "b",
+    "text": "هرمز"
+   },
+   {
+    "id": "c",
+    "text": "تيران"
+   },
+   {
+    "id": "d",
+    "text": "باب المندب"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "مضيق هرمز هو المنفذ البحري الوحيد للخليج العربي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "straits"
+  ]
+ },
+ {
+  "id": "geography_0150",
+  "category_id": "geography",
+  "subcategory_id": "islands",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما أكبر جزر اليونان؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "رودس"
+   },
+   {
+    "id": "b",
+    "text": "كريت"
+   },
+   {
+    "id": "c",
+    "text": "كورفو"
+   },
+   {
+    "id": "d",
+    "text": "ميكونوس"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "كريت أكبر جزر اليونان ومهد حضارة مينوسية قديمة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "islands"
+  ]
+ },
+ {
+  "id": "geography_0151",
+  "category_id": "geography",
+  "subcategory_id": "countries",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي دولة تحل ثانية بعد روسيا في مساحة الأراضي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البرازيل"
+   },
+   {
+    "id": "b",
+    "text": "الولايات المتحدة"
+   },
+   {
+    "id": "c",
+    "text": "كندا"
+   },
+   {
+    "id": "d",
+    "text": "الصين"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "كندا ثانية، ثم الصين ثالثة في الترتيب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "countries"
+  ]
+ },
+ {
+  "id": "geography_0152",
+  "category_id": "geography",
+  "subcategory_id": "world",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي دولة تُعرف بأنها الأطول امتدادًا من الشمال إلى الجنوب في العالم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البرازيل"
+   },
+   {
+    "id": "b",
+    "text": "تشيلي"
+   },
+   {
+    "id": "c",
+    "text": "الأرجنتين"
+   },
+   {
+    "id": "d",
+    "text": "روسيا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تشيلي تمتد نحو 4300 كيلومتر من الشمال إلى الجنوب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "geography_0153",
+  "category_id": "geography",
+  "subcategory_id": "rivers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "نهر الميكونغ يعبر خمس دول آسيوية ويصب في...؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بحر الصين الجنوبي"
+   },
+   {
+    "id": "b",
+    "text": "بحر العرب"
+   },
+   {
+    "id": "c",
+    "text": "المحيط الهندي"
+   },
+   {
+    "id": "d",
+    "text": "بحر اليابان"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الميكونغ يعبر عدة دول آسيوية ويصب في بحر الصين الجنوبي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "rivers"
+  ]
+ },
+ {
+  "id": "geography_0154",
+  "category_id": "geography",
+  "subcategory_id": "deserts",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما الصحراء الأكثر جفافًا في العالم، وتقع في تشيلي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "غوبي"
+   },
+   {
+    "id": "b",
+    "text": "كلهاري"
+   },
+   {
+    "id": "c",
+    "text": "موهافي"
+   },
+   {
+    "id": "d",
+    "text": "أتاكاما"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "بعض مناطق أتاكاما لم تشهد مطرًا يُذكر منذ عقود.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "deserts"
+  ]
+ },
+ {
+  "id": "geography_0155",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما عاصمة نيجيريا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أبوجا"
+   },
+   {
+    "id": "b",
+    "text": "إبادان"
+   },
+   {
+    "id": "c",
+    "text": "كانو"
+   },
+   {
+    "id": "d",
+    "text": "لاغوس"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "أبوجا هي العاصمة منذ 1991، أما لاغوس فالعاصمة السابقة وأكبر المدن.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0156",
+  "category_id": "geography",
+  "subcategory_id": "lakes",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "بحيرة ناصر الصناعية خلف السد العالي تمتد بين أي دولتين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "مصر وإثيوبيا"
+   },
+   {
+    "id": "b",
+    "text": "السودان وتشاد"
+   },
+   {
+    "id": "c",
+    "text": "مصر وليبيا"
+   },
+   {
+    "id": "d",
+    "text": "مصر والسودان"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "تكوَّنت بحيرة ناصر خلف السد العالي وتمتد بين مصر والسودان.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "lakes"
+  ]
+ },
+ {
+  "id": "geography_0157",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما عاصمة أذربيجان؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "باكو"
+   },
+   {
+    "id": "b",
+    "text": "طشقند"
+   },
+   {
+    "id": "c",
+    "text": "تبليسي"
+   },
+   {
+    "id": "d",
+    "text": "يريفان"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "باكو عاصمة أذربيجان على ساحل بحر قزوين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0158",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما عاصمة منغوليا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أولان باتور"
+   },
+   {
+    "id": "b",
+    "text": "أستانا"
+   },
+   {
+    "id": "c",
+    "text": "بيشكيك"
+   },
+   {
+    "id": "d",
+    "text": "دوشنبه"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "أولان باتور عاصمة منغوليا ومن أبرد عواصم العالم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0159",
+  "category_id": "geography",
+  "subcategory_id": "straits",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما المضيق الأكثر ازدحامًا بالسفن، ويفصل ماليزيا عن سومطرة الإندونيسية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "لومبوك"
+   },
+   {
+    "id": "b",
+    "text": "هرمز"
+   },
+   {
+    "id": "c",
+    "text": "ملقا"
+   },
+   {
+    "id": "d",
+    "text": "جبل طارق"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "مضيق ملقا يمر عبره نحو ربع التجارة البحرية العالمية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "straits"
+  ]
+ },
+ {
+  "id": "geography_0160",
+  "category_id": "geography",
+  "subcategory_id": "countries",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "دولة سان مارينو الصغيرة محاطة بالكامل بأي دولة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فرنسا"
+   },
+   {
+    "id": "b",
+    "text": "سويسرا"
+   },
+   {
+    "id": "c",
+    "text": "إيطاليا"
+   },
+   {
+    "id": "d",
+    "text": "النمسا"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "سان مارينو من أقدم جمهوريات العالم ومحاطة بإيطاليا من كل الجهات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "countries"
+  ]
+ },
+ {
+  "id": "geography_0161",
+  "category_id": "geography",
+  "subcategory_id": "records",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما أكبر دلتا نهرية في العالم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "دلتا الدانوب"
+   },
+   {
+    "id": "b",
+    "text": "دلتا الغانج وبراهمابوترا"
+   },
+   {
+    "id": "c",
+    "text": "دلتا الميسيسيبي"
+   },
+   {
+    "id": "d",
+    "text": "دلتا النيل"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "دلتا الغانج وبراهمابوترا في بنغلاديش والهند هي الأكبر في العالم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "records"
+  ]
+ },
+ {
+  "id": "geography_0162",
+  "category_id": "geography",
+  "subcategory_id": "islands",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما الجزيرة الأكثر سكانًا في العالم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سومطرة"
+   },
+   {
+    "id": "b",
+    "text": "هونشو"
+   },
+   {
+    "id": "c",
+    "text": "بورنيو"
+   },
+   {
+    "id": "d",
+    "text": "جاوة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "جاوة الإندونيسية يسكنها أكثر من 140 مليون نسمة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "islands"
+  ]
+ },
+ {
+  "id": "geography_0163",
+  "category_id": "geography",
+  "subcategory_id": "rivers",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي نهر يُعرف باسم «النهر الأصفر» في الصين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الميكونغ"
+   },
+   {
+    "id": "b",
+    "text": "هوانغ هي"
+   },
+   {
+    "id": "c",
+    "text": "اليانغتسي"
+   },
+   {
+    "id": "d",
+    "text": "اللؤلؤ"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "هوانغ هي سُمي بالأصفر بسبب رواسب الطمي الصفراء التي يحملها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "rivers"
+  ]
+ },
+ {
+  "id": "geography_0164",
+  "category_id": "geography",
+  "subcategory_id": "mountains",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "إلى أي سلسلة جبال تتبع قمة K2 الشهيرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الأنديز"
+   },
+   {
+    "id": "b",
+    "text": "الهيمالايا"
+   },
+   {
+    "id": "c",
+    "text": "قراقرم"
+   },
+   {
+    "id": "d",
+    "text": "الألب"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "قمة K2 تقع في سلسلة قراقرم على حدود باكستان والصين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "mountains"
+  ]
+ },
+ {
+  "id": "geography_0165",
+  "category_id": "geography",
+  "subcategory_id": "lakes",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "تنجانيقا ثاني أعمق بحيرة على وجه الأرض؛ في أي قارة توجد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أوروبا"
+   },
+   {
+    "id": "b",
+    "text": "إفريقيا"
+   },
+   {
+    "id": "c",
+    "text": "آسيا"
+   },
+   {
+    "id": "d",
+    "text": "أمريكا الجنوبية"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تنجانيقا في إفريقيا، ولا يسبقها عمقًا سوى بحيرة بايكال.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "lakes"
+  ]
+ },
+ {
+  "id": "geography_0166",
+  "category_id": "geography",
+  "subcategory_id": "countries",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي دولة لديها أطول خط ساحلي في العالم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "إندونيسيا"
+   },
+   {
+    "id": "b",
+    "text": "روسيا"
+   },
+   {
+    "id": "c",
+    "text": "كندا"
+   },
+   {
+    "id": "d",
+    "text": "أستراليا"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "ساحل كندا يتجاوز 200 ألف كيلومتر بفضل جزرها الشمالية الكثيرة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "countries"
+  ]
+ },
+ {
+  "id": "geography_0167",
+  "category_id": "geography",
+  "subcategory_id": "straits",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "مضيق تيران يربط خليج العقبة بأي مسطح مائي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البحر المتوسط"
+   },
+   {
+    "id": "b",
+    "text": "بحر العرب"
+   },
+   {
+    "id": "c",
+    "text": "خليج عدن"
+   },
+   {
+    "id": "d",
+    "text": "البحر الأحمر"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "مضيق تيران يصل خليج العقبة بالبحر الأحمر عند مدخل شرم الشيخ.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "straits"
+  ]
+ },
+ {
+  "id": "geography_0168",
+  "category_id": "geography",
+  "subcategory_id": "arab-world",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي بلد عربي يجمع بين ساحل على المحيط الأطلسي وآخر على البحر المتوسط؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "مصر"
+   },
+   {
+    "id": "b",
+    "text": "المغرب"
+   },
+   {
+    "id": "c",
+    "text": "موريتانيا"
+   },
+   {
+    "id": "d",
+    "text": "الجزائر"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "المغرب وحده يطل على الأطلسي غربًا والمتوسط شمالًا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-world"
+  ]
+ },
+ {
+  "id": "geography_0169",
+  "category_id": "geography",
+  "subcategory_id": "capitals",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "جوبا عاصمة أي بلد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "السودان"
+   },
+   {
+    "id": "b",
+    "text": "جنوب السودان"
+   },
+   {
+    "id": "c",
+    "text": "إثيوبيا"
+   },
+   {
+    "id": "d",
+    "text": "تشاد"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "جوبا عاصمة جنوب السودان، أحدث دول العالم استقلالًا عام 2011.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "capitals"
+  ]
+ },
+ {
+  "id": "geography_0170",
+  "category_id": "geography",
+  "subcategory_id": "islands",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي جزيرة تُقسم بين ثلاث دول: إندونيسيا وماليزيا وبروناي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بورنيو"
+   },
+   {
+    "id": "b",
+    "text": "تيمور"
+   },
+   {
+    "id": "c",
+    "text": "سومطرة"
+   },
+   {
+    "id": "d",
+    "text": "غينيا الجديدة"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "بورنيو ثالث أكبر جزر العالم وتتقاسمها الدول الثلاث.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "islands"
+  ]
  }
 ]
