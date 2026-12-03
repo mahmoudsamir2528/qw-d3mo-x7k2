@@ -85041,5 +85041,1755 @@
     "tags": [
       "history"
     ]
+  },
+  {
+    "id": "literature_0132",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الكاتب الفرنسي الذي ألف رواية «مدام بوفاري»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غوستاف فلوبير"
+      },
+      {
+        "id": "b",
+        "text": "فيكتور هوغو"
+      },
+      {
+        "id": "c",
+        "text": "أونوريه دو بلزاك"
+      },
+      {
+        "id": "d",
+        "text": "إميل زولا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر غوستاف فلوبير «مدام بوفاري» عام 1857، وتُعد من أهم الروايات الواقعية الفرنسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0133",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من كاتب «دراكولا» الأيرلندي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جورج برنارد شو"
+      },
+      {
+        "id": "b",
+        "text": "برام ستوكر"
+      },
+      {
+        "id": "c",
+        "text": "جيمس جويس"
+      },
+      {
+        "id": "d",
+        "text": "أوسكار وايلد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر برام ستوكر رواية «دراكولا» عام 1897، وأصبحت أساسًا لقصص مصاصي الدماء في القرن العشرين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0134",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "لمن تعود رواية «الكونت دي مونت كريستو»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ألكسندر دوما"
+      },
+      {
+        "id": "b",
+        "text": "ستندال"
+      },
+      {
+        "id": "c",
+        "text": "غوستاف فلوبير"
+      },
+      {
+        "id": "d",
+        "text": "جول فيرن"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب ألكسندر دوما «الكونت دي مونت كريستو» ونشرها في صورة مسلسلة بين 1844 و1846.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0135",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من صاحب «آلة الزمن» من أدباء إنجلترا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هربرت جورج ويلز"
+      },
+      {
+        "id": "b",
+        "text": "ألدوس هكسلي"
+      },
+      {
+        "id": "c",
+        "text": "آرثر كونان دويل"
+      },
+      {
+        "id": "d",
+        "text": "جورج أورويل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر هربرت جورج ويلز «آلة الزمن» عام 1895، وهي من أوائل روايات الخيال العلمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0136",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من صاحب رواية «حكاية مدينتين» من الروائيين الإنجليز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سومرست موم"
+      },
+      {
+        "id": "b",
+        "text": "أنطوني ترولوب"
+      },
+      {
+        "id": "c",
+        "text": "توماس هاردي"
+      },
+      {
+        "id": "d",
+        "text": "تشارلز ديكنز"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تدور «حكاية مدينتين» لتشارلز ديكنز بين لندن وباريس في زمن الثورة الفرنسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0137",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الأميركي الذي كتب «مغامرات هاكلبيري فين»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جون شتاينبك"
+      },
+      {
+        "id": "b",
+        "text": "مارك توين"
+      },
+      {
+        "id": "c",
+        "text": "إرنست همنغواي"
+      },
+      {
+        "id": "d",
+        "text": "هيرمان ملفيل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر مارك توين «مغامرات هاكلبيري فين» عام 1884، وتدور على نهر المسيسيبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0138",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من مؤلفة رواية «مرتفعات ويذرينغ»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إميلي برونتي"
+      },
+      {
+        "id": "b",
+        "text": "شارلوت برونتي"
+      },
+      {
+        "id": "c",
+        "text": "جين أوستن"
+      },
+      {
+        "id": "d",
+        "text": "فرجينيا وولف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشرت إميلي برونتي «مرتفعات ويذرينغ» عام 1847 تحت اسم مستعار ذكوري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0139",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الروائي الحاصل على نوبل الذي كتب «سيد الذباب»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جون شتاينبك"
+      },
+      {
+        "id": "b",
+        "text": "ويليام غولدينغ"
+      },
+      {
+        "id": "c",
+        "text": "ألدوس هكسلي"
+      },
+      {
+        "id": "d",
+        "text": "جورج أورويل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "كتب ويليام غولدينغ «سيد الذباب» عام 1954، وحصل على نوبل في الأدب عام 1983.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0140",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من كتب «الحارس في حقل الشوفان»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيليب روث"
+      },
+      {
+        "id": "b",
+        "text": "ج. د. سالينجر"
+      },
+      {
+        "id": "c",
+        "text": "نورمان ميلر"
+      },
+      {
+        "id": "d",
+        "text": "جاك كيرواك"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر سالينجر «الحارس في حقل الشوفان» عام 1951، واشتهرت بشخصية هولدن كولفيلد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0141",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من صاحب «عناقيد الغضب» عن أزمة الكساد في أميركا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ويليام فوكنر"
+      },
+      {
+        "id": "b",
+        "text": "سكوت فيتزجيرالد"
+      },
+      {
+        "id": "c",
+        "text": "جون شتاينبك"
+      },
+      {
+        "id": "d",
+        "text": "إرنست همنغواي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كتب جون شتاينبك «عناقيد الغضب» عام 1939 عن أسرة مزارعين مهاجرة في زمن الكساد الكبير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0142",
+    "category_id": "literature",
+    "subcategory_id": "plays",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من مؤلف مسرحية «موت بائع متجول»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يوجين أونيل"
+      },
+      {
+        "id": "b",
+        "text": "صمويل بيكيت"
+      },
+      {
+        "id": "c",
+        "text": "تينيسي ويليامز"
+      },
+      {
+        "id": "d",
+        "text": "آرثر ميلر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عرضت «موت بائع متجول» لآرثر ميلر عام 1949، وتنتقد الحلم الأميركي عبر شخصية ويلي لومان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plays"
+    ]
+  },
+  {
+    "id": "literature_0143",
+    "category_id": "literature",
+    "subcategory_id": "plays",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الكاتب المسرحي الأميركي صاحب «عربة اسمها الرغبة»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تينيسي ويليامز"
+      },
+      {
+        "id": "b",
+        "text": "إدوارد ألبي"
+      },
+      {
+        "id": "c",
+        "text": "نيل سيمون"
+      },
+      {
+        "id": "d",
+        "text": "آرثر ميلر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب تينيسي ويليامز «عربة اسمها الرغبة» عام 1947، ونال عنها جائزة بوليتزر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plays"
+    ]
+  },
+  {
+    "id": "literature_0144",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من جمع أخبار «العقد الفريد» في الأدب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ابن قتيبة"
+      },
+      {
+        "id": "b",
+        "text": "ابن عبد ربه"
+      },
+      {
+        "id": "c",
+        "text": "الجاحظ"
+      },
+      {
+        "id": "d",
+        "text": "أبو الفرج الأصفهاني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "جمع ابن عبد ربه الأندلسي في «العقد الفريد» أخبارًا وشعرًا وأمثالًا في أبواب مرتبة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0145",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الأندلسي الذي كتب «طوق الحمامة» عن الحب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ابن طفيل"
+      },
+      {
+        "id": "b",
+        "text": "ابن رشد"
+      },
+      {
+        "id": "c",
+        "text": "ابن حزم"
+      },
+      {
+        "id": "d",
+        "text": "ابن خلدون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كتب ابن حزم الأندلسي «طوق الحمامة» في وصف الحب وأحوال المحبين في القرن الخامس الهجري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0146",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من مؤلف «البيان والتبيين» في البلاغة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجاحظ"
+      },
+      {
+        "id": "b",
+        "text": "سيبويه"
+      },
+      {
+        "id": "c",
+        "text": "عبد القاهر الجرجاني"
+      },
+      {
+        "id": "d",
+        "text": "ابن جني"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب الجاحظ «البيان والتبيين» في البلاغة والخطابة والبيان، وهو من أهم كتب الأدب العربي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0147",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الشاعر الذي لُقّب بشاعر الرسول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كعب بن زهير"
+      },
+      {
+        "id": "b",
+        "text": "عبد الله بن رواحة"
+      },
+      {
+        "id": "c",
+        "text": "حسان بن ثابت"
+      },
+      {
+        "id": "d",
+        "text": "لبيد بن ربيعة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "لُقّب حسان بن ثابت بشاعر الرسول ﷺ، ودافع عن الإسلام بشعره في عهد النبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0148",
+    "category_id": "literature",
+    "subcategory_id": "arab-poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من صاحب المعلقة التي مطلعها «ألا هبي بصحنك فاصبحينا»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "امرؤ القيس"
+      },
+      {
+        "id": "b",
+        "text": "عنترة بن شداد"
+      },
+      {
+        "id": "c",
+        "text": "زهير بن أبي سلمى"
+      },
+      {
+        "id": "d",
+        "text": "عمرو بن كلثوم"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المعلقة التي مطلعها «ألا هبي بصحنك فاصبحينا» لعمرو بن كلثوم، واشتهرت بالفخر بالقبيلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-poetry"
+    ]
+  },
+  {
+    "id": "literature_0149",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من الشاعر الأندلسي صاحب «أضحى التنائي بديلًا من تدانينا»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ابن حزم"
+      },
+      {
+        "id": "b",
+        "text": "ابن الخطيب"
+      },
+      {
+        "id": "c",
+        "text": "المعتمد بن عباد"
+      },
+      {
+        "id": "d",
+        "text": "ابن زيدون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "القصيدة التي مطلعها «أضحى التنائي بديلًا من تدانينا» لابن زيدون، كتبها في وداع ولادة بنت المستكفي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0150",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من مؤلف «الكامل في اللغة والأدب»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأصمعي"
+      },
+      {
+        "id": "b",
+        "text": "أبو عبيدة"
+      },
+      {
+        "id": "c",
+        "text": "ثعلب"
+      },
+      {
+        "id": "d",
+        "text": "المبرد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كتب المبرد «الكامل» في اللغة والنحو والأدب، وجمع فيه شواهد شعرية ونثرية كثيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0151",
+    "category_id": "literature",
+    "subcategory_id": "modern",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من صاحب «حديث عيسى بن هشام» في الأدب المصري الحديث؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عباس محمود العقاد"
+      },
+      {
+        "id": "b",
+        "text": "توفيق الحكيم"
+      },
+      {
+        "id": "c",
+        "text": "مصطفى لطفي المنفلوطي"
+      },
+      {
+        "id": "d",
+        "text": "محمد المويلحي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كتب محمد المويلحي «حديث عيسى بن هشام» على شكل مقامات تنقد أحوال المجتمع المصري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "literature_0152",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من صاحب رواية «الغريب» التي تدور في الجزائر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أندريه جيد"
+      },
+      {
+        "id": "b",
+        "text": "جان بول سارتر"
+      },
+      {
+        "id": "c",
+        "text": "ألبير كامو"
+      },
+      {
+        "id": "d",
+        "text": "مارسيل بروست"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نشر ألبير كامو «الغريب» عام 1942، وتدور أحداثها في الجزائر حول شخصية مورسو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0153",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الإيطالي الذي كتب رواية «اسم الوردة»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أومبرتو إيكو"
+      },
+      {
+        "id": "b",
+        "text": "تشيزاري بافيزي"
+      },
+      {
+        "id": "c",
+        "text": "ألبرتو مورافيا"
+      },
+      {
+        "id": "d",
+        "text": "إيتالو كالفينو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر أومبرتو إيكو «اسم الوردة» عام 1980، وهي رواية بوليسية تاريخية في دير في العصور الوسطى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0154",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من صاحب «العطر» من الأدباء الألمان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هرمان هسه"
+      },
+      {
+        "id": "b",
+        "text": "غونتر غراس"
+      },
+      {
+        "id": "c",
+        "text": "باتريك زوسكيند"
+      },
+      {
+        "id": "d",
+        "text": "هاينريش بول"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نشر باتريك زوسكيند «العطر» عام 1985، وتحولت إلى فيلم شهير عام 2006.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0155",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من كتب «الحب في زمن الكوليرا»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غابرييل غارسيا ماركيز"
+      },
+      {
+        "id": "b",
+        "text": "بابلو نيرودا"
+      },
+      {
+        "id": "c",
+        "text": "خورخي لويس بورخيس"
+      },
+      {
+        "id": "d",
+        "text": "ماريو بارغاس يوسا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر غابرييل غارسيا ماركيز «الحب في زمن الكوليرا» عام 1985، وتدور حول حب ينتظر نصف قرن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0156",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي كاتب روسي ألف «الشياطين»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ليو تولستوي"
+      },
+      {
+        "id": "b",
+        "text": "إيفان تورغينيف"
+      },
+      {
+        "id": "c",
+        "text": "أنطون تشيخوف"
+      },
+      {
+        "id": "d",
+        "text": "فيودور دوستويفسكي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر دوستويفسكي «الشياطين» عام 1872، وهي رواية سياسية عن الحركات الثورية في روسيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0157",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مؤلف قصيدة «أرض اليباب»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إزرا باوند"
+      },
+      {
+        "id": "b",
+        "text": "و. ب. ييتس"
+      },
+      {
+        "id": "c",
+        "text": "وولت ويتمان"
+      },
+      {
+        "id": "d",
+        "text": "ت. س. إليوت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر ت. س. إليوت «أرض اليباب» عام 1922، وتُعد من أهم قصائد الشعر الحديث بالإنجليزية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0158",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الشاعر العباسي الذي اشتهر بالزهد والمواعظ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أبو العتاهية"
+      },
+      {
+        "id": "b",
+        "text": "أبو نواس"
+      },
+      {
+        "id": "c",
+        "text": "ابن الرومي"
+      },
+      {
+        "id": "d",
+        "text": "بشار بن برد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اشتهر أبو العتاهية بشعر الزهد والمواعظ وقصائد قصيرة سهلة الألفاظ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0159",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مبتكر فن المقامة في القرن الرابع الهجري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بديع الزمان الهمذاني"
+      },
+      {
+        "id": "b",
+        "text": "ابن المقفع"
+      },
+      {
+        "id": "c",
+        "text": "الجاحظ"
+      },
+      {
+        "id": "d",
+        "text": "الحريري"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بدأ بديع الزمان الهمذاني فن المقامة في القرن الرابع الهجري، ثم جاء الحريري بعده.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0160",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الشاعر العباسي المشهور بالخمريات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المتنبي"
+      },
+      {
+        "id": "b",
+        "text": "البحتري"
+      },
+      {
+        "id": "c",
+        "text": "أبو نواس"
+      },
+      {
+        "id": "d",
+        "text": "أبو تمام"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اشتهر أبو نواس بشعر الخمريات في العصر العباسي، إضافة إلى شعر الغزل والمدح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0161",
+    "category_id": "literature",
+    "subcategory_id": "plays",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مؤلف مسرحية «أهل الكهف»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "توفيق الحكيم"
+      },
+      {
+        "id": "b",
+        "text": "أحمد شوقي"
+      },
+      {
+        "id": "c",
+        "text": "ألفريد فرج"
+      },
+      {
+        "id": "d",
+        "text": "صلاح عبد الصبور"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب توفيق الحكيم «أهل الكهف» عام 1933، وتُعد من أهم المسرحيات العربية الحديثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plays"
+    ]
+  },
+  {
+    "id": "literature_0162",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مؤلفة رواية «إيما» عن الطبقة الوسطى الإنجليزية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جورج إليوت"
+      },
+      {
+        "id": "b",
+        "text": "جين أوستن"
+      },
+      {
+        "id": "c",
+        "text": "إليزابيث غاسكل"
+      },
+      {
+        "id": "d",
+        "text": "شارلوت برونتي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشرت جين أوستن «إيما» عام 1815، وتتناول حياة الريف الإنجليزي بسخرية لطيفة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0163",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الروائي الفرنسي صاحب «الأب غوريو»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أونوريه دو بلزاك"
+      },
+      {
+        "id": "b",
+        "text": "غوستاف فلوبير"
+      },
+      {
+        "id": "c",
+        "text": "إميل زولا"
+      },
+      {
+        "id": "d",
+        "text": "ستندال"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر بلزاك «الأب غوريو» عام 1835 ضمن مشروعه الروائي «الكوميديا البشرية».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0164",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من صاحب قصيدة «نهج البردة»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إسماعيل صبري"
+      },
+      {
+        "id": "b",
+        "text": "البوصيري"
+      },
+      {
+        "id": "c",
+        "text": "حافظ إبراهيم"
+      },
+      {
+        "id": "d",
+        "text": "أحمد شوقي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كتب أحمد شوقي «نهج البردة» على غرار بردة البوصيري في مدح النبي ﷺ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0165",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الأديب اللبناني صاحب «النبي» المكتوب بالإنجليزية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أمين الريحاني"
+      },
+      {
+        "id": "b",
+        "text": "إيليا أبو ماضي"
+      },
+      {
+        "id": "c",
+        "text": "ميخائيل نعيمة"
+      },
+      {
+        "id": "d",
+        "text": "جبران خليل جبران"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر جبران خليل جبران «النبي» بالإنجليزية عام 1923، وتُرجم إلى عشرات اللغات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0166",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الشاعر الفلسطيني صاحب «مديح الظل العالي»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سميح القاسم"
+      },
+      {
+        "id": "b",
+        "text": "محمود درويش"
+      },
+      {
+        "id": "c",
+        "text": "إبراهيم طوقان"
+      },
+      {
+        "id": "d",
+        "text": "توفيق زياد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر محمود درويش «مديح الظل العالي» عام 1983، وهي من مجموعاته الشعرية الكبرى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0167",
+    "category_id": "literature",
+    "subcategory_id": "modern",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مؤلف «حديث الأربعاء»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شوقي ضيف"
+      },
+      {
+        "id": "b",
+        "text": "العقاد"
+      },
+      {
+        "id": "c",
+        "text": "طه حسين"
+      },
+      {
+        "id": "d",
+        "text": "المازني"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "جمع طه حسين في «حديث الأربعاء» مقالاته الأدبية التي كان ينشرها في الصحف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "literature_0168",
+    "category_id": "literature",
+    "subcategory_id": "language",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب معجم «العين» أول معجم عربي شامل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ابن دريد"
+      },
+      {
+        "id": "b",
+        "text": "الخليل بن أحمد الفراهيدي"
+      },
+      {
+        "id": "c",
+        "text": "الأصمعي"
+      },
+      {
+        "id": "d",
+        "text": "سيبويه"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يُنسب معجم «العين» إلى الخليل بن أحمد الفراهيدي، ورُتبت مواده على مخارج الحروف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "literature_0169",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من جمع «المفضليات» في الشعر الجاهلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أبو عمرو الشيباني"
+      },
+      {
+        "id": "b",
+        "text": "حماد الراوية"
+      },
+      {
+        "id": "c",
+        "text": "المفضل الضبي"
+      },
+      {
+        "id": "d",
+        "text": "الأصمعي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "جمع المفضل الضبي مجموعة قصائد جاهلية وإسلامية عُرفت باسم «المفضليات».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0170",
+    "category_id": "literature",
+    "subcategory_id": "language",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب «الخصائص» في أصول اللغة العربية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سيبويه"
+      },
+      {
+        "id": "b",
+        "text": "المبرد"
+      },
+      {
+        "id": "c",
+        "text": "ابن جني"
+      },
+      {
+        "id": "d",
+        "text": "ابن مالك"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كتب ابن جني «الخصائص» في أصول اللغة العربية وفقهها، وهو من أهم كتب التراث اللغوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "literature_0171",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف «الوساطة بين المتنبي وخصومه»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القاضي الجرجاني"
+      },
+      {
+        "id": "b",
+        "text": "الثعالبي"
+      },
+      {
+        "id": "c",
+        "text": "أبو تمام"
+      },
+      {
+        "id": "d",
+        "text": "الآمدي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب القاضي علي بن عبد العزيز الجرجاني «الوساطة» ليوازن بين المتنبي وناقديه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0172",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف «دلائل الإعجاز» في البلاغة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الزمخشري"
+      },
+      {
+        "id": "b",
+        "text": "ابن الأثير"
+      },
+      {
+        "id": "c",
+        "text": "عبد القاهر الجرجاني"
+      },
+      {
+        "id": "d",
+        "text": "السكاكي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كتب عبد القاهر الجرجاني «دلائل الإعجاز» وأسس فيه نظريتي النظم والبلاغة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0173",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الأديب الروسي الذي كتب «المعطف» و«الأنف»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نيكولاي غوغول"
+      },
+      {
+        "id": "b",
+        "text": "ميخائيل بولغاكوف"
+      },
+      {
+        "id": "c",
+        "text": "إيفان بونين"
+      },
+      {
+        "id": "d",
+        "text": "أنطون تشيخوف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كتب نيكولاي غوغول قصتي «المعطف» و«الأنف»، ويُعد رائد المدرسة الواقعية الروسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0174",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الألماني الذي كتب «الطبل الصفيح»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هرمان هسه"
+      },
+      {
+        "id": "b",
+        "text": "هاينريش بول"
+      },
+      {
+        "id": "c",
+        "text": "توماس مان"
+      },
+      {
+        "id": "d",
+        "text": "غونتر غراس"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر غونتر غراس «الطبل الصفيح» عام 1959، وحصل على نوبل في الأدب عام 1999.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0175",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف «كوكورو» من أدباء اليابان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هاروكي موراكامي"
+      },
+      {
+        "id": "b",
+        "text": "ناتسومي سوسيكي"
+      },
+      {
+        "id": "c",
+        "text": "يوكيو ميشيما"
+      },
+      {
+        "id": "d",
+        "text": "ياسوناري كاواباتا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر ناتسومي سوسيكي «كوكورو» عام 1914، وتتناول العزلة والذنب في اليابان الحديثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0176",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف «التحول» عن رجل استحال حشرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرانز كافكا"
+      },
+      {
+        "id": "b",
+        "text": "هرمان بروخ"
+      },
+      {
+        "id": "c",
+        "text": "ستيفان تسفايغ"
+      },
+      {
+        "id": "d",
+        "text": "روبرت موزيل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نشر فرانز كافكا «التحول» عام 1915، وتبدأ بتحول غريغور سامسا إلى حشرة ضخمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0177",
+    "category_id": "literature",
+    "subcategory_id": "modern",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الأديب المصري صاحب «قنديل أم هاشم»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إحسان عبد القدوس"
+      },
+      {
+        "id": "b",
+        "text": "نجيب محفوظ"
+      },
+      {
+        "id": "c",
+        "text": "يوسف إدريس"
+      },
+      {
+        "id": "d",
+        "text": "يحيى حقي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر يحيى حقي «قنديل أم هاشم» عام 1944، وتعالج الصراع بين العلم والخرافة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "modern"
+    ]
+  },
+  {
+    "id": "literature_0178",
+    "category_id": "literature",
+    "subcategory_id": "arab-novels",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب «عرس الزين» من أدباء السودان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطاهر وطار"
+      },
+      {
+        "id": "b",
+        "text": "إبراهيم الكوني"
+      },
+      {
+        "id": "c",
+        "text": "محمد الفيتوري"
+      },
+      {
+        "id": "d",
+        "text": "الطيب صالح"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نشر الطيب صالح «عرس الزين» عام 1969، وتدور في قرية سودانية على ضفاف النيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-novels"
+    ]
+  },
+  {
+    "id": "literature_0179",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الكاتب النيجيري صاحب «الأشياء تتداعى»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بن أوكري"
+      },
+      {
+        "id": "b",
+        "text": "تشينوا أتشيبي"
+      },
+      {
+        "id": "c",
+        "text": "نغوغي واثيونغو"
+      },
+      {
+        "id": "d",
+        "text": "وولي سوينكا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشر تشينوا أتشيبي «الأشياء تتداعى» عام 1958، وهي من أشهر روايات الأدب الإفريقي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0180",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الكاتبة الكندية صاحبة «حكاية الجارية»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كارول شيلدز"
+      },
+      {
+        "id": "b",
+        "text": "مارغريت آتوود"
+      },
+      {
+        "id": "c",
+        "text": "أليس مونرو"
+      },
+      {
+        "id": "d",
+        "text": "ميريام تويز"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نشرت مارغريت آتوود «حكاية الجارية» عام 1985، وتحولت إلى مسلسل تلفزيوني شهير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "literature_0181",
+    "category_id": "literature",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الأديب الأرجنتيني صاحب المجموعات القصصية «متاهات»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إرنستو ساباتو"
+      },
+      {
+        "id": "b",
+        "text": "خوليو كورتاثار"
+      },
+      {
+        "id": "c",
+        "text": "خورخي لويس بورخيس"
+      },
+      {
+        "id": "d",
+        "text": "أدولفو بيوي كاساريس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نشر بورخيس «متاهات» عام 1962، وتضم قصصًا قصيرة عن المتاهات والمرايا واللانهاية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
   }
 ]

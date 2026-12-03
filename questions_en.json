@@ -29998,5 +29998,605 @@
       "d": "Brendan Eich"
     },
     "explanation": "Rasmus Lerdorf began developing PHP in 1994, and it became one of the most used web languages."
+  },
+  {
+    "id": "literature_0132",
+    "language": "en",
+    "question": "Which French writer wrote the novel Madame Bovary?",
+    "options": {
+      "a": "Gustave Flaubert",
+      "b": "Victor Hugo",
+      "c": "Honore de Balzac",
+      "d": "Emile Zola"
+    },
+    "explanation": "Gustave Flaubert published Madame Bovary in 1857, one of the key French realist novels."
+  },
+  {
+    "id": "literature_0133",
+    "language": "en",
+    "question": "Which Irish writer wrote Dracula?",
+    "options": {
+      "a": "George Bernard Shaw",
+      "b": "Bram Stoker",
+      "c": "James Joyce",
+      "d": "Oscar Wilde"
+    },
+    "explanation": "Bram Stoker published Dracula in 1897, and it became the basis of twentieth-century vampire stories."
+  },
+  {
+    "id": "literature_0134",
+    "language": "en",
+    "question": "Who wrote the novel The Count of Monte Cristo?",
+    "options": {
+      "a": "Alexandre Dumas",
+      "b": "Stendhal",
+      "c": "Gustave Flaubert",
+      "d": "Jules Verne"
+    },
+    "explanation": "Alexandre Dumas wrote The Count of Monte Cristo, serialized between 1844 and 1846."
+  },
+  {
+    "id": "literature_0135",
+    "language": "en",
+    "question": "Which writer from England wrote The Time Machine?",
+    "options": {
+      "a": "H. G. Wells",
+      "b": "Aldous Huxley",
+      "c": "Arthur Conan Doyle",
+      "d": "George Orwell"
+    },
+    "explanation": "H. G. Wells published The Time Machine in 1895, one of the first science fiction novels."
+  },
+  {
+    "id": "literature_0136",
+    "language": "en",
+    "question": "Which English novelist wrote A Tale of Two Cities?",
+    "options": {
+      "a": "Somerset Maugham",
+      "b": "Anthony Trollope",
+      "c": "Thomas Hardy",
+      "d": "Charles Dickens"
+    },
+    "explanation": "Charles Dickens's A Tale of Two Cities is set in London and Paris during the French Revolution."
+  },
+  {
+    "id": "literature_0137",
+    "language": "en",
+    "question": "Which American writer wrote The Adventures of Huckleberry Finn?",
+    "options": {
+      "a": "John Steinbeck",
+      "b": "Mark Twain",
+      "c": "Ernest Hemingway",
+      "d": "Herman Melville"
+    },
+    "explanation": "Mark Twain published The Adventures of Huckleberry Finn in 1884, set along the Mississippi."
+  },
+  {
+    "id": "literature_0138",
+    "language": "en",
+    "question": "Who wrote the novel Wuthering Heights?",
+    "options": {
+      "a": "Emily Bronte",
+      "b": "Charlotte Bronte",
+      "c": "Jane Austen",
+      "d": "Virginia Woolf"
+    },
+    "explanation": "Emily Bronte published Wuthering Heights in 1847 under a male pen name."
+  },
+  {
+    "id": "literature_0139",
+    "language": "en",
+    "question": "Which Nobel-winning novelist wrote Lord of the Flies?",
+    "options": {
+      "a": "John Steinbeck",
+      "b": "William Golding",
+      "c": "Aldous Huxley",
+      "d": "George Orwell"
+    },
+    "explanation": "William Golding wrote Lord of the Flies in 1954 and won the Nobel Prize in Literature in 1983."
+  },
+  {
+    "id": "literature_0140",
+    "language": "en",
+    "question": "Who wrote the novel The Catcher in the Rye?",
+    "options": {
+      "a": "Philip Roth",
+      "b": "J. D. Salinger",
+      "c": "Norman Mailer",
+      "d": "Jack Kerouac"
+    },
+    "explanation": "Salinger published The Catcher in the Rye in 1951, famous for the character Holden Caulfield."
+  },
+  {
+    "id": "literature_0141",
+    "language": "en",
+    "question": "Who wrote The Grapes of Wrath about the Great Depression in America?",
+    "options": {
+      "a": "William Faulkner",
+      "b": "F. Scott Fitzgerald",
+      "c": "John Steinbeck",
+      "d": "Ernest Hemingway"
+    },
+    "explanation": "John Steinbeck wrote The Grapes of Wrath in 1939 about a migrant farming family during the Great Depression."
+  },
+  {
+    "id": "literature_0142",
+    "language": "en",
+    "question": "Who wrote the play Death of a Salesman?",
+    "options": {
+      "a": "Eugene O'Neill",
+      "b": "Samuel Beckett",
+      "c": "Tennessee Williams",
+      "d": "Arthur Miller"
+    },
+    "explanation": "Arthur Miller's Death of a Salesman opened in 1949 and critiques the American dream through Willy Loman."
+  },
+  {
+    "id": "literature_0143",
+    "language": "en",
+    "question": "Which American playwright wrote A Streetcar Named Desire?",
+    "options": {
+      "a": "Tennessee Williams",
+      "b": "Edward Albee",
+      "c": "Neil Simon",
+      "d": "Arthur Miller"
+    },
+    "explanation": "Tennessee Williams wrote A Streetcar Named Desire in 1947 and won the Pulitzer Prize for it."
+  },
+  {
+    "id": "literature_0144",
+    "language": "en",
+    "question": "Who compiled Al-Iqd al-Farid, the collection of literary reports?",
+    "options": {
+      "a": "Ibn Qutayba",
+      "b": "Ibn Abd Rabbih",
+      "c": "Al-Jahiz",
+      "d": "Abu al-Faraj al-Isfahani"
+    },
+    "explanation": "The Andalusian Ibn Abd Rabbih gathered reports, poetry and proverbs in Al-Iqd al-Farid."
+  },
+  {
+    "id": "literature_0145",
+    "language": "en",
+    "question": "Which Andalusian writer wrote Tawq al-Hamama about love?",
+    "options": {
+      "a": "Ibn Tufayl",
+      "b": "Ibn Rushd",
+      "c": "Ibn Hazm",
+      "d": "Ibn Khaldun"
+    },
+    "explanation": "Ibn Hazm wrote Tawq al-Hamama on love and lovers in the fifth Hijri century."
+  },
+  {
+    "id": "literature_0146",
+    "language": "en",
+    "question": "Who wrote Al-Bayan wa al-Tabyin on rhetoric?",
+    "options": {
+      "a": "Al-Jahiz",
+      "b": "Sibawayh",
+      "c": "Abd al-Qahir al-Jurjani",
+      "d": "Ibn Jinni"
+    },
+    "explanation": "Al-Jahiz wrote Al-Bayan wa al-Tabyin on rhetoric and eloquence, one of the key Arabic literary works."
+  },
+  {
+    "id": "literature_0147",
+    "language": "en",
+    "question": "Which poet was known as the poet of the Prophet?",
+    "options": {
+      "a": "Kaab ibn Zuhayr",
+      "b": "Abdullah ibn Rawaha",
+      "c": "Hassan ibn Thabit",
+      "d": "Labid ibn Rabia"
+    },
+    "explanation": "Hassan ibn Thabit was called the poet of the Prophet and defended Islam with his verse."
+  },
+  {
+    "id": "literature_0148",
+    "language": "en",
+    "question": "Who wrote the muallaqa that begins with the line calling for the morning cup?",
+    "options": {
+      "a": "Imru al-Qays",
+      "b": "Antara ibn Shaddad",
+      "c": "Zuhayr ibn Abi Sulma",
+      "d": "Amr ibn Kulthum"
+    },
+    "explanation": "The muallaqa beginning with that line is by Amr ibn Kulthum and is famous for tribal pride."
+  },
+  {
+    "id": "literature_0149",
+    "language": "en",
+    "question": "Which Andalusian poet wrote the poem beginning with a line on separation replacing closeness?",
+    "options": {
+      "a": "Ibn Hazm",
+      "b": "Ibn al-Khatib",
+      "c": "Al-Mutamid ibn Abbad",
+      "d": "Ibn Zaydun"
+    },
+    "explanation": "The poem with that opening is by Ibn Zaydun, written in farewell to Wallada bint al-Mustakfi."
+  },
+  {
+    "id": "literature_0150",
+    "language": "en",
+    "question": "Who wrote Al-Kamil fi al-Lugha wa al-Adab?",
+    "options": {
+      "a": "Al-Asmai",
+      "b": "Abu Ubayda",
+      "c": "Thalab",
+      "d": "Al-Mubarrad"
+    },
+    "explanation": "Al-Mubarrad wrote Al-Kamil on language, grammar and literature with many poetic and prose examples."
+  },
+  {
+    "id": "literature_0151",
+    "language": "en",
+    "question": "Who wrote Hadith Isa ibn Hisham in modern Egyptian literature?",
+    "options": {
+      "a": "Abbas Mahmoud al-Aqqad",
+      "b": "Tawfiq al-Hakim",
+      "c": "Mustafa Lutfi al-Manfaluti",
+      "d": "Muhammad al-Muwaylihi"
+    },
+    "explanation": "Muhammad al-Muwaylihi wrote Hadith Isa ibn Hisham as maqamat criticizing Egyptian society."
+  },
+  {
+    "id": "literature_0152",
+    "language": "en",
+    "question": "Who wrote The Stranger, set in Algeria?",
+    "options": {
+      "a": "Andre Gide",
+      "b": "Jean-Paul Sartre",
+      "c": "Albert Camus",
+      "d": "Marcel Proust"
+    },
+    "explanation": "Albert Camus published The Stranger in 1942; it is set in Algeria and follows Meursault."
+  },
+  {
+    "id": "literature_0153",
+    "language": "en",
+    "question": "Which Italian writer wrote the novel The Name of the Rose?",
+    "options": {
+      "a": "Umberto Eco",
+      "b": "Cesare Pavese",
+      "c": "Alberto Moravia",
+      "d": "Italo Calvino"
+    },
+    "explanation": "Umberto Eco published The Name of the Rose in 1980, a historical mystery set in a medieval monastery."
+  },
+  {
+    "id": "literature_0154",
+    "language": "en",
+    "question": "Which German writer wrote Perfume?",
+    "options": {
+      "a": "Hermann Hesse",
+      "b": "Gunter Grass",
+      "c": "Patrick Suskind",
+      "d": "Heinrich Boll"
+    },
+    "explanation": "Patrick Suskind published Perfume in 1985, and it became a well-known film in 2006."
+  },
+  {
+    "id": "literature_0155",
+    "language": "en",
+    "question": "Who wrote Love in the Time of Cholera?",
+    "options": {
+      "a": "Gabriel Garcia Marquez",
+      "b": "Pablo Neruda",
+      "c": "Jorge Luis Borges",
+      "d": "Mario Vargas Llosa"
+    },
+    "explanation": "Gabriel Garcia Marquez published Love in the Time of Cholera in 1985, about a love that waits half a century."
+  },
+  {
+    "id": "literature_0156",
+    "language": "en",
+    "question": "Which Russian writer wrote Demons?",
+    "options": {
+      "a": "Leo Tolstoy",
+      "b": "Ivan Turgenev",
+      "c": "Anton Chekhov",
+      "d": "Fyodor Dostoevsky"
+    },
+    "explanation": "Dostoevsky published Demons in 1872, a political novel about revolutionary movements in Russia."
+  },
+  {
+    "id": "literature_0157",
+    "language": "en",
+    "question": "Who wrote the poem The Waste Land?",
+    "options": {
+      "a": "Ezra Pound",
+      "b": "W. B. Yeats",
+      "c": "Walt Whitman",
+      "d": "T. S. Eliot"
+    },
+    "explanation": "T. S. Eliot published The Waste Land in 1922, one of the key modern English poems."
+  },
+  {
+    "id": "literature_0158",
+    "language": "en",
+    "question": "Which Abbasid poet was famous for asceticism and sermons in verse?",
+    "options": {
+      "a": "Abu al-Atahiya",
+      "b": "Abu Nuwas",
+      "c": "Ibn al-Rumi",
+      "d": "Bashar ibn Burd"
+    },
+    "explanation": "Abu al-Atahiya was famous for ascetic poetry and sermons in short, simple lines."
+  },
+  {
+    "id": "literature_0159",
+    "language": "en",
+    "question": "Who created the maqama genre in the fourth Hijri century?",
+    "options": {
+      "a": "Badi al-Zaman al-Hamadhani",
+      "b": "Ibn al-Muqaffa",
+      "c": "Al-Jahiz",
+      "d": "Al-Hariri"
+    },
+    "explanation": "Badi al-Zaman al-Hamadhani started the maqama genre in the fourth Hijri century, followed later by al-Hariri."
+  },
+  {
+    "id": "literature_0160",
+    "language": "en",
+    "question": "Which Abbasid poet is famous for wine poetry?",
+    "options": {
+      "a": "Al-Mutanabbi",
+      "b": "Al-Buhturi",
+      "c": "Abu Nuwas",
+      "d": "Abu Tammam"
+    },
+    "explanation": "Abu Nuwas was famous for wine poetry in the Abbasid era, alongside love and praise verse."
+  },
+  {
+    "id": "literature_0161",
+    "language": "en",
+    "question": "Who wrote the play The People of the Cave?",
+    "options": {
+      "a": "Tawfiq al-Hakim",
+      "b": "Ahmed Shawqi",
+      "c": "Alfred Farag",
+      "d": "Salah Abdel Sabour"
+    },
+    "explanation": "Tawfiq al-Hakim wrote The People of the Cave in 1933, a landmark of modern Arabic theater."
+  },
+  {
+    "id": "literature_0162",
+    "language": "en",
+    "question": "Who wrote Emma, about the English middle class?",
+    "options": {
+      "a": "George Eliot",
+      "b": "Jane Austen",
+      "c": "Elizabeth Gaskell",
+      "d": "Charlotte Bronte"
+    },
+    "explanation": "Jane Austen published Emma in 1815, a gentle satire of English country life."
+  },
+  {
+    "id": "literature_0163",
+    "language": "en",
+    "question": "Which French novelist wrote Father Goriot?",
+    "options": {
+      "a": "Honore de Balzac",
+      "b": "Gustave Flaubert",
+      "c": "Emile Zola",
+      "d": "Stendhal"
+    },
+    "explanation": "Balzac published Father Goriot in 1835 as part of his novel cycle The Human Comedy."
+  },
+  {
+    "id": "literature_0164",
+    "language": "en",
+    "question": "Who wrote the poem Nahj al-Burda?",
+    "options": {
+      "a": "Ismail Sabri",
+      "b": "Al-Busiri",
+      "c": "Hafez Ibrahim",
+      "d": "Ahmed Shawqi"
+    },
+    "explanation": "Ahmed Shawqi wrote Nahj al-Burda following al-Busiri's Burda in praise of the Prophet."
+  },
+  {
+    "id": "literature_0165",
+    "language": "en",
+    "question": "Which Lebanese writer wrote The Prophet in English?",
+    "options": {
+      "a": "Ameen Rihani",
+      "b": "Elia Abu Madi",
+      "c": "Mikhail Naimy",
+      "d": "Kahlil Gibran"
+    },
+    "explanation": "Kahlil Gibran published The Prophet in English in 1923, and it was translated into dozens of languages."
+  },
+  {
+    "id": "literature_0166",
+    "language": "en",
+    "question": "Which Palestinian poet wrote In Praise of the High Shadow?",
+    "options": {
+      "a": "Samih al-Qasim",
+      "b": "Mahmoud Darwish",
+      "c": "Ibrahim Tuqan",
+      "d": "Tawfiq Ziad"
+    },
+    "explanation": "Mahmoud Darwish published In Praise of the High Shadow in 1983, one of his major collections."
+  },
+  {
+    "id": "literature_0167",
+    "language": "en",
+    "question": "Who wrote Hadith al-Arbaa?",
+    "options": {
+      "a": "Shawqi Dayf",
+      "b": "Al-Aqqad",
+      "c": "Taha Hussein",
+      "d": "Al-Mazini"
+    },
+    "explanation": "Taha Hussein collected his literary newspaper essays in Hadith al-Arbaa."
+  },
+  {
+    "id": "literature_0168",
+    "language": "en",
+    "question": "Who produced the Kitab al-Ayn, the first comprehensive Arabic dictionary?",
+    "options": {
+      "a": "Ibn Durayd",
+      "b": "Al-Khalil ibn Ahmad al-Farahidi",
+      "c": "Al-Asmai",
+      "d": "Sibawayh"
+    },
+    "explanation": "Kitab al-Ayn is attributed to al-Khalil ibn Ahmad al-Farahidi and ordered by letter articulation."
+  },
+  {
+    "id": "literature_0169",
+    "language": "en",
+    "question": "Who compiled al-Mufaddaliyyat, the collection of pre-Islamic poetry?",
+    "options": {
+      "a": "Abu Amr al-Shaybani",
+      "b": "Hammad al-Rawiya",
+      "c": "Al-Mufaddal al-Dabbi",
+      "d": "Al-Asmai"
+    },
+    "explanation": "Al-Mufaddal al-Dabbi compiled a collection of pre-Islamic and early Islamic poems known as al-Mufaddaliyyat."
+  },
+  {
+    "id": "literature_0170",
+    "language": "en",
+    "question": "Who wrote al-Khasa'is on the principles of the Arabic language?",
+    "options": {
+      "a": "Sibawayh",
+      "b": "Al-Mubarrad",
+      "c": "Ibn Jinni",
+      "d": "Ibn Malik"
+    },
+    "explanation": "Ibn Jinni wrote al-Khasa'is on the principles of Arabic language, a key work of Arabic philology."
+  },
+  {
+    "id": "literature_0171",
+    "language": "en",
+    "question": "Who wrote al-Wasata between al-Mutanabbi and his critics?",
+    "options": {
+      "a": "Al-Qadi al-Jurjani",
+      "b": "Al-Thaalibi",
+      "c": "Abu Tammam",
+      "d": "Al-Amidi"
+    },
+    "explanation": "Al-Qadi Ali ibn Abd al-Aziz al-Jurjani wrote al-Wasata to weigh al-Mutanabbi against his critics."
+  },
+  {
+    "id": "literature_0172",
+    "language": "en",
+    "question": "Who wrote Dalail al-Ijaz on rhetoric?",
+    "options": {
+      "a": "Al-Zamakhshari",
+      "b": "Ibn al-Athir",
+      "c": "Abd al-Qahir al-Jurjani",
+      "d": "Al-Sakkaki"
+    },
+    "explanation": "Abd al-Qahir al-Jurjani wrote Dalail al-Ijaz, laying out his theories of construction and rhetoric."
+  },
+  {
+    "id": "literature_0173",
+    "language": "en",
+    "question": "Which Russian writer wrote The Overcoat and The Nose?",
+    "options": {
+      "a": "Nikolai Gogol",
+      "b": "Mikhail Bulgakov",
+      "c": "Ivan Bunin",
+      "d": "Anton Chekhov"
+    },
+    "explanation": "Nikolai Gogol wrote The Overcoat and The Nose and is seen as a founder of Russian realism."
+  },
+  {
+    "id": "literature_0174",
+    "language": "en",
+    "question": "Which German writer wrote The Tin Drum?",
+    "options": {
+      "a": "Hermann Hesse",
+      "b": "Heinrich Boll",
+      "c": "Thomas Mann",
+      "d": "Gunter Grass"
+    },
+    "explanation": "Gunter Grass published The Tin Drum in 1959 and won the Nobel Prize in Literature in 1999."
+  },
+  {
+    "id": "literature_0175",
+    "language": "en",
+    "question": "Which writer from Japan wrote Kokoro?",
+    "options": {
+      "a": "Haruki Murakami",
+      "b": "Natsume Soseki",
+      "c": "Yukio Mishima",
+      "d": "Yasunari Kawabata"
+    },
+    "explanation": "Natsume Soseki published Kokoro in 1914, a novel of isolation and guilt in modern Japan."
+  },
+  {
+    "id": "literature_0176",
+    "language": "en",
+    "question": "Who wrote The Metamorphosis, about a man who turns into an insect?",
+    "options": {
+      "a": "Franz Kafka",
+      "b": "Hermann Broch",
+      "c": "Stefan Zweig",
+      "d": "Robert Musil"
+    },
+    "explanation": "Franz Kafka published The Metamorphosis in 1915; it opens with Gregor Samsa turning into a giant insect."
+  },
+  {
+    "id": "literature_0177",
+    "language": "en",
+    "question": "Which Egyptian writer wrote Qindil Umm Hashim?",
+    "options": {
+      "a": "Ihsan Abdel Quddous",
+      "b": "Naguib Mahfouz",
+      "c": "Yusuf Idris",
+      "d": "Yahya Haqqi"
+    },
+    "explanation": "Yahya Haqqi published Qindil Umm Hashim in 1944, on the conflict between science and superstition."
+  },
+  {
+    "id": "literature_0178",
+    "language": "en",
+    "question": "Which Sudanese writer wrote Wedding of Zein?",
+    "options": {
+      "a": "Al-Taher Wattar",
+      "b": "Ibrahim al-Koni",
+      "c": "Muhammad al-Fayturi",
+      "d": "Al-Tayeb Salih"
+    },
+    "explanation": "Al-Tayeb Salih published Wedding of Zein in 1969, set in a Sudanese village on the Nile."
+  },
+  {
+    "id": "literature_0179",
+    "language": "en",
+    "question": "Which Nigerian writer wrote Things Fall Apart?",
+    "options": {
+      "a": "Ben Okri",
+      "b": "Chinua Achebe",
+      "c": "Ngugi wa Thiong'o",
+      "d": "Wole Soyinka"
+    },
+    "explanation": "Chinua Achebe published Things Fall Apart in 1958, one of the best-known African novels."
+  },
+  {
+    "id": "literature_0180",
+    "language": "en",
+    "question": "Which Canadian writer wrote The Handmaid's Tale?",
+    "options": {
+      "a": "Carol Shields",
+      "b": "Margaret Atwood",
+      "c": "Alice Munro",
+      "d": "Miriam Toews"
+    },
+    "explanation": "Margaret Atwood published The Handmaid's Tale in 1985, later a well-known television series."
+  },
+  {
+    "id": "literature_0181",
+    "language": "en",
+    "question": "Which Argentine writer wrote the short story collection Labyrinths?",
+    "options": {
+      "a": "Ernesto Sabato",
+      "b": "Julio Cortazar",
+      "c": "Jorge Luis Borges",
+      "d": "Adolfo Bioy Casares"
+    },
+    "explanation": "Borges published Labyrinths in 1962, a collection of short stories about mazes, mirrors and infinity."
   }
 ]
