@@ -38398,5 +38398,605 @@
       "d": "The Treaty of Lausanne"
     },
     "explanation": "Lausanne (1923) recognised modern Turkey and its borders."
+  },
+  {
+    "id": "sports_0183",
+    "language": "en",
+    "question": "What is the player who protects the goal in football called?",
+    "options": {
+      "a": "The winger",
+      "b": "The defender",
+      "c": "The goalkeeper",
+      "d": "The striker"
+    },
+    "explanation": "The goalkeeper is the only player allowed to handle the ball in the box."
+  },
+  {
+    "id": "sports_0184",
+    "language": "en",
+    "question": "Which position stops attackers from reaching the goal?",
+    "options": {
+      "a": "Defence",
+      "b": "Goalkeeping",
+      "c": "Midfield",
+      "d": "Attack"
+    },
+    "explanation": "Defenders stand in front of their goal to stop attacks."
+  },
+  {
+    "id": "sports_0185",
+    "language": "en",
+    "question": "In football, how many officials raise flags along the touchlines?",
+    "options": {
+      "a": "One",
+      "b": "Two",
+      "c": "Three",
+      "d": "Four"
+    },
+    "explanation": "Two assistants run the touchlines for offside and out-of-play calls."
+  },
+  {
+    "id": "sports_0186",
+    "language": "en",
+    "question": "How many minutes is one half in football?",
+    "options": {
+      "a": "45",
+      "b": "50",
+      "c": "30",
+      "d": "40"
+    },
+    "explanation": "Each of the two halves lasts 45 minutes plus stoppage time."
+  },
+  {
+    "id": "sports_0187",
+    "language": "en",
+    "question": "Which world body governs football?",
+    "options": {
+      "a": "The Olympic Committee",
+      "b": "FIFA",
+      "c": "UEFA",
+      "d": "CAF"
+    },
+    "explanation": "FIFA, based in Zurich, governs world football."
+  },
+  {
+    "id": "sports_0188",
+    "language": "en",
+    "question": "Which sport is played in an enclosed court off the walls with a small ball?",
+    "options": {
+      "a": "Badminton",
+      "b": "Table tennis",
+      "c": "Tennis",
+      "d": "Squash"
+    },
+    "explanation": "Squash is played in a closed court using the walls."
+  },
+  {
+    "id": "sports_0189",
+    "language": "en",
+    "question": "Which volleyball player sets the ball for teammates?",
+    "options": {
+      "a": "The setter",
+      "b": "The blocker",
+      "c": "The spiker",
+      "d": "The libero"
+    },
+    "explanation": "The setter lifts the ball for the hitters."
+  },
+  {
+    "id": "sports_0190",
+    "language": "en",
+    "question": "How many points win a set in modern volleyball?",
+    "options": {
+      "a": "25",
+      "b": "21",
+      "c": "15",
+      "d": "30"
+    },
+    "explanation": "A set is won at 25 points with a two-point margin."
+  },
+  {
+    "id": "sports_0191",
+    "language": "en",
+    "question": "What starting formation size does each beach soccer side use?",
+    "options": {
+      "a": "11",
+      "b": "3",
+      "c": "5",
+      "d": "7"
+    },
+    "explanation": "Beach soccer fields five players a side on sand."
+  },
+  {
+    "id": "sports_0192",
+    "language": "en",
+    "question": "How many players per side does 3x3 basketball use?",
+    "options": {
+      "a": "2",
+      "b": "5",
+      "c": "3",
+      "d": "4"
+    },
+    "explanation": "3x3 uses three players a side on a half court."
+  },
+  {
+    "id": "sports_0193",
+    "language": "en",
+    "question": "Why is rugby sevens called that?",
+    "options": {
+      "a": "15",
+      "b": "7",
+      "c": "11",
+      "d": "9"
+    },
+    "explanation": "Rugby sevens uses seven players a side in short halves."
+  },
+  {
+    "id": "sports_0194",
+    "language": "en",
+    "question": "Which sport uses a curved stick and a small ball on grass?",
+    "options": {
+      "a": "Golf",
+      "b": "Field hockey",
+      "c": "Baseball",
+      "d": "Cricket"
+    },
+    "explanation": "Field hockey uses sticks and a ball with eleven a side."
+  },
+  {
+    "id": "sports_0195",
+    "language": "en",
+    "question": "Which sport relies on gripping and throwing the opponent without strikes?",
+    "options": {
+      "a": "Fencing",
+      "b": "Judo",
+      "c": "Boxing",
+      "d": "Wrestling"
+    },
+    "explanation": "Wrestling relies on grips and throws rather than strikes."
+  },
+  {
+    "id": "sports_0196",
+    "language": "en",
+    "question": "Which sport is judged on apparatus such as the parallel bars and pommel horse?",
+    "options": {
+      "a": "Swimming",
+      "b": "Gymnastics",
+      "c": "Athletics",
+      "d": "Rowing"
+    },
+    "explanation": "Gymnastics includes apparatus such as parallel bars and the pommel horse."
+  },
+  {
+    "id": "sports_0197",
+    "language": "en",
+    "question": "Which winter sport slides down slopes on a single board?",
+    "options": {
+      "a": "Curling",
+      "b": "Snowboarding",
+      "c": "Ice skating",
+      "d": "Ice hockey"
+    },
+    "explanation": "Snowboarding descends snow slopes on one board."
+  },
+  {
+    "id": "sports_0198",
+    "language": "en",
+    "question": "Which race involves jumping over barriers on the track?",
+    "options": {
+      "a": "The marathon",
+      "b": "Hurdles",
+      "c": "The relay",
+      "d": "Long jump"
+    },
+    "explanation": "Hurdlers leap fixed barriers while sprinting."
+  },
+  {
+    "id": "sports_0199",
+    "language": "en",
+    "question": "Which sport involves the snatch and the clean and jerk?",
+    "options": {
+      "a": "Wrestling",
+      "b": "Gymnastics",
+      "c": "Weightlifting",
+      "d": "Shooting"
+    },
+    "explanation": "Olympic weightlifting consists of the snatch and clean and jerk."
+  },
+  {
+    "id": "sports_0200",
+    "language": "en",
+    "question": "Which North American sport uses an oval ball?",
+    "options": {
+      "a": "Baseball",
+      "b": "Rugby",
+      "c": "American football",
+      "d": "Handball"
+    },
+    "explanation": "American football uses an oval ball and helmets with pads."
+  },
+  {
+    "id": "sports_0201",
+    "language": "en",
+    "question": "How many weapon types are used in Olympic fencing?",
+    "options": {
+      "a": "4",
+      "b": "5",
+      "c": "3",
+      "d": "2"
+    },
+    "explanation": "Three: foil, sabre and epee."
+  },
+  {
+    "id": "sports_0202",
+    "language": "en",
+    "question": "Which device times runners precisely in races?",
+    "options": {
+      "a": "A pressure gauge",
+      "b": "A time scale",
+      "c": "A distance counter",
+      "d": "The stopwatch"
+    },
+    "explanation": "A stopwatch times races to fractions of a second."
+  },
+  {
+    "id": "sports_0203",
+    "language": "en",
+    "question": "How many members does one side field in a cricket match?",
+    "options": {
+      "a": "11",
+      "b": "9",
+      "c": "7",
+      "d": "15"
+    },
+    "explanation": "A cricket side fields eleven players."
+  },
+  {
+    "id": "sports_0204",
+    "language": "en",
+    "question": "With how many players per side is field hockey played?",
+    "options": {
+      "a": "13",
+      "b": "7",
+      "c": "9",
+      "d": "11"
+    },
+    "explanation": "Field hockey fields eleven a side."
+  },
+  {
+    "id": "sports_0205",
+    "language": "en",
+    "question": "What term means ten or more in three statistical categories?",
+    "options": {
+      "a": "Triple double",
+      "b": "Hat-trick",
+      "c": "Double double",
+      "d": "Quadruple double"
+    },
+    "explanation": "A triple double reaches double figures in three categories."
+  },
+  {
+    "id": "sports_0206",
+    "language": "en",
+    "question": "What is a serve the opponent cannot touch in tennis called?",
+    "options": {
+      "a": "A drop shot",
+      "b": "An out",
+      "c": "An ace",
+      "d": "A fault"
+    },
+    "explanation": "An ace is a legal serve the receiver never touches."
+  },
+  {
+    "id": "sports_0207",
+    "language": "en",
+    "question": "What is slamming the ball through the hoop called?",
+    "options": {
+      "a": "A layup",
+      "b": "A block",
+      "c": "A slam dunk",
+      "d": "A three-pointer"
+    },
+    "explanation": "A slam dunk puts the ball through the rim by hand."
+  },
+  {
+    "id": "sports_0208",
+    "language": "en",
+    "question": "Which role links defence and attack and creates chances?",
+    "options": {
+      "a": "The centre-forward",
+      "b": "The full-back",
+      "c": "The playmaker",
+      "d": "The goalkeeper"
+    },
+    "explanation": "A playmaker in midfield distributes and creates chances."
+  },
+  {
+    "id": "sports_0209",
+    "language": "en",
+    "question": "What is the stroke swum lying flat with alternating arms overhead?",
+    "options": {
+      "a": "Butterfly",
+      "b": "Breaststroke",
+      "c": "Freestyle",
+      "d": "Backstroke"
+    },
+    "explanation": "Backstroke is swum lying on the back with alternating arms."
+  },
+  {
+    "id": "sports_0210",
+    "language": "en",
+    "question": "Which sport mixes striking and grappling in one bout?",
+    "options": {
+      "a": "Karate",
+      "b": "Mixed martial arts",
+      "c": "Boxing",
+      "d": "Taekwondo"
+    },
+    "explanation": "MMA allows both striking and grappling."
+  },
+  {
+    "id": "sports_0211",
+    "language": "en",
+    "question": "How many innings does each side bat in a Test cricket match?",
+    "options": {
+      "a": "One",
+      "b": "Two",
+      "c": "Three",
+      "d": "Four"
+    },
+    "explanation": "A Test match gives each side two innings."
+  },
+  {
+    "id": "sports_0212",
+    "language": "en",
+    "question": "Which club competition crowns the winner of each Asian league?",
+    "options": {
+      "a": "Copa America",
+      "b": "The Asian Cup",
+      "c": "The AFC Champions League",
+      "d": "The UEFA Champions League"
+    },
+    "explanation": "The AFC Champions League is for clubs; the Asian Cup is for national teams."
+  },
+  {
+    "id": "sports_0213",
+    "language": "en",
+    "question": "Which basketball position plays near the basket and grabs rebounds?",
+    "options": {
+      "a": "The full-back",
+      "b": "The setter",
+      "c": "The centre",
+      "d": "The winger"
+    },
+    "explanation": "The centre, usually tallest, works near the rim on rebounds and blocks."
+  },
+  {
+    "id": "sports_0214",
+    "language": "en",
+    "question": "What is the starting lineup size for one American football side?",
+    "options": {
+      "a": "7",
+      "b": "15",
+      "c": "11",
+      "d": "9"
+    },
+    "explanation": "American football fields eleven a side with frequent substitutions."
+  },
+  {
+    "id": "sports_0215",
+    "language": "en",
+    "question": "Which sport is played on a 28 by 15 metre court?",
+    "options": {
+      "a": "Tennis",
+      "b": "Volleyball",
+      "c": "Basketball",
+      "d": "Handball"
+    },
+    "explanation": "A basketball court is 28 by 15 metres under international rules."
+  },
+  {
+    "id": "sports_0216",
+    "language": "en",
+    "question": "How many players per side does handball use, keeper included?",
+    "options": {
+      "a": "6",
+      "b": "11",
+      "c": "7",
+      "d": "9"
+    },
+    "explanation": "Handball fields seven a side including a goalkeeper."
+  },
+  {
+    "id": "sports_0217",
+    "language": "en",
+    "question": "Which volleyball specialist defends in a differently coloured shirt?",
+    "options": {
+      "a": "The setter",
+      "b": "The spiker",
+      "c": "The centre",
+      "d": "The libero"
+    },
+    "explanation": "The libero is a defensive specialist barred from serving or front-court attack."
+  },
+  {
+    "id": "sports_0218",
+    "language": "en",
+    "question": "How many teams play the expanded 2026 World Cup?",
+    "options": {
+      "a": "40",
+      "b": "32",
+      "c": "64",
+      "d": "48"
+    },
+    "explanation": "The tournament grew from 32 to 48 teams from 2026."
+  },
+  {
+    "id": "sports_0219",
+    "language": "en",
+    "question": "Who lifted the trophy at the 2010 tournament hosted by South Africa?",
+    "options": {
+      "a": "Spain",
+      "b": "Italy",
+      "c": "Netherlands",
+      "d": "Germany"
+    },
+    "explanation": "Spain beat the Netherlands 1-0 in the 2010 final through Iniesta."
+  },
+  {
+    "id": "sports_0220",
+    "language": "en",
+    "question": "Who took the title at the 2006 tournament hosted by Germany?",
+    "options": {
+      "a": "Portugal",
+      "b": "Germany",
+      "c": "France",
+      "d": "Italy"
+    },
+    "explanation": "Italy beat France on penalties in the 2006 final."
+  },
+  {
+    "id": "sports_0221",
+    "language": "en",
+    "question": "Who won the 2016 European Championship hosted by France?",
+    "options": {
+      "a": "Germany",
+      "b": "Portugal",
+      "c": "Wales",
+      "d": "France"
+    },
+    "explanation": "Portugal beat France 1-0 in the Euro 2016 final through Eder."
+  },
+  {
+    "id": "sports_0222",
+    "language": "en",
+    "question": "Who came out champion at the 2024 Copa America?",
+    "options": {
+      "a": "Uruguay",
+      "b": "Colombia",
+      "c": "Brazil",
+      "d": "Argentina"
+    },
+    "explanation": "Argentina beat Colombia 1-0 in the 2024 final."
+  },
+  {
+    "id": "sports_0223",
+    "language": "en",
+    "question": "Who took the Asian Cup title hosted by Qatar in early 2024?",
+    "options": {
+      "a": "Jordan",
+      "b": "South Korea",
+      "c": "Qatar",
+      "d": "Japan"
+    },
+    "explanation": "Qatar beat Jordan 3-1 in the 2023 Asian Cup final."
+  },
+  {
+    "id": "sports_0224",
+    "language": "en",
+    "question": "Uruguay lifted the world title in 1930 and 1950; what is its total?",
+    "options": {
+      "a": "Three",
+      "b": "Two",
+      "c": "One",
+      "d": "Four"
+    },
+    "explanation": "Uruguay won in 1930 and 1950."
+  },
+  {
+    "id": "sports_0225",
+    "language": "en",
+    "question": "Who beat Croatia in the 2018 World Cup final?",
+    "options": {
+      "a": "England",
+      "b": "France",
+      "c": "Belgium",
+      "d": "Brazil"
+    },
+    "explanation": "France beat Croatia 4-2 in the 2018 final."
+  },
+  {
+    "id": "sports_0226",
+    "language": "en",
+    "question": "Germany won in 1954, 1974, 1990 and 2014; how many titles is that?",
+    "options": {
+      "a": "Two",
+      "b": "Five",
+      "c": "Four",
+      "d": "Three"
+    },
+    "explanation": "Germany won in 1954, 1974, 1990 and 2014."
+  },
+  {
+    "id": "sports_0227",
+    "language": "en",
+    "question": "In which year did England win its only World Cup?",
+    "options": {
+      "a": "1970",
+      "b": "1966",
+      "c": "1962",
+      "d": "1958"
+    },
+    "explanation": "England beat West Germany 4-2 in the 1966 final at home."
+  },
+  {
+    "id": "sports_0228",
+    "language": "en",
+    "question": "Who was the first African side to reach the last eight?",
+    "options": {
+      "a": "Nigeria",
+      "b": "Senegal",
+      "c": "Ghana",
+      "d": "Cameroon"
+    },
+    "explanation": "Cameroon reached the last eight at Italia 1990."
+  },
+  {
+    "id": "sports_0229",
+    "language": "en",
+    "question": "Who was the first Asian side to reach the semi-finals?",
+    "options": {
+      "a": "Iran",
+      "b": "South Korea",
+      "c": "Japan",
+      "d": "Saudi Arabia"
+    },
+    "explanation": "South Korea reached the 2002 semi-finals as co-host."
+  },
+  {
+    "id": "sports_0230",
+    "language": "en",
+    "question": "China hosted the first women's world championship; in what year?",
+    "options": {
+      "a": "1995",
+      "b": "1991",
+      "c": "1985",
+      "d": "1999"
+    },
+    "explanation": "The first Women's World Cup was held in China in 1991, won by the USA."
+  },
+  {
+    "id": "sports_0231",
+    "language": "en",
+    "question": "Who tops the list of Asian Cup winners?",
+    "options": {
+      "a": "South Korea",
+      "b": "Saudi Arabia",
+      "c": "Japan",
+      "d": "Iran"
+    },
+    "explanation": "Japan leads with four Asian Cup titles."
+  },
+  {
+    "id": "sports_0232",
+    "language": "en",
+    "question": "What is the maximum number of sets in a volleyball match?",
+    "options": {
+      "a": "5",
+      "b": "4",
+      "c": "7",
+      "d": "3"
+    },
+    "explanation": "A match ends at three sets won and can reach five sets."
   }
 ]

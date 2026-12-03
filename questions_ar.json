@@ -109541,5 +109541,1755 @@
     "tags": [
       "modern"
     ]
+  },
+  {
+    "id": "sports_0183",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي اللاعب المسؤول عن حماية المرمى في كرة القدم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجناح"
+      },
+      {
+        "id": "b",
+        "text": "المدافع"
+      },
+      {
+        "id": "c",
+        "text": "حارس المرمى"
+      },
+      {
+        "id": "d",
+        "text": "المهاجم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "حارس المرمى هو اللاعب الوحيد الذي يستطيع لمس الكرة بيده داخل منطقة الجزاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0184",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم مركز اللاعب الذي يمنع المهاجمين من الوصول إلى المرمى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدفاع"
+      },
+      {
+        "id": "b",
+        "text": "الحراسة"
+      },
+      {
+        "id": "c",
+        "text": "الوسط"
+      },
+      {
+        "id": "d",
+        "text": "الهجوم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "لاعبو الدفاع يقفون أمام مرماهم لمنع هجمات الخصم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0185",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في كرة القدم، ما عدد الحكام الذين يرفعون الراية على جانبي الملعب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "واحد"
+      },
+      {
+        "id": "b",
+        "text": "اثنان"
+      },
+      {
+        "id": "c",
+        "text": "ثلاثة"
+      },
+      {
+        "id": "d",
+        "text": "أربعة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يقف حكمان مساعدان على الجانبين لرفع راية التسلل والخروج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0186",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم دقيقة يستمر الشوط الواحد في كرة القدم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "45"
+      },
+      {
+        "id": "b",
+        "text": "50"
+      },
+      {
+        "id": "c",
+        "text": "30"
+      },
+      {
+        "id": "d",
+        "text": "40"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المباراة شوطان، كل شوط 45 دقيقة إضافة إلى الوقت بدل الضائع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0187",
+    "category_id": "sports",
+    "subcategory_id": "organizations",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الاتحاد الدولي الذي يدير كرة القدم في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللجنة الأولمبية"
+      },
+      {
+        "id": "b",
+        "text": "فيفا"
+      },
+      {
+        "id": "c",
+        "text": "يويفا"
+      },
+      {
+        "id": "d",
+        "text": "الكاف"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فيفا هو الاتحاد الدولي لكرة القدم ومقره زيورخ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "organizations"
+    ]
+  },
+  {
+    "id": "sports_0188",
+    "category_id": "sports",
+    "subcategory_id": "rackets",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرياضة التي تُلعب في غرفة مغلقة بجدار وكرة صغيرة ومضرب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البادمنتون"
+      },
+      {
+        "id": "b",
+        "text": "تنس الطاولة"
+      },
+      {
+        "id": "c",
+        "text": "التنس"
+      },
+      {
+        "id": "d",
+        "text": "الإسكواش"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الإسكواش يُلعب داخل ملعب مغلق وتُضرب فيه الكرة على الجدران.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rackets"
+    ]
+  },
+  {
+    "id": "sports_0189",
+    "category_id": "sports",
+    "subcategory_id": "volleyball",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم اللاعب الذي يهيئ الكرة لزملائه في الكرة الطائرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعد"
+      },
+      {
+        "id": "b",
+        "text": "حائط الصد"
+      },
+      {
+        "id": "c",
+        "text": "الضارب"
+      },
+      {
+        "id": "d",
+        "text": "الليبرو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المعد يرفع الكرة للضاربين لتنفيذ الهجوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "volleyball"
+    ]
+  },
+  {
+    "id": "sports_0190",
+    "category_id": "sports",
+    "subcategory_id": "volleyball",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم نقطة يحتاجها الفريق للفوز بالشوط في الكرة الطائرة الحديثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "25"
+      },
+      {
+        "id": "b",
+        "text": "21"
+      },
+      {
+        "id": "c",
+        "text": "15"
+      },
+      {
+        "id": "d",
+        "text": "30"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الشوط يُحسم عند 25 نقطة بشرط الفارق نقطتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "volleyball"
+    ]
+  },
+  {
+    "id": "sports_0191",
+    "category_id": "sports",
+    "subcategory_id": "beach",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما حجم التشكيل الذي يبدأ به كل منتخب في مباراة كرة القدم الشاطئية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "11"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "5"
+      },
+      {
+        "id": "d",
+        "text": "7"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كرة القدم الشاطئية بخمسة لاعبين لكل فريق على الرمل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "beach"
+    ]
+  },
+  {
+    "id": "sports_0192",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "لعبة 3x3 في كرة السلة تُلعب بكم لاعب لكل فريق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "5"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "لعبة 3x3 تُلعب بثلاثة لاعبين لكل فريق على نصف ملعب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0193",
+    "category_id": "sports",
+    "subcategory_id": "rugby",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "لماذا سُمي الرغبي السبعات بهذا الاسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "15"
+      },
+      {
+        "id": "b",
+        "text": "7"
+      },
+      {
+        "id": "c",
+        "text": "11"
+      },
+      {
+        "id": "d",
+        "text": "9"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرغبي السبعات بسبعة لاعبين لكل فريق في أشواط قصيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rugby"
+    ]
+  },
+  {
+    "id": "sports_0194",
+    "category_id": "sports",
+    "subcategory_id": "hockey",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي رياضة تُلعب بعصا معقوفة وكرة صغيرة على ملعب عشبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغولف"
+      },
+      {
+        "id": "b",
+        "text": "الهوكي على العشب"
+      },
+      {
+        "id": "c",
+        "text": "البيسبول"
+      },
+      {
+        "id": "d",
+        "text": "الكريكيت"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الهوكي على العشب يُلعب بعصا وكرة وتتنافس فيه فرق من 11 لاعبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hockey"
+    ]
+  },
+  {
+    "id": "sports_0195",
+    "category_id": "sports",
+    "subcategory_id": "wrestling",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرياضة التي يقوم فيها اللاعب على الإمساك بخصمه وإسقاطه دون توجيه ضربات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المبارزة"
+      },
+      {
+        "id": "b",
+        "text": "الجودو"
+      },
+      {
+        "id": "c",
+        "text": "الملاكمة"
+      },
+      {
+        "id": "d",
+        "text": "المصارعة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المصارعة تعتمد على الإمساك والطرح أرضًا دون ضرب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "wrestling"
+    ]
+  },
+  {
+    "id": "sports_0196",
+    "category_id": "sports",
+    "subcategory_id": "gymnastics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي رياضة تُقيَّم فيها حركات اللاعب على أجهزة مثل المتوازي والحصان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السباحة"
+      },
+      {
+        "id": "b",
+        "text": "الجمباز"
+      },
+      {
+        "id": "c",
+        "text": "ألعاب القوى"
+      },
+      {
+        "id": "d",
+        "text": "التجديف"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الجمباز يشمل أجهزة مثل المتوازي والحصان والحركات الأرضية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "gymnastics"
+    ]
+  },
+  {
+    "id": "sports_0197",
+    "category_id": "sports",
+    "subcategory_id": "winter",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرياضة الشتوية التي ينزلق فيها اللاعب على المنحدرات بلوح واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكيرلنغ"
+      },
+      {
+        "id": "b",
+        "text": "التزلج بلوح الثلج"
+      },
+      {
+        "id": "c",
+        "text": "التزلج على الجليد"
+      },
+      {
+        "id": "d",
+        "text": "هوكي الجليد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التزلج بلوح الثلج يُمارس على منحدرات ثلجية بلوح واحد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "winter"
+    ]
+  },
+  {
+    "id": "sports_0198",
+    "category_id": "sports",
+    "subcategory_id": "athletics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي سباق يتضمن القفز فوق حواجز موضوعة في المضمار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الماراثون"
+      },
+      {
+        "id": "b",
+        "text": "سباق الحواجز"
+      },
+      {
+        "id": "c",
+        "text": "سباق التتابع"
+      },
+      {
+        "id": "d",
+        "text": "القفز الطويل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سباق الحواجز يتطلب القفز فوق عوائق ثابتة أثناء العدو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "athletics"
+    ]
+  },
+  {
+    "id": "sports_0199",
+    "category_id": "sports",
+    "subcategory_id": "weightlifting",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي رياضة تتضمن رفعتَي الخطف والنتر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المصارعة"
+      },
+      {
+        "id": "b",
+        "text": "الجمباز"
+      },
+      {
+        "id": "c",
+        "text": "رفع الأثقال"
+      },
+      {
+        "id": "d",
+        "text": "الرماية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "رفع الأثقال الأولمبي يقوم على الخطف والنتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weightlifting"
+    ]
+  },
+  {
+    "id": "sports_0200",
+    "category_id": "sports",
+    "subcategory_id": "american-football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي رياضة تُلعب بكرة بيضاوية الشكل في أمريكا الشمالية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيسبول"
+      },
+      {
+        "id": "b",
+        "text": "الرغبي"
+      },
+      {
+        "id": "c",
+        "text": "كرة القدم الأمريكية"
+      },
+      {
+        "id": "d",
+        "text": "كرة اليد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كرة القدم الأمريكية تُلعب بكرة بيضاوية ويرتدي لاعبها خوذات وواقيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "american-football"
+    ]
+  },
+  {
+    "id": "sports_0201",
+    "category_id": "sports",
+    "subcategory_id": "fencing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم نوعًا من الأسلحة يُستخدم في المبارزات الأولمبية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "5"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ثلاثة أنواع: الشيش والسيف والمبارزة بالسيف العربي الطويل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fencing"
+    ]
+  },
+  {
+    "id": "sports_0202",
+    "category_id": "sports",
+    "subcategory_id": "athletics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقيس زمن العدّائين بدقة في السباقات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مقياس الضغط"
+      },
+      {
+        "id": "b",
+        "text": "ميزان الوقت"
+      },
+      {
+        "id": "c",
+        "text": "عداد المسافات"
+      },
+      {
+        "id": "d",
+        "text": "ساعة الإيقاف"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ساعة الإيقاف تقيس أزمنة السباقات بدقة أجزاء الثانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "athletics"
+    ]
+  },
+  {
+    "id": "sports_0203",
+    "category_id": "sports",
+    "subcategory_id": "cricket",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما عدد أفراد الفريق الواحد في مباراة الكريكيت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "11"
+      },
+      {
+        "id": "b",
+        "text": "9"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "15"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فريق الكريكيت أحد عشر لاعبًا مثل كرة القدم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cricket"
+    ]
+  },
+  {
+    "id": "sports_0204",
+    "category_id": "sports",
+    "subcategory_id": "hockey",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "مباراة الهوكي على العشب تُلعب بأي عدد من اللاعبين لكل فريق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "13"
+      },
+      {
+        "id": "b",
+        "text": "7"
+      },
+      {
+        "id": "c",
+        "text": "9"
+      },
+      {
+        "id": "d",
+        "text": "11"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الهوكي على العشب بأحد عشر لاعبًا لكل فريق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hockey"
+    ]
+  },
+  {
+    "id": "sports_0205",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المصطلح الذي يصف تسجيل لاعب عشر نقاط أو أكثر في ثلاث فئات إحصائية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تريبل دبل"
+      },
+      {
+        "id": "b",
+        "text": "هاتريك"
+      },
+      {
+        "id": "c",
+        "text": "دبل دبل"
+      },
+      {
+        "id": "d",
+        "text": "كواد دبل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التريبل دبل يعني رقمين مزدوجين في ثلاث فئات مثل النقاط والتمريرات والمتابعات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0206",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المصطلح الذي يصف إرسالًا لا يستطيع الخصم ردّه في التنس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دروب شوت"
+      },
+      {
+        "id": "b",
+        "text": "أوت"
+      },
+      {
+        "id": "c",
+        "text": "إيس"
+      },
+      {
+        "id": "d",
+        "text": "فولت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الإيس إرسال سليم لا يلمسه الخصم فيُحتسب نقطة مباشرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0207",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المصطلح الذي يصف إدخال اللاعب الكرة في السلة بقفزة وضربة قوية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لي آپ"
+      },
+      {
+        "id": "b",
+        "text": "بلوك"
+      },
+      {
+        "id": "c",
+        "text": "سلام دانك"
+      },
+      {
+        "id": "d",
+        "text": "ثري بوينت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السلام دانك تسجيل مباشر بيد اللاعب فوق الحلقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0208",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المركز الذي يربط بين الدفاع والهجوم ويصنع الفرص؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المهاجم الصريح"
+      },
+      {
+        "id": "b",
+        "text": "الظهير"
+      },
+      {
+        "id": "c",
+        "text": "صانع الألعاب"
+      },
+      {
+        "id": "d",
+        "text": "حارس المرمى"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "صانع الألعاب لاعب وسط يوزع الكرة ويصنع الفرص.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0209",
+    "category_id": "sports",
+    "subcategory_id": "swimming",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطريقة التي يسبح بها اللاعب مستلقيًا وذراعاه تتبادلان فوقه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفراشة"
+      },
+      {
+        "id": "b",
+        "text": "الصدر"
+      },
+      {
+        "id": "c",
+        "text": "الحرة"
+      },
+      {
+        "id": "d",
+        "text": "سباحة الظهر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سباحة الظهر تُؤدى مستلقيًا على الظهر بحركة ذراعين متبادلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "swimming"
+    ]
+  },
+  {
+    "id": "sports_0210",
+    "category_id": "sports",
+    "subcategory_id": "martial-arts",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي رياضة تجمع بين فنون القتال المختلفة في نزال داخل قفص أو حلبة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكاراتيه"
+      },
+      {
+        "id": "b",
+        "text": "الفنون القتالية المختلطة"
+      },
+      {
+        "id": "c",
+        "text": "الملاكمة"
+      },
+      {
+        "id": "d",
+        "text": "التايكوندو"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفنون القتالية المختلطة تسمح باللكم والمصارعة معًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "martial-arts"
+    ]
+  },
+  {
+    "id": "sports_0211",
+    "category_id": "sports",
+    "subcategory_id": "cricket",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم innings يلعبها كل فريق في مباراة كريكيت اختبارية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "واحد"
+      },
+      {
+        "id": "b",
+        "text": "اثنان"
+      },
+      {
+        "id": "c",
+        "text": "ثلاثة"
+      },
+      {
+        "id": "d",
+        "text": "أربعة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مباراة الكريكيت الاختبارية تمنح كل فريق innings اثنين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cricket"
+    ]
+  },
+  {
+    "id": "sports_0212",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مسابقة للأندية تتوّج بطل كل دوري في آسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كوبا أمريكا"
+      },
+      {
+        "id": "b",
+        "text": "كأس آسيا"
+      },
+      {
+        "id": "c",
+        "text": "دوري أبطال آسيا"
+      },
+      {
+        "id": "d",
+        "text": "دوري أبطال أوروبا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "دوري أبطال آسيا للأندية، وكأس آسيا للمنتخبات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0213",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المركز الذي يلعب عادة قريبًا من السلة ويجمع المتابعات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الظهير"
+      },
+      {
+        "id": "b",
+        "text": "المعد"
+      },
+      {
+        "id": "c",
+        "text": "السنتر"
+      },
+      {
+        "id": "d",
+        "text": "الجناح"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السنتر أطول لاعب غالبًا ويعمل قرب السلة على المتابعة والتصدي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0214",
+    "category_id": "sports",
+    "subcategory_id": "american-football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما حجم التشكيل الأساسي لكل فريق في كرة القدم الأمريكية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "7"
+      },
+      {
+        "id": "b",
+        "text": "15"
+      },
+      {
+        "id": "c",
+        "text": "11"
+      },
+      {
+        "id": "d",
+        "text": "9"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كرة القدم الأمريكية بأحد عشر لاعبًا لكل فريق مع تبديلات كثيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "american-football"
+    ]
+  },
+  {
+    "id": "sports_0215",
+    "category_id": "sports",
+    "subcategory_id": "courts",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي رياضة تُلعب على ملعب مستطيل طوله 28 مترًا وعرضه 15 مترًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التنس"
+      },
+      {
+        "id": "b",
+        "text": "الكرة الطائرة"
+      },
+      {
+        "id": "c",
+        "text": "كرة السلة"
+      },
+      {
+        "id": "d",
+        "text": "كرة اليد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ملعب كرة السلة 28×15 مترًا وفق القواعد الدولية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "courts"
+    ]
+  },
+  {
+    "id": "sports_0216",
+    "category_id": "sports",
+    "subcategory_id": "handball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كرة اليد تُلعب بكم لاعب لكل جانب بينهم حارس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "11"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "9"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كرة اليد بسبعة لاعبين لكل فريق بينهم حارس مرمى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "handball"
+    ]
+  },
+  {
+    "id": "sports_0217",
+    "category_id": "sports",
+    "subcategory_id": "volleyball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم اللاعب المتخصص في الدفاع ويرتدي قميصًا بلون مختلف في الكرة الطائرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعد"
+      },
+      {
+        "id": "b",
+        "text": "الضارب"
+      },
+      {
+        "id": "c",
+        "text": "السنتر"
+      },
+      {
+        "id": "d",
+        "text": "الليبرو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الليبرو لاعب دفاعي لا يشارك في الإرسال أو الهجوم من الشبكة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "volleyball"
+    ]
+  },
+  {
+    "id": "sports_0218",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم منتخبًا يشارك في كأس العالم 2026 بعد توسيع البطولة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "40"
+      },
+      {
+        "id": "b",
+        "text": "32"
+      },
+      {
+        "id": "c",
+        "text": "64"
+      },
+      {
+        "id": "d",
+        "text": "48"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "توسعت البطولة من 32 إلى 48 منتخبًا بدءًا من نسخة 2026.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0219",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من رفع كأس العالم على أرض جنوب إفريقيا عام 2010؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إسبانيا"
+      },
+      {
+        "id": "b",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "c",
+        "text": "هولندا"
+      },
+      {
+        "id": "d",
+        "text": "ألمانيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "إسبانيا فازت على هولندا 1-0 في نهائي 2010 بهدف إنييستا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0220",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من توّج بلقب المونديال الذي استضافته ألمانيا عام 2006؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البرتغال"
+      },
+      {
+        "id": "b",
+        "text": "ألمانيا"
+      },
+      {
+        "id": "c",
+        "text": "فرنسا"
+      },
+      {
+        "id": "d",
+        "text": "إيطاليا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "إيطاليا فازت على فرنسا بركلات الترجيح في نهائي 2006.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0221",
+    "category_id": "sports",
+    "subcategory_id": "euros",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من ظفر بيورو 2016 الذي استضافته فرنسا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ألمانيا"
+      },
+      {
+        "id": "b",
+        "text": "البرتغال"
+      },
+      {
+        "id": "c",
+        "text": "ويلز"
+      },
+      {
+        "id": "d",
+        "text": "فرنسا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البرتغال فازت على فرنسا 1-0 في نهائي يورو 2016 بهدف إيدر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "euros"
+    ]
+  },
+  {
+    "id": "sports_0222",
+    "category_id": "sports",
+    "subcategory_id": "copa",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من خرج بطلاً لكوبا أمريكا في نسخة 2024؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوروغواي"
+      },
+      {
+        "id": "b",
+        "text": "كولومبيا"
+      },
+      {
+        "id": "c",
+        "text": "البرازيل"
+      },
+      {
+        "id": "d",
+        "text": "الأرجنتين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الأرجنتين فازت على كولومبيا 1-0 في نهائي كوبا أمريكا 2024.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "copa"
+    ]
+  },
+  {
+    "id": "sports_0223",
+    "category_id": "sports",
+    "subcategory_id": "asian-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من تُوّج بلقب كأس آسيا التي استضافتها قطر مطلع 2024؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأردن"
+      },
+      {
+        "id": "b",
+        "text": "كوريا الجنوبية"
+      },
+      {
+        "id": "c",
+        "text": "قطر"
+      },
+      {
+        "id": "d",
+        "text": "اليابان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "قطر فازت على الأردن 3-1 في نهائي كأس آسيا 2023.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "asian-cup"
+    ]
+  },
+  {
+    "id": "sports_0224",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أوروغواي رفعت الكأس العالمية في 1930 و1950؛ فما مجموع ألقابها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثلاث مرات"
+      },
+      {
+        "id": "b",
+        "text": "مرتان"
+      },
+      {
+        "id": "c",
+        "text": "مرة واحدة"
+      },
+      {
+        "id": "d",
+        "text": "أربع مرات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أوروغواي فازت بكأس العالم 1930 و1950.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0225",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من هزم كرواتيا في نهائي مونديال 2018؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إنجلترا"
+      },
+      {
+        "id": "b",
+        "text": "فرنسا"
+      },
+      {
+        "id": "c",
+        "text": "بلجيكا"
+      },
+      {
+        "id": "d",
+        "text": "البرازيل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فرنسا فازت على كرواتيا 4-2 في نهائي 2018.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0226",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ألمانيا توجت بالمونديال أعوام 1954 و1974 و1990 و2014؛ فما حصيلتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مرتان"
+      },
+      {
+        "id": "b",
+        "text": "خمس مرات"
+      },
+      {
+        "id": "c",
+        "text": "أربع مرات"
+      },
+      {
+        "id": "d",
+        "text": "ثلاث مرات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ألمانيا فازت أعوام 1954 و1974 و1990 و2014.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0227",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام فازت إنجلترا بكأس العالم لكرة القدم الوحيد في تاريخها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1970"
+      },
+      {
+        "id": "b",
+        "text": "1966"
+      },
+      {
+        "id": "c",
+        "text": "1962"
+      },
+      {
+        "id": "d",
+        "text": "1958"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إنجلترا فازت على ألمانيا الغربية 4-2 في نهائي 1966 على أرضها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0228",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من كان أول منتخب من إفريقيا يصل إلى الدور الثمانية في المونديال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نيجيريا"
+      },
+      {
+        "id": "b",
+        "text": "السنغال"
+      },
+      {
+        "id": "c",
+        "text": "غانا"
+      },
+      {
+        "id": "d",
+        "text": "الكاميرون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكاميرون بلغت ربع نهائي مونديال 1990 في إيطاليا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0229",
+    "category_id": "sports",
+    "subcategory_id": "world-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من كان أول منتخب من آسيا يبلغ المربع الذهبي في المونديال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيران"
+      },
+      {
+        "id": "b",
+        "text": "كوريا الجنوبية"
+      },
+      {
+        "id": "c",
+        "text": "اليابان"
+      },
+      {
+        "id": "d",
+        "text": "السعودية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "كوريا الجنوبية بلغت نصف نهائي مونديال 2002 الذي استضافته مع اليابان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world-cup"
+    ]
+  },
+  {
+    "id": "sports_0230",
+    "category_id": "sports",
+    "subcategory_id": "women-football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أول نسخة من مونديال السيدات استضافتها الصين؛ في أي سنة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1995"
+      },
+      {
+        "id": "b",
+        "text": "1991"
+      },
+      {
+        "id": "c",
+        "text": "1985"
+      },
+      {
+        "id": "d",
+        "text": "1999"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أول مونديال نسائي أُقيم في الصين عام 1991 وفازت به الولايات المتحدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "women-football"
+    ]
+  },
+  {
+    "id": "sports_0231",
+    "category_id": "sports",
+    "subcategory_id": "asian-cup",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من يتصدر سجل الفائزين ببطولة آسيا للمنتخبات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كوريا الجنوبية"
+      },
+      {
+        "id": "b",
+        "text": "السعودية"
+      },
+      {
+        "id": "c",
+        "text": "اليابان"
+      },
+      {
+        "id": "d",
+        "text": "إيران"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اليابان أكثر من فاز بكأس آسيا بأربعة ألقاب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "asian-cup"
+    ]
+  },
+  {
+    "id": "sports_0232",
+    "category_id": "sports",
+    "subcategory_id": "volleyball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم شوطًا كحد أقصى تُلعب مباراة الكرة الطائرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "5"
+      },
+      {
+        "id": "b",
+        "text": "4"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المباراة تُحسم بالفوز بثلاثة أشواط، وقد تصل إلى خمسة أشواط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "volleyball"
+    ]
   }
 ]
