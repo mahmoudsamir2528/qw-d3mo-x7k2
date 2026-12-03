@@ -116541,5 +116541,1755 @@
     "tags": [
       "theory"
     ]
+  },
+  {
+    "id": "space_0172",
+    "category_id": "space",
+    "subcategory_id": "solar-system",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "بعد المريخ وحزامه الصخري يأتي أي عملاق غازي أولًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المشتري"
+      },
+      {
+        "id": "b",
+        "text": "المريخ"
+      },
+      {
+        "id": "c",
+        "text": "زحل"
+      },
+      {
+        "id": "d",
+        "text": "نبتون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "حزام الكويكبات بين المريخ والمشتري، فيأتي المشتري مباشرة بعده.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "solar-system"
+    ]
+  },
+  {
+    "id": "space_0173",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي غاز تحتاجه الكائنات الحية للتنفس ويقلّ جدًا في غلاف المريخ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميثان"
+      },
+      {
+        "id": "b",
+        "text": "الأكسجين"
+      },
+      {
+        "id": "c",
+        "text": "الهيليوم"
+      },
+      {
+        "id": "d",
+        "text": "النيتروجين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "غلاف المريخ يتكون أساسًا من ثاني أكسيد الكربون، والأكسجين فيه ضئيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0174",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عربة هبطت في فوهة غيل على المريخ عام 2012؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوبورتيونيتي"
+      },
+      {
+        "id": "b",
+        "text": "سوجورنر"
+      },
+      {
+        "id": "c",
+        "text": "كيوريوسيتي"
+      },
+      {
+        "id": "d",
+        "text": "سبيريت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كيوريوسيتي هبطت داخل فوهة غيل عام 2012 وما زالت تدرس الصخور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0175",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مرصد فضائي أُطلق عام 2009 ليعدّ الكواكب التي تعبر أمام نجومها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كبلر"
+      },
+      {
+        "id": "b",
+        "text": "سبيتزر"
+      },
+      {
+        "id": "c",
+        "text": "جيمس ويب"
+      },
+      {
+        "id": "d",
+        "text": "هابل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تلسكوب كبلر رصد آلاف الكواكب الخارجية بطريقة عبورها أمام نجومها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0176",
+    "category_id": "space",
+    "subcategory_id": "asteroids",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أول كويكب اكتُشف عام 1801؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سيريس"
+      },
+      {
+        "id": "b",
+        "text": "فيستا"
+      },
+      {
+        "id": "c",
+        "text": "إيروس"
+      },
+      {
+        "id": "d",
+        "text": "بالاس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اكتشف بيازي سيريس عام 1801، ويُصنف اليوم كوكبًا قزمًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "asteroids"
+    ]
+  },
+  {
+    "id": "space_0177",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الطبقة المرئية من الشمس التي يصدر منها معظم ضوئها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإكليل"
+      },
+      {
+        "id": "b",
+        "text": "الغلاف الضوئي"
+      },
+      {
+        "id": "c",
+        "text": "الغلاف اللوني"
+      },
+      {
+        "id": "d",
+        "text": "النواة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الغلاف الضوئي (الفوتوسفير) هو السطح المرئي للشمس ومصدر معظم ضوئها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0178",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البقع الداكنة الأبرد التي تظهر على سطح الشمس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البقع الشمسية"
+      },
+      {
+        "id": "b",
+        "text": "الشهب"
+      },
+      {
+        "id": "c",
+        "text": "السدم"
+      },
+      {
+        "id": "d",
+        "text": "الإكليل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البقع الشمسية مناطق أبرد قليلًا من حولها فتبدو داكنة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0179",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الصواريخ والأقمار الميتة التي تتركَّم في مدار الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المذنبات"
+      },
+      {
+        "id": "b",
+        "text": "الحطام الفضائي"
+      },
+      {
+        "id": "c",
+        "text": "النيازك"
+      },
+      {
+        "id": "d",
+        "text": "السدم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الحطام الفضائي أجزاء متبقية من مركبات وصواريخ تدور حول الأرض وتهدد الأقمار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0180",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البدلة التي يرتديها رائد الفضاء عند خروجه من المركبة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بدلة الفضاء"
+      },
+      {
+        "id": "b",
+        "text": "حزام النجاة"
+      },
+      {
+        "id": "c",
+        "text": "الدرع الحراري"
+      },
+      {
+        "id": "d",
+        "text": "بدلة الغوص"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بدلة الفضاء توفّر الأكسجين والضغط والحماية من الحرارة والإشعاع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0181",
+    "category_id": "space",
+    "subcategory_id": "planets",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم سنة أرضية تستغرقها سنة كوكب نبتون تقريبًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "84"
+      },
+      {
+        "id": "b",
+        "text": "165"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "29"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نبتون بعيد جدًا عن الشمس، فسنته تعادل نحو 165 سنة أرضية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "planets"
+    ]
+  },
+  {
+    "id": "space_0182",
+    "category_id": "space",
+    "subcategory_id": "missions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي برنامج أمريكي أنجز الهبوط المأهول الأول على القمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جيميني"
+      },
+      {
+        "id": "b",
+        "text": "أبولو"
+      },
+      {
+        "id": "c",
+        "text": "أرتميس"
+      },
+      {
+        "id": "d",
+        "text": "ميركوري"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "برنامج أبولو أطلق رحلات مأهولة وهبط ست منها على القمر بين 1969 و1972.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "missions"
+    ]
+  },
+  {
+    "id": "space_0183",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المختبر المداري الذي بنته الصين ويسكنه روادها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تيانغونغ"
+      },
+      {
+        "id": "b",
+        "text": "مير"
+      },
+      {
+        "id": "c",
+        "text": "سالوت"
+      },
+      {
+        "id": "d",
+        "text": "سكايلاب"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "محطة تيانغونغ الصينية تعمل في مدار منخفض ويخدم فيها رواد صينيون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0184",
+    "category_id": "space",
+    "subcategory_id": "moons",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أكبر قمر تابع لكوكب أورانوس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أرييل"
+      },
+      {
+        "id": "b",
+        "text": "أوبيرون"
+      },
+      {
+        "id": "c",
+        "text": "تيتانيا"
+      },
+      {
+        "id": "d",
+        "text": "ميراندا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تيتانيا أكبر أقمار أورانوس، واكتشفها ويليام هيرشل عام 1787.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "moons"
+    ]
+  },
+  {
+    "id": "space_0185",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الارتفاع التقريبي لمدار محطة الفضاء الدولية عن سطح الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نحو 5000 كيلومتر"
+      },
+      {
+        "id": "b",
+        "text": "نحو 100 كيلومتر"
+      },
+      {
+        "id": "c",
+        "text": "نحو 36000 كيلومتر"
+      },
+      {
+        "id": "d",
+        "text": "نحو 400 كيلومتر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "محطة الفضاء الدولية تدور في مدار منخفض يبعد نحو 400 كيلومتر عن الأرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0186",
+    "category_id": "space",
+    "subcategory_id": "moon",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم طور القمر الذي يظهر فيه مكتملًا في السماء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التربيع"
+      },
+      {
+        "id": "b",
+        "text": "المحاق"
+      },
+      {
+        "id": "c",
+        "text": "البدر"
+      },
+      {
+        "id": "d",
+        "text": "الهلال"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البدر هو الطور الذي يظهر فيه القمر مكتملًا كل شهر تقريبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "moon"
+    ]
+  },
+  {
+    "id": "space_0187",
+    "category_id": "space",
+    "subcategory_id": "missions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أول رحلة مأهولة دارت حول القمر دون أن تهبط عليه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أبولو 8"
+      },
+      {
+        "id": "b",
+        "text": "جيميني 4"
+      },
+      {
+        "id": "c",
+        "text": "فوستوك 1"
+      },
+      {
+        "id": "d",
+        "text": "أبولو 11"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أبولو 8 دارت حول القمر في ديسمبر 1968 وكانت أول رحلة مأهولة تفعل ذلك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "missions"
+    ]
+  },
+  {
+    "id": "space_0188",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم مرة يزيد قطر الشمس على قطر الأرض تقريبًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "109 أضعاف"
+      },
+      {
+        "id": "b",
+        "text": "10 أضعاف"
+      },
+      {
+        "id": "c",
+        "text": "4 أضعاف"
+      },
+      {
+        "id": "d",
+        "text": "1000 ضعف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "قطر الشمس نحو 1.39 مليون كيلومتر، أي حوالي 109 أضعاف قطر الأرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0189",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فرع معرفي يتناول أصل الكون ومصيره بوصفه كلًّا واحدًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيزياء الجسيمات"
+      },
+      {
+        "id": "b",
+        "text": "علم الفلك الرصدي"
+      },
+      {
+        "id": "c",
+        "text": "علم الكونيات"
+      },
+      {
+        "id": "d",
+        "text": "علوم الكواكب"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "علم الكونيات يدرس بنية الكون وأصله ومصيره.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0190",
+    "category_id": "space",
+    "subcategory_id": "missions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الصاروخ العملاق الذي استخدمته ناسا في رحلات أبولو إلى القمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فالكون 9"
+      },
+      {
+        "id": "b",
+        "text": "أريان 5"
+      },
+      {
+        "id": "c",
+        "text": "ساتورن 5"
+      },
+      {
+        "id": "d",
+        "text": "بروتون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ساتورن 5 صاروخ ناسا العملاق الذي حمل مركبات أبولو إلى القمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "missions"
+    ]
+  },
+  {
+    "id": "space_0191",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كيف نسمي القمر الصناعي الذي يكمل دورة كل 24 ساعة فيبدو معلقًا فوق مكان واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قمر الاستشعار"
+      },
+      {
+        "id": "b",
+        "text": "قمر الملاحة"
+      },
+      {
+        "id": "c",
+        "text": "القمر القطبي"
+      },
+      {
+        "id": "d",
+        "text": "القمر الجغرافي المتزامن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "القمر الجغرافي المتزامن يدور بسرعة الأرض نفسها فيبدو ثابتًا في السماء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0192",
+    "category_id": "space",
+    "subcategory_id": "planets",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما زمن انتقال ضوء الشمس إلى مدار نبتون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نحو أربع ساعات"
+      },
+      {
+        "id": "b",
+        "text": "نحو يوم"
+      },
+      {
+        "id": "c",
+        "text": "نحو ثماني دقائق"
+      },
+      {
+        "id": "d",
+        "text": "نحو ساعة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المسافة إلى نبتون تُقطع بالضوء في نحو أربع ساعات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "planets"
+    ]
+  },
+  {
+    "id": "space_0193",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النطاق حول النجم الذي يمكن أن توجد فيه مياه سائلة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حزام الكويكبات"
+      },
+      {
+        "id": "b",
+        "text": "المنطقة القابلة للحياة"
+      },
+      {
+        "id": "c",
+        "text": "المنطقة القطبية"
+      },
+      {
+        "id": "d",
+        "text": "السديم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المنطقة القابلة للحياة نطاق حرارة يسمح بوجود ماء سائل على سطح كوكب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0194",
+    "category_id": "space",
+    "subcategory_id": "probes",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي كوكب خارجي رُصد عام 1995 حول نجم شبيه بشمسنا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ترابيست 1 إي"
+      },
+      {
+        "id": "b",
+        "text": "51 بيغاسي بي"
+      },
+      {
+        "id": "c",
+        "text": "كبلر 452 بي"
+      },
+      {
+        "id": "d",
+        "text": "بروكسيما بي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "51 بيغاسي بي اكتُشف عام 1995 حول نجم شبيه بالشمس، وكان أول اكتشاف من نوعه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probes"
+    ]
+  },
+  {
+    "id": "space_0195",
+    "category_id": "space",
+    "subcategory_id": "galaxy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التجمع الذي يضم مجرة درب التبانة ومجرة أندروميدا ومجرات صغيرة أخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفراغ الكوني"
+      },
+      {
+        "id": "b",
+        "text": "العنقود المجري الهائل"
+      },
+      {
+        "id": "c",
+        "text": "المجموعة المحلية"
+      },
+      {
+        "id": "d",
+        "text": "العنقود العذري"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المجموعة المحلية تجمع يرتبط بالجاذبية ويضم درب التبانة وأندروميدا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "galaxy"
+    ]
+  },
+  {
+    "id": "space_0196",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الإشعاع المتبقي من الانفجار العظيم ويُلتقط من كل اتجاه في السماء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإشعاع الشمسي"
+      },
+      {
+        "id": "b",
+        "text": "إشعاع الخلفية الكونية"
+      },
+      {
+        "id": "c",
+        "text": "الموجات الراديوية الأرضية"
+      },
+      {
+        "id": "d",
+        "text": "الأشعة السينية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إشعاع الخلفية الكونية الميكروي أثر بارد من الانفجار العظيم يملأ الكون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0197",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم القوة الغامضة التي تُفسر تسارع تمدد الكون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المادة المظلمة"
+      },
+      {
+        "id": "b",
+        "text": "الطاقة المظلمة"
+      },
+      {
+        "id": "c",
+        "text": "الجاذبية"
+      },
+      {
+        "id": "d",
+        "text": "الطاقة الشمسية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الطاقة المظلمة تُفسر تسارع تمدد الكون، وطبيعتها ما زالت غير معروفة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0198",
+    "category_id": "space",
+    "subcategory_id": "galaxy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المادة غير المرئية التي تُفسر سرعة دوران المجرات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيترينو"
+      },
+      {
+        "id": "b",
+        "text": "الغبار الكوني"
+      },
+      {
+        "id": "c",
+        "text": "الطاقة المظلمة"
+      },
+      {
+        "id": "d",
+        "text": "المادة المظلمة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المادة المظلمة لا تُرى لكن جاذبيتها تُفسر دوران المجرات بسرعات كبيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "galaxy"
+    ]
+  },
+  {
+    "id": "space_0199",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النجم النيوتروني الذي يبث نبضات إشعاعية منتظمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العملاق الأحمر"
+      },
+      {
+        "id": "b",
+        "text": "المستعر"
+      },
+      {
+        "id": "c",
+        "text": "النابض"
+      },
+      {
+        "id": "d",
+        "text": "القزم الأبيض"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "النابض (بولسار) نجم نيوتروني سريع الدوران يبث حزم إشعاع منتظمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0200",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المرحلة النهائية لنجم كتلته قريبة من كتلة الشمس بعد نفاد وقوده؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النجم النيوتروني"
+      },
+      {
+        "id": "b",
+        "text": "الثقب الأسود"
+      },
+      {
+        "id": "c",
+        "text": "القزم الأبيض"
+      },
+      {
+        "id": "d",
+        "text": "العملاق الأزرق"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "النجوم متوسطة الكتلة تنتهي أقزامًا بيضاء بعد تخلصها من طبقاتها الخارجية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0201",
+    "category_id": "space",
+    "subcategory_id": "dwarf-planet",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الكوكب القزم الذي يقع أبعد من بلوتو وأُعلن اكتشافه عام 2005؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيريس"
+      },
+      {
+        "id": "b",
+        "text": "سيريس"
+      },
+      {
+        "id": "c",
+        "text": "هاوميا"
+      },
+      {
+        "id": "d",
+        "text": "ماكيماكي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "إيريس أكبر من بلوتو تقريبًا وأبعد عنه، واكتشافه دفع لإعادة تصنيف بلوتو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "dwarf-planet"
+    ]
+  },
+  {
+    "id": "space_0202",
+    "category_id": "space",
+    "subcategory_id": "moons",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي قمر لبلوتو يكاد يكون بنصف حجمه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كاليستو"
+      },
+      {
+        "id": "b",
+        "text": "شارون"
+      },
+      {
+        "id": "c",
+        "text": "هيدرا"
+      },
+      {
+        "id": "d",
+        "text": "نيكس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شارون أكبر أقمار بلوتو، ويكاد يكون نصف قطره نصف قطر بلوتو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "moons"
+    ]
+  },
+  {
+    "id": "space_0203",
+    "category_id": "space",
+    "subcategory_id": "probes",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المسبار الذي دار حول عطارد سنوات قبل أن ينهي مهمته عام 2015؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نيو هورايزونز"
+      },
+      {
+        "id": "b",
+        "text": "كاسيني"
+      },
+      {
+        "id": "c",
+        "text": "مسنجر"
+      },
+      {
+        "id": "d",
+        "text": "جاليليو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مسنجر أول مسبار يدور حول عطارد، ارتطم بسطحه في نهاية مهمته عام 2015.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probes"
+    ]
+  },
+  {
+    "id": "space_0204",
+    "category_id": "space",
+    "subcategory_id": "probes",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المركبة اليابانية التي هبطت على الكويكب إيتوكاوا وأعادت عينات عام 2010؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هايابوسا"
+      },
+      {
+        "id": "b",
+        "text": "روزيتا"
+      },
+      {
+        "id": "c",
+        "text": "ستارداست"
+      },
+      {
+        "id": "d",
+        "text": "هايابوسا 2"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "هايابوسا اليابانية جمعت عينات من إيتوكاوا وأعادتها إلى الأرض عام 2010.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probes"
+    ]
+  },
+  {
+    "id": "space_0205",
+    "category_id": "space",
+    "subcategory_id": "probes",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المسبار الذي زار الكواكب الغازية العملاقة الأربعة جميعًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فوياجر 1"
+      },
+      {
+        "id": "b",
+        "text": "بايونير 10"
+      },
+      {
+        "id": "c",
+        "text": "فوياجر 2"
+      },
+      {
+        "id": "d",
+        "text": "كاسيني"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فوياجر 2 زار المشتري وزحل وأورانوس ونبتون، وهو الوحيد الذي فعل ذلك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probes"
+    ]
+  },
+  {
+    "id": "space_0206",
+    "category_id": "space",
+    "subcategory_id": "missions",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم صاروخ سبيس إكس الذي يعود ويهبط بعد الإطلاق لإعادة استخدامه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فالكون 9"
+      },
+      {
+        "id": "b",
+        "text": "أريان 6"
+      },
+      {
+        "id": "c",
+        "text": "ساتورن 5"
+      },
+      {
+        "id": "d",
+        "text": "سويوز"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فالكون 9 صاروخ سبيس إكس القابل لإعادة الاستخدام ويهبط بمرحلته الأولى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "missions"
+    ]
+  },
+  {
+    "id": "space_0207",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطبقة التي تحمي المركبة من حرارة العودة إلى الغلاف الجوي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجناح الشمسي"
+      },
+      {
+        "id": "b",
+        "text": "خزان الوقود"
+      },
+      {
+        "id": "c",
+        "text": "الدرع الحراري"
+      },
+      {
+        "id": "d",
+        "text": "الهوائي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الدرع الحراري يمتص ويبدد الحرارة الهائلة عند الدخول في الغلاف الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0208",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الحدود المحيطة بالثقب الأسود التي لا يعود منها ضوء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغلاف الضوئي"
+      },
+      {
+        "id": "b",
+        "text": "الإكليل"
+      },
+      {
+        "id": "c",
+        "text": "أفق الحدث"
+      },
+      {
+        "id": "d",
+        "text": "حزام الكويكبات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أفق الحدث الحد الذي تزيد فيه الجاذبية فلا يفلت منه ضوء ولا مادة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0209",
+    "category_id": "space",
+    "subcategory_id": "stars",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الجرم الذي كتلته أكبر من كوكب وأقل من أن يبدأ الاندماج النووي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القزم البني"
+      },
+      {
+        "id": "b",
+        "text": "الكوكب الغازي"
+      },
+      {
+        "id": "c",
+        "text": "النجم النيوتروني"
+      },
+      {
+        "id": "d",
+        "text": "القزم الأبيض"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القزم البني جسم بين الكوكب والنجم، لم تكف كتلته لبدء الاندماج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "stars"
+    ]
+  },
+  {
+    "id": "space_0210",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي تجربة رصدت موجات الجاذبية مباشرة للمرة الأولى عام 2015؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سيرن"
+      },
+      {
+        "id": "b",
+        "text": "هابل"
+      },
+      {
+        "id": "c",
+        "text": "كبلر"
+      },
+      {
+        "id": "d",
+        "text": "ليغو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مرصد ليغو رصد موجات جاذبية ناتجة عن اندماج ثقبين أسودين عام 2015.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0211",
+    "category_id": "space",
+    "subcategory_id": "units",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الوحدة الفلكية التي تساوي نحو 3.26 سنة ضوئية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوحدة الفلكية"
+      },
+      {
+        "id": "b",
+        "text": "الفرسخ"
+      },
+      {
+        "id": "c",
+        "text": "السنة الضوئية"
+      },
+      {
+        "id": "d",
+        "text": "القوس الدائري"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفرسخ (parsec) يساوي نحو 3.26 سنة ضوئية ويُستخدم لقياس مسافات النجوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "units"
+    ]
+  },
+  {
+    "id": "space_0212",
+    "category_id": "space",
+    "subcategory_id": "missions",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مسبار أوروبي انطلق عام 2023 نحو جانيميد وكاليستو وأوروبا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوروبا كليبر"
+      },
+      {
+        "id": "b",
+        "text": "نيو هورايزونز"
+      },
+      {
+        "id": "c",
+        "text": "كاسيني"
+      },
+      {
+        "id": "d",
+        "text": "JUICE"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مهمة JUICE الأوروبية تتجه إلى المشتري لدراسة جانيميد وكاليستو وأوروبا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "missions"
+    ]
+  },
+  {
+    "id": "space_0213",
+    "category_id": "space",
+    "subcategory_id": "moon",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم السهل البركاني على القمر الذي هبطت فيه مركبة أبولو 11؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بحر الهدوء"
+      },
+      {
+        "id": "b",
+        "text": "بحر الأمطار"
+      },
+      {
+        "id": "c",
+        "text": "فوهة تيخو"
+      },
+      {
+        "id": "d",
+        "text": "المحيط العواصف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أبولو 11 هبطت في بحر الهدوء عام 1969.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "moon"
+    ]
+  },
+  {
+    "id": "space_0214",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي قمر صناعي نقل أول إشارة تلفزيونية عبر الأطلسي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مولنيا"
+      },
+      {
+        "id": "b",
+        "text": "إيكو"
+      },
+      {
+        "id": "c",
+        "text": "سبوتنيك"
+      },
+      {
+        "id": "d",
+        "text": "تيلستار"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تيلستار 1 أُطلق عام 1962 ونقل أول إشارات تلفزيونية عبر الأطلسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0215",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مختبر فضائي صيني سبق بناء محطة تيانغونغ الحالية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شنتشو 1"
+      },
+      {
+        "id": "b",
+        "text": "تشانغ آه 1"
+      },
+      {
+        "id": "c",
+        "text": "تيانغونغ 2"
+      },
+      {
+        "id": "d",
+        "text": "تيانغونغ 1"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تيانغونغ 1 أُطلقت عام 2011 وكانت أول مختبر فضائي صيني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0216",
+    "category_id": "space",
+    "subcategory_id": "planets",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي كوكب يسجل أكبر فرق بين حرارة نهاره وليله؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المريخ"
+      },
+      {
+        "id": "b",
+        "text": "المشتري"
+      },
+      {
+        "id": "c",
+        "text": "الزهرة"
+      },
+      {
+        "id": "d",
+        "text": "عطارد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عطارد بلا غلاف جوي يحميه، فتتجاوز حرارته نهارًا 400 درجة وتهبط ليلًا دون 150 تحت الصفر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "planets"
+    ]
+  },
+  {
+    "id": "space_0217",
+    "category_id": "space",
+    "subcategory_id": "planets",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من أي غاز يتكون معظم جسم المشتري وغلافه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيتروجين"
+      },
+      {
+        "id": "b",
+        "text": "ثاني أكسيد الكربون"
+      },
+      {
+        "id": "c",
+        "text": "الهيدروجين"
+      },
+      {
+        "id": "d",
+        "text": "الأكسجين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "غلاف المشتري يتكون أساسًا من الهيدروجين مع نسبة أقل من الهيليوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "planets"
+    ]
+  },
+  {
+    "id": "space_0218",
+    "category_id": "space",
+    "subcategory_id": "exploration",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عربة صغيرة سارت على تربة المريخ لأول مرة عام 1997؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوبورتيونيتي"
+      },
+      {
+        "id": "b",
+        "text": "سوجورنر"
+      },
+      {
+        "id": "c",
+        "text": "برسيفيرانس"
+      },
+      {
+        "id": "d",
+        "text": "كيوريوسيتي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سوجورنر أول عربة تجوب المريخ، وصلت مع مسبار باثفايندر عام 1997.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "space_0219",
+    "category_id": "space",
+    "subcategory_id": "probes",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المسبار الأوروبي الذي رسم أدق خريطة لإشعاع الخلفية الكونية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كاسيني"
+      },
+      {
+        "id": "b",
+        "text": "روزيتا"
+      },
+      {
+        "id": "c",
+        "text": "بلانك"
+      },
+      {
+        "id": "d",
+        "text": "غايا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مسبار بلانك الأوروبي رسم خريطة دقيقة لإشعاع الخلفية الكونية بين 2009 و2013.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probes"
+    ]
+  },
+  {
+    "id": "space_0220",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الوابل من الشهب الذي يظهر عندما تمر الأرض ببقايا مذنب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكسوف"
+      },
+      {
+        "id": "b",
+        "text": "زخات الشهب"
+      },
+      {
+        "id": "c",
+        "text": "الشفق القطبي"
+      },
+      {
+        "id": "d",
+        "text": "السديم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "زخات الشهب تحدث سنويًا عندما تدخل الأرض بقايا غبار مذنب فتحترق في الغلاف الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "space_0221",
+    "category_id": "space",
+    "subcategory_id": "basics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الظاهرة التي يمر فيها كوكب أمام نجمه فيقل ضوء النجم قليلًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكسوف الشمسي"
+      },
+      {
+        "id": "b",
+        "text": "العبور"
+      },
+      {
+        "id": "c",
+        "text": "الاقتران"
+      },
+      {
+        "id": "d",
+        "text": "الاحتجاب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "العبور مرور كوكب أمام نجمه، وبه يكتشف الفلكيون كواكب خارجية كثيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
   }
 ]

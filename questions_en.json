@@ -40798,5 +40798,605 @@
       "d": "Tremolo"
     },
     "explanation": "Pizzicato plucks the strings instead of bowing them."
+  },
+  {
+    "id": "space_0172",
+    "language": "en",
+    "question": "After Mars and its rocky belt, which gas giant comes first?",
+    "options": {
+      "a": "Jupiter",
+      "b": "Mars",
+      "c": "Saturn",
+      "d": "Neptune"
+    },
+    "explanation": "The belt sits between Mars and Jupiter, so Jupiter comes next."
+  },
+  {
+    "id": "space_0173",
+    "language": "en",
+    "question": "Which gas do living things need to breathe and which Mars' air almost lacks?",
+    "options": {
+      "a": "Methane",
+      "b": "Oxygen",
+      "c": "Helium",
+      "d": "Nitrogen"
+    },
+    "explanation": "Mars' atmosphere is mostly carbon dioxide with almost no oxygen."
+  },
+  {
+    "id": "space_0174",
+    "language": "en",
+    "question": "Which rover touched down in Gale Crater in 2012?",
+    "options": {
+      "a": "Opportunity",
+      "b": "Sojourner",
+      "c": "Curiosity",
+      "d": "Spirit"
+    },
+    "explanation": "Curiosity landed in Gale Crater in 2012."
+  },
+  {
+    "id": "space_0175",
+    "language": "en",
+    "question": "Which observatory launched in 2009 to count planets crossing their stars?",
+    "options": {
+      "a": "Kepler",
+      "b": "Spitzer",
+      "c": "James Webb",
+      "d": "Hubble"
+    },
+    "explanation": "Kepler found thousands of exoplanets by watching transits."
+  },
+  {
+    "id": "space_0176",
+    "language": "en",
+    "question": "Which asteroid was discovered first, in 1801?",
+    "options": {
+      "a": "Ceres",
+      "b": "Vesta",
+      "c": "Eros",
+      "d": "Pallas"
+    },
+    "explanation": "Piazzi found Ceres in 1801; it is classed as a dwarf planet today."
+  },
+  {
+    "id": "space_0177",
+    "language": "en",
+    "question": "Which visible layer of the Sun emits most of its light?",
+    "options": {
+      "a": "Corona",
+      "b": "Photosphere",
+      "c": "Chromosphere",
+      "d": "Core"
+    },
+    "explanation": "The photosphere is the Sun's visible surface and main light source."
+  },
+  {
+    "id": "space_0178",
+    "language": "en",
+    "question": "What are the cooler dark patches on the Sun's surface called?",
+    "options": {
+      "a": "Sunspots",
+      "b": "Meteors",
+      "c": "Nebulae",
+      "d": "Corona"
+    },
+    "explanation": "Sunspots are cooler regions that look dark."
+  },
+  {
+    "id": "space_0179",
+    "language": "en",
+    "question": "What do we call dead satellites and spent rocket stages littering orbit?",
+    "options": {
+      "a": "Comets",
+      "b": "Space debris",
+      "c": "Meteors",
+      "d": "Nebulae"
+    },
+    "explanation": "Space debris is spent hardware circling Earth."
+  },
+  {
+    "id": "space_0180",
+    "language": "en",
+    "question": "What does an astronaut wear when leaving the spacecraft?",
+    "options": {
+      "a": "Spacesuit",
+      "b": "Life vest",
+      "c": "Heat shield",
+      "d": "Diving suit"
+    },
+    "explanation": "A spacesuit supplies oxygen, pressure and protection."
+  },
+  {
+    "id": "space_0181",
+    "language": "en",
+    "question": "Roughly how many Earth years make a year on Neptune?",
+    "options": {
+      "a": "84",
+      "b": "165",
+      "c": "12",
+      "d": "29"
+    },
+    "explanation": "A Neptune year lasts about 165 Earth years."
+  },
+  {
+    "id": "space_0182",
+    "language": "en",
+    "question": "Which US programme achieved the first crewed Moon landing?",
+    "options": {
+      "a": "Gemini",
+      "b": "Apollo",
+      "c": "Artemis",
+      "d": "Mercury"
+    },
+    "explanation": "Apollo flew crewed lunar landings from 1969 to 1972."
+  },
+  {
+    "id": "space_0183",
+    "language": "en",
+    "question": "What is the orbiting lab China built for its crews?",
+    "options": {
+      "a": "Tiangong",
+      "b": "Mir",
+      "c": "Salyut",
+      "d": "Skylab"
+    },
+    "explanation": "Tiangong is China's space station."
+  },
+  {
+    "id": "space_0184",
+    "language": "en",
+    "question": "What is the largest moon of Uranus?",
+    "options": {
+      "a": "Ariel",
+      "b": "Oberon",
+      "c": "Titania",
+      "d": "Miranda"
+    },
+    "explanation": "Titania is Uranus' largest moon."
+  },
+  {
+    "id": "space_0185",
+    "language": "en",
+    "question": "At what approximate altitude above the ground does the ISS circle?",
+    "options": {
+      "a": "About 5,000 km",
+      "b": "About 100 km",
+      "c": "About 36,000 km",
+      "d": "About 400 km"
+    },
+    "explanation": "The ISS flies about 400 km up in low Earth orbit."
+  },
+  {
+    "id": "space_0186",
+    "language": "en",
+    "question": "Which lunar phase shows the Moon fully lit?",
+    "options": {
+      "a": "Quarter",
+      "b": "New moon",
+      "c": "Full moon",
+      "d": "Crescent"
+    },
+    "explanation": "The full moon appears fully lit each month."
+  },
+  {
+    "id": "space_0187",
+    "language": "en",
+    "question": "Which mission first carried people around the Moon without landing?",
+    "options": {
+      "a": "Apollo 8",
+      "b": "Gemini 4",
+      "c": "Vostok 1",
+      "d": "Apollo 11"
+    },
+    "explanation": "Apollo 8 orbited the Moon in December 1968."
+  },
+  {
+    "id": "space_0188",
+    "language": "en",
+    "question": "About how many Earth diameters fit across the Sun?",
+    "options": {
+      "a": "109",
+      "b": "10",
+      "c": "4",
+      "d": "1000"
+    },
+    "explanation": "The Sun is about 109 Earth diameters wide."
+  },
+  {
+    "id": "space_0189",
+    "language": "en",
+    "question": "Which field treats the universe as a whole, from origin to fate?",
+    "options": {
+      "a": "Particle physics",
+      "b": "Observational astronomy",
+      "c": "Cosmology",
+      "d": "Planetary science"
+    },
+    "explanation": "Cosmology studies the universe's origin and fate."
+  },
+  {
+    "id": "space_0190",
+    "language": "en",
+    "question": "Which giant rocket did NASA use for the Apollo Moon missions?",
+    "options": {
+      "a": "Falcon 9",
+      "b": "Ariane 5",
+      "c": "Saturn V",
+      "d": "Proton"
+    },
+    "explanation": "Saturn V launched the Apollo missions."
+  },
+  {
+    "id": "space_0191",
+    "language": "en",
+    "question": "What do we call a satellite orbiting once every 24 hours so it hangs over one spot?",
+    "options": {
+      "a": "Remote-sensing satellite",
+      "b": "Navigation satellite",
+      "c": "Polar satellite",
+      "d": "Geostationary satellite"
+    },
+    "explanation": "A geostationary satellite matches Earth's rotation."
+  },
+  {
+    "id": "space_0192",
+    "language": "en",
+    "question": "What travel time does sunlight need to reach Neptune's orbit?",
+    "options": {
+      "a": "About four hours",
+      "b": "About one day",
+      "c": "About eight minutes",
+      "d": "About one hour"
+    },
+    "explanation": "Sunlight reaches Neptune in about four hours."
+  },
+  {
+    "id": "space_0193",
+    "language": "en",
+    "question": "What is the zone around a star where liquid water can exist?",
+    "options": {
+      "a": "Asteroid belt",
+      "b": "Habitable zone",
+      "c": "Polar zone",
+      "d": "Nebula"
+    },
+    "explanation": "The habitable zone allows liquid water on a planet's surface."
+  },
+  {
+    "id": "space_0194",
+    "language": "en",
+    "question": "Which exoplanet was spotted in 1995 round a star like ours?",
+    "options": {
+      "a": "TRAPPIST-1e",
+      "b": "51 Pegasi b",
+      "c": "Kepler-452b",
+      "d": "Proxima b"
+    },
+    "explanation": "51 Pegasi b was found in 1995 round a Sun-like star."
+  },
+  {
+    "id": "space_0195",
+    "language": "en",
+    "question": "What is the group containing the Milky Way, Andromeda and smaller galaxies called?",
+    "options": {
+      "a": "The cosmic void",
+      "b": "The Great Wall",
+      "c": "The Local Group",
+      "d": "The Virgo Cluster"
+    },
+    "explanation": "The Local Group binds the Milky Way and Andromeda."
+  },
+  {
+    "id": "space_0196",
+    "language": "en",
+    "question": "What is the leftover radiation from the Big Bang, seen in every direction?",
+    "options": {
+      "a": "Solar radiation",
+      "b": "Cosmic background radiation",
+      "c": "Terrestrial radio waves",
+      "d": "X-rays"
+    },
+    "explanation": "The cosmic microwave background fills the sky."
+  },
+  {
+    "id": "space_0197",
+    "language": "en",
+    "question": "What unexplained force drives the accelerating expansion of the universe?",
+    "options": {
+      "a": "Dark matter",
+      "b": "Dark energy",
+      "c": "Gravity",
+      "d": "Solar energy"
+    },
+    "explanation": "Dark energy explains the accelerating expansion."
+  },
+  {
+    "id": "space_0198",
+    "language": "en",
+    "question": "What unseen substance explains how fast galaxies rotate?",
+    "options": {
+      "a": "Neutrinos",
+      "b": "Cosmic dust",
+      "c": "Dark energy",
+      "d": "Dark matter"
+    },
+    "explanation": "Dark matter's gravity explains galactic rotation speeds."
+  },
+  {
+    "id": "space_0199",
+    "language": "en",
+    "question": "What is a neutron star that emits regular radiation pulses called?",
+    "options": {
+      "a": "Red giant",
+      "b": "Nova",
+      "c": "Pulsar",
+      "d": "White dwarf"
+    },
+    "explanation": "A pulsar is a spinning neutron star with regular pulses."
+  },
+  {
+    "id": "space_0200",
+    "language": "en",
+    "question": "What is the final stage of a star about the Sun's mass once its fuel runs out?",
+    "options": {
+      "a": "Neutron star",
+      "b": "Black hole",
+      "c": "White dwarf",
+      "d": "Blue giant"
+    },
+    "explanation": "Sun-like stars end as white dwarfs."
+  },
+  {
+    "id": "space_0201",
+    "language": "en",
+    "question": "Which dwarf planet lies beyond Pluto and was announced in 2005?",
+    "options": {
+      "a": "Eris",
+      "b": "Ceres",
+      "c": "Haumea",
+      "d": "Makemake"
+    },
+    "explanation": "Eris lies beyond Pluto and is about as big."
+  },
+  {
+    "id": "space_0202",
+    "language": "en",
+    "question": "Which of Pluto's moons is nearly half its size?",
+    "options": {
+      "a": "Callisto",
+      "b": "Charon",
+      "c": "Hydra",
+      "d": "Nix"
+    },
+    "explanation": "Charon is Pluto's largest moon."
+  },
+  {
+    "id": "space_0203",
+    "language": "en",
+    "question": "Which probe orbited Mercury for years before ending its mission in 2015?",
+    "options": {
+      "a": "New Horizons",
+      "b": "Cassini",
+      "c": "MESSENGER",
+      "d": "Galileo"
+    },
+    "explanation": "MESSENGER orbited Mercury and crashed there in 2015."
+  },
+  {
+    "id": "space_0204",
+    "language": "en",
+    "question": "Which Japanese craft landed on asteroid Itokawa and returned samples in 2010?",
+    "options": {
+      "a": "Hayabusa",
+      "b": "Rosetta",
+      "c": "Stardust",
+      "d": "Hayabusa2"
+    },
+    "explanation": "Hayabusa returned Itokawa samples in 2010."
+  },
+  {
+    "id": "space_0205",
+    "language": "en",
+    "question": "Which probe visited all four giant planets?",
+    "options": {
+      "a": "Voyager 1",
+      "b": "Pioneer 10",
+      "c": "Voyager 2",
+      "d": "Cassini"
+    },
+    "explanation": "Voyager 2 flew past all four giant planets."
+  },
+  {
+    "id": "space_0206",
+    "language": "en",
+    "question": "Which SpaceX rocket lands and flies again after launch?",
+    "options": {
+      "a": "Falcon 9",
+      "b": "Ariane 6",
+      "c": "Saturn V",
+      "d": "Soyuz"
+    },
+    "explanation": "Falcon 9 lands its first stage for reuse."
+  },
+  {
+    "id": "space_0207",
+    "language": "en",
+    "question": "What protects a spacecraft from the heat of re-entry?",
+    "options": {
+      "a": "Solar panel",
+      "b": "Fuel tank",
+      "c": "Heat shield",
+      "d": "Antenna"
+    },
+    "explanation": "A heat shield absorbs the heat of re-entry."
+  },
+  {
+    "id": "space_0208",
+    "language": "en",
+    "question": "What is the boundary around a black hole from which no light escapes?",
+    "options": {
+      "a": "Photosphere",
+      "b": "Corona",
+      "c": "Event horizon",
+      "d": "Asteroid belt"
+    },
+    "explanation": "The event horizon is where gravity traps light."
+  },
+  {
+    "id": "space_0209",
+    "language": "en",
+    "question": "What object is heavier than a planet but too light to start fusion?",
+    "options": {
+      "a": "Brown dwarf",
+      "b": "Gas giant",
+      "c": "Neutron star",
+      "d": "White dwarf"
+    },
+    "explanation": "A brown dwarf never sustains fusion."
+  },
+  {
+    "id": "space_0210",
+    "language": "en",
+    "question": "Which experiment first detected gravitational waves directly, in 2015?",
+    "options": {
+      "a": "CERN",
+      "b": "Hubble",
+      "c": "Kepler",
+      "d": "LIGO"
+    },
+    "explanation": "LIGO detected waves from merging black holes in 2015."
+  },
+  {
+    "id": "space_0211",
+    "language": "en",
+    "question": "Which unit equals about 3.26 light-years?",
+    "options": {
+      "a": "Astronomical unit",
+      "b": "Parsec",
+      "c": "Light-year",
+      "d": "Arcsecond"
+    },
+    "explanation": "A parsec is about 3.26 light-years."
+  },
+  {
+    "id": "space_0212",
+    "language": "en",
+    "question": "Which European probe set off in 2023 for Ganymede, Callisto and Europa?",
+    "options": {
+      "a": "Europa Clipper",
+      "b": "New Horizons",
+      "c": "Cassini",
+      "d": "JUICE"
+    },
+    "explanation": "JUICE is heading for Ganymede, Callisto and Europa."
+  },
+  {
+    "id": "space_0213",
+    "language": "en",
+    "question": "Which lunar plain did Apollo 11 land on?",
+    "options": {
+      "a": "Sea of Tranquillity",
+      "b": "Sea of Rains",
+      "c": "Tycho crater",
+      "d": "Ocean of Storms"
+    },
+    "explanation": "Apollo 11 landed in the Sea of Tranquillity in 1969."
+  },
+  {
+    "id": "space_0214",
+    "language": "en",
+    "question": "Which satellite relayed the first transatlantic television signal?",
+    "options": {
+      "a": "Molniya",
+      "b": "Echo",
+      "c": "Sputnik",
+      "d": "Telstar"
+    },
+    "explanation": "Telstar 1 relayed the first transatlantic TV signals in 1962."
+  },
+  {
+    "id": "space_0215",
+    "language": "en",
+    "question": "Which Chinese orbital lab came before the current Tiangong station?",
+    "options": {
+      "a": "Shenzhou 1",
+      "b": "Chang'e 1",
+      "c": "Tiangong 2",
+      "d": "Tiangong 1"
+    },
+    "explanation": "Tiangong 1 launched in 2011 as China's first lab."
+  },
+  {
+    "id": "space_0216",
+    "language": "en",
+    "question": "Which planet has the biggest gap between day and night temperatures?",
+    "options": {
+      "a": "Mars",
+      "b": "Jupiter",
+      "c": "Venus",
+      "d": "Mercury"
+    },
+    "explanation": "Airless Mercury swings from over 400 C to below -150 C."
+  },
+  {
+    "id": "space_0217",
+    "language": "en",
+    "question": "Which gas makes up most of Jupiter's bulk and air?",
+    "options": {
+      "a": "Nitrogen",
+      "b": "Carbon dioxide",
+      "c": "Hydrogen",
+      "d": "Oxygen"
+    },
+    "explanation": "Jupiter's air is mostly hydrogen with some helium."
+  },
+  {
+    "id": "space_0218",
+    "language": "en",
+    "question": "Which small rover first rolled across Martian soil in 1997?",
+    "options": {
+      "a": "Opportunity",
+      "b": "Sojourner",
+      "c": "Perseverance",
+      "d": "Curiosity"
+    },
+    "explanation": "Sojourner arrived with Pathfinder in 1997."
+  },
+  {
+    "id": "space_0219",
+    "language": "en",
+    "question": "Which European probe mapped the cosmic microwave background most precisely?",
+    "options": {
+      "a": "Cassini",
+      "b": "Rosetta",
+      "c": "Planck",
+      "d": "Gaia"
+    },
+    "explanation": "Planck mapped the cosmic background from 2009 to 2013."
+  },
+  {
+    "id": "space_0220",
+    "language": "en",
+    "question": "What is the shower of meteors called when Earth crosses a comet's debris?",
+    "options": {
+      "a": "Eclipse",
+      "b": "Meteor shower",
+      "c": "Aurora",
+      "d": "Nebula"
+    },
+    "explanation": "Meteor showers occur as Earth crosses comet dust."
+  },
+  {
+    "id": "space_0221",
+    "language": "en",
+    "question": "What is it called when a planet crosses in front of its star and dims it?",
+    "options": {
+      "a": "Solar eclipse",
+      "b": "Transit",
+      "c": "Conjunction",
+      "d": "Occultation"
+    },
+    "explanation": "A transit dims a star slightly and reveals exoplanets."
   }
 ]
