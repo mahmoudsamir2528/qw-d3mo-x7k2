@@ -30598,5 +30598,605 @@
       "d": "Adolfo Bioy Casares"
     },
     "explanation": "Borges published Labyrinths in 1962, a collection of short stories about mazes, mirrors and infinity."
+  },
+  {
+    "id": "food_0131",
+    "language": "en",
+    "question": "Which tropical fruit has a hairy brown skin and green flesh?",
+    "options": {
+      "a": "Papaya",
+      "b": "Pineapple",
+      "c": "Mango",
+      "d": "Kiwi"
+    },
+    "explanation": "Kiwi has a hairy brown skin, green flesh and tiny black seeds, and is rich in vitamin C."
+  },
+  {
+    "id": "food_0132",
+    "language": "en",
+    "question": "Which sour yellow fruit is added to tea and drinks?",
+    "options": {
+      "a": "Orange",
+      "b": "Lemon",
+      "c": "Grapefruit",
+      "d": "Tangerine"
+    },
+    "explanation": "Lemon is a sour yellow fruit used as juice and zest in tea, drinks and cooking."
+  },
+  {
+    "id": "food_0133",
+    "language": "en",
+    "question": "Which green vegetable looks like a small tree and is used in soups and salads?",
+    "options": {
+      "a": "Cabbage",
+      "b": "Lettuce",
+      "c": "Broccoli",
+      "d": "Spinach"
+    },
+    "explanation": "Broccoli is a green vegetable from the cabbage family, steamed or added to soups and salads."
+  },
+  {
+    "id": "food_0134",
+    "language": "en",
+    "question": "Which white vegetable is mashed to make mashed potatoes?",
+    "options": {
+      "a": "Cauliflower",
+      "b": "Turnip",
+      "c": "Celery",
+      "d": "Potato"
+    },
+    "explanation": "Boiled potatoes are mashed with butter and milk to make the well-known mashed potatoes."
+  },
+  {
+    "id": "food_0135",
+    "language": "en",
+    "question": "Which product comes from fermenting milk and is eaten with a spoon?",
+    "options": {
+      "a": "Cream",
+      "b": "Yogurt",
+      "c": "Butter",
+      "d": "Cheese"
+    },
+    "explanation": "Yogurt comes from fermenting milk with beneficial bacteria and is eaten with a spoon or used in cooking."
+  },
+  {
+    "id": "food_0136",
+    "language": "en",
+    "question": "Which global fizzy drink is known for its dark color and sweet taste?",
+    "options": {
+      "a": "Cola",
+      "b": "Energy drink",
+      "c": "Lemonade",
+      "d": "Apple juice"
+    },
+    "explanation": "Dark cola drinks are among the most famous in the world and are served cold."
+  },
+  {
+    "id": "food_0137",
+    "language": "en",
+    "question": "Which Eastern sweet is fried in finger shapes and soaked in syrup?",
+    "options": {
+      "a": "Qatayef",
+      "b": "Kunafa",
+      "c": "Baklava",
+      "d": "Balasham"
+    },
+    "explanation": "Balasham is dough fried into finger shapes and dipped in syrup, served in Ramadan and on holidays."
+  },
+  {
+    "id": "food_0138",
+    "language": "en",
+    "question": "Which Egyptian dish is pasta layered with minced meat and white sauce and baked in the oven?",
+    "options": {
+      "a": "Moussaka",
+      "b": "Raqaq",
+      "c": "Pasta with bechamel",
+      "d": "Koshary"
+    },
+    "explanation": "Pasta with bechamel is layered with minced meat and white sauce, then baked until golden."
+  },
+  {
+    "id": "food_0139",
+    "language": "en",
+    "question": "Which cold sour white drink is traditionally served with koshary?",
+    "options": {
+      "a": "Licorice",
+      "b": "Buttermilk",
+      "c": "Tamarind",
+      "d": "Hibiscus"
+    },
+    "explanation": "Koshary is traditionally served with cold buttermilk or with tomato and chili sauce."
+  },
+  {
+    "id": "food_0140",
+    "language": "en",
+    "question": "Which European cuisine gave the world thin crepes?",
+    "options": {
+      "a": "Italy",
+      "b": "France",
+      "c": "Belgium",
+      "d": "Spain"
+    },
+    "explanation": "The crepe is a thin pancake from French cooking, filled sweet or savory and served any time."
+  },
+  {
+    "id": "food_0141",
+    "language": "en",
+    "question": "Which Alpine country is linked to the finest chocolate names?",
+    "options": {
+      "a": "Hungary",
+      "b": "Switzerland",
+      "c": "Greece",
+      "d": "Norway"
+    },
+    "explanation": "Switzerland has been famous for chocolate since the nineteenth century and hosts its largest makers."
+  },
+  {
+    "id": "food_0142",
+    "language": "en",
+    "question": "What is the aromatic Indian rice dish served at weddings?",
+    "options": {
+      "a": "Tandoori",
+      "b": "Dal",
+      "c": "Samosa",
+      "d": "Biryani"
+    },
+    "explanation": "Biryani is an Indian rice dish cooked with meat or chicken and aromatic spices, served on special occasions."
+  },
+  {
+    "id": "food_0143",
+    "language": "en",
+    "question": "Which Asian country is the historic home of noodles?",
+    "options": {
+      "a": "Thailand",
+      "b": "China",
+      "c": "South Korea",
+      "d": "India"
+    },
+    "explanation": "The oldest traces of noodles are attributed to China, from where they spread across Asia and the world."
+  },
+  {
+    "id": "food_0144",
+    "language": "en",
+    "question": "Which living ingredient makes bread rise and become light?",
+    "options": {
+      "a": "Starch",
+      "b": "Salt",
+      "c": "Sugar",
+      "d": "Yeast"
+    },
+    "explanation": "Yeast is a tiny living organism that feeds on sugar and produces gas that lifts and lightens dough."
+  },
+  {
+    "id": "food_0145",
+    "language": "en",
+    "question": "Which oily extract comes from sesame seeds?",
+    "options": {
+      "a": "Olive oil",
+      "b": "Sesame oil",
+      "c": "Coconut oil",
+      "d": "Corn oil"
+    },
+    "explanation": "Sesame oil is pressed from sesame seeds and used in cooking and East Asian dishes."
+  },
+  {
+    "id": "food_0146",
+    "language": "en",
+    "question": "Which hot white spice is used in cooking instead of black pepper?",
+    "options": {
+      "a": "Cumin",
+      "b": "Thyme",
+      "c": "White pepper",
+      "d": "Coriander"
+    },
+    "explanation": "White pepper comes from pepper corns with the skin removed and is milder than black pepper."
+  },
+  {
+    "id": "food_0147",
+    "language": "en",
+    "question": "Which sweet-smelling brown spice is added to desserts and coffee?",
+    "options": {
+      "a": "Cardamom",
+      "b": "Ginger",
+      "c": "Turmeric",
+      "d": "Cinnamon"
+    },
+    "explanation": "Cinnamon is a spice from tree bark, used in desserts, hot drinks and coffee."
+  },
+  {
+    "id": "food_0148",
+    "language": "en",
+    "question": "Which nutrient is plentiful in milk and strengthens bones?",
+    "options": {
+      "a": "Calcium",
+      "b": "Sodium",
+      "c": "Iron",
+      "d": "Zinc"
+    },
+    "explanation": "Milk is rich in calcium, a key nutrient for building bones and teeth."
+  },
+  {
+    "id": "food_0149",
+    "language": "en",
+    "question": "Which nutrient is the main energy source in rice and bread?",
+    "options": {
+      "a": "Vitamins",
+      "b": "Proteins",
+      "c": "Carbohydrates",
+      "d": "Fats"
+    },
+    "explanation": "Rice and bread are rich in carbohydrates, most of which the body turns into energy."
+  },
+  {
+    "id": "food_0150",
+    "language": "en",
+    "question": "Which Egyptian dish is thin flatbread stuffed with meat and baked?",
+    "options": {
+      "a": "Raqaq with meat",
+      "b": "Moussaka",
+      "c": "Fatta",
+      "d": "Koshary"
+    },
+    "explanation": "Raqaq is thin bread stuffed with minced meat or stews, moistened with broth and baked."
+  },
+  {
+    "id": "food_0151",
+    "language": "en",
+    "question": "Which Egyptian dessert is made of semolina, milk and nuts and baked?",
+    "options": {
+      "a": "Basma",
+      "b": "Om Ali",
+      "c": "Kunafa",
+      "d": "Basbousa"
+    },
+    "explanation": "Om Ali is an Egyptian dessert of pastry flakes mixed with milk, sugar and nuts, then baked."
+  },
+  {
+    "id": "food_0152",
+    "language": "en",
+    "question": "Which Levantine dish is eggplant stuffed with meat and rice?",
+    "options": {
+      "a": "Musakhan",
+      "b": "Sheikh al-Mahshi",
+      "c": "Kibbeh",
+      "d": "Fattoush"
+    },
+    "explanation": "Sheikh al-Mahshi is small eggplant stuffed with meat and rice and cooked in tomato sauce."
+  },
+  {
+    "id": "food_0153",
+    "language": "en",
+    "question": "Which cold Spanish soup is made from tomatoes and bread?",
+    "options": {
+      "a": "Tortilla",
+      "b": "Paella",
+      "c": "Chorizo",
+      "d": "Gazpacho"
+    },
+    "explanation": "Gazpacho is a cold Spanish soup of tomato, bread and oil, served in summer."
+  },
+  {
+    "id": "food_0154",
+    "language": "en",
+    "question": "Which yellow grain is used to make Mexican tortillas?",
+    "options": {
+      "a": "Wheat",
+      "b": "Barley",
+      "c": "Corn",
+      "d": "Rice"
+    },
+    "explanation": "Mexican tortillas are made from corn flour treated with lime and are a staple food in Mexico."
+  },
+  {
+    "id": "food_0155",
+    "language": "en",
+    "question": "Which Eastern European cuisine does goulash with paprika come from?",
+    "options": {
+      "a": "Austria",
+      "b": "Hungary",
+      "c": "Romania",
+      "d": "Poland"
+    },
+    "explanation": "Goulash is a Hungarian dish of meat, paprika and potatoes and became a symbol of Hungarian cooking."
+  },
+  {
+    "id": "food_0156",
+    "language": "en",
+    "question": "What is the famous Austrian dessert of thin pastry and apples?",
+    "options": {
+      "a": "Tiramisu",
+      "b": "Croissant",
+      "c": "Apple strudel",
+      "d": "Macaron"
+    },
+    "explanation": "Apple strudel wraps apple slices with cinnamon in thin pastry and bakes it."
+  },
+  {
+    "id": "food_0157",
+    "language": "en",
+    "question": "Which cuisine gave the world fried fish with potatoes?",
+    "options": {
+      "a": "Spain",
+      "b": "Norway",
+      "c": "Portugal",
+      "d": "England"
+    },
+    "explanation": "Fish and chips originated in England in the nineteenth century."
+  },
+  {
+    "id": "food_0158",
+    "language": "en",
+    "question": "What is the cold Russian soup made from beetroot?",
+    "options": {
+      "a": "Solyanka",
+      "b": "Ukha",
+      "c": "Borscht",
+      "d": "Shchi"
+    },
+    "explanation": "Borscht is a beetroot soup served hot or cold across Russia, Ukraine and Eastern Europe."
+  },
+  {
+    "id": "food_0159",
+    "language": "en",
+    "question": "Which country leads the world in growing cocoa?",
+    "options": {
+      "a": "Ivory Coast",
+      "b": "Ghana",
+      "c": "Indonesia",
+      "d": "Brazil"
+    },
+    "explanation": "Ivory Coast leads world cocoa production with about a third of the global crop."
+  },
+  {
+    "id": "food_0160",
+    "language": "en",
+    "question": "Which famous Moroccan spice blend is used in tagines?",
+    "options": {
+      "a": "Seven spices",
+      "b": "Chermoula",
+      "c": "Ras el hanout",
+      "d": "Green zaatar"
+    },
+    "explanation": "Ras el hanout is a Moroccan blend of dozens of spices, used in tagines and meat dishes."
+  },
+  {
+    "id": "food_0161",
+    "language": "en",
+    "question": "What is the salty Greek cheese used in Greek salad?",
+    "options": {
+      "a": "Mozzarella",
+      "b": "Parmesan",
+      "c": "Cheddar",
+      "d": "Feta"
+    },
+    "explanation": "Feta is a Greek cheese made from sheep or goat milk, salty and crumbled over Greek salad."
+  },
+  {
+    "id": "food_0162",
+    "language": "en",
+    "question": "What is the Japanese sweet made from glutinous rice?",
+    "options": {
+      "a": "Dumpling",
+      "b": "Pudding",
+      "c": "Macaron",
+      "d": "Mochi"
+    },
+    "explanation": "Mochi is a Japanese sweet made from glutinous rice flour, often filled with red bean paste."
+  },
+  {
+    "id": "food_0163",
+    "language": "en",
+    "question": "Which small red fruit is used to make cranberry sauce?",
+    "options": {
+      "a": "Red grape",
+      "b": "Cherry",
+      "c": "Cranberry",
+      "d": "Strawberry"
+    },
+    "explanation": "Cranberry sauce is made from tart cranberries and is traditionally served with turkey."
+  },
+  {
+    "id": "food_0164",
+    "language": "en",
+    "question": "What is the common white mushroom used on pizza and for grilling?",
+    "options": {
+      "a": "Wild mushroom",
+      "b": "Shiitake",
+      "c": "Truffle",
+      "d": "Button mushroom"
+    },
+    "explanation": "The button mushroom is the most common white mushroom in markets, used on pizza and in appetizers."
+  },
+  {
+    "id": "food_0165",
+    "language": "en",
+    "question": "Which sour ingredient goes into mayonnaise along with oil and egg yolk?",
+    "options": {
+      "a": "Milk",
+      "b": "Water",
+      "c": "Flour",
+      "d": "Vinegar"
+    },
+    "explanation": "Mayonnaise is an emulsion of egg yolk and oil with a little vinegar or lemon juice and salt."
+  },
+  {
+    "id": "food_0166",
+    "language": "en",
+    "question": "Which mineral is plentiful in bananas and helps muscles?",
+    "options": {
+      "a": "Calcium",
+      "b": "Magnesium",
+      "c": "Potassium",
+      "d": "Iron"
+    },
+    "explanation": "Bananas are rich in potassium, a mineral important for muscle function and fluid balance."
+  },
+  {
+    "id": "food_0167",
+    "language": "en",
+    "question": "What is the Egyptian porridge made from wheat and eaten at the mawlid?",
+    "options": {
+      "a": "Mahalabia",
+      "b": "Belila",
+      "c": "Harissa",
+      "d": "Ashura"
+    },
+    "explanation": "Belila is boiled wheat with milk and sugar, served at the mawlid and on special occasions."
+  },
+  {
+    "id": "food_0168",
+    "language": "en",
+    "question": "What is the Egyptian dish of rice baked with meat and nuts?",
+    "options": {
+      "a": "Kabsa",
+      "b": "Biryani",
+      "c": "Baked rice (roz muammar)",
+      "d": "Fatta"
+    },
+    "explanation": "Roz muammar is rice cooked with broth and meat and topped with nuts, served at weddings and occasions."
+  },
+  {
+    "id": "food_0169",
+    "language": "en",
+    "question": "What is the Mexican dish of corn dough stuffed and cooked in leaves?",
+    "options": {
+      "a": "Tamale",
+      "b": "Enchilada",
+      "c": "Taco",
+      "d": "Quesadilla"
+    },
+    "explanation": "A tamale is corn dough stuffed with meat or cheese, wrapped in leaves and steamed."
+  },
+  {
+    "id": "food_0170",
+    "language": "en",
+    "question": "What is the Chinese dish of chicken, peanuts and chili?",
+    "options": {
+      "a": "Chow mein",
+      "b": "Dim sum",
+      "c": "Peking duck",
+      "d": "Kung Pao chicken"
+    },
+    "explanation": "Kung Pao chicken is a famous Sichuan dish combining chicken, peanuts and chili."
+  },
+  {
+    "id": "food_0171",
+    "language": "en",
+    "question": "What is the French potato dish baked with butter and garlic?",
+    "options": {
+      "a": "Gratin dauphinois",
+      "b": "Ratatouille",
+      "c": "Pot-au-feu",
+      "d": "Quiche Lorraine"
+    },
+    "explanation": "Gratin dauphinois is sliced potato baked with milk and butter until the top browns."
+  },
+  {
+    "id": "food_0172",
+    "language": "en",
+    "question": "What is the cold Spanish soup made from almonds and garlic?",
+    "options": {
+      "a": "Ajo blanco",
+      "b": "Fabada",
+      "c": "Gazpacho",
+      "d": "Caldo"
+    },
+    "explanation": "Ajo blanco is a cold Andalusian soup of almonds, garlic, bread and olive oil."
+  },
+  {
+    "id": "food_0173",
+    "language": "en",
+    "question": "Which spice comes from the seeds also used to make mustard?",
+    "options": {
+      "a": "Fennel seeds",
+      "b": "Cumin seeds",
+      "c": "Coriander seeds",
+      "d": "Mustard seeds"
+    },
+    "explanation": "Mustard seeds are the base of mustard and are also used as a spice in pickles."
+  },
+  {
+    "id": "food_0174",
+    "language": "en",
+    "question": "Which European country produces the most wine each year?",
+    "options": {
+      "a": "Germany",
+      "b": "Spain",
+      "c": "Italy",
+      "d": "France"
+    },
+    "explanation": "Italy leads world wine production, followed by France and Spain."
+  },
+  {
+    "id": "food_0175",
+    "language": "en",
+    "question": "Which Mexican plant is distilled to make tequila?",
+    "options": {
+      "a": "Sugar cane",
+      "b": "Prickly pear",
+      "c": "Corn",
+      "d": "Blue agave"
+    },
+    "explanation": "Tequila is made from the fermented and distilled heart of the blue agave, a native Mexican drink."
+  },
+  {
+    "id": "food_0176",
+    "language": "en",
+    "question": "Which essential fatty acid is plentiful in fish oil?",
+    "options": {
+      "a": "Lactic acid",
+      "b": "Omega 6",
+      "c": "Folic acid",
+      "d": "Omega 3"
+    },
+    "explanation": "Fish oil is rich in omega 3 fatty acids, essential for heart and brain health."
+  },
+  {
+    "id": "food_0177",
+    "language": "en",
+    "question": "Which European cuisine is famous for the long baguette?",
+    "options": {
+      "a": "France",
+      "b": "Belgium",
+      "c": "Italy",
+      "d": "Austria"
+    },
+    "explanation": "The baguette is a long French loaf with a thin crust that spread in Paris in the nineteenth century."
+  },
+  {
+    "id": "food_0178",
+    "language": "en",
+    "question": "Which country ranks first in the world rice crop?",
+    "options": {
+      "a": "China",
+      "b": "India",
+      "c": "Indonesia",
+      "d": "Vietnam"
+    },
+    "explanation": "China leads world rice production, with India second."
+  },
+  {
+    "id": "food_0179",
+    "language": "en",
+    "question": "Which country is the original home of saffron and produces most of the world supply?",
+    "options": {
+      "a": "Greece",
+      "b": "Morocco",
+      "c": "Spain",
+      "d": "Iran"
+    },
+    "explanation": "Iran is the historic home of saffron and produces the vast majority of the world crop."
+  },
+  {
+    "id": "food_0180",
+    "language": "en",
+    "question": "Which Argentine national dish is built on grilling meat over coals?",
+    "options": {
+      "a": "Empanada",
+      "b": "Asado",
+      "c": "Churrasco",
+      "d": "Paella"
+    },
+    "explanation": "Asado is the Argentine method of grilling meat over coals and is the national dish."
   }
 ]

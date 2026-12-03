@@ -86791,5 +86791,1755 @@
     "tags": [
       "world"
     ]
+  },
+  {
+    "id": "food_0131",
+    "category_id": "food",
+    "subcategory_id": "fruits",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فاكهة استوائية ذات قشرة بنية مشعرة ولب أخضر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البابايا"
+      },
+      {
+        "id": "b",
+        "text": "الأناناس"
+      },
+      {
+        "id": "c",
+        "text": "المانجو"
+      },
+      {
+        "id": "d",
+        "text": "الكيوي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكيوي فاكهة ذات قشرة بنية مشعرة ولب أخضر وبذور سوداء صغيرة، وغنية بفيتامين C.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "food_0132",
+    "category_id": "food",
+    "subcategory_id": "fruits",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فاكهة حمضية صفراء تُضاف إلى الشاي والمشروبات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البرتقال"
+      },
+      {
+        "id": "b",
+        "text": "الليمون"
+      },
+      {
+        "id": "c",
+        "text": "الجريب فروت"
+      },
+      {
+        "id": "d",
+        "text": "اليوسفي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الليمون فاكهة حمضية صفراء تُستخدم عصيرًا وقشرًا في الشاي والمشروبات والطبخ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "food_0133",
+    "category_id": "food",
+    "subcategory_id": "vegetables",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي خضار أخضر يشبه شجرة صغيرة ويُستخدم في الحساء والسلطات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكرنب"
+      },
+      {
+        "id": "b",
+        "text": "الخس"
+      },
+      {
+        "id": "c",
+        "text": "البروكلي"
+      },
+      {
+        "id": "d",
+        "text": "السبانخ"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البروكلي خضار أخضر من فصيلة الكرنب، ويُطهى على البخار أو يُضاف للحساء والسلطات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "vegetables"
+    ]
+  },
+  {
+    "id": "food_0134",
+    "category_id": "food",
+    "subcategory_id": "vegetables",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي خضار أبيض يُهرس لصنع طبق البطاطس المهروسة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القنبيط"
+      },
+      {
+        "id": "b",
+        "text": "اللفت"
+      },
+      {
+        "id": "c",
+        "text": "الكرفس"
+      },
+      {
+        "id": "d",
+        "text": "البطاطس"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تُهرس البطاطس المسلوقة بالزبدة والحليب لصنع البطاطس المهروسة الشهيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "vegetables"
+    ]
+  },
+  {
+    "id": "food_0135",
+    "category_id": "food",
+    "subcategory_id": "dairy",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المنتج الذي ينتج عن تخمير الحليب ويُؤكل بالملعقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القشطة"
+      },
+      {
+        "id": "b",
+        "text": "الزبادي"
+      },
+      {
+        "id": "c",
+        "text": "الزبدة"
+      },
+      {
+        "id": "d",
+        "text": "الجبن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الزبادي ينتج من تخمير الحليب ببكتيريا نافعة، ويُؤكل بالملعقة أو يُستخدم في الطبخ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "food_0136",
+    "category_id": "food",
+    "subcategory_id": "drinks",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مشروب غازي عالمي اشتهر بلونه الداكن وطعمه الحلو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكولا"
+      },
+      {
+        "id": "b",
+        "text": "مشروب الطاقة"
+      },
+      {
+        "id": "c",
+        "text": "المياه الغازية بالليمون"
+      },
+      {
+        "id": "d",
+        "text": "عصير التفاح"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مشروبات الكولا الغازية الداكنة من أشهر المشروبات في العالم، وتُقدَّم باردة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drinks"
+    ]
+  },
+  {
+    "id": "food_0137",
+    "category_id": "food",
+    "subcategory_id": "sweets",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحلوى الشرقية المقلية على شكل أصابع وتُسقى بالقطر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القطايف"
+      },
+      {
+        "id": "b",
+        "text": "الكنافة"
+      },
+      {
+        "id": "c",
+        "text": "البقلاوة"
+      },
+      {
+        "id": "d",
+        "text": "بلح الشام"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بلح الشام عجين يُقلى على شكل أصابع ثم يُغمس في القطر، ويُقدم في رمضان والأعياد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sweets"
+    ]
+  },
+  {
+    "id": "food_0138",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الطبق المصري من المكرونة واللحم المفروم والصلصة البيضاء والمخبوز في الفرن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسقعة"
+      },
+      {
+        "id": "b",
+        "text": "الرقاق"
+      },
+      {
+        "id": "c",
+        "text": "المكرونة بالبشاميل"
+      },
+      {
+        "id": "d",
+        "text": "الكشري"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المكرونة بالبشاميل تُرصّ طبقات مع اللحم المفروم وصلصة البشاميل ثم تُخبز حتى تتحمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0139",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المشروب الأبيض الحامض الذي يُقدَّم باردًا مع طبق الكشري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العرقسوس"
+      },
+      {
+        "id": "b",
+        "text": "اللبن الرائب"
+      },
+      {
+        "id": "c",
+        "text": "التمر هندي"
+      },
+      {
+        "id": "d",
+        "text": "الكركديه"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يُقدَّم الكشري تقليديًا مع اللبن الرائب البارد أو مع صلصة الطماطم بالشطة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0140",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مطبخ أوروبي أهدى العالم رقائق الكريب الرقيقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "b",
+        "text": "فرنسا"
+      },
+      {
+        "id": "c",
+        "text": "بلجيكا"
+      },
+      {
+        "id": "d",
+        "text": "إسبانيا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكريب رقيق من المطبخ الفرنسي، ويُحشى بالحلو أو المالح ويُقدم في أي وقت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0141",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما البلد الألبّي الذي يرتبط اسمه بأفخر أنواع الشوكولاتة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المجر"
+      },
+      {
+        "id": "b",
+        "text": "سويسرا"
+      },
+      {
+        "id": "c",
+        "text": "اليونان"
+      },
+      {
+        "id": "d",
+        "text": "النرويج"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اشتهرت سويسرا بالشوكولاتة منذ القرن التاسع عشر، وفيها كبرى شركات صناعتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0142",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم طبق الأرز الهندي العطري الذي يُقدم في الأعراس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التندوري"
+      },
+      {
+        "id": "b",
+        "text": "الدال"
+      },
+      {
+        "id": "c",
+        "text": "الساموسا"
+      },
+      {
+        "id": "d",
+        "text": "البرياني"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "البرياني طبق أرز هندي يُطهى مع اللحم أو الدجاج والبهارات العطرية ويُقدم في المناسبات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0143",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي دولة آسيوية تُعد الموطن التاريخي للنودلز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تايلاند"
+      },
+      {
+        "id": "b",
+        "text": "الصين"
+      },
+      {
+        "id": "c",
+        "text": "كوريا"
+      },
+      {
+        "id": "d",
+        "text": "الهند"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تُنسب أقدم آثار النودلز إلى الصين، ومنها انتقلت إلى بقية أنحاء آسيا والعالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0144",
+    "category_id": "food",
+    "subcategory_id": "ingredients",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما المكوّن الحي الذي يجعل الخبز ينتفخ ويصبح هشًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النشا"
+      },
+      {
+        "id": "b",
+        "text": "الملح"
+      },
+      {
+        "id": "c",
+        "text": "السكر"
+      },
+      {
+        "id": "d",
+        "text": "الخميرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الخميرة كائن حي دقيق يتغذى على السكر وينتج غازًا يرفع العجين ويجعله هشًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ingredients"
+    ]
+  },
+  {
+    "id": "food_0145",
+    "category_id": "food",
+    "subcategory_id": "ingredients",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الزيت الدهني الذي يُستخرج من بذور السمسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "زيت الزيتون"
+      },
+      {
+        "id": "b",
+        "text": "زيت السمسم"
+      },
+      {
+        "id": "c",
+        "text": "زيت جوز الهند"
+      },
+      {
+        "id": "d",
+        "text": "زيت الذرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يُستخرج زيت السمسم من بذور السمسم، ويُستخدم في الطبخ وفي أطباق شرق آسيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ingredients"
+    ]
+  },
+  {
+    "id": "food_0146",
+    "category_id": "food",
+    "subcategory_id": "spices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بهار أبيض حار يُستخدم في الطبخ بدلًا من الفلفل الأسود؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكمون"
+      },
+      {
+        "id": "b",
+        "text": "الزعتر"
+      },
+      {
+        "id": "c",
+        "text": "الفلفل الأبيض"
+      },
+      {
+        "id": "d",
+        "text": "الكزبرة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الفلفل الأبيض يُستخرج من حبوب الفلفل منزوعة القشرة، وطعمه أقل حدة من الأسود.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "spices"
+    ]
+  },
+  {
+    "id": "food_0147",
+    "category_id": "food",
+    "subcategory_id": "spices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بهار بني حلو الرائحة يُضاف إلى الحلويات والقهوة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهيل"
+      },
+      {
+        "id": "b",
+        "text": "الزنجبيل"
+      },
+      {
+        "id": "c",
+        "text": "الكركم"
+      },
+      {
+        "id": "d",
+        "text": "القرفة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "القرفة بهار من لحاء شجرة، وتُستخدم في الحلويات والمشروبات الساخنة والقهوة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "spices"
+    ]
+  },
+  {
+    "id": "food_0148",
+    "category_id": "food",
+    "subcategory_id": "nutrition",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عنصر غذائي يوجد بكثرة في الحليب ويقوّي العظام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكالسيوم"
+      },
+      {
+        "id": "b",
+        "text": "الصوديوم"
+      },
+      {
+        "id": "c",
+        "text": "الحديد"
+      },
+      {
+        "id": "d",
+        "text": "الزنك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الحليب مصدر غني بالكالسيوم، وهو عنصر أساسي لبناء العظام والأسنان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "nutrition"
+    ]
+  },
+  {
+    "id": "food_0149",
+    "category_id": "food",
+    "subcategory_id": "nutrition",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مادة غذائية تُعد المصدر الرئيسي للطاقة في الأرز والخبز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفيتامينات"
+      },
+      {
+        "id": "b",
+        "text": "البروتينات"
+      },
+      {
+        "id": "c",
+        "text": "الكربوهيدرات"
+      },
+      {
+        "id": "d",
+        "text": "الدهون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الأرز والخبز غنيان بالكربوهيدرات، التي يتحول معظمها إلى طاقة يستخدمها الجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "nutrition"
+    ]
+  },
+  {
+    "id": "food_0150",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطبق المصري من الرقاق المحشو باللحم والمخبوز في الفرن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرقاق باللحم"
+      },
+      {
+        "id": "b",
+        "text": "المسقعة"
+      },
+      {
+        "id": "c",
+        "text": "الفتة"
+      },
+      {
+        "id": "d",
+        "text": "الكشري"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الرقاق خبز رقيق يُحشى باللحم المفروم أو الطواجن ويُسقى بالمرق ثم يُخبز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0151",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحلوى المصرية التي تُصنع من السميد واللبن والمكسرات وتُشوى في الفرن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بصمة"
+      },
+      {
+        "id": "b",
+        "text": "أم علي"
+      },
+      {
+        "id": "c",
+        "text": "الكنافة"
+      },
+      {
+        "id": "d",
+        "text": "البسبوسة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أم علي حلوى مصرية تُخلط فيها رقائق العجين مع اللبن والسكر والمكسرات ثم تُشوى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0152",
+    "category_id": "food",
+    "subcategory_id": "levant",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطبق الشامي من الباذنجان المحشي باللحم والأرز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسخن"
+      },
+      {
+        "id": "b",
+        "text": "شيخ المحشي"
+      },
+      {
+        "id": "c",
+        "text": "الكبة"
+      },
+      {
+        "id": "d",
+        "text": "الفتوش"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شيخ المحشي باذنجان صغير يُحشى باللحم والأرز ويُطهى في صلصة الطماطم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "levant"
+    ]
+  },
+  {
+    "id": "food_0153",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحساء الإسباني البارد المصنوع من الطماطم والخبز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التورتيا"
+      },
+      {
+        "id": "b",
+        "text": "الباييلا"
+      },
+      {
+        "id": "c",
+        "text": "الشوريزو"
+      },
+      {
+        "id": "d",
+        "text": "غازباتشو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الغازباتشو حساء إسباني بارد من الطماطم والخبز والزيت، ويُقدم صيفًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0154",
+    "category_id": "food",
+    "subcategory_id": "grains",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حبوب صفراء تُستخدم في صنع خبز التورتيلا المكسيكي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القمح"
+      },
+      {
+        "id": "b",
+        "text": "الشعير"
+      },
+      {
+        "id": "c",
+        "text": "الذرة"
+      },
+      {
+        "id": "d",
+        "text": "الأرز"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تُصنع التورتيلا المكسيكية من دقيق الذرة المعالج بالجير، وتُعد غذاءً أساسيًا في المكسيك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "grains"
+    ]
+  },
+  {
+    "id": "food_0155",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مطبخ أوروبي شرقي يعود إليه طبق الغولاش بالفلفل الحلو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النمسا"
+      },
+      {
+        "id": "b",
+        "text": "المجر"
+      },
+      {
+        "id": "c",
+        "text": "رومانيا"
+      },
+      {
+        "id": "d",
+        "text": "بولندا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الغولاش طبق مجري من اللحم والفلفل الحلو والبطاطس، وأصبح رمزًا للمطبخ المجري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0156",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحلوى النمساوية الشهيرة من طبقات العجين والتفاح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التيراميسو"
+      },
+      {
+        "id": "b",
+        "text": "الكرواسون"
+      },
+      {
+        "id": "c",
+        "text": "شترودل التفاح"
+      },
+      {
+        "id": "d",
+        "text": "الماكارون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "شترودل التفاح حلوى نمساوية تُلف فيها شرائح التفاح بالقرفة داخل عجين رقيق وتُخبز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0157",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مطبخ قدم للعالم طبق السمك المقلي مع البطاطس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إسبانيا"
+      },
+      {
+        "id": "b",
+        "text": "النرويج"
+      },
+      {
+        "id": "c",
+        "text": "البرتغال"
+      },
+      {
+        "id": "d",
+        "text": "إنجلترا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "طبق السمك مع البطاطس المقلية (فيش آند تشيبس) نشأ في إنجلترا في القرن التاسع عشر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0158",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحساء الروسي البارد المصنوع من البنجر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السوليانكا"
+      },
+      {
+        "id": "b",
+        "text": "الأوخا"
+      },
+      {
+        "id": "c",
+        "text": "البورش"
+      },
+      {
+        "id": "d",
+        "text": "الشي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البورش حساء من البنجر يُقدَّم ساخنًا أو باردًا، وينتشر في روسيا وأوكرانيا وشرق أوروبا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0159",
+    "category_id": "food",
+    "subcategory_id": "ingredients",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من يتصدر دول العالم في زراعة الكاكاو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ساحل العاج"
+      },
+      {
+        "id": "b",
+        "text": "غانا"
+      },
+      {
+        "id": "c",
+        "text": "إندونيسيا"
+      },
+      {
+        "id": "d",
+        "text": "البرازيل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تتصدر ساحل العاج إنتاج الكاكاو عالميًا بنحو ثلث الإنتاج العالمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ingredients"
+    ]
+  },
+  {
+    "id": "food_0160",
+    "category_id": "food",
+    "subcategory_id": "spices",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي خلطة توابل مغربية شهيرة تُستخدم في الطواجن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البهارات السبعة"
+      },
+      {
+        "id": "b",
+        "text": "الشرمولة"
+      },
+      {
+        "id": "c",
+        "text": "رأس الحانوت"
+      },
+      {
+        "id": "d",
+        "text": "الزعتر الأخضر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "رأس الحانوت خلطة توابل مغربية تضم عشرات البهارات وتُستخدم في الطواجن واللحوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "spices"
+    ]
+  },
+  {
+    "id": "food_0161",
+    "category_id": "food",
+    "subcategory_id": "dairy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الجبن اليوناني المالح المستخدم في السلطة اليونانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموتزاريلا"
+      },
+      {
+        "id": "b",
+        "text": "البارميزان"
+      },
+      {
+        "id": "c",
+        "text": "الشيدر"
+      },
+      {
+        "id": "d",
+        "text": "الفيتا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "جبن الفيتا يوناني يُصنع من حليب الأغنام أو الماعز، ومالح ويُفتَّت فوق السلطة اليونانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "dairy"
+    ]
+  },
+  {
+    "id": "food_0162",
+    "category_id": "food",
+    "subcategory_id": "desserts",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحلوى اليابانية المصنوعة من الأرز الدبق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدامبلينغ"
+      },
+      {
+        "id": "b",
+        "text": "البودينغ"
+      },
+      {
+        "id": "c",
+        "text": "الماكارون"
+      },
+      {
+        "id": "d",
+        "text": "موتشي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الموتشي حلوى يابانية تُصنع من دقيق الأرز الدبق وتُحشى غالبًا بالفول الأحمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "desserts"
+    ]
+  },
+  {
+    "id": "food_0163",
+    "category_id": "food",
+    "subcategory_id": "fruits",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي فاكهة حمراء صغيرة تُستخدم في صنع صلصة الكرانبيري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العنب الأحمر"
+      },
+      {
+        "id": "b",
+        "text": "الكرز"
+      },
+      {
+        "id": "c",
+        "text": "التوت البري"
+      },
+      {
+        "id": "d",
+        "text": "الفراولة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "صلصة الكرانبيري تُصنع من التوت البري الحامض، وتُقدَّم تقليديًا مع الديك الرومي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fruits"
+    ]
+  },
+  {
+    "id": "food_0164",
+    "category_id": "food",
+    "subcategory_id": "vegetables",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الفطر الأبيض الشائع الذي يُضاف إلى البيتزا ويُشوى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عيش الغراب البري"
+      },
+      {
+        "id": "b",
+        "text": "الفطر الصيني"
+      },
+      {
+        "id": "c",
+        "text": "الكمأة"
+      },
+      {
+        "id": "d",
+        "text": "الشامبينيون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الشامبينيون هو الفطر الأبيض الأكثر شيوعًا في الأسواق، ويُستخدم في البيتزا والمقبلات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "vegetables"
+    ]
+  },
+  {
+    "id": "food_0165",
+    "category_id": "food",
+    "subcategory_id": "ingredients",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المكوّن الحامض في المايونيز إلى جانب الزيت وصفار البيض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحليب"
+      },
+      {
+        "id": "b",
+        "text": "الماء"
+      },
+      {
+        "id": "c",
+        "text": "الدقيق"
+      },
+      {
+        "id": "d",
+        "text": "الخل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المايونيز مستحلب من صفار البيض والزيت مع قليل من الخل أو عصير الليمون والملح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ingredients"
+    ]
+  },
+  {
+    "id": "food_0166",
+    "category_id": "food",
+    "subcategory_id": "nutrition",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي معدن يوجد بكثرة في الموز ويُفيد العضلات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكالسيوم"
+      },
+      {
+        "id": "b",
+        "text": "المغنيسيوم"
+      },
+      {
+        "id": "c",
+        "text": "البوتاسيوم"
+      },
+      {
+        "id": "d",
+        "text": "الحديد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الموز غني بالبوتاسيوم، وهو معدن مهم لوظيفة العضلات وتوازن السوائل في الجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "nutrition"
+    ]
+  },
+  {
+    "id": "food_0167",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم العصيدة المصرية التي تُحضّر من دقيق القمح وتُؤكل في المولد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المهلبة"
+      },
+      {
+        "id": "b",
+        "text": "البليلة"
+      },
+      {
+        "id": "c",
+        "text": "الهريسة"
+      },
+      {
+        "id": "d",
+        "text": "العاشورة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البليلة تُصنع من القمح المسلوق مع الحليب والسكر، وتُقدَّم في المولد والمناسبات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0168",
+    "category_id": "food",
+    "subcategory_id": "egyptian",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الطبق المصري من الأرز المعمّر باللحم والمكسرات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكبسة"
+      },
+      {
+        "id": "b",
+        "text": "البرياني"
+      },
+      {
+        "id": "c",
+        "text": "الأرز المعمّر"
+      },
+      {
+        "id": "d",
+        "text": "الفتة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الأرز المعمّر يُطهى بالمرق واللحم ويُزيَّن بالمكسرات، ويُقدَّم في الأفراح والمناسبات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "food_0169",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الطبق المكسيكي من عجين الذرة المحشو والمطهو في أوراق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التامالي"
+      },
+      {
+        "id": "b",
+        "text": "الإنتشيلادا"
+      },
+      {
+        "id": "c",
+        "text": "التاكو"
+      },
+      {
+        "id": "d",
+        "text": "الكيساديا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التامالي عجين ذرة يُحشى باللحم أو الجبن ويُلف في أوراق ثم يُطهى على البخار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0170",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الطبق الصيني من الدجاج والفول السوداني والفلفل الحار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تشاو مين"
+      },
+      {
+        "id": "b",
+        "text": "ديم سام"
+      },
+      {
+        "id": "c",
+        "text": "بكين داك"
+      },
+      {
+        "id": "d",
+        "text": "كونغ باو دجاج"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كونغ باو دجاج طبق سيتشواني شهير يجمع الدجاج والفول السوداني والفلفل الحار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0171",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم طبق البطاطس الفرنسي المطهو بالزبدة والثوم في الفرن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غراتان دوفينوا"
+      },
+      {
+        "id": "b",
+        "text": "الراتاتوي"
+      },
+      {
+        "id": "c",
+        "text": "البوتوف"
+      },
+      {
+        "id": "d",
+        "text": "الكيش لورين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "غراتان دوفينوا شرائح بطاطس تُطهى بالحليب والزبدة في الفرن حتى تتحمر سطحها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0172",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الحساء الإسباني البارد المصنوع من اللوز والثوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أجو بلانكو"
+      },
+      {
+        "id": "b",
+        "text": "فابادا"
+      },
+      {
+        "id": "c",
+        "text": "غازباتشو"
+      },
+      {
+        "id": "d",
+        "text": "كالدو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أجو بلانكو حساء أندلسي بارد من اللوز والثوم والخبز وزيت الزيتون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "food_0173",
+    "category_id": "food",
+    "subcategory_id": "spices",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي بهار يُستخرج من بذور تُستخدم أيضًا في صنع الخردل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بذور الشمر"
+      },
+      {
+        "id": "b",
+        "text": "بذور الكمون"
+      },
+      {
+        "id": "c",
+        "text": "بذور الكزبرة"
+      },
+      {
+        "id": "d",
+        "text": "بذور الخردل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بذور الخردل هي الأساس في صناعة الخردل، وتُستخدم أيضًا كبهار في المخللات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "spices"
+    ]
+  },
+  {
+    "id": "food_0174",
+    "category_id": "food",
+    "subcategory_id": "drinks",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي بلد أوروبي ينتج أكبر كمية من النبيذ سنويًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ألمانيا"
+      },
+      {
+        "id": "b",
+        "text": "إسبانيا"
+      },
+      {
+        "id": "c",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "d",
+        "text": "فرنسا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تتصدر إيطاليا إنتاج النبيذ عالميًا، وتليها فرنسا وإسبانيا في الترتيب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drinks"
+    ]
+  },
+  {
+    "id": "food_0175",
+    "category_id": "food",
+    "subcategory_id": "drinks",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نبات مكسيكي يُقطَّر عصيره لصنع التيكيلا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قصب السكر"
+      },
+      {
+        "id": "b",
+        "text": "الصبار الشوكي"
+      },
+      {
+        "id": "c",
+        "text": "الذرة"
+      },
+      {
+        "id": "d",
+        "text": "الأغاف الأزرق"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تُصنع التيكيلا من قلب نبات الأغاف الأزرق بعد تخميره وتقطيره، وهي مشروب مكسيكي أصيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drinks"
+    ]
+  },
+  {
+    "id": "food_0176",
+    "category_id": "food",
+    "subcategory_id": "nutrition",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حمض دهني أساسي يوجد بكثرة في زيت السمك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حمض اللاكتيك"
+      },
+      {
+        "id": "b",
+        "text": "أوميغا 6"
+      },
+      {
+        "id": "c",
+        "text": "حمض الفوليك"
+      },
+      {
+        "id": "d",
+        "text": "أوميغا 3"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "زيت السمك غني بأحماض أوميغا 3 الدهنية، وتُعد أساسية لصحة القلب والدماغ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "nutrition"
+    ]
+  },
+  {
+    "id": "food_0177",
+    "category_id": "food",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مطبخ أوروبي يشتهر بخبز الباغيت الطويل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرنسا"
+      },
+      {
+        "id": "b",
+        "text": "بلجيكا"
+      },
+      {
+        "id": "c",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "d",
+        "text": "النمسا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الباغيت خبز فرنسي طويل رقيق القشرة، وانتشر في باريس في القرن التاسع عشر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "food_0178",
+    "category_id": "food",
+    "subcategory_id": "production",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما الدولة الأولى عالميًا في محصول الأرز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصين"
+      },
+      {
+        "id": "b",
+        "text": "الهند"
+      },
+      {
+        "id": "c",
+        "text": "إندونيسيا"
+      },
+      {
+        "id": "d",
+        "text": "فيتنام"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تتصدر الصين إنتاج الأرز عالميًا، وتأتي الهند بعدها في المرتبة الثانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "production"
+    ]
+  },
+  {
+    "id": "food_0179",
+    "category_id": "food",
+    "subcategory_id": "spices",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي بلد يُعد الموطن الأصلي للزعفران ويحتكر معظم إنتاجه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليونان"
+      },
+      {
+        "id": "b",
+        "text": "المغرب"
+      },
+      {
+        "id": "c",
+        "text": "إسبانيا"
+      },
+      {
+        "id": "d",
+        "text": "إيران"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "إيران الموطن التاريخي للزعفران وتنتج الغالبية العظمى من الإنتاج العالمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "spices"
+    ]
+  },
+  {
+    "id": "food_0180",
+    "category_id": "food",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي طبق وطني أرجنتيني يعتمد على شوي اللحم على الفحم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإمبانادا"
+      },
+      {
+        "id": "b",
+        "text": "أسادو"
+      },
+      {
+        "id": "c",
+        "text": "التشوراسكو"
+      },
+      {
+        "id": "d",
+        "text": "الباييلا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأسادو طريقة أرجنتينية لشوي اللحم على الفحم، ويُعد الطبق الوطني في الأرجنتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
   }
 ]
