@@ -35398,5 +35398,605 @@
       "d": "The greenhouse effect"
     },
     "explanation": "The greenhouse effect comes from gases such as carbon dioxide and methane trapping heat."
+  },
+  {
+    "id": "math_0171",
+    "language": "en",
+    "question": "Sara bought four pens at seven pounds each. How much did she pay?",
+    "options": {
+      "a": "32",
+      "b": "28",
+      "c": "21",
+      "d": "24"
+    },
+    "explanation": "4 × 7 = 28 pounds."
+  },
+  {
+    "id": "math_0172",
+    "language": "en",
+    "question": "A class has 32 pupils and 8 are absent. How many are present?",
+    "options": {
+      "a": "26",
+      "b": "22",
+      "c": "24",
+      "d": "28"
+    },
+    "explanation": "32 - 8 = 24 pupils present."
+  },
+  {
+    "id": "math_0173",
+    "language": "en",
+    "question": "How many days are in five full weeks?",
+    "options": {
+      "a": "28",
+      "b": "30",
+      "c": "40",
+      "d": "35"
+    },
+    "explanation": "5 × 7 = 35 days."
+  },
+  {
+    "id": "math_0174",
+    "language": "en",
+    "question": "Three years equal how many months?",
+    "options": {
+      "a": "42",
+      "b": "36",
+      "c": "24",
+      "d": "30"
+    },
+    "explanation": "3 × 12 = 36 months."
+  },
+  {
+    "id": "math_0175",
+    "language": "en",
+    "question": "You have 60 pounds and spend 47. How much is left?",
+    "options": {
+      "a": "3",
+      "b": "17",
+      "c": "23",
+      "d": "13"
+    },
+    "explanation": "60 - 47 = 13 pounds."
+  },
+  {
+    "id": "math_0176",
+    "language": "en",
+    "question": "How many quarters make one whole?",
+    "options": {
+      "a": "2",
+      "b": "4",
+      "c": "3",
+      "d": "8"
+    },
+    "explanation": "One whole equals four quarters."
+  },
+  {
+    "id": "math_0177",
+    "language": "en",
+    "question": "A car covers 240 km in three hours. At a steady rate, how far per hour?",
+    "options": {
+      "a": "80",
+      "b": "90",
+      "c": "70",
+      "d": "60"
+    },
+    "explanation": "240 ÷ 3 = 80 km per hour."
+  },
+  {
+    "id": "math_0178",
+    "language": "en",
+    "question": "How many seconds are in five minutes?",
+    "options": {
+      "a": "250",
+      "b": "500",
+      "c": "360",
+      "d": "300"
+    },
+    "explanation": "5 × 60 = 300 seconds."
+  },
+  {
+    "id": "math_0179",
+    "language": "en",
+    "question": "Which number comes right after 199?",
+    "options": {
+      "a": "200",
+      "b": "198",
+      "c": "201",
+      "d": "210"
+    },
+    "explanation": "The number after 199 is 200."
+  },
+  {
+    "id": "math_0180",
+    "language": "en",
+    "question": "Which number comes right before 300?",
+    "options": {
+      "a": "299",
+      "b": "301",
+      "c": "290",
+      "d": "310"
+    },
+    "explanation": "The number just before 300 is 299."
+  },
+  {
+    "id": "math_0181",
+    "language": "en",
+    "question": "Divide 90 by three. What do you get?",
+    "options": {
+      "a": "33",
+      "b": "45",
+      "c": "27",
+      "d": "30"
+    },
+    "explanation": "90 ÷ 3 = 30."
+  },
+  {
+    "id": "math_0182",
+    "language": "en",
+    "question": "How many edges does a cube have?",
+    "options": {
+      "a": "6",
+      "b": "8",
+      "c": "10",
+      "d": "12"
+    },
+    "explanation": "A cube has 12 edges, 6 faces and 8 vertices."
+  },
+  {
+    "id": "math_0183",
+    "language": "en",
+    "question": "How many faces does a cube have?",
+    "options": {
+      "a": "4",
+      "b": "8",
+      "c": "12",
+      "d": "6"
+    },
+    "explanation": "A cube has six equal square faces."
+  },
+  {
+    "id": "math_0184",
+    "language": "en",
+    "question": "What is the sum of 6, 7 and 8?",
+    "options": {
+      "a": "21",
+      "b": "20",
+      "c": "19",
+      "d": "22"
+    },
+    "explanation": "6 + 7 + 8 = 21."
+  },
+  {
+    "id": "math_0185",
+    "language": "en",
+    "question": "What is the largest number you can form with two digits?",
+    "options": {
+      "a": "100",
+      "b": "98",
+      "c": "99",
+      "d": "90"
+    },
+    "explanation": "The largest two-digit number is 99."
+  },
+  {
+    "id": "math_0186",
+    "language": "en",
+    "question": "Which is the first number written with three digits?",
+    "options": {
+      "a": "111",
+      "b": "101",
+      "c": "100",
+      "d": "999"
+    },
+    "explanation": "The smallest three-digit number is 100."
+  },
+  {
+    "id": "math_0187",
+    "language": "en",
+    "question": "If a kilo of apples costs 25 pounds, what do three kilos cost?",
+    "options": {
+      "a": "70",
+      "b": "65",
+      "c": "80",
+      "d": "75"
+    },
+    "explanation": "3 × 25 = 75 pounds."
+  },
+  {
+    "id": "math_0188",
+    "language": "en",
+    "question": "How many 250 ml cups can one litre fill?",
+    "options": {
+      "a": "3",
+      "b": "4",
+      "c": "5",
+      "d": "2"
+    },
+    "explanation": "A litre is 1000 ml, and 1000 ÷ 250 = 4 cups."
+  },
+  {
+    "id": "math_0189",
+    "language": "en",
+    "question": "A basket holds 15 apples and we eat a third. How many remain?",
+    "options": {
+      "a": "5",
+      "b": "12",
+      "c": "8",
+      "d": "10"
+    },
+    "explanation": "A third of 15 is 5, so 15 - 5 = 10 apples remain."
+  },
+  {
+    "id": "math_0190",
+    "language": "en",
+    "question": "How many times do the digits 3 and 5 appear next to each other in 13535?",
+    "options": {
+      "a": "Twice",
+      "b": "Once",
+      "c": "Three times",
+      "d": "They do not appear"
+    },
+    "explanation": "In 13535 the pair 35 appears only in the last two digits."
+  },
+  {
+    "id": "math_0191",
+    "language": "en",
+    "question": "What is five sixths minus one third?",
+    "options": {
+      "a": "One fifth",
+      "b": "One half",
+      "c": "One sixth",
+      "d": "Two thirds"
+    },
+    "explanation": "5/6 - 2/6 = 3/6 = one half."
+  },
+  {
+    "id": "math_0192",
+    "language": "en",
+    "question": "Fill in: 45 out of 60 equals what percent?",
+    "options": {
+      "a": "80%",
+      "b": "65%",
+      "c": "70%",
+      "d": "75%"
+    },
+    "explanation": "45 ÷ 60 = 0.75, which is 75%."
+  },
+  {
+    "id": "math_0193",
+    "language": "en",
+    "question": "The average age of three people is 20. What is the sum of their ages?",
+    "options": {
+      "a": "60",
+      "b": "80",
+      "c": "40",
+      "d": "50"
+    },
+    "explanation": "Sum = average × count = 20 × 3 = 60."
+  },
+  {
+    "id": "math_0194",
+    "language": "en",
+    "question": "Which value of x satisfies 7x = 91?",
+    "options": {
+      "a": "11",
+      "b": "13",
+      "c": "12",
+      "d": "14"
+    },
+    "explanation": "91 ÷ 7 = 13."
+  },
+  {
+    "id": "math_0195",
+    "language": "en",
+    "question": "Fill in: 18 + ... = 45",
+    "options": {
+      "a": "37",
+      "b": "27",
+      "c": "33",
+      "d": "23"
+    },
+    "explanation": "45 - 18 = 27."
+  },
+  {
+    "id": "math_0196",
+    "language": "en",
+    "question": "A shirt costs 180 pounds with a 15% discount. How much do you pay?",
+    "options": {
+      "a": "160 pounds",
+      "b": "150 pounds",
+      "c": "153 pounds",
+      "d": "165 pounds"
+    },
+    "explanation": "The discount is 27, so 180 - 27 = 153."
+  },
+  {
+    "id": "math_0197",
+    "language": "en",
+    "question": "A car uses 8 litres per hundred kilometres. What fuel does a 350 km trip need?",
+    "options": {
+      "a": "32",
+      "b": "35",
+      "c": "24",
+      "d": "28"
+    },
+    "explanation": "350 ÷ 100 = 3.5, and 3.5 × 8 = 28 litres."
+  },
+  {
+    "id": "math_0198",
+    "language": "en",
+    "question": "What is the greatest common divisor of 36 and 48?",
+    "options": {
+      "a": "12",
+      "b": "18",
+      "c": "4",
+      "d": "6"
+    },
+    "explanation": "The common divisors include 12, which is the largest."
+  },
+  {
+    "id": "math_0199",
+    "language": "en",
+    "question": "A triangle has three equal sides of 12 cm each. Find its perimeter.",
+    "options": {
+      "a": "30 cm",
+      "b": "48 cm",
+      "c": "36 cm",
+      "d": "24 cm"
+    },
+    "explanation": "3 × 12 = 36 cm."
+  },
+  {
+    "id": "math_0200",
+    "language": "en",
+    "question": "A rectangle has perimeter 30 cm and length 10 cm. What is its area?",
+    "options": {
+      "a": "100 cm²",
+      "b": "60 cm²",
+      "c": "40 cm²",
+      "d": "50 cm²"
+    },
+    "explanation": "Half the perimeter is 15, so width is 5 and area is 10 × 5 = 50 cm²."
+  },
+  {
+    "id": "math_0201",
+    "language": "en",
+    "question": "How many seconds are in one and a quarter hours?",
+    "options": {
+      "a": "3600",
+      "b": "4200",
+      "c": "4500",
+      "d": "5400"
+    },
+    "explanation": "75 minutes × 60 = 4500 seconds."
+  },
+  {
+    "id": "math_0202",
+    "language": "en",
+    "question": "Of 45 pupils, 80% passed. How many passed?",
+    "options": {
+      "a": "35",
+      "b": "32",
+      "c": "40",
+      "d": "36"
+    },
+    "explanation": "0.8 × 45 = 36 pupils."
+  },
+  {
+    "id": "math_0203",
+    "language": "en",
+    "question": "A bag has 5 red and 3 blue balls. What is the probability of drawing red?",
+    "options": {
+      "a": "5/3",
+      "b": "3/8",
+      "c": "5/8",
+      "d": "1/2"
+    },
+    "explanation": "There are 8 balls and 5 are red, so the probability is 5/8."
+  },
+  {
+    "id": "math_0204",
+    "language": "en",
+    "question": "How many diagonals does a hexagon have?",
+    "options": {
+      "a": "6",
+      "b": "8",
+      "c": "9",
+      "d": "12"
+    },
+    "explanation": "Diagonals = n(n-3)/2 = 6×3/2 = 9."
+  },
+  {
+    "id": "math_0205",
+    "language": "en",
+    "question": "What is the sum of the exterior angles of any convex polygon?",
+    "options": {
+      "a": "360 degrees",
+      "b": "180 degrees",
+      "c": "720 degrees",
+      "d": "540 degrees"
+    },
+    "explanation": "The exterior angles of a convex polygon always sum to 360 degrees."
+  },
+  {
+    "id": "math_0206",
+    "language": "en",
+    "question": "A triangle has angles of 45 and 65 degrees. What is the third angle?",
+    "options": {
+      "a": "80 degrees",
+      "b": "70 degrees",
+      "c": "60 degrees",
+      "d": "90 degrees"
+    },
+    "explanation": "180 - (45 + 65) = 70 degrees."
+  },
+  {
+    "id": "math_0207",
+    "language": "en",
+    "question": "What is 5 factorial divided by 3 factorial?",
+    "options": {
+      "a": "20",
+      "b": "60",
+      "c": "15",
+      "d": "10"
+    },
+    "explanation": "5! = 120 and 3! = 6, so 120 ÷ 6 = 20."
+  },
+  {
+    "id": "math_0208",
+    "language": "en",
+    "question": "Five numbers average 12. Adding 18 as a sixth number gives what new average?",
+    "options": {
+      "a": "15",
+      "b": "13",
+      "c": "12.5",
+      "d": "14"
+    },
+    "explanation": "The five sum to 60; with 18 the total is 78, and 78 ÷ 6 = 13."
+  },
+  {
+    "id": "math_0209",
+    "language": "en",
+    "question": "Add the powers of two from zero to two. What is the result?",
+    "options": {
+      "a": "6",
+      "b": "5",
+      "c": "8",
+      "d": "7"
+    },
+    "explanation": "1 + 2 + 4 = 7, since any number to the power zero is one."
+  },
+  {
+    "id": "math_0210",
+    "language": "en",
+    "question": "Solve 3x - 7 = 2x + 5.",
+    "options": {
+      "a": "2",
+      "b": "18",
+      "c": "6",
+      "d": "12"
+    },
+    "explanation": "Subtract 2x from both sides: x - 7 = 5, so x = 12."
+  },
+  {
+    "id": "math_0211",
+    "language": "en",
+    "question": "A faulty clock loses two minutes each hour. How far behind is it after a day?",
+    "options": {
+      "a": "48 minutes",
+      "b": "96 minutes",
+      "c": "36 minutes",
+      "d": "24 minutes"
+    },
+    "explanation": "24 hours × 2 minutes = 48 minutes."
+  },
+  {
+    "id": "math_0212",
+    "language": "en",
+    "question": "A rectangle of area 48 cm² has length 8 cm. What is its width?",
+    "options": {
+      "a": "6 cm",
+      "b": "8 cm",
+      "c": "5 cm",
+      "d": "12 cm"
+    },
+    "explanation": "Width = 48 ÷ 8 = 6 cm."
+  },
+  {
+    "id": "math_0213",
+    "language": "en",
+    "question": "What is one half divided by one quarter?",
+    "options": {
+      "a": "1/8",
+      "b": "1/2",
+      "c": "4",
+      "d": "2"
+    },
+    "explanation": "1/2 ÷ 1/4 = 1/2 × 4 = 2."
+  },
+  {
+    "id": "math_0214",
+    "language": "en",
+    "question": "An apple plus twice an orange costs 12 pounds, and an orange costs 3. What does an apple cost?",
+    "options": {
+      "a": "4 pounds",
+      "b": "8 pounds",
+      "c": "6 pounds",
+      "d": "9 pounds"
+    },
+    "explanation": "Twice the orange is 6, so the apple costs 12 - 6 = 6 pounds."
+  },
+  {
+    "id": "math_0215",
+    "language": "en",
+    "question": "What is a quarter multiplied by four tenths?",
+    "options": {
+      "a": "0.4",
+      "b": "0.1",
+      "c": "1",
+      "d": "0.01"
+    },
+    "explanation": "0.25 × 0.4 = 0.1."
+  },
+  {
+    "id": "math_0216",
+    "language": "en",
+    "question": "What is 20% of 20% of 500?",
+    "options": {
+      "a": "10",
+      "b": "20",
+      "c": "40",
+      "d": "25"
+    },
+    "explanation": "20% of 500 is 100, and 20% of 100 is 20."
+  },
+  {
+    "id": "math_0217",
+    "language": "en",
+    "question": "A salary rises 10% then falls 10%. What is the net change from the original?",
+    "options": {
+      "a": "A 1% decrease",
+      "b": "A 10% decrease",
+      "c": "A 1% increase",
+      "d": "No change"
+    },
+    "explanation": "Starting at 100 it becomes 110 then 99, a 1% decrease."
+  },
+  {
+    "id": "math_0218",
+    "language": "en",
+    "question": "Add the numbers from one to fifty. What total do you get?",
+    "options": {
+      "a": "1250",
+      "b": "1225",
+      "c": "1300",
+      "d": "1275"
+    },
+    "explanation": "n(n+1)/2 = 50×51/2 = 1275."
+  },
+  {
+    "id": "math_0219",
+    "language": "en",
+    "question": "What is the side length of a square with area 169 cm²?",
+    "options": {
+      "a": "13 cm",
+      "b": "17 cm",
+      "c": "12 cm",
+      "d": "14 cm"
+    },
+    "explanation": "The side is the square root of the area: 13 cm."
+  },
+  {
+    "id": "math_0220",
+    "language": "en",
+    "question": "How many prime numbers lie between 60 and 80?",
+    "options": {
+      "a": "4",
+      "b": "3",
+      "c": "6",
+      "d": "5"
+    },
+    "explanation": "The primes between 60 and 80 are 61, 67, 71, 73 and 79, so five."
   }
 ]

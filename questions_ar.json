@@ -100791,5 +100791,1755 @@
     "tags": [
       "science"
     ]
+  },
+  {
+    "id": "math_0171",
+    "category_id": "math",
+    "subcategory_id": "arithmetic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "اشترت سارة أربعة أقلام بسعر سبعة جنيهات للقلم؛ كم جنيهًا دفعت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "32"
+      },
+      {
+        "id": "b",
+        "text": "28"
+      },
+      {
+        "id": "c",
+        "text": "21"
+      },
+      {
+        "id": "d",
+        "text": "24"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "4 × 7 = 28 جنيهًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "math_0172",
+    "category_id": "math",
+    "subcategory_id": "arithmetic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في فصل دراسي 32 طالبًا غاب منهم 8؛ كم عدد الحاضرين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "26"
+      },
+      {
+        "id": "b",
+        "text": "22"
+      },
+      {
+        "id": "c",
+        "text": "24"
+      },
+      {
+        "id": "d",
+        "text": "28"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "32 - 8 = 24 طالبًا حاضرًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "math_0173",
+    "category_id": "math",
+    "subcategory_id": "time",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم يومًا في خمسة أسابيع كاملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "28"
+      },
+      {
+        "id": "b",
+        "text": "30"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "35"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "5 × 7 = 35 يومًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "math_0174",
+    "category_id": "math",
+    "subcategory_id": "time",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ثلاث سنوات تعادل ... شهرًا",
+    "options": [
+      {
+        "id": "a",
+        "text": "42"
+      },
+      {
+        "id": "b",
+        "text": "36"
+      },
+      {
+        "id": "c",
+        "text": "24"
+      },
+      {
+        "id": "d",
+        "text": "30"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "3 × 12 = 36 شهرًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "math_0175",
+    "category_id": "math",
+    "subcategory_id": "arithmetic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "معك 60 جنيهًا اشتريت ببعضها شيئًا بثمن 47 جنيهًا؛ كم يتبقى معك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "17"
+      },
+      {
+        "id": "c",
+        "text": "23"
+      },
+      {
+        "id": "d",
+        "text": "13"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "60 - 47 = 13 جنيهًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "math_0176",
+    "category_id": "math",
+    "subcategory_id": "fractions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم ربعًا يحتوي عليه الواحد الصحيح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "4"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "8"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الواحد الصحيح يساوي أربعة أرباع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "math_0177",
+    "category_id": "math",
+    "subcategory_id": "rates",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "قطعت سيارة 240 كيلومترًا في ثلاث ساعات؛ فكم كيلومترًا تقطع في الساعة الواحدة بمعدل ثابت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "80"
+      },
+      {
+        "id": "b",
+        "text": "90"
+      },
+      {
+        "id": "c",
+        "text": "70"
+      },
+      {
+        "id": "d",
+        "text": "60"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "240 ÷ 3 = 80 كيلومترًا في الساعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rates"
+    ]
+  },
+  {
+    "id": "math_0178",
+    "category_id": "math",
+    "subcategory_id": "time",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم ثانية في خمس دقائق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "250"
+      },
+      {
+        "id": "b",
+        "text": "500"
+      },
+      {
+        "id": "c",
+        "text": "360"
+      },
+      {
+        "id": "d",
+        "text": "300"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "5 × 60 = 300 ثانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "math_0179",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عدد يأتي بعد 199 مباشرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "200"
+      },
+      {
+        "id": "b",
+        "text": "198"
+      },
+      {
+        "id": "c",
+        "text": "201"
+      },
+      {
+        "id": "d",
+        "text": "210"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "العدد التالي لـ 199 هو 200.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0180",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عدد يسبق 300 مباشرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "299"
+      },
+      {
+        "id": "b",
+        "text": "301"
+      },
+      {
+        "id": "c",
+        "text": "290"
+      },
+      {
+        "id": "d",
+        "text": "310"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "العدد الذي يسبق 300 هو 299.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0181",
+    "category_id": "math",
+    "subcategory_id": "fractions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "قسّم 90 على ثلاثة؛ ما الناتج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "33"
+      },
+      {
+        "id": "b",
+        "text": "45"
+      },
+      {
+        "id": "c",
+        "text": "27"
+      },
+      {
+        "id": "d",
+        "text": "30"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "90 ÷ 3 = 30.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "math_0182",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم حرفًا للمكعب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "8"
+      },
+      {
+        "id": "c",
+        "text": "10"
+      },
+      {
+        "id": "d",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "للمكعب 12 حرفًا و6 أوجه و8 رؤوس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0183",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم وجهًا للمكعب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "8"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "6"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أوجه المكعب ستة مربعات متساوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0184",
+    "category_id": "math",
+    "subcategory_id": "arithmetic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما حاصل جمع الأعداد 6 و7 و8؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "21"
+      },
+      {
+        "id": "b",
+        "text": "20"
+      },
+      {
+        "id": "c",
+        "text": "19"
+      },
+      {
+        "id": "d",
+        "text": "22"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "6 + 7 + 8 = 21.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "math_0185",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما أكبر عدد يمكن تكوينه من رقمين مختلفين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "100"
+      },
+      {
+        "id": "b",
+        "text": "98"
+      },
+      {
+        "id": "c",
+        "text": "99"
+      },
+      {
+        "id": "d",
+        "text": "90"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أكبر عدد من رقمين هو 99، ولا يشترط أن يكون الرقمان مختلفين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0186",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عدد هو أول عدد يكتب بثلاث خانات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "111"
+      },
+      {
+        "id": "b",
+        "text": "101"
+      },
+      {
+        "id": "c",
+        "text": "100"
+      },
+      {
+        "id": "d",
+        "text": "999"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أصغر عدد من ثلاثة أرقام هو 100.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0187",
+    "category_id": "math",
+    "subcategory_id": "money",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "إذا كان سعر كيلو التفاح 25 جنيهًا فكم ثمن ثلاثة كيلوغرامات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "70"
+      },
+      {
+        "id": "b",
+        "text": "65"
+      },
+      {
+        "id": "c",
+        "text": "80"
+      },
+      {
+        "id": "d",
+        "text": "75"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "3 × 25 = 75 جنيهًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "math_0188",
+    "category_id": "math",
+    "subcategory_id": "measurement",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم كوبًا سعته 250 ملليلترًا يمتلئ من لتر واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "4"
+      },
+      {
+        "id": "c",
+        "text": "5"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اللتر 1000 مل، و1000 ÷ 250 = 4 أكواب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "measurement"
+    ]
+  },
+  {
+    "id": "math_0189",
+    "category_id": "math",
+    "subcategory_id": "fractions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في سلة 15 تفاحة أكلنا ثلثها؛ فكم تفاحة بقيت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "5"
+      },
+      {
+        "id": "b",
+        "text": "12"
+      },
+      {
+        "id": "c",
+        "text": "8"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ثلث 15 يساوي 5، والباقي 15 - 5 = 10 تفاحات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "math_0190",
+    "category_id": "math",
+    "subcategory_id": "arithmetic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم مرة يظهر الرقمان 3 و5 متجاورين في العدد 13535؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مرتين"
+      },
+      {
+        "id": "b",
+        "text": "مرة واحدة"
+      },
+      {
+        "id": "c",
+        "text": "ثلاث مرات"
+      },
+      {
+        "id": "d",
+        "text": "لا يظهران"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "في 13535 يظهر 35 في آخر رقمين فقط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "math_0191",
+    "category_id": "math",
+    "subcategory_id": "fractions",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما ناتج طرح الكسر خمسة أسداس ناقص ثلث؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خُمس"
+      },
+      {
+        "id": "b",
+        "text": "نصف"
+      },
+      {
+        "id": "c",
+        "text": "سدس"
+      },
+      {
+        "id": "d",
+        "text": "ثلثان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "5/6 - 2/6 = 3/6 = نصف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "math_0192",
+    "category_id": "math",
+    "subcategory_id": "percentages",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أكمل: 45 من 60 تعادل ... بالمئة",
+    "options": [
+      {
+        "id": "a",
+        "text": "80%"
+      },
+      {
+        "id": "b",
+        "text": "65%"
+      },
+      {
+        "id": "c",
+        "text": "70%"
+      },
+      {
+        "id": "d",
+        "text": "75%"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "45 ÷ 60 = 0.75 أي 75%.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "percentages"
+    ]
+  },
+  {
+    "id": "math_0193",
+    "category_id": "math",
+    "subcategory_id": "statistics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "متوسط أعمار ثلاثة أشخاص 20 سنة؛ فما مجموع أعمارهم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "60"
+      },
+      {
+        "id": "b",
+        "text": "80"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "50"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المتوسط = المجموع ÷ العدد، إذن المجموع = 20 × 3 = 60.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "statistics"
+    ]
+  },
+  {
+    "id": "math_0194",
+    "category_id": "math",
+    "subcategory_id": "algebra",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما قيمة س التي تحقق المعادلة 7س = 91؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "11"
+      },
+      {
+        "id": "b",
+        "text": "13"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "14"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "91 ÷ 7 = 13.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "algebra"
+    ]
+  },
+  {
+    "id": "math_0195",
+    "category_id": "math",
+    "subcategory_id": "algebra",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أكمل: 18 + ... = 45",
+    "options": [
+      {
+        "id": "a",
+        "text": "37"
+      },
+      {
+        "id": "b",
+        "text": "27"
+      },
+      {
+        "id": "c",
+        "text": "33"
+      },
+      {
+        "id": "d",
+        "text": "23"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "45 - 18 = 27.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "algebra"
+    ]
+  },
+  {
+    "id": "math_0196",
+    "category_id": "math",
+    "subcategory_id": "percentages",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ثمن قميص 180 جنيهًا وعليه خصم 15%؛ فكم تدفع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "160 جنيهًا"
+      },
+      {
+        "id": "b",
+        "text": "150 جنيهًا"
+      },
+      {
+        "id": "c",
+        "text": "153 جنيهًا"
+      },
+      {
+        "id": "d",
+        "text": "165 جنيهًا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الخصم 27 جنيهًا، فيتبقى 180 - 27 = 153.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "percentages"
+    ]
+  },
+  {
+    "id": "math_0197",
+    "category_id": "math",
+    "subcategory_id": "rates",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "سيارة تستهلك بنزينًا بمعدل 8 لترات لكل مئة كيلومتر؛ فما كمية الوقود اللازمة لرحلة طولها 350 كيلومترًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "32"
+      },
+      {
+        "id": "b",
+        "text": "35"
+      },
+      {
+        "id": "c",
+        "text": "24"
+      },
+      {
+        "id": "d",
+        "text": "28"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "350 ÷ 100 = 3.5، و3.5 × 8 = 28 لترًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rates"
+    ]
+  },
+  {
+    "id": "math_0198",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما أكبر قاسم مشترك للعددين 36 و48؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "12"
+      },
+      {
+        "id": "b",
+        "text": "18"
+      },
+      {
+        "id": "c",
+        "text": "4"
+      },
+      {
+        "id": "d",
+        "text": "6"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القواسم المشتركة تشمل 12، وهو الأكبر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0199",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "مثلث أضلاعه الثلاثة متساوية وكل ضلع 12 سم؛ احسب محيطه.",
+    "options": [
+      {
+        "id": "a",
+        "text": "30 سم"
+      },
+      {
+        "id": "b",
+        "text": "48 سم"
+      },
+      {
+        "id": "c",
+        "text": "36 سم"
+      },
+      {
+        "id": "d",
+        "text": "24 سم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "3 × 12 = 36 سم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0200",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "مستطيل محيطه 30 سم وطوله 10 سم؛ ما مساحته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 سم²"
+      },
+      {
+        "id": "b",
+        "text": "60 سم²"
+      },
+      {
+        "id": "c",
+        "text": "40 سم²"
+      },
+      {
+        "id": "d",
+        "text": "50 سم²"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نصف المحيط 15، فالعرض 5، والمساحة 10 × 5 = 50 سم².",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0201",
+    "category_id": "math",
+    "subcategory_id": "time",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم ثانية في ساعة وربع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "3600"
+      },
+      {
+        "id": "b",
+        "text": "4200"
+      },
+      {
+        "id": "c",
+        "text": "4500"
+      },
+      {
+        "id": "d",
+        "text": "5400"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "75 دقيقة × 60 = 4500 ثانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "math_0202",
+    "category_id": "math",
+    "subcategory_id": "percentages",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في مدرسة 45 طالبًا نجح 80% منهم؛ كم عدد الناجحين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "35"
+      },
+      {
+        "id": "b",
+        "text": "32"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "36"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "0.8 × 45 = 36 طالبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "percentages"
+    ]
+  },
+  {
+    "id": "math_0203",
+    "category_id": "math",
+    "subcategory_id": "probability",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في كيس 5 كرات حمراء و3 كرات زرقاء؛ ما احتمال سحب كرة حمراء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "5/3"
+      },
+      {
+        "id": "b",
+        "text": "3/8"
+      },
+      {
+        "id": "c",
+        "text": "5/8"
+      },
+      {
+        "id": "d",
+        "text": "1/2"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "عدد الكرات 8، والحمراء 5، فالاحتمال 5/8.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "probability"
+    ]
+  },
+  {
+    "id": "math_0204",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم قطرًا للشكل السداسي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "8"
+      },
+      {
+        "id": "c",
+        "text": "9"
+      },
+      {
+        "id": "d",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "عدد الأقطار = ن(ن-3)÷2 = 6×3÷2 = 9.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0205",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما مجموع قياسات الزوايا الخارجية لأي مضلع محدب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "360 درجة"
+      },
+      {
+        "id": "b",
+        "text": "180 درجة"
+      },
+      {
+        "id": "c",
+        "text": "720 درجة"
+      },
+      {
+        "id": "d",
+        "text": "540 درجة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مجموع الزوايا الخارجية للمضلع المحدب دائمًا 360 درجة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0206",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في مثلث قياس زاويتين 45 و65 درجة؛ فما قياس الزاوية الثالثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "80 درجة"
+      },
+      {
+        "id": "b",
+        "text": "70 درجة"
+      },
+      {
+        "id": "c",
+        "text": "60 درجة"
+      },
+      {
+        "id": "d",
+        "text": "90 درجة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "180 - (45 + 65) = 70 درجة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0207",
+    "category_id": "math",
+    "subcategory_id": "combinatorics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما ناتج قسمة مضروب 5 على مضروب 3؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "20"
+      },
+      {
+        "id": "b",
+        "text": "60"
+      },
+      {
+        "id": "c",
+        "text": "15"
+      },
+      {
+        "id": "d",
+        "text": "10"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "5! = 120 و3! = 6، و120 ÷ 6 = 20.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "combinatorics"
+    ]
+  },
+  {
+    "id": "math_0208",
+    "category_id": "math",
+    "subcategory_id": "statistics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "متوسط خمسة أعداد 12، وأضفنا عددًا سادسًا قيمته 18؛ فما المتوسط الجديد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "15"
+      },
+      {
+        "id": "b",
+        "text": "13"
+      },
+      {
+        "id": "c",
+        "text": "12.5"
+      },
+      {
+        "id": "d",
+        "text": "14"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مجموع الخمسة 60، ومع 18 يصبح 78، و78 ÷ 6 = 13.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "statistics"
+    ]
+  },
+  {
+    "id": "math_0209",
+    "category_id": "math",
+    "subcategory_id": "algebra",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "اجمع قوى الاثنين من صفر إلى اثنين؛ ما الناتج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "6"
+      },
+      {
+        "id": "b",
+        "text": "5"
+      },
+      {
+        "id": "c",
+        "text": "8"
+      },
+      {
+        "id": "d",
+        "text": "7"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "1 + 2 + 4 = 7، وأي عدد أس صفر يساوي واحدًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "algebra"
+    ]
+  },
+  {
+    "id": "math_0210",
+    "category_id": "math",
+    "subcategory_id": "algebra",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما حل المعادلة 3س - 7 = 2س + 5؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "18"
+      },
+      {
+        "id": "c",
+        "text": "6"
+      },
+      {
+        "id": "d",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نطرح 2س من الطرفين: س - 7 = 5، إذن س = 12.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "algebra"
+    ]
+  },
+  {
+    "id": "math_0211",
+    "category_id": "math",
+    "subcategory_id": "time",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ساعة معطوبة تفقد دقيقتين في كل ساعة؛ ما مقدار تأخرها خلال اليوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "48 دقيقة"
+      },
+      {
+        "id": "b",
+        "text": "96 دقيقة"
+      },
+      {
+        "id": "c",
+        "text": "36 دقيقة"
+      },
+      {
+        "id": "d",
+        "text": "24 دقيقة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "24 ساعة × دقيقتين = 48 دقيقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "math_0212",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "مستطيل مساحته 48 سم² وطوله 8 سم؛ ما عرضه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "6 سم"
+      },
+      {
+        "id": "b",
+        "text": "8 سم"
+      },
+      {
+        "id": "c",
+        "text": "5 سم"
+      },
+      {
+        "id": "d",
+        "text": "12 سم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "العرض = 48 ÷ 8 = 6 سم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0213",
+    "category_id": "math",
+    "subcategory_id": "fractions",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما ناتج قسمة النصف على الربع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1/8"
+      },
+      {
+        "id": "b",
+        "text": "1/2"
+      },
+      {
+        "id": "c",
+        "text": "4"
+      },
+      {
+        "id": "d",
+        "text": "2"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "1/2 ÷ 1/4 = 1/2 × 4 = 2.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "math_0214",
+    "category_id": "math",
+    "subcategory_id": "algebra",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ثمن تفاحة وضعف ثمن برتقالة 12 جنيهًا، وثمن البرتقالة 3 جنيهات؛ فما ثمن التفاحة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4 جنيهات"
+      },
+      {
+        "id": "b",
+        "text": "8 جنيهات"
+      },
+      {
+        "id": "c",
+        "text": "6 جنيهات"
+      },
+      {
+        "id": "d",
+        "text": "9 جنيهات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ضعف ثمن البرتقالة 6 جنيهات، فثمن التفاحة 12 - 6 = 6 جنيهات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "algebra"
+    ]
+  },
+  {
+    "id": "math_0215",
+    "category_id": "math",
+    "subcategory_id": "decimals",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما ناتج ربع مضروبًا في أربعة أعشار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "0.4"
+      },
+      {
+        "id": "b",
+        "text": "0.1"
+      },
+      {
+        "id": "c",
+        "text": "1"
+      },
+      {
+        "id": "d",
+        "text": "0.01"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "0.25 × 0.4 = 0.1.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "decimals"
+    ]
+  },
+  {
+    "id": "math_0216",
+    "category_id": "math",
+    "subcategory_id": "percentages",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما قيمة 20% من 20% من العدد 500؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "10"
+      },
+      {
+        "id": "b",
+        "text": "20"
+      },
+      {
+        "id": "c",
+        "text": "40"
+      },
+      {
+        "id": "d",
+        "text": "25"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "20% من 500 = 100، و20% من 100 = 20.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "percentages"
+    ]
+  },
+  {
+    "id": "math_0217",
+    "category_id": "math",
+    "subcategory_id": "percentages",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "زاد راتب بنسبة 10% ثم انخفض بنسبة 10%؛ فما التغير الصافي من الراتب الأصلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "انخفاض 1%"
+      },
+      {
+        "id": "b",
+        "text": "انخفاض 10%"
+      },
+      {
+        "id": "c",
+        "text": "زيادة 1%"
+      },
+      {
+        "id": "d",
+        "text": "بلا تغيير"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "لو كان الراتب 100 صار 110 ثم 99، أي انخفاض 1%.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "percentages"
+    ]
+  },
+  {
+    "id": "math_0218",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "اجمع الأعداد من واحد إلى خمسين؛ ما الناتج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1250"
+      },
+      {
+        "id": "b",
+        "text": "1225"
+      },
+      {
+        "id": "c",
+        "text": "1300"
+      },
+      {
+        "id": "d",
+        "text": "1275"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ن(ن+1)÷2 = 50×51÷2 = 1275.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "math_0219",
+    "category_id": "math",
+    "subcategory_id": "geometry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما طول ضلع مربع مساحته 169 سنتيمترًا مربعًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "13 سم"
+      },
+      {
+        "id": "b",
+        "text": "17 سم"
+      },
+      {
+        "id": "c",
+        "text": "12 سم"
+      },
+      {
+        "id": "d",
+        "text": "14 سم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "طول الضلع هو الجذر التربيعي للمساحة: 13 سم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geometry"
+    ]
+  },
+  {
+    "id": "math_0220",
+    "category_id": "math",
+    "subcategory_id": "numbers",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم عددًا أوليًا يقع بين 60 و80؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "6"
+      },
+      {
+        "id": "d",
+        "text": "5"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الأعداد الأولية بين 60 و80 هي 61 و67 و71 و73 و79، أي خمسة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
   }
 ]
