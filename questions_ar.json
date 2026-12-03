@@ -120041,5 +120041,1755 @@
     "tags": [
       "festivals"
     ]
+  },
+  {
+    "id": "art_0219",
+    "category_id": "art",
+    "subcategory_id": "islamic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المنبر الخشبي المرتفع الذي يخطب عليه الإمام في المسجد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكبرية"
+      },
+      {
+        "id": "b",
+        "text": "المئذنة"
+      },
+      {
+        "id": "c",
+        "text": "المحراب"
+      },
+      {
+        "id": "d",
+        "text": "المنبر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المنبر مكان مرتفع بدرجات يخطب عليه الإمام يوم الجمعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "art_0220",
+    "category_id": "art",
+    "subcategory_id": "arab-art",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القصبة المجوّفة التي يكتب بها الخطاط العربي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطبشور"
+      },
+      {
+        "id": "b",
+        "text": "قلم البوص"
+      },
+      {
+        "id": "c",
+        "text": "الفرشاة"
+      },
+      {
+        "id": "d",
+        "text": "الريشة المعدنية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الخطاط يبرّي قصبة البوص ويغمسها في الحبر ليكتب بها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-art"
+    ]
+  },
+  {
+    "id": "art_0221",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أين افتُتح المتحف المصري الكبير المطل على الأهرامات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "الأقصر"
+      },
+      {
+        "id": "c",
+        "text": "الجيزة"
+      },
+      {
+        "id": "d",
+        "text": "أسوان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المتحف المصري الكبير يقع على هضبة الجيزة قرب الأهرامات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
+  },
+  {
+    "id": "art_0222",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما السبيكة المعدنية الأكثر استخدامًا في صب التماثيل منذ العصور القديمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحديد الزهر"
+      },
+      {
+        "id": "b",
+        "text": "الألومنيوم"
+      },
+      {
+        "id": "c",
+        "text": "البرونز"
+      },
+      {
+        "id": "d",
+        "text": "الرصاص"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البرونز سبيكة نحاس وقصدير تتحمل الصب والتشكيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0223",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القرص الدوار الذي يشكّل عليه الخزاف الطين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دولاب الخزاف"
+      },
+      {
+        "id": "b",
+        "text": "القالب الجبسي"
+      },
+      {
+        "id": "c",
+        "text": "المخرطة الخشبية"
+      },
+      {
+        "id": "d",
+        "text": "المنجل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "دولاب الخزاف قرص دوار يشكّل عليه الطين بتماثل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0224",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الفرن المخصص لحرق الأعمال الفخارية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكبس"
+      },
+      {
+        "id": "b",
+        "text": "المنخل"
+      },
+      {
+        "id": "c",
+        "text": "الفرن"
+      },
+      {
+        "id": "d",
+        "text": "الميزان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الفرن يرفع حرارة الطين حتى يتحول إلى خزف صلب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0225",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم حرفة عقد الخيوط لتكوين معلقات ومفارش دون استخدام النول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكرمية"
+      },
+      {
+        "id": "b",
+        "text": "التطريز"
+      },
+      {
+        "id": "c",
+        "text": "الحياكة"
+      },
+      {
+        "id": "d",
+        "text": "الباتيك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المكرمية فن عقد الخيوط بأشكال زخرفية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0226",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العنصر المعماري المنحني الذي يفتح فجوة في الجدار ويرتكز طرفاه على دعامتين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السقف"
+      },
+      {
+        "id": "b",
+        "text": "القوس"
+      },
+      {
+        "id": "c",
+        "text": "العتبة"
+      },
+      {
+        "id": "d",
+        "text": "العمود"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "القوس ينقل الحمل إلى دعامتين ويسمح بفتحة واسعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0227",
+    "category_id": "art",
+    "subcategory_id": "photography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الصورة المعكوسة الألوان على الفيلم قبل طباعتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشفافة"
+      },
+      {
+        "id": "b",
+        "text": "السالبة"
+      },
+      {
+        "id": "c",
+        "text": "النسخة الورقية"
+      },
+      {
+        "id": "d",
+        "text": "البروفة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفيلم يعطي صورة سالبة تُطبع بعدها على الورق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "photography"
+    ]
+  },
+  {
+    "id": "art_0228",
+    "category_id": "art",
+    "subcategory_id": "colors",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي لون يقابل الأزرق في الجهة المقابلة من عجلة الألوان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البنفسجي"
+      },
+      {
+        "id": "b",
+        "text": "الأخضر"
+      },
+      {
+        "id": "c",
+        "text": "البرتقالي"
+      },
+      {
+        "id": "d",
+        "text": "الأصفر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البرتقالي مكمل الأزرق ويقابله على عجلة الألوان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
+  },
+  {
+    "id": "art_0229",
+    "category_id": "art",
+    "subcategory_id": "colors",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي إضافة الأسود إلى لون لتغميقه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لون محايد"
+      },
+      {
+        "id": "b",
+        "text": "لون مكمل"
+      },
+      {
+        "id": "c",
+        "text": "درجة غامقة"
+      },
+      {
+        "id": "d",
+        "text": "درجة فاتحة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "إضافة الأسود تصنع درجة غامقة، وإضافة الأبيض تصنع درجة فاتحة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
+  },
+  {
+    "id": "art_0230",
+    "category_id": "art",
+    "subcategory_id": "photography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القاعدة التي تقسم إطار الصورة إلى تسعة أجزاء لتوزيع العناصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قاعدة التماثل"
+      },
+      {
+        "id": "b",
+        "text": "قاعدة التباين"
+      },
+      {
+        "id": "c",
+        "text": "قاعدة الأثلاث"
+      },
+      {
+        "id": "d",
+        "text": "قاعدة العمق"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "قاعدة الأثلاث تضع العنصر المهم على خطوط التقاطع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "photography"
+    ]
+  },
+  {
+    "id": "art_0231",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الفنان الذي يصنع التماثيل من الحجر أو المعدن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخزاف"
+      },
+      {
+        "id": "b",
+        "text": "المصور"
+      },
+      {
+        "id": "c",
+        "text": "الخطاط"
+      },
+      {
+        "id": "d",
+        "text": "النحات"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "النحات يشكّل الكتل بالحفر أو الصب أو التجميع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0232",
+    "category_id": "art",
+    "subcategory_id": "materials",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي ورق سميك خشن السطح يُستخدم عادة في الرسم بالألوان المائية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ورق الزبدة"
+      },
+      {
+        "id": "b",
+        "text": "ورق القطن"
+      },
+      {
+        "id": "c",
+        "text": "ورق الكرتون المقوى"
+      },
+      {
+        "id": "d",
+        "text": "ورق الصحف"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ورق القطن يمتص الماء بثبات ويحمل الطبقات الشفافة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "materials"
+    ]
+  },
+  {
+    "id": "art_0233",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في أي مدينة إيطالية يرتدي المحتفلون أقنعة مزخرفة خلال كرنفالهم السنوي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نابولي"
+      },
+      {
+        "id": "b",
+        "text": "ميلانو"
+      },
+      {
+        "id": "c",
+        "text": "البندقية"
+      },
+      {
+        "id": "d",
+        "text": "تورينو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كرنفال البندقية يعتمد على أقنعة مزخرفة ترتديها الشخصيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0234",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحرفة التي تُصنع فيها السلال من سعف النخيل والقصب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النسيج"
+      },
+      {
+        "id": "b",
+        "text": "النجارة"
+      },
+      {
+        "id": "c",
+        "text": "الحدادة"
+      },
+      {
+        "id": "d",
+        "text": "الخوص"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "حرفة الخوص تضفر السعف والقصب لصنع السلال والحصائر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0235",
+    "category_id": "art",
+    "subcategory_id": "tools",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم عود الرسم الأسود الناتج عن حرق أغصان الخشب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغرافيت"
+      },
+      {
+        "id": "b",
+        "text": "الحبر"
+      },
+      {
+        "id": "c",
+        "text": "الفحم"
+      },
+      {
+        "id": "d",
+        "text": "الطباشير"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الفحم يعطي خطوطًا داكنة قابلة للتظليل بالفرك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tools"
+    ]
+  },
+  {
+    "id": "art_0236",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المكان الذي يعرض فيه الفنانون أعمالهم للبيع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكتبة"
+      },
+      {
+        "id": "b",
+        "text": "صالة العرض"
+      },
+      {
+        "id": "c",
+        "text": "الورشة"
+      },
+      {
+        "id": "d",
+        "text": "المتحف الوطني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "صالة العرض تعرض أعمال الفنانين وتبيعها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0237",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي العمل الفني الذي يصوّر ملامح إنسان آخر غير الفنان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البورتريه"
+      },
+      {
+        "id": "b",
+        "text": "الطبيعة الصامتة"
+      },
+      {
+        "id": "c",
+        "text": "السيلفي"
+      },
+      {
+        "id": "d",
+        "text": "المنظر الطبيعي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البورتريه تصوير لملامح شخص، والسيلفي رسم الفنان لنفسه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0238",
+    "category_id": "art",
+    "subcategory_id": "islamic",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الغطاء المنحني نصف الكروي الذي يعلو بيت الصلاة في المسجد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحراب"
+      },
+      {
+        "id": "b",
+        "text": "الصحن"
+      },
+      {
+        "id": "c",
+        "text": "المنارة"
+      },
+      {
+        "id": "d",
+        "text": "القبة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "القبة تغطي بيت الصلاة وتُبنى من الحجر أو الطوب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "art_0239",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لوحة ضخمة تُظهر رجالًا يجرّون طوفًا وسط الأمواج بعد غرق سفينتهم، من رسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تيودور جيريكو"
+      },
+      {
+        "id": "b",
+        "text": "غوستاف كوربيه"
+      },
+      {
+        "id": "c",
+        "text": "جان أوغست دومينيك إنجر"
+      },
+      {
+        "id": "d",
+        "text": "أوغين ديلاكروا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "لوحة «الطوف» لجيريكو عام 1819 تصور نجاة أفراد من سفينة ميديوز الفرنسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0240",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي رسام إسباني رسم على جدران بيته شخصًا يلتهم ابنه ضمن ما يُعرف باللوحات السوداء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إل غريكو"
+      },
+      {
+        "id": "b",
+        "text": "خوان ميرو"
+      },
+      {
+        "id": "c",
+        "text": "فرانسيسكو غويا"
+      },
+      {
+        "id": "d",
+        "text": "دييغو فيلاسكيز"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«ساتورن يلتهم ابنه» من اللوحات السوداء التي رسمها غويا في بيته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0241",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لوحة تُعرف بلقب «الأم» لامرأة مسنّة تجلس على كرسي بجانب الجدار، من صاحبها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إدوارد بيرن جونز"
+      },
+      {
+        "id": "b",
+        "text": "ويليام موريس"
+      },
+      {
+        "id": "c",
+        "text": "جون سنجر سارجنت"
+      },
+      {
+        "id": "d",
+        "text": "جيمس مكنيل ويسلر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اسمها الأصلي «ترتيب بالرمادي والأسود رقم 1» ورسمها ويسلر لأمه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0242",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لوحة تحتها عبارة «هذا ليس غليونًا»، من رسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خوان ميرو"
+      },
+      {
+        "id": "b",
+        "text": "بول كلي"
+      },
+      {
+        "id": "c",
+        "text": "رينيه ماغريت"
+      },
+      {
+        "id": "d",
+        "text": "سلفادور دالي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ماغريت كتب العبارة تحت صورة غليون ليتساءل عن علاقة الصورة بالشيء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0243",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لوحة من مربعات ومستطيلات بالأحمر والأزرق والأصفر تفصلها خطوط سوداء، صاحب هذا الأسلوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بيت موندريان"
+      },
+      {
+        "id": "b",
+        "text": "بول كلي"
+      },
+      {
+        "id": "c",
+        "text": "جوزيف ألبرز"
+      },
+      {
+        "id": "d",
+        "text": "فاسيلي كاندينسكي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "موندريان اختزل التكوين إلى خطوط أفقية ورأسية وألوان أساسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0244",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي فنان أمريكي نقل مشاهد الكوميكس إلى لوحات كبيرة بنقاط طباعة وخطوط سميكة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أندي وارهول"
+      },
+      {
+        "id": "b",
+        "text": "روبرت روشنبرغ"
+      },
+      {
+        "id": "c",
+        "text": "روي ليختنشتاين"
+      },
+      {
+        "id": "d",
+        "text": "جاسبر جونز"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ليختنشتاين كبّر إطارات الكوميكس وحاكى نقاط الطباعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0245",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لوحة تُظهر رجلًا يقف بظهره على قمة صخرية يحدّق في بحر من الضباب، من رسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوغست رينوار"
+      },
+      {
+        "id": "b",
+        "text": "كاسبار ديفيد فريدريش"
+      },
+      {
+        "id": "c",
+        "text": "كاميل بيسارو"
+      },
+      {
+        "id": "d",
+        "text": "ألفريد سيلي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«المتجول فوق بحر الضباب» أيقونة الرومانسية الألمانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0246",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي فنان رسم قائدًا على فرس أبيض يعبر ممر الألب مع جيشه، وكان رسام نابليون الرسمي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جان بابتيست شاردان"
+      },
+      {
+        "id": "b",
+        "text": "أنطوان جان غرو"
+      },
+      {
+        "id": "c",
+        "text": "جاك لوي دافيد"
+      },
+      {
+        "id": "d",
+        "text": "فرانسوا بوشيه"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "دافيد رسم «نابليون يعبر جبال الألب» وخدم رسامًا رسميًا للإمبراطور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0247",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي رسام هولندي اشتهر بمشاهد داخلية لغرف هادئة يضيئها ضوء نافذة جانبية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رامبرانت"
+      },
+      {
+        "id": "b",
+        "text": "يوهانس فيرمير"
+      },
+      {
+        "id": "c",
+        "text": "يان ستين"
+      },
+      {
+        "id": "d",
+        "text": "فرانس هالس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فيرمير بنى مشاهد داخلية بضوء ناعم يدخل من نافذة على اليسار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0248",
+    "category_id": "art",
+    "subcategory_id": "colors",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نظام لوني تعتمده مطابع الأوفست ويقوم على السماوي والأرجواني والأصفر والأسود؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "CMYK"
+      },
+      {
+        "id": "b",
+        "text": "HSL"
+      },
+      {
+        "id": "c",
+        "text": "RGB"
+      },
+      {
+        "id": "d",
+        "text": "مقياس بانتوين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الطباعة التجارية تخلط أربعة أحبار CMYK، أما الشاشات فتستخدم RGB.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
+  },
+  {
+    "id": "art_0249",
+    "category_id": "art",
+    "subcategory_id": "materials",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع ألوان يجف سريعًا ويكوّن طبقة بلاستيكية لا يذيبها الماء بعد الجفاف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الألوان الزيتية"
+      },
+      {
+        "id": "b",
+        "text": "الألوان المائية"
+      },
+      {
+        "id": "c",
+        "text": "ألوان الجواش"
+      },
+      {
+        "id": "d",
+        "text": "الألوان الأكريليك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الأكريليك محلول مائي قبل الجفاف ثم يصبح طبقة لدنة مقاومة للماء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "materials"
+    ]
+  },
+  {
+    "id": "art_0250",
+    "category_id": "art",
+    "subcategory_id": "materials",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الطلاء الأبيض الذي يُدهن به القماش أو الخشب قبل الرسم لتهيئة السطح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجيسو"
+      },
+      {
+        "id": "b",
+        "text": "الورنيش"
+      },
+      {
+        "id": "c",
+        "text": "الزنك الأبيض"
+      },
+      {
+        "id": "d",
+        "text": "الشمع"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الجيسو طبقة تحضير تمنع امتصاص الدهان وتثبت الطبقة اللونية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "materials"
+    ]
+  },
+  {
+    "id": "art_0251",
+    "category_id": "art",
+    "subcategory_id": "islamic",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التجويف الجداري المزخرف في المسجد الذي يحدد اتجاه القبلة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإيوان"
+      },
+      {
+        "id": "b",
+        "text": "السرداب"
+      },
+      {
+        "id": "c",
+        "text": "المنبر"
+      },
+      {
+        "id": "d",
+        "text": "المحراب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المحراب في جدار القبلة يدل المصلين على اتجاه مكة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic"
+    ]
+  },
+  {
+    "id": "art_0252",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النافذة الدائرية ذات الزجاج الملون في واجهة الكاتدرائية القوطية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المشربية"
+      },
+      {
+        "id": "b",
+        "text": "النافذة الوردية"
+      },
+      {
+        "id": "c",
+        "text": "القمرية"
+      },
+      {
+        "id": "d",
+        "text": "الفتحة الرأسية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "النافذة الوردية دائرية بزجاج معشق تتوسط واجهات الكاتدرائيات القوطية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0253",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي طراز زخرفي ازدهر في عشرينيات القرن العشرين بأشكال هندسية وخطوط مذهبة في العمارة والأثاث؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الباروك"
+      },
+      {
+        "id": "b",
+        "text": "آرت نوفو"
+      },
+      {
+        "id": "c",
+        "text": "الروكوكو"
+      },
+      {
+        "id": "d",
+        "text": "آرت ديكو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "آرت ديكو جمع الأشكال الهندسية والمواد الفاخرة بعد الحرب العالمية الأولى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0254",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي متحف هولندي يحتفظ بـ«الحراسة الليلية» وأعمال فيرمير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف فان غوغ"
+      },
+      {
+        "id": "b",
+        "text": "متحف موريستهاوس"
+      },
+      {
+        "id": "c",
+        "text": "متحف ريكس"
+      },
+      {
+        "id": "d",
+        "text": "متحف تيت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ريكسموزيوم أمستردام يحتفظ بـ«الحراسة الليلية» وأعمال فيرمير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0255",
+    "category_id": "art",
+    "subcategory_id": "materials",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي زيت يُضاف إلى الألوان الزيتية ليبطئ جفافها ويزيد لمعانها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "زيت جوز الهند"
+      },
+      {
+        "id": "b",
+        "text": "زيت التربنتين"
+      },
+      {
+        "id": "c",
+        "text": "زيت بذر الكتان"
+      },
+      {
+        "id": "d",
+        "text": "زيت الزيتون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "زيت بذر الكتان هو الزيت المجفف التقليدي في الرسم الزيتي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "materials"
+    ]
+  },
+  {
+    "id": "art_0256",
+    "category_id": "art",
+    "subcategory_id": "materials",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما المادة الرابطة التقليدية في ألوان التمبرا قبل انتشار الألوان الزيتية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صفار البيض"
+      },
+      {
+        "id": "b",
+        "text": "زلال الحليب"
+      },
+      {
+        "id": "c",
+        "text": "الشمع"
+      },
+      {
+        "id": "d",
+        "text": "الصمغ العربي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تمبرا البيض تخلط الأصباغ بصفار البيض كوسط رابط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "materials"
+    ]
+  },
+  {
+    "id": "art_0257",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نظام معماري يوناني يتميز بتاج عمود مزين بأوراق الأقنثا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدوري"
+      },
+      {
+        "id": "b",
+        "text": "الأيوني"
+      },
+      {
+        "id": "c",
+        "text": "التوسكاني"
+      },
+      {
+        "id": "d",
+        "text": "الكورنثي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التاج الكورنثي يتخذ شكل سلة تحيط بها أوراق الأقنثا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0258",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الدعامة الحجرية المنحنية التي تنقل حمل سقف الكاتدرائية القوطية إلى الخارج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الركيزة الخشبية"
+      },
+      {
+        "id": "b",
+        "text": "الجدار الساند"
+      },
+      {
+        "id": "c",
+        "text": "العقد المدبب"
+      },
+      {
+        "id": "d",
+        "text": "الدعامة الطائرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الدعامة الطائرة تسمح بجدران أعلى ونوافذ زجاجية أوسع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0259",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم تقنية صب البرونز بقالب شمعي يذوب ويُستبدل بالمعدن المنصهر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطرق على البارد"
+      },
+      {
+        "id": "b",
+        "text": "الصب بالشمع المفقود"
+      },
+      {
+        "id": "c",
+        "text": "اللحام"
+      },
+      {
+        "id": "d",
+        "text": "الصب في الرمل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يُغلف النموذج الشمعي بالطين ثم يُحرق ويُسكب البرونز مكانه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0260",
+    "category_id": "art",
+    "subcategory_id": "printmaking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أسلوب الطباعة الذي يُحفر فيه التصميم على لوح معدني بالأحماض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطباعة الحريرية"
+      },
+      {
+        "id": "b",
+        "text": "الطباعة بالقوالب الخشبية"
+      },
+      {
+        "id": "c",
+        "text": "الحفر بالإيتشينغ"
+      },
+      {
+        "id": "d",
+        "text": "الطباعة الحجرية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الإيتشينغ يغطي اللوح بطبقة عازلة ويحفر الخطوط بالأحماض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "printmaking"
+    ]
+  },
+  {
+    "id": "art_0261",
+    "category_id": "art",
+    "subcategory_id": "printmaking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الطباعة التي تنتج نسخة واحدة فريدة من اللوحة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السيريغراف"
+      },
+      {
+        "id": "b",
+        "text": "المونوتيب"
+      },
+      {
+        "id": "c",
+        "text": "الليثوغراف"
+      },
+      {
+        "id": "d",
+        "text": "الإيتشينغ"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المونوتيب يرسم على اللوح ويطبع مرة واحدة قبل أن يجف الحبر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "printmaking"
+    ]
+  },
+  {
+    "id": "art_0262",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حركة فنية في الستينيات اختزلت العمل إلى أبسط أشكاله ومواد صناعية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المينيماليزم"
+      },
+      {
+        "id": "b",
+        "text": "الواقعية الجديدة"
+      },
+      {
+        "id": "c",
+        "text": "التعبيرية التجريدية"
+      },
+      {
+        "id": "d",
+        "text": "البوب آرت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المينيماليزم قلّل العناصر إلى حدها الأدنى واعتمد على التكرار والصناعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0263",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي تيار فني استلهم اليونان وروما ورفض بهرج الروكوكو قبل ظهور الرومانسية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكلاسيكية الجديدة"
+      },
+      {
+        "id": "b",
+        "text": "الوحشية"
+      },
+      {
+        "id": "c",
+        "text": "الانطباعية"
+      },
+      {
+        "id": "d",
+        "text": "الرمزية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكلاسيكية الجديدة اعتمدت الوضوح والتماثل والموضوعات التاريخية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0264",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مرحلة فنية بين النهضة والباروك مالت إلى الأجسام الممدودة والألوان غير الطبيعية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكلاسيكية الجديدة"
+      },
+      {
+        "id": "b",
+        "text": "المانيريزم"
+      },
+      {
+        "id": "c",
+        "text": "الانطباعية"
+      },
+      {
+        "id": "d",
+        "text": "الرمزية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المانيريزم طوّر أشكالًا ممدودة ومساحات مزدحمة بعد ذروة النهضة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0265",
+    "category_id": "art",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حركة فنية روسية ربطت الفن بالبناء الصناعي والتصميم بعد ثورة 1917؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البنائية"
+      },
+      {
+        "id": "b",
+        "text": "التفوقية"
+      },
+      {
+        "id": "c",
+        "text": "الدادية"
+      },
+      {
+        "id": "d",
+        "text": "المستقبلية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البنائيون صمموا ملصقات وأثاثًا ومباني وربطوا الشكل بوظيفته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "art_0266",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الخيوط الطولية المشدودة على النول والتي تُنسج فوقها الخيوط العرضية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللحمة"
+      },
+      {
+        "id": "b",
+        "text": "الخيط الزائد"
+      },
+      {
+        "id": "c",
+        "text": "السداة"
+      },
+      {
+        "id": "d",
+        "text": "الحاشية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السداة خيوط طولية ثابتة، واللحمة خيوط عرضية تمر بينها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0267",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم لوحات وجوه الموتى الواقعية التي وُجدت في مصر من العصر الروماني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جداريات بني حسن"
+      },
+      {
+        "id": "b",
+        "text": "فسيفساء الإسكندرية"
+      },
+      {
+        "id": "c",
+        "text": "لوحات الفيوم"
+      },
+      {
+        "id": "d",
+        "text": "نقوش تل العمارنة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "لوحات الفيوم رسمت بالشمع على ألواح خشبية ووُضعت على المومياوات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
+  },
+  {
+    "id": "art_0268",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أسلوب النحت المصري القديم حيث تُحفر الأشكال داخل سطح الحجر بدلًا من إبرازها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النحت البارز"
+      },
+      {
+        "id": "b",
+        "text": "النقش الغائر"
+      },
+      {
+        "id": "c",
+        "text": "النحت المفرغ"
+      },
+      {
+        "id": "d",
+        "text": "التكفيت"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "النقش الغائر يحفر الحدود في السطح فيبقى الوجه مستويًا ويقاوم التلف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
   }
 ]

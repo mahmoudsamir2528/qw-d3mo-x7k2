@@ -41998,5 +41998,605 @@
       "d": "New York"
     },
     "explanation": "Sundance takes place in Utah."
+  },
+  {
+    "id": "art_0219",
+    "language": "en",
+    "question": "What is the raised wooden pulpit an imam preaches from in a mosque called?",
+    "options": {
+      "a": "Sound booth",
+      "b": "Minaret",
+      "c": "Mihrab",
+      "d": "Minbar"
+    },
+    "explanation": "A minbar is a stepped pulpit used for the Friday sermon."
+  },
+  {
+    "id": "art_0220",
+    "language": "en",
+    "question": "What is the hollow reed a calligrapher writes with called?",
+    "options": {
+      "a": "Chalk",
+      "b": "Reed pen",
+      "c": "Brush",
+      "d": "Metal nib"
+    },
+    "explanation": "Calligraphers cut a reed pen and dip it in ink."
+  },
+  {
+    "id": "art_0221",
+    "language": "en",
+    "question": "Where did the Grand Egyptian Museum overlooking the pyramids open?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Luxor",
+      "c": "Giza",
+      "d": "Aswan"
+    },
+    "explanation": "The Grand Egyptian Museum sits on the Giza plateau."
+  },
+  {
+    "id": "art_0222",
+    "language": "en",
+    "question": "Which metal alloy has been the most common for casting statues since antiquity?",
+    "options": {
+      "a": "Cast iron",
+      "b": "Aluminium",
+      "c": "Bronze",
+      "d": "Lead"
+    },
+    "explanation": "Bronze is a copper-tin alloy suited to casting."
+  },
+  {
+    "id": "art_0223",
+    "language": "en",
+    "question": "What is the spinning disc a potter shapes clay on?",
+    "options": {
+      "a": "Potter's wheel",
+      "b": "Plaster mould",
+      "c": "Wood lathe",
+      "d": "Sickle"
+    },
+    "explanation": "A potter's wheel spins so clay can be shaped evenly."
+  },
+  {
+    "id": "art_0224",
+    "language": "en",
+    "question": "What is the oven used to fire pottery called?",
+    "options": {
+      "a": "Press",
+      "b": "Sieve",
+      "c": "Kiln",
+      "d": "Scale"
+    },
+    "explanation": "A kiln fires clay into hard ceramic."
+  },
+  {
+    "id": "art_0225",
+    "language": "en",
+    "question": "Which craft makes hangings and mats by knotting cords without a loom?",
+    "options": {
+      "a": "Macrame",
+      "b": "Embroidery",
+      "c": "Knitting",
+      "d": "Batik"
+    },
+    "explanation": "Macrame builds patterns by knotting cords."
+  },
+  {
+    "id": "art_0226",
+    "language": "en",
+    "question": "What is the curved structural element spanning an opening between two supports?",
+    "options": {
+      "a": "Roof",
+      "b": "Arch",
+      "c": "Lintel",
+      "d": "Column"
+    },
+    "explanation": "An arch spans an opening and carries load to its supports."
+  },
+  {
+    "id": "art_0227",
+    "language": "en",
+    "question": "What is the colour-inverted image on film before printing called?",
+    "options": {
+      "a": "Slide",
+      "b": "Negative",
+      "c": "Contact sheet",
+      "d": "Proof"
+    },
+    "explanation": "Film records a negative that is printed to paper."
+  },
+  {
+    "id": "art_0228",
+    "language": "en",
+    "question": "Which colour sits opposite blue on the colour wheel?",
+    "options": {
+      "a": "Violet",
+      "b": "Green",
+      "c": "Orange",
+      "d": "Yellow"
+    },
+    "explanation": "Orange is the complement of blue."
+  },
+  {
+    "id": "art_0229",
+    "language": "en",
+    "question": "What is adding black to a colour to darken it called?",
+    "options": {
+      "a": "A neutral",
+      "b": "A complement",
+      "c": "A shade",
+      "d": "A tint"
+    },
+    "explanation": "Black makes a shade; white makes a tint."
+  },
+  {
+    "id": "art_0230",
+    "language": "en",
+    "question": "Which rule divides the frame into nine parts to place subjects?",
+    "options": {
+      "a": "Rule of symmetry",
+      "b": "Rule of contrast",
+      "c": "Rule of thirds",
+      "d": "Rule of depth"
+    },
+    "explanation": "The rule of thirds places key subjects on intersection lines."
+  },
+  {
+    "id": "art_0231",
+    "language": "en",
+    "question": "What do we call an artist who makes statues from stone or metal?",
+    "options": {
+      "a": "Potter",
+      "b": "Photographer",
+      "c": "Calligrapher",
+      "d": "Sculptor"
+    },
+    "explanation": "A sculptor carves, casts or assembles three-dimensional forms."
+  },
+  {
+    "id": "art_0232",
+    "language": "en",
+    "question": "Which thick, textured paper is usual for watercolour painting?",
+    "options": {
+      "a": "Greaseproof paper",
+      "b": "Cotton paper",
+      "c": "Heavy cardboard",
+      "d": "Newsprint"
+    },
+    "explanation": "Cotton paper holds water and transparent washes well."
+  },
+  {
+    "id": "art_0233",
+    "language": "en",
+    "question": "Which Italian city is famous for decorated carnival masks?",
+    "options": {
+      "a": "Naples",
+      "b": "Milan",
+      "c": "Venice",
+      "d": "Turin"
+    },
+    "explanation": "Venice's carnival is known for ornate masks."
+  },
+  {
+    "id": "art_0234",
+    "language": "en",
+    "question": "Which craft weaves baskets from palm fronds and reeds?",
+    "options": {
+      "a": "Weaving",
+      "b": "Carpentry",
+      "c": "Blacksmithing",
+      "d": "Wickerwork"
+    },
+    "explanation": "Wickerwork plaits palm fronds and reeds into baskets."
+  },
+  {
+    "id": "art_0235",
+    "language": "en",
+    "question": "What drawing stick comes from charred wood branches?",
+    "options": {
+      "a": "Graphite",
+      "b": "Ink",
+      "c": "Charcoal",
+      "d": "Chalk"
+    },
+    "explanation": "Charcoal is charred wood used for dark, blendable lines."
+  },
+  {
+    "id": "art_0236",
+    "language": "en",
+    "question": "What is a space where artists show work for sale called?",
+    "options": {
+      "a": "Library",
+      "b": "Gallery",
+      "c": "Workshop",
+      "d": "National museum"
+    },
+    "explanation": "A gallery shows and sells artists' work."
+  },
+  {
+    "id": "art_0237",
+    "language": "en",
+    "question": "What is a painting of another person called?",
+    "options": {
+      "a": "Portrait",
+      "b": "Still life",
+      "c": "Selfie",
+      "d": "Landscape"
+    },
+    "explanation": "A portrait depicts a person's features."
+  },
+  {
+    "id": "art_0238",
+    "language": "en",
+    "question": "What is the curved half-spherical roof over a mosque prayer hall called?",
+    "options": {
+      "a": "Mihrab",
+      "b": "Courtyard",
+      "c": "Minaret",
+      "d": "Dome"
+    },
+    "explanation": "A dome covers the prayer hall."
+  },
+  {
+    "id": "art_0239",
+    "language": "en",
+    "question": "A huge canvas shows men hauling a raft through waves after their ship sank; who painted it?",
+    "options": {
+      "a": "Theodore Gericault",
+      "b": "Gustave Courbet",
+      "c": "Jean-Auguste-Dominique Ingres",
+      "d": "Eugene Delacroix"
+    },
+    "explanation": "Gericault's The Raft of the Medusa recalls the wreck of the French ship Meduse."
+  },
+  {
+    "id": "art_0240",
+    "language": "en",
+    "question": "Which Spanish painter made a Black Painting of a figure devouring his son on his own house wall?",
+    "options": {
+      "a": "El Greco",
+      "b": "Joan Miro",
+      "c": "Francisco Goya",
+      "d": "Diego Velazquez"
+    },
+    "explanation": "Saturn Devouring His Son belongs to Goya's Black Paintings."
+  },
+  {
+    "id": "art_0241",
+    "language": "en",
+    "question": "A famous painting nicknamed the artist's mother shows an elderly woman seated by a wall; who painted it?",
+    "options": {
+      "a": "Edward Burne-Jones",
+      "b": "William Morris",
+      "c": "John Singer Sargent",
+      "d": "James McNeill Whistler"
+    },
+    "explanation": "Arrangement in Grey and Black No. 1 is Whistler's portrait of his mother."
+  },
+  {
+    "id": "art_0242",
+    "language": "en",
+    "question": "A painting carries the words 'This is not a pipe'; who painted it?",
+    "options": {
+      "a": "Joan Miro",
+      "b": "Paul Klee",
+      "c": "Rene Magritte",
+      "d": "Salvador Dali"
+    },
+    "explanation": "Magritte set the sentence under a pipe image to question representation."
+  },
+  {
+    "id": "art_0243",
+    "language": "en",
+    "question": "A canvas of red, blue and yellow rectangles divided by black lines; whose style is this?",
+    "options": {
+      "a": "Piet Mondrian",
+      "b": "Paul Klee",
+      "c": "Josef Albers",
+      "d": "Wassily Kandinsky"
+    },
+    "explanation": "Mondrian reduced composition to straight lines and primary colours."
+  },
+  {
+    "id": "art_0244",
+    "language": "en",
+    "question": "Which American artist turned comic panels into large paintings with printing dots and thick outlines?",
+    "options": {
+      "a": "Andy Warhol",
+      "b": "Robert Rauschenberg",
+      "c": "Roy Lichtenstein",
+      "d": "Jasper Johns"
+    },
+    "explanation": "Lichtenstein enlarged comic frames and imitated print dots."
+  },
+  {
+    "id": "art_0245",
+    "language": "en",
+    "question": "A figure stands with his back to us on a rocky peak above a sea of fog; who painted it?",
+    "options": {
+      "a": "Auguste Renoir",
+      "b": "Caspar David Friedrich",
+      "c": "Camille Pissarro",
+      "d": "Alfred Sisley"
+    },
+    "explanation": "Wanderer above the Sea of Fog is a key German Romantic work."
+  },
+  {
+    "id": "art_0246",
+    "language": "en",
+    "question": "A painting shows a commander on a white horse crossing an Alpine pass with his army; which official painter of Napoleon made it?",
+    "options": {
+      "a": "Jean-Baptiste Chardin",
+      "b": "Antoine-Jean Gros",
+      "c": "Jacques-Louis David",
+      "d": "Francois Boucher"
+    },
+    "explanation": "David painted Napoleon Crossing the Alps as imperial painter."
+  },
+  {
+    "id": "art_0247",
+    "language": "en",
+    "question": "Which Dutch painter is known for quiet interior scenes lit by light from a side window?",
+    "options": {
+      "a": "Rembrandt",
+      "b": "Johannes Vermeer",
+      "c": "Jan Steen",
+      "d": "Frans Hals"
+    },
+    "explanation": "Vermeer built interiors around soft light from a window."
+  },
+  {
+    "id": "art_0248",
+    "language": "en",
+    "question": "Which colour system do offset printers use, based on cyan, magenta, yellow and black?",
+    "options": {
+      "a": "CMYK",
+      "b": "HSL",
+      "c": "RGB",
+      "d": "Pantone"
+    },
+    "explanation": "Commercial printing mixes the four CMYK inks; screens use RGB."
+  },
+  {
+    "id": "art_0249",
+    "language": "en",
+    "question": "Which paint dries fast into a plastic film that water cannot dissolve afterwards?",
+    "options": {
+      "a": "Oil",
+      "b": "Watercolour",
+      "c": "Gouache",
+      "d": "Acrylic"
+    },
+    "explanation": "Acrylic is water-based while wet and water-resistant once dry."
+  },
+  {
+    "id": "art_0250",
+    "language": "en",
+    "question": "What white coating is applied to canvas or wood before painting to prepare the surface?",
+    "options": {
+      "a": "Gesso",
+      "b": "Varnish",
+      "c": "Zinc white",
+      "d": "Wax"
+    },
+    "explanation": "Gesso primes the surface so paint sits evenly."
+  },
+  {
+    "id": "art_0251",
+    "language": "en",
+    "question": "What is the decorated wall niche in a mosque that marks the direction of prayer?",
+    "options": {
+      "a": "Iwan",
+      "b": "Crypt",
+      "c": "Minbar",
+      "d": "Mihrab"
+    },
+    "explanation": "The mihrab marks the qibla direction on the prayer wall."
+  },
+  {
+    "id": "art_0252",
+    "language": "en",
+    "question": "What is the circular stained-glass window on a Gothic cathedral facade called?",
+    "options": {
+      "a": "Mashrabiya",
+      "b": "Rose window",
+      "c": "Oculus",
+      "d": "Lancet"
+    },
+    "explanation": "A rose window is a circular stained-glass window in Gothic facades."
+  },
+  {
+    "id": "art_0253",
+    "language": "en",
+    "question": "Which decorative style of the 1920s used geometric shapes and gilded lines in buildings and furniture?",
+    "options": {
+      "a": "Baroque",
+      "b": "Art Nouveau",
+      "c": "Rococo",
+      "d": "Art Deco"
+    },
+    "explanation": "Art Deco combined geometry with luxurious materials."
+  },
+  {
+    "id": "art_0254",
+    "language": "en",
+    "question": "Which Amsterdam museum holds the largest collection of Rembrandt and Vermeer works?",
+    "options": {
+      "a": "Van Gogh Museum",
+      "b": "Mauritshuis",
+      "c": "Rijksmuseum",
+      "d": "Tate"
+    },
+    "explanation": "The Rijksmuseum holds The Night Watch and Vermeer works."
+  },
+  {
+    "id": "art_0255",
+    "language": "en",
+    "question": "Which oil is added to oil paint to slow drying and add gloss?",
+    "options": {
+      "a": "Coconut oil",
+      "b": "Turpentine",
+      "c": "Linseed oil",
+      "d": "Olive oil"
+    },
+    "explanation": "Linseed oil is the traditional drying oil in oil painting."
+  },
+  {
+    "id": "art_0256",
+    "language": "en",
+    "question": "What was the traditional binder in tempera paint before oil paints spread?",
+    "options": {
+      "a": "Egg yolk",
+      "b": "Milk casein",
+      "c": "Wax",
+      "d": "Gum arabic"
+    },
+    "explanation": "Egg tempera binds pigment with egg yolk."
+  },
+  {
+    "id": "art_0257",
+    "language": "en",
+    "question": "Which Greek architectural order has a capital decorated with acanthus leaves?",
+    "options": {
+      "a": "Doric",
+      "b": "Ionic",
+      "c": "Tuscan",
+      "d": "Corinthian"
+    },
+    "explanation": "The Corinthian capital is ringed with acanthus leaves."
+  },
+  {
+    "id": "art_0258",
+    "language": "en",
+    "question": "What curved stone support carries a Gothic cathedral roof load outward?",
+    "options": {
+      "a": "Timber pier",
+      "b": "Retaining wall",
+      "c": "Pointed arch",
+      "d": "Flying buttress"
+    },
+    "explanation": "Flying buttresses let Gothic walls rise with bigger windows."
+  },
+  {
+    "id": "art_0259",
+    "language": "en",
+    "question": "What is bronze casting with a wax model melted out and replaced by molten metal called?",
+    "options": {
+      "a": "Cold hammering",
+      "b": "Lost-wax casting",
+      "c": "Welding",
+      "d": "Sand casting"
+    },
+    "explanation": "Lost-wax casting replaces a burnt-out wax model with bronze."
+  },
+  {
+    "id": "art_0260",
+    "language": "en",
+    "question": "Which printmaking method bites a design into a metal plate with acid?",
+    "options": {
+      "a": "Screen printing",
+      "b": "Woodcut",
+      "c": "Etching",
+      "d": "Lithography"
+    },
+    "explanation": "Etching draws through a ground and bites the plate in acid."
+  },
+  {
+    "id": "art_0261",
+    "language": "en",
+    "question": "Which print process yields a single unique impression?",
+    "options": {
+      "a": "Serigraph",
+      "b": "Monotype",
+      "c": "Lithograph",
+      "d": "Etching"
+    },
+    "explanation": "A monotype prints once from a painted plate."
+  },
+  {
+    "id": "art_0262",
+    "language": "en",
+    "question": "Which 1960s movement reduced art to its simplest forms and industrial materials?",
+    "options": {
+      "a": "Minimalism",
+      "b": "Nouveau Realisme",
+      "c": "Abstract Expressionism",
+      "d": "Pop Art"
+    },
+    "explanation": "Minimalism pared works to basic forms and industrial materials."
+  },
+  {
+    "id": "art_0263",
+    "language": "en",
+    "question": "Which artistic current drew on Greece and Rome and rejected Rococo ornament before Romanticism?",
+    "options": {
+      "a": "Neoclassicism",
+      "b": "Fauvism",
+      "c": "Impressionism",
+      "d": "Symbolism"
+    },
+    "explanation": "Neoclassicism favoured clarity, symmetry and classical subjects."
+  },
+  {
+    "id": "art_0264",
+    "language": "en",
+    "question": "Which phase between the Renaissance and Baroque favoured elongated bodies and unnatural colour?",
+    "options": {
+      "a": "Neoclassicism",
+      "b": "Mannerism",
+      "c": "Impressionism",
+      "d": "Symbolism"
+    },
+    "explanation": "Mannerism stretched figures and crowded compositions."
+  },
+  {
+    "id": "art_0265",
+    "language": "en",
+    "question": "Which Russian movement tied art to industrial construction and design after 1917?",
+    "options": {
+      "a": "Constructivism",
+      "b": "Suprematism",
+      "c": "Dada",
+      "d": "Futurism"
+    },
+    "explanation": "Constructivists linked form to function in posters, objects and buildings."
+  },
+  {
+    "id": "art_0266",
+    "language": "en",
+    "question": "What are the lengthwise threads held taut on a loom called?",
+    "options": {
+      "a": "Weft",
+      "b": "Selvedge",
+      "c": "Warp",
+      "d": "Fringe"
+    },
+    "explanation": "Warp threads run lengthwise; weft crosses them."
+  },
+  {
+    "id": "art_0267",
+    "language": "en",
+    "question": "What are the realistic mummy portraits found in Roman-era Egypt called?",
+    "options": {
+      "a": "Beni Hasan murals",
+      "b": "Alexandria mosaics",
+      "c": "Fayum portraits",
+      "d": "Amarna reliefs"
+    },
+    "explanation": "Fayum portraits were painted in wax on wooden panels for mummies."
+  },
+  {
+    "id": "art_0268",
+    "language": "en",
+    "question": "What is the ancient Egyptian carving style that cuts figures into the stone surface instead of raising them?",
+    "options": {
+      "a": "High relief",
+      "b": "Sunken relief",
+      "c": "Openwork",
+      "d": "Damascening"
+    },
+    "explanation": "Sunken relief incises outlines below the flat surface."
   }
 ]
