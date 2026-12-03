@@ -34798,5 +34798,605 @@
       "d": "The bear"
     },
     "explanation": "Wolves live in packs and howl at night to communicate and mark hunting grounds."
+  },
+  {
+    "id": "science_0170",
+    "language": "en",
+    "question": "Which device is connected in series to measure a circuit's current?",
+    "options": {
+      "a": "Ohmmeter",
+      "b": "Ammeter",
+      "c": "Voltmeter",
+      "d": "Barometer"
+    },
+    "explanation": "An ammeter measures current in amperes and is connected in series."
+  },
+  {
+    "id": "science_0171",
+    "language": "en",
+    "question": "Which instrument measures the potential difference between two points in a circuit?",
+    "options": {
+      "a": "Voltmeter",
+      "b": "Ammeter",
+      "c": "Thermometer",
+      "d": "Scale"
+    },
+    "explanation": "A voltmeter measures potential difference in volts and is connected in parallel."
+  },
+  {
+    "id": "science_0172",
+    "language": "en",
+    "question": "Which state of matter has neither fixed shape nor fixed volume?",
+    "options": {
+      "a": "Liquid",
+      "b": "Solid",
+      "c": "Gas",
+      "d": "Plasma"
+    },
+    "explanation": "A gas takes the shape and volume of its container because its molecules are far apart and move freely."
+  },
+  {
+    "id": "science_0173",
+    "language": "en",
+    "question": "What is the change of vapour into water droplets on cooling called?",
+    "options": {
+      "a": "Melting",
+      "b": "Condensation",
+      "c": "Sublimation",
+      "d": "Evaporation"
+    },
+    "explanation": "Condensation turns vapour into liquid on cooling, forming dew and window droplets."
+  },
+  {
+    "id": "science_0174",
+    "language": "en",
+    "question": "Which part of the eye controls how much light enters?",
+    "options": {
+      "a": "The retina",
+      "b": "The cornea",
+      "c": "The pupil",
+      "d": "The optic nerve"
+    },
+    "explanation": "The pupil widens and narrows with the iris to control light entering the eye."
+  },
+  {
+    "id": "science_0175",
+    "language": "en",
+    "question": "Which organ covers the whole body and protects it from germs?",
+    "options": {
+      "a": "The cartilage",
+      "b": "The muscles",
+      "c": "The blood",
+      "d": "The skin"
+    },
+    "explanation": "The skin is the body's largest organ, guarding against germs and regulating heat."
+  },
+  {
+    "id": "science_0176",
+    "language": "en",
+    "question": "How many chambers does the human heart contain?",
+    "options": {
+      "a": "Five",
+      "b": "Four",
+      "c": "Three",
+      "d": "Two"
+    },
+    "explanation": "The heart has four chambers, two atria and two ventricles, pumping blood to lungs and body."
+  },
+  {
+    "id": "science_0177",
+    "language": "en",
+    "question": "Which bone protects the brain from injury?",
+    "options": {
+      "a": "The vertebrae",
+      "b": "The ribs",
+      "c": "The collarbone",
+      "d": "The skull"
+    },
+    "explanation": "The skull is the bony case around the brain that protects it from impacts."
+  },
+  {
+    "id": "science_0178",
+    "language": "en",
+    "question": "What kind of energy does a battery produce?",
+    "options": {
+      "a": "Sound energy",
+      "b": "Nuclear energy",
+      "c": "Electrical energy",
+      "d": "Light energy"
+    },
+    "explanation": "A battery converts stored chemical energy into electrical energy."
+  },
+  {
+    "id": "science_0179",
+    "language": "en",
+    "question": "Which plant's roots are used to make sugar?",
+    "options": {
+      "a": "Maize",
+      "b": "Rice",
+      "c": "Wheat",
+      "d": "Sugar beet"
+    },
+    "explanation": "Sugar comes from sugar beet roots and sugar cane stems."
+  },
+  {
+    "id": "science_0180",
+    "language": "en",
+    "question": "Which gas is needed for a candle to keep burning?",
+    "options": {
+      "a": "Nitrogen",
+      "b": "Carbon dioxide",
+      "c": "Helium",
+      "d": "Oxygen"
+    },
+    "explanation": "Burning needs oxygen, and the flame goes out when air is cut off."
+  },
+  {
+    "id": "science_0181",
+    "language": "en",
+    "question": "What speeds up a chemical reaction without being used up?",
+    "options": {
+      "a": "A solution",
+      "b": "A catalyst",
+      "c": "A reactant",
+      "d": "A solvent"
+    },
+    "explanation": "A catalyst speeds a reaction and comes out unchanged, widely used in industry."
+  },
+  {
+    "id": "science_0182",
+    "language": "en",
+    "question": "Which scale expresses how acidic or basic a solution is?",
+    "options": {
+      "a": "The temperature scale",
+      "b": "The pressure gauge",
+      "c": "The density scale",
+      "d": "The pH scale"
+    },
+    "explanation": "The pH scale runs from 0 to 14 and shows acidity or alkalinity."
+  },
+  {
+    "id": "science_0183",
+    "language": "en",
+    "question": "Which unit measures mass in the SI system?",
+    "options": {
+      "a": "The metre",
+      "b": "The kilogram",
+      "c": "The litre",
+      "d": "The second"
+    },
+    "explanation": "The kilogram is the SI unit of mass, while the litre measures volume."
+  },
+  {
+    "id": "science_0184",
+    "language": "en",
+    "question": "What are rocks formed by cooling lava called?",
+    "options": {
+      "a": "Igneous rocks",
+      "b": "Limestone",
+      "c": "Sedimentary rocks",
+      "d": "Metamorphic rocks"
+    },
+    "explanation": "Igneous rocks form when magma or lava cools, such as basalt and granite."
+  },
+  {
+    "id": "science_0185",
+    "language": "en",
+    "question": "Which red liquid carries food and oxygen to the body's cells?",
+    "options": {
+      "a": "Sweat",
+      "b": "Blood",
+      "c": "Seminal plasma",
+      "d": "Lymph"
+    },
+    "explanation": "Blood carries oxygen and nutrients and removes waste, about 7% of body weight."
+  },
+  {
+    "id": "science_0186",
+    "language": "en",
+    "question": "Which instrument measures relative humidity in the air?",
+    "options": {
+      "a": "Hygrometer",
+      "b": "Thermometer",
+      "c": "Barometer",
+      "d": "Anemometer"
+    },
+    "explanation": "A hygrometer measures air humidity, while a barometer measures air pressure."
+  },
+  {
+    "id": "science_0187",
+    "language": "en",
+    "question": "Which instrument measures wind speed?",
+    "options": {
+      "a": "Hygrometer",
+      "b": "Anemometer",
+      "c": "Voltmeter",
+      "d": "Ruler"
+    },
+    "explanation": "An anemometer measures wind speed and is used at weather stations and wind farms."
+  },
+  {
+    "id": "science_0188",
+    "language": "en",
+    "question": "Where does most of a plant's food-making take place?",
+    "options": {
+      "a": "The seed",
+      "b": "The leaf",
+      "c": "The stem",
+      "d": "The root"
+    },
+    "explanation": "The leaf is the plant's food factory, holding the chlorophyll that absorbs light."
+  },
+  {
+    "id": "science_0189",
+    "language": "en",
+    "question": "Which hormone regulates the body's water balance and acts on the kidneys?",
+    "options": {
+      "a": "Thyroxine",
+      "b": "Aldosterone",
+      "c": "Insulin",
+      "d": "Adrenaline"
+    },
+    "explanation": "Aldosterone from the adrenal cortex regulates water and salt balance with the kidneys."
+  },
+  {
+    "id": "science_0190",
+    "language": "en",
+    "question": "Which organ makes bile to help digest fats?",
+    "options": {
+      "a": "The spleen",
+      "b": "The liver",
+      "c": "The pancreas",
+      "d": "The stomach"
+    },
+    "explanation": "The liver makes bile, stored in the gallbladder, to help digest fats."
+  },
+  {
+    "id": "science_0191",
+    "language": "en",
+    "question": "Which vitamin deficiency causes rickets in children?",
+    "options": {
+      "a": "Vitamin D",
+      "b": "Vitamin A",
+      "c": "Vitamin B12",
+      "d": "Vitamin C"
+    },
+    "explanation": "Vitamin D helps absorb calcium, and its lack causes rickets in children."
+  },
+  {
+    "id": "science_0192",
+    "language": "en",
+    "question": "Which type of blood cell attacks microbes inside the body?",
+    "options": {
+      "a": "Platelets",
+      "b": "White blood cells",
+      "c": "Plasma",
+      "d": "Red blood cells"
+    },
+    "explanation": "White blood cells are part of immunity, attacking germs and making antibodies."
+  },
+  {
+    "id": "science_0193",
+    "language": "en",
+    "question": "Which brain part controls breathing and heartbeat without conscious thought?",
+    "options": {
+      "a": "The medulla oblongata",
+      "b": "The cerebellum",
+      "c": "The frontal lobe",
+      "d": "The cerebrum"
+    },
+    "explanation": "The medulla in the brainstem controls breathing, heartbeat and blood pressure automatically."
+  },
+  {
+    "id": "science_0194",
+    "language": "en",
+    "question": "Which mineral builds bones and is plentiful in milk?",
+    "options": {
+      "a": "Zinc",
+      "b": "Sodium",
+      "c": "Calcium",
+      "d": "Iron"
+    },
+    "explanation": "Calcium builds bones and teeth, and milk is among its richest food sources."
+  },
+  {
+    "id": "science_0195",
+    "language": "en",
+    "question": "What is the process by which a larva becomes an adult insect through stages?",
+    "options": {
+      "a": "Cell division",
+      "b": "Reproduction",
+      "c": "Complete metamorphosis",
+      "d": "Migration"
+    },
+    "explanation": "Complete metamorphosis runs egg, larva, pupa, adult, as in butterflies."
+  },
+  {
+    "id": "science_0196",
+    "language": "en",
+    "question": "Which lens type converges light and is used in a magnifying glass?",
+    "options": {
+      "a": "A flat lens",
+      "b": "A convex lens",
+      "c": "A concave lens",
+      "d": "A biconcave lens"
+    },
+    "explanation": "A convex lens converges light and magnifies nearby objects, used in magnifiers and glasses."
+  },
+  {
+    "id": "science_0197",
+    "language": "en",
+    "question": "What is the splitting of white light into colours through a prism called?",
+    "options": {
+      "a": "Sound deflection",
+      "b": "Reflection",
+      "c": "Dispersion of light",
+      "d": "Absorption"
+    },
+    "explanation": "A prism splits white light into spectrum colours because each colour bends at a different angle."
+  },
+  {
+    "id": "science_0198",
+    "language": "en",
+    "question": "Which of Newton's laws says every action has an equal and opposite reaction?",
+    "options": {
+      "a": "The law of gravitation",
+      "b": "The third law",
+      "c": "The second law",
+      "d": "The first law"
+    },
+    "explanation": "Newton's third law explains a rocket pushing gas back to move forward."
+  },
+  {
+    "id": "science_0199",
+    "language": "en",
+    "question": "Which planet has the most discovered moons so far?",
+    "options": {
+      "a": "Jupiter",
+      "b": "Saturn",
+      "c": "Neptune",
+      "d": "Uranus"
+    },
+    "explanation": "Saturn has more than 140 discovered moons, the most of any planet."
+  },
+  {
+    "id": "science_0200",
+    "language": "en",
+    "question": "Which star lies about 4.2 light years from Earth?",
+    "options": {
+      "a": "Proxima Centauri",
+      "b": "Sirius",
+      "c": "Canopus",
+      "d": "Polaris"
+    },
+    "explanation": "Proxima Centauri is the nearest star after the Sun, about 4.2 light years away."
+  },
+  {
+    "id": "science_0201",
+    "language": "en",
+    "question": "How long does sunlight take to reach Earth?",
+    "options": {
+      "a": "About an hour",
+      "b": "About one second",
+      "c": "About 8 minutes",
+      "d": "About a day"
+    },
+    "explanation": "Sunlight crosses 150 million km to Earth in about 8 minutes 20 seconds."
+  },
+  {
+    "id": "science_0202",
+    "language": "en",
+    "question": "What belt lies between the orbits of Mars and Jupiter?",
+    "options": {
+      "a": "The asteroid belt",
+      "b": "The Van Allen belt",
+      "c": "The Kuiper belt",
+      "d": "The Orion belt"
+    },
+    "explanation": "The asteroid belt between Mars and Jupiter holds millions of small rocky bodies."
+  },
+  {
+    "id": "science_0203",
+    "language": "en",
+    "question": "Which kind of star can end as a black hole when it collapses?",
+    "options": {
+      "a": "The Sun",
+      "b": "Red dwarfs",
+      "c": "Moons",
+      "d": "Massive stars"
+    },
+    "explanation": "Very massive stars may collapse into a black hole after a supernova."
+  },
+  {
+    "id": "science_0204",
+    "language": "en",
+    "question": "What is the farthest point the Moon reaches in its orbit around Earth?",
+    "options": {
+      "a": "Equinox",
+      "b": "Apogee",
+      "c": "Eclipse",
+      "d": "Perigee"
+    },
+    "explanation": "Apogee is the farthest orbital point, perigee the nearest."
+  },
+  {
+    "id": "science_0205",
+    "language": "en",
+    "question": "Which principle says a particle's position and momentum cannot both be known precisely?",
+    "options": {
+      "a": "Archimedes' principle",
+      "b": "The uncertainty principle",
+      "c": "The symmetry principle",
+      "d": "Pascal's principle"
+    },
+    "explanation": "Heisenberg's uncertainty principle says precision in position increases uncertainty in momentum."
+  },
+  {
+    "id": "science_0206",
+    "language": "en",
+    "question": "Which elementary particle carries the electromagnetic force?",
+    "options": {
+      "a": "The photon",
+      "b": "The proton",
+      "c": "The electron",
+      "d": "The neutron"
+    },
+    "explanation": "The photon, the particle of light, carries the electromagnetic force between charged particles."
+  },
+  {
+    "id": "science_0207",
+    "language": "en",
+    "question": "Which bond joins two hydrogen atoms and one oxygen atom in a water molecule?",
+    "options": {
+      "a": "A covalent bond",
+      "b": "An ionic bond",
+      "c": "A hydrogen bond",
+      "d": "A metallic bond"
+    },
+    "explanation": "Water atoms are joined by covalent bonds sharing electrons, while molecules attract by hydrogen bonds."
+  },
+  {
+    "id": "science_0208",
+    "language": "en",
+    "question": "Which nucleic acid carries the genetic code from the nucleus to the ribosome?",
+    "options": {
+      "a": "Messenger RNA",
+      "b": "Lipid",
+      "c": "Protein",
+      "d": "DNA"
+    },
+    "explanation": "Messenger RNA carries a copy of the code from the nucleus to the ribosome to build protein."
+  },
+  {
+    "id": "science_0209",
+    "language": "en",
+    "question": "Which cell organelle assembles proteins from amino acids?",
+    "options": {
+      "a": "The mitochondrion",
+      "b": "The endoplasmic reticulum",
+      "c": "The lysosome",
+      "d": "The ribosome"
+    },
+    "explanation": "The ribosome reads the code and links amino acids into a protein chain."
+  },
+  {
+    "id": "science_0210",
+    "language": "en",
+    "question": "What process copies the genetic material before cell division?",
+    "options": {
+      "a": "Replication",
+      "b": "Meiosis",
+      "c": "Mutation",
+      "d": "Cloning"
+    },
+    "explanation": "Before division, DNA replicates so each new cell gets a complete copy."
+  },
+  {
+    "id": "science_0211",
+    "language": "en",
+    "question": "Which carbon isotope is used to date old organic material?",
+    "options": {
+      "a": "Carbon-14",
+      "b": "Potassium-40",
+      "c": "Carbon-12",
+      "d": "Uranium-235"
+    },
+    "explanation": "Carbon-14 is radioactive and dates organic material back roughly 50,000 years."
+  },
+  {
+    "id": "science_0212",
+    "language": "en",
+    "question": "What is the liquid iron-nickel layer inside Earth called?",
+    "options": {
+      "a": "The inner core",
+      "b": "The crust",
+      "c": "The outer core",
+      "d": "The mantle"
+    },
+    "explanation": "The outer core is liquid iron and nickel, and its motion generates Earth's magnetic field."
+  },
+  {
+    "id": "science_0213",
+    "language": "en",
+    "question": "Which theory holds that the continents were once one mass and drifted apart?",
+    "options": {
+      "a": "Quantum theory",
+      "b": "Evolution",
+      "c": "Continental drift",
+      "d": "The Big Bang"
+    },
+    "explanation": "Wegener's continental drift became the basis of plate tectonics."
+  },
+  {
+    "id": "science_0214",
+    "language": "en",
+    "question": "Which bond forms between two oppositely charged ions by electric attraction?",
+    "options": {
+      "a": "A hydrogen bond",
+      "b": "An ionic bond",
+      "c": "A covalent bond",
+      "d": "A metallic bond"
+    },
+    "explanation": "An ionic bond attracts a positive ion to a negative one, as in table salt."
+  },
+  {
+    "id": "science_0215",
+    "language": "en",
+    "question": "Which force lifts a body in a fluid and equals the weight of displaced fluid?",
+    "options": {
+      "a": "Friction",
+      "b": "Buoyancy",
+      "c": "Magnetic attraction",
+      "d": "Tension"
+    },
+    "explanation": "Buoyancy explains floating ships and balloons, known as Archimedes' principle."
+  },
+  {
+    "id": "science_0216",
+    "language": "en",
+    "question": "Which digestive organ absorbs most water from waste before it leaves the body?",
+    "options": {
+      "a": "The oesophagus",
+      "b": "The stomach",
+      "c": "The large intestine",
+      "d": "The small intestine"
+    },
+    "explanation": "The large intestine absorbs water and salts, turning waste into firm stool."
+  },
+  {
+    "id": "science_0217",
+    "language": "en",
+    "question": "Which quantity is measured in ohms and expresses a material's opposition to current?",
+    "options": {
+      "a": "Electrical resistance",
+      "b": "Power",
+      "c": "Current",
+      "d": "Voltage"
+    },
+    "explanation": "Resistance, in ohms, sets how strongly a material opposes current."
+  },
+  {
+    "id": "science_0218",
+    "language": "en",
+    "question": "Which unit measures the noise level of a crowded place?",
+    "options": {
+      "a": "The joule",
+      "b": "The newton",
+      "c": "The decibel",
+      "d": "The ohm"
+    },
+    "explanation": "The decibel measures sound intensity, and noise above 85 dB can damage hearing."
+  },
+  {
+    "id": "science_0219",
+    "language": "en",
+    "question": "What is the warming of Earth's surface caused by heat-trapping gases called?",
+    "options": {
+      "a": "Acid rain",
+      "b": "The ozone hole",
+      "c": "Temperature inversion",
+      "d": "The greenhouse effect"
+    },
+    "explanation": "The greenhouse effect comes from gases such as carbon dioxide and methane trapping heat."
   }
 ]

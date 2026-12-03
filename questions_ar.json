@@ -99041,5 +99041,1755 @@
     "tags": [
       "animals"
     ]
+  },
+  {
+    "id": "science_0170",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الأداة التي تُوصل على التوالي لقياس تيار الدائرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأوميتر"
+      },
+      {
+        "id": "b",
+        "text": "الأمبيرمتر"
+      },
+      {
+        "id": "c",
+        "text": "الفولتميتر"
+      },
+      {
+        "id": "d",
+        "text": "البارومتر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأمبيرمتر يقيس شدة التيار بالأمبير ويُوصل على التوالي في الدائرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0171",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقيس فرق الجهد بين نقطتين في دائرة كهربائية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفولتميتر"
+      },
+      {
+        "id": "b",
+        "text": "الأمبيرمتر"
+      },
+      {
+        "id": "c",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "d",
+        "text": "الميزان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الفولتميتر يقيس فرق الجهد بالفولت ويُوصل على التوازي بين النقطتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0172",
+    "category_id": "science",
+    "subcategory_id": "matter",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حالة للمادة ليس لها شكل ثابت ولا حجم ثابت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السائل"
+      },
+      {
+        "id": "b",
+        "text": "الصلب"
+      },
+      {
+        "id": "c",
+        "text": "الغاز"
+      },
+      {
+        "id": "d",
+        "text": "البلازما"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الغاز يأخذ شكل الوعاء وحجمه، لأنه جزيئاته متباعدة وحركتها حرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "matter"
+    ]
+  },
+  {
+    "id": "science_0173",
+    "category_id": "science",
+    "subcategory_id": "matter",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي تحول البخار إلى قطرات ماء عند التبريد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الانصهار"
+      },
+      {
+        "id": "b",
+        "text": "التكثف"
+      },
+      {
+        "id": "c",
+        "text": "التسامي"
+      },
+      {
+        "id": "d",
+        "text": "التبخر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التكثف تحول البخار إلى سائل عند التبريد، وهو سبب تكوّن الندى وقطرات النافذة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "matter"
+    ]
+  },
+  {
+    "id": "science_0174",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي جزء من العين يتحكم في كمية الضوء الداخلة إليها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشبكية"
+      },
+      {
+        "id": "b",
+        "text": "القرنية"
+      },
+      {
+        "id": "c",
+        "text": "البؤبؤ"
+      },
+      {
+        "id": "d",
+        "text": "العصب البصري"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البؤبؤ فتحة تتسع وتضيق بفعل القزحية لتنظيم كمية الضوء الداخلة للعين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0175",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العضو الذي يغطي الجسم كله ويحميه من الجراثيم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغضاريف"
+      },
+      {
+        "id": "b",
+        "text": "العضلات"
+      },
+      {
+        "id": "c",
+        "text": "الدم"
+      },
+      {
+        "id": "d",
+        "text": "الجلد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الجلد أكبر أعضاء الجسم، ويحمي من الجراثيم وينظم الحرارة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0176",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم حجرة يحتوي عليها القلب البشري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خمس"
+      },
+      {
+        "id": "b",
+        "text": "أربع"
+      },
+      {
+        "id": "c",
+        "text": "ثلاث"
+      },
+      {
+        "id": "d",
+        "text": "اثنتان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "للقلب أربع حجرات: أذينان وبطينان، تعمل على ضخ الدم إلى الرئتين وبقية الجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0177",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عظمة تحمي الدماغ من الإصابات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفقرات"
+      },
+      {
+        "id": "b",
+        "text": "الضلوع"
+      },
+      {
+        "id": "c",
+        "text": "عظمة الترقوة"
+      },
+      {
+        "id": "d",
+        "text": "الجمجمة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الجمجمة صندوق عظمي يحيط بالدماغ ويحميه من الصدمات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0178",
+    "category_id": "science",
+    "subcategory_id": "energy",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الطاقة تنتجه البطارية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "طاقة صوتية"
+      },
+      {
+        "id": "b",
+        "text": "طاقة نووية"
+      },
+      {
+        "id": "c",
+        "text": "طاقة كهربائية"
+      },
+      {
+        "id": "d",
+        "text": "طاقة ضوئية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البطارية تحوّل الطاقة الكيميائية المخزنة فيها إلى طاقة كهربائية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "energy"
+    ]
+  },
+  {
+    "id": "science_0179",
+    "category_id": "science",
+    "subcategory_id": "plants",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نبات تُستخدم جذوره لصنع السكر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الذرة"
+      },
+      {
+        "id": "b",
+        "text": "الأرز"
+      },
+      {
+        "id": "c",
+        "text": "القمح"
+      },
+      {
+        "id": "d",
+        "text": "بنجر السكر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يُستخرج السكر من جذور بنجر السكر ومن سيقان قصب السكر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "science_0180",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي غاز يلزم لاستمرار احتراق الشمعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيتروجين"
+      },
+      {
+        "id": "b",
+        "text": "ثاني أكسيد الكربون"
+      },
+      {
+        "id": "c",
+        "text": "الهيليوم"
+      },
+      {
+        "id": "d",
+        "text": "الأكسجين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الاحتراق يحتاج أكسجينًا، وينطفئ اللهب عند عزله عن الهواء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0181",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المادة التي تُسرّع التفاعل الكيميائي دون أن تُستهلك فيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحلول"
+      },
+      {
+        "id": "b",
+        "text": "الحفّاز"
+      },
+      {
+        "id": "c",
+        "text": "المتفاعل"
+      },
+      {
+        "id": "d",
+        "text": "المذيب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الحفّاز يزيد سرعة التفاعل ويخرج منه دون تغيير، ويُستخدم في الصناعة على نطاق واسع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0182",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مقياس يُستخدم للتعبير عن حموضة المحلول أو قاعديته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مقياس الحرارة"
+      },
+      {
+        "id": "b",
+        "text": "مقياس الضغط"
+      },
+      {
+        "id": "c",
+        "text": "مقياس الكثافة"
+      },
+      {
+        "id": "d",
+        "text": "مقياس pH"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مقياس pH من 0 إلى 14 يحدد حموضة المحلول أو قاعديته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0183",
+    "category_id": "science",
+    "subcategory_id": "measurement",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي وحدة تُستخدم لقياس الكتلة في النظام الدولي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المتر"
+      },
+      {
+        "id": "b",
+        "text": "الكيلوغرام"
+      },
+      {
+        "id": "c",
+        "text": "اللتر"
+      },
+      {
+        "id": "d",
+        "text": "الثانية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكيلوغرام وحدة الكتلة في النظام الدولي، أما اللتر فيقيس الحجم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "measurement"
+    ]
+  },
+  {
+    "id": "science_0184",
+    "category_id": "science",
+    "subcategory_id": "geology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الصخور الناتجة عن تبريد الحمم البركانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصخور النارية"
+      },
+      {
+        "id": "b",
+        "text": "الصخور الجيرية"
+      },
+      {
+        "id": "c",
+        "text": "الصخور الرسوبية"
+      },
+      {
+        "id": "d",
+        "text": "الصخور المتحولة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الصخور النارية تتكون بتبريد الصهارة أو الحمم، مثل البازلت والغرانيت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geology"
+    ]
+  },
+  {
+    "id": "science_0185",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم السائل الأحمر الذي ينقل الغذاء والأكسجين إلى خلايا الجسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العرق"
+      },
+      {
+        "id": "b",
+        "text": "الدم"
+      },
+      {
+        "id": "c",
+        "text": "البلازما المنوية"
+      },
+      {
+        "id": "d",
+        "text": "الليمف"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الدم سائل ينقل الأكسجين والغذاء وينقل الفضلات، ويشكل نحو 7% من وزن الجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0186",
+    "category_id": "science",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقيس الرطوبة النسبية في الهواء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهيغرومتر"
+      },
+      {
+        "id": "b",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "c",
+        "text": "البارومتر"
+      },
+      {
+        "id": "d",
+        "text": "الأنيمومتر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الهيغرومتر يقيس رطوبة الهواء، والبارومتر يقيس الضغط الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "science_0187",
+    "category_id": "science",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقيس سرعة الرياح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهيغرومتر"
+      },
+      {
+        "id": "b",
+        "text": "الأنيمومتر"
+      },
+      {
+        "id": "c",
+        "text": "الفولتميتر"
+      },
+      {
+        "id": "d",
+        "text": "المسطرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأنيمومتر جهاز يقيس سرعة الرياح، ويُستخدم في محطات الأرصاد ومزارع الرياح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "science_0188",
+    "category_id": "science",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أين تحدث معظم عملية صنع الغذاء داخل النبات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البذرة"
+      },
+      {
+        "id": "b",
+        "text": "الورقة"
+      },
+      {
+        "id": "c",
+        "text": "الساق"
+      },
+      {
+        "id": "d",
+        "text": "الجذر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الورقة هي المصنع الغذائي للنبات، إذ تحتوي على الكلوروفيل الذي يمتص الضوء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "science_0189",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الهرمون الذي ينظم كمية الماء في الجسم وتفرزه الكلى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثيروكسين"
+      },
+      {
+        "id": "b",
+        "text": "الألدوستيرون"
+      },
+      {
+        "id": "c",
+        "text": "الأنسولين"
+      },
+      {
+        "id": "d",
+        "text": "الأدرينالين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الألدوستيرون هرمون تفرزه قشرة الكظرية وينظم توازن الماء والأملاح مع الكلى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0190",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي عضو يفرز الصفراء للمساعدة في هضم الدهون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطحال"
+      },
+      {
+        "id": "b",
+        "text": "الكبد"
+      },
+      {
+        "id": "c",
+        "text": "البنكرياس"
+      },
+      {
+        "id": "d",
+        "text": "المعدة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكبد يفرز الصفراء التي تُخزن في الحوصلة الصفراوية وتساعد على هضم الدهون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0191",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي فيتامين يسبب نقصه لدى الأطفال مرض الكساح ولين العظام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيتامين د"
+      },
+      {
+        "id": "b",
+        "text": "فيتامين A"
+      },
+      {
+        "id": "c",
+        "text": "فيتامين B12"
+      },
+      {
+        "id": "d",
+        "text": "فيتامين C"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فيتامين د يساعد على امتصاص الكالسيوم، ونقصه يسبب الكساح عند الأطفال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0192",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من كريات الدم يهاجم الميكروبات داخل الجسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصفائح الدموية"
+      },
+      {
+        "id": "b",
+        "text": "الكريات البيضاء"
+      },
+      {
+        "id": "c",
+        "text": "البلازما"
+      },
+      {
+        "id": "d",
+        "text": "الكريات الحمراء"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكريات البيضاء جزء من جهاز المناعة، تهاجم الجراثيم وتنتج الأجسام المضادة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0193",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي جزء من الدماغ ينظم التنفس ونبض القلب دون تفكير واعٍ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النخاع المستطيل"
+      },
+      {
+        "id": "b",
+        "text": "المخيخ"
+      },
+      {
+        "id": "c",
+        "text": "الفص الجبهي"
+      },
+      {
+        "id": "d",
+        "text": "المخ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "النخاع المستطيل في جذع الدماغ يتحكم في التنفس ونبض القلب وضغط الدم تلقائيًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0194",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي عنصر معدني ضروري لبناء العظام ويوجد بكثرة في الحليب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الزنك"
+      },
+      {
+        "id": "b",
+        "text": "الصوديوم"
+      },
+      {
+        "id": "c",
+        "text": "الكالسيوم"
+      },
+      {
+        "id": "d",
+        "text": "الحديد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الكالسيوم يبني العظام والأسنان، والحليب من أغنى مصادره الغذائية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0195",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العملية التي تتحول بها اليرقة إلى حشرة كاملة عبر مراحل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الانقسام"
+      },
+      {
+        "id": "b",
+        "text": "التكاثر"
+      },
+      {
+        "id": "c",
+        "text": "التحول الكامل"
+      },
+      {
+        "id": "d",
+        "text": "الهجرة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التحول الكامل يمر بأربع مراحل: بيضة ثم يرقة ثم عذراء ثم حشرة كاملة، كما في الفراشة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0196",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من العدسات يجمع الضوء ويُستخدم في المكبّرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العدسة المستوية"
+      },
+      {
+        "id": "b",
+        "text": "العدسة المحدبة"
+      },
+      {
+        "id": "c",
+        "text": "العدسة المقعرة"
+      },
+      {
+        "id": "d",
+        "text": "العدسة المزدوجة المقعرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "العدسة المحدبة تجمع الضوء وتكبّر الأجسام القريبة، وتُستخدم في المكبرة والنظارات الطبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0197",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الظاهرة التي ينفصل بها الضوء الأبيض إلى ألوانه عند مروره في موشور؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "انحراف الصوت"
+      },
+      {
+        "id": "b",
+        "text": "انعكاس الضوء"
+      },
+      {
+        "id": "c",
+        "text": "تشتت الضوء"
+      },
+      {
+        "id": "d",
+        "text": "امتصاص الضوء"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الموشور يفصل الضوء الأبيض إلى ألوان الطيف لأن كل لون ينكسر بزاوية مختلفة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0198",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي قانون لنيوتن ينص على أن لكل فعل رد فعل مساويًا له في المقدار ومضادًا في الاتجاه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قانون الجذب العام"
+      },
+      {
+        "id": "b",
+        "text": "القانون الثالث"
+      },
+      {
+        "id": "c",
+        "text": "القانون الثاني"
+      },
+      {
+        "id": "d",
+        "text": "القانون الأول"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "القانون الثالث لنيوتن يفسر دفع الصاروخ للغازات للخلف فيتقدم للأمام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0199",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي كوكب يمتلك أكبر عدد من الأقمار المكتشفة حتى الآن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المشتري"
+      },
+      {
+        "id": "b",
+        "text": "زحل"
+      },
+      {
+        "id": "c",
+        "text": "نبتون"
+      },
+      {
+        "id": "d",
+        "text": "أورانوس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "زحل يتجاوز عدد أقماره المكتشفة 140 قمرًا، وهو أكبر عدد بين كواكب المجموعة الشمسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0200",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما النجم الذي يبعد عن الأرض نحو 4.2 سنة ضوئية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بروكسيما سنتوري"
+      },
+      {
+        "id": "b",
+        "text": "سيريوس"
+      },
+      {
+        "id": "c",
+        "text": "الشعرى اليمانية"
+      },
+      {
+        "id": "d",
+        "text": "نجم الشمال"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بروكسيما سنتوري أقرب نجم بعد الشمس، ويبعد نحو 4.2 سنة ضوئية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0201",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم يستغرق ضوء الشمس حتى يصل إلى الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نحو ساعة"
+      },
+      {
+        "id": "b",
+        "text": "نحو ثانية واحدة"
+      },
+      {
+        "id": "c",
+        "text": "نحو 8 دقائق"
+      },
+      {
+        "id": "d",
+        "text": "نحو يوم كامل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يقطع ضوء الشمس 150 مليون كيلومتر إلى الأرض في نحو 8 دقائق و20 ثانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0202",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحزام الذي يقع بين مداري المريخ والمشتري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حزام الكويكبات"
+      },
+      {
+        "id": "b",
+        "text": "حزام فان ألن"
+      },
+      {
+        "id": "c",
+        "text": "حزام كايبر"
+      },
+      {
+        "id": "d",
+        "text": "حزام أوريون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "حزام الكويكبات منطقة بين المريخ والمشتري تضم ملايين الصخور الصغيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0203",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من النجوم ينتهي به الأمر إلى ثقب أسود عند انهياره؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشمس"
+      },
+      {
+        "id": "b",
+        "text": "النجوم القزمة الحمراء"
+      },
+      {
+        "id": "c",
+        "text": "الأقمار"
+      },
+      {
+        "id": "d",
+        "text": "النجوم الضخمة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "النجوم فائقة الضخامة قد تنهار في نهاية عمرها إلى ثقب أسود بعد انفجار السوبرنوفا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0204",
+    "category_id": "science",
+    "subcategory_id": "astronomy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أبعد نقطة يصل إليها القمر في مداره حول الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاعتدال"
+      },
+      {
+        "id": "b",
+        "text": "الأوج"
+      },
+      {
+        "id": "c",
+        "text": "الكسوف"
+      },
+      {
+        "id": "d",
+        "text": "الحضيض"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأوج أبعد نقطة في مدار القمر عن الأرض، والحضيض أقرب نقطة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "astronomy"
+    ]
+  },
+  {
+    "id": "science_0205",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المبدأ الذي ينص على استحالة تحديد موضع الجسيم وسرعته بدقة تامة معًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مبدأ أرخميدس"
+      },
+      {
+        "id": "b",
+        "text": "مبدأ عدم اليقين"
+      },
+      {
+        "id": "c",
+        "text": "مبدأ التناظر"
+      },
+      {
+        "id": "d",
+        "text": "مبدأ باسكال"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مبدأ عدم اليقين لهايزنبرغ يقول إن دقة تحديد الموضع تزيد عدم اليقين في السرعة والعكس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0206",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي جسيم أولي يُعد حامل القوة الكهرومغناطيسية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفوتون"
+      },
+      {
+        "id": "b",
+        "text": "البروتون"
+      },
+      {
+        "id": "c",
+        "text": "الإلكترون"
+      },
+      {
+        "id": "d",
+        "text": "النيوترون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الفوتون جسيم الضوء وحامل القوة الكهرومغناطيسية بين الجسيمات المشحونة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0207",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نوع من الروابط يجمع ذرتي هيدروجين وذرة أكسجين في جزيء الماء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرابطة التساهمية"
+      },
+      {
+        "id": "b",
+        "text": "الرابطة الأيونية"
+      },
+      {
+        "id": "c",
+        "text": "الرابطة الهيدروجينية"
+      },
+      {
+        "id": "d",
+        "text": "الرابطة الفلزية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "في الماء ترتبط الذرات بروابط تساهمية تشارك فيها الإلكترونات، أما الجزيئات فيجمعها ترابط هيدروجيني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0208",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حمض نووي ينقل الشيفرة الوراثية من النواة إلى الريبوسوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحمض النووي الريبوزي المرسال"
+      },
+      {
+        "id": "b",
+        "text": "الليبيد"
+      },
+      {
+        "id": "c",
+        "text": "البروتين"
+      },
+      {
+        "id": "d",
+        "text": "الحمض النووي منزوع الأكسجين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الحمض النووي الريبوزي المرسال (mRNA) ينقل نسخة الشيفرة من النواة إلى الريبوسوم لتصنيع البروتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0209",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عضية في الخلية تجمّع البروتينات من الأحماض الأمينية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميتوكوندريا"
+      },
+      {
+        "id": "b",
+        "text": "الشبكة الإندوبلازمية"
+      },
+      {
+        "id": "c",
+        "text": "الليسوسوم"
+      },
+      {
+        "id": "d",
+        "text": "الريبوسوم"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الريبوسوم يقرأ الشيفرة ويجمع الأحماض الأمينية في سلسلة بروتينية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0210",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم العملية التي تتضاعف بها المادة الوراثية قبل انقسام الخلية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التضاعف"
+      },
+      {
+        "id": "b",
+        "text": "الانقسام المنصف"
+      },
+      {
+        "id": "c",
+        "text": "الطفرات"
+      },
+      {
+        "id": "d",
+        "text": "الاستنساخ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "قبل الانقسام يتضاعف الحمض النووي لتنتقل نسخة كاملة إلى كل خلية جديدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0211",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نظير للكربون يُستخدم في تأريخ المواد العضوية القديمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكربون-14"
+      },
+      {
+        "id": "b",
+        "text": "البوتاسيوم-40"
+      },
+      {
+        "id": "c",
+        "text": "الكربون-12"
+      },
+      {
+        "id": "d",
+        "text": "اليورانيوم-235"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكربون-14 مشع ويُستخدم لتحديد عمر المواد العضوية حتى نحو 50 ألف سنة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0212",
+    "category_id": "science",
+    "subcategory_id": "geology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الطبقة السائلة من الحديد والنيكل في باطن الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللب الداخلي"
+      },
+      {
+        "id": "b",
+        "text": "القشرة"
+      },
+      {
+        "id": "c",
+        "text": "اللب الخارجي"
+      },
+      {
+        "id": "d",
+        "text": "الوشاح"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اللب الخارجي سائل من الحديد والنيكل وحركته تولّد المجال المغناطيسي للأرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geology"
+    ]
+  },
+  {
+    "id": "science_0213",
+    "category_id": "science",
+    "subcategory_id": "geology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نظرية تقول إن القارات كانت كتلة واحدة ثم تباعدت تدريجيًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نظرية الكم"
+      },
+      {
+        "id": "b",
+        "text": "نظرية التطور"
+      },
+      {
+        "id": "c",
+        "text": "زحزحة القارات"
+      },
+      {
+        "id": "d",
+        "text": "نظرية الانفجار العظيم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نظرية زحزحة القارات طرحها فيغنر، وأصبحت أساس نظرية الصفائح التكتونية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geology"
+    ]
+  },
+  {
+    "id": "science_0214",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الرابطة التي تنشأ بين ذرتين مشحونتين مختلفي الشحنة بجذب كهربائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرابطة الهيدروجينية"
+      },
+      {
+        "id": "b",
+        "text": "الرابطة الأيونية"
+      },
+      {
+        "id": "c",
+        "text": "الرابطة التساهمية"
+      },
+      {
+        "id": "d",
+        "text": "الرابطة الفلزية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرابطة الأيونية تجذب أيونًا موجبًا إلى أيون سالب، كما في ملح الطعام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0215",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم القوة التي ترفع جسمًا في سائل وتساوي وزن السائل المزاح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قوة الاحتكاك"
+      },
+      {
+        "id": "b",
+        "text": "قوة الطفو"
+      },
+      {
+        "id": "c",
+        "text": "قوة الجذب المغناطيسي"
+      },
+      {
+        "id": "d",
+        "text": "قوة الشد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "قوة الطفو تفسر طفو السفن وارتفاع البالونات، وتُعرف بمبدأ أرخميدس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0216",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عضو في الجهاز الهضمي يمتص معظم الماء من الفضلات قبل خروجها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المريء"
+      },
+      {
+        "id": "b",
+        "text": "المعدة"
+      },
+      {
+        "id": "c",
+        "text": "الأمعاء الغليظة"
+      },
+      {
+        "id": "d",
+        "text": "الأمعاء الدقيقة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الأمعاء الغليظة تمتص الماء والأملاح من الفضلات فتحولها إلى براز متماسك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0217",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الكمّية التي تُقاس بوحدة الأوم وتُعبّر عن مقاومة المادة لمرور التيار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المقاومة الكهربائية"
+      },
+      {
+        "id": "b",
+        "text": "القدرة الكهربائية"
+      },
+      {
+        "id": "c",
+        "text": "شدة التيار"
+      },
+      {
+        "id": "d",
+        "text": "الجهد الكهربائي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المقاومة الكهربائية تقاس بالأوم، وتحدد مقدار معارضة المادة لمرور التيار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0218",
+    "category_id": "science",
+    "subcategory_id": "science",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي وحدة نقيس ضوضاء مكان مزدحم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجول"
+      },
+      {
+        "id": "b",
+        "text": "النيوتن"
+      },
+      {
+        "id": "c",
+        "text": "الديسيبل"
+      },
+      {
+        "id": "d",
+        "text": "الأوم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الديسيبل وحدة قياس شدة الصوت، والضوضاء فوق 85 ديسيبل قد تضر السمع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "science_0219",
+    "category_id": "science",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الظاهرة التي تسبب ارتفاع درجة حرارة سطح الأرض بسبب احتباس غازات معينة للحرارة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأمطار الحمضية"
+      },
+      {
+        "id": "b",
+        "text": "ثقب الأوزون"
+      },
+      {
+        "id": "c",
+        "text": "الانقلاب الحراري"
+      },
+      {
+        "id": "d",
+        "text": "الاحتباس الحراري"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الاحتباس الحراري ناتج عن تراكم غازات مثل ثاني أكسيد الكربون والميثان في الغلاف الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
   }
 ]
