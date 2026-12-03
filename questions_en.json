@@ -25198,5 +25198,605 @@
    "d": "The black swan"
   },
   "explanation": "The wandering albatross's wingspan exceeds 3.5 meters."
+ },
+ {
+  "id": "science_0120",
+  "language": "en",
+  "question": "Which planet is the largest in the solar system?",
+  "options": {
+   "a": "Neptune",
+   "b": "Saturn",
+   "c": "Earth",
+   "d": "Jupiter"
+  },
+  "explanation": "Jupiter could fit more than 1,300 Earths inside it."
+ },
+ {
+  "id": "science_0121",
+  "language": "en",
+  "question": "Which paired organ is called the body's filter, cleaning blood of toxins?",
+  "options": {
+   "a": "The spleen",
+   "b": "The liver",
+   "c": "The lungs",
+   "d": "The kidneys"
+  },
+  "explanation": "The kidneys filter about 180 liters of blood daily."
+ },
+ {
+  "id": "science_0122",
+  "language": "en",
+  "question": "Which sense tells sweet, salty and sour flavors apart?",
+  "options": {
+   "a": "Smell",
+   "b": "Taste",
+   "c": "Touch",
+   "d": "Hearing"
+  },
+  "explanation": "Taste buds on the tongue detect the basic flavors."
+ },
+ {
+  "id": "science_0123",
+  "language": "en",
+  "question": "How many basic rainbow colors are traditionally counted?",
+  "options": {
+   "a": "Five",
+   "b": "Eight",
+   "c": "Six",
+   "d": "Seven"
+  },
+  "explanation": "The seven rainbow colors run from red to violet."
+ },
+ {
+  "id": "science_0124",
+  "language": "en",
+  "question": "Which celestial body orbits Earth and lights our nights by reflecting sunlight?",
+  "options": {
+   "a": "Venus",
+   "b": "The Sun",
+   "c": "The Moon",
+   "d": "Comets"
+  },
+  "explanation": "The Moon is Earth's only natural satellite and reflects sunlight."
+ },
+ {
+  "id": "science_0125",
+  "language": "en",
+  "question": "Which common metal is attracted to magnets and used for nails?",
+  "options": {
+   "a": "Iron",
+   "b": "Aluminum",
+   "c": "Copper",
+   "d": "Lead"
+  },
+  "explanation": "Iron is magnetic and strongly attracted to magnets."
+ },
+ {
+  "id": "science_0126",
+  "language": "en",
+  "question": "What is the name of the star Earth orbits, giving us light and heat?",
+  "options": {
+   "a": "Sirius",
+   "b": "The Sun",
+   "c": "Polaris",
+   "d": "Procyon"
+  },
+  "explanation": "The Sun is our nearest star, about 150 million km away."
+ },
+ {
+  "id": "science_0127",
+  "language": "en",
+  "question": "How many planets are officially in the solar system?",
+  "options": {
+   "a": "Seven",
+   "b": "Ten",
+   "c": "Eight",
+   "d": "Nine"
+  },
+  "explanation": "Eight planets, since Pluto was reclassified as a dwarf planet in 2006."
+ },
+ {
+  "id": "science_0128",
+  "language": "en",
+  "question": "Which simple material is melted to make window glass?",
+  "options": {
+   "a": "Sand",
+   "b": "Salt",
+   "c": "Lime",
+   "d": "Clay"
+  },
+  "explanation": "Glass is made mainly by melting silica sand at high heat."
+ },
+ {
+  "id": "science_0129",
+  "language": "en",
+  "question": "What is the smallest part of an element that keeps its chemical properties?",
+  "options": {
+   "a": "The atom",
+   "b": "The nucleus",
+   "c": "The electron",
+   "d": "The molecule"
+  },
+  "explanation": "The atom is the smallest unit retaining an element's properties."
+ },
+ {
+  "id": "science_0130",
+  "language": "en",
+  "question": "Which chemical element has the symbol Cu?",
+  "options": {
+   "a": "Chromium",
+   "b": "Calcium",
+   "c": "Cobalt",
+   "d": "Copper"
+  },
+  "explanation": "Cu comes from the Latin name for copper, Cuprum."
+ },
+ {
+  "id": "science_0131",
+  "language": "en",
+  "question": "Which planet is famous for its wide, bright rings?",
+  "options": {
+   "a": "Mars",
+   "b": "Uranus",
+   "c": "Jupiter",
+   "d": "Saturn"
+  },
+  "explanation": "Saturn's rings are made of billions of ice and rock fragments."
+ },
+ {
+  "id": "science_0132",
+  "language": "en",
+  "question": "In which unit is length measured in the global metric system?",
+  "options": {
+   "a": "The meter",
+   "b": "The centimeter",
+   "c": "The inch",
+   "d": "The kilometer"
+  },
+  "explanation": "The meter is the SI base unit of length."
+ },
+ {
+  "id": "science_0133",
+  "language": "en",
+  "question": "Which gas fuels most home kitchen stoves?",
+  "options": {
+   "a": "Water vapor",
+   "b": "Hydrogen",
+   "c": "Natural gas",
+   "d": "Oxygen"
+  },
+  "explanation": "Natural gas (mostly methane) is a clean fuel for kitchen stoves."
+ },
+ {
+  "id": "science_0134",
+  "language": "en",
+  "question": "What is the curved path planets follow around the Sun called?",
+  "options": {
+   "a": "An orbit",
+   "b": "A sphere",
+   "c": "An axis",
+   "d": "The equator"
+  },
+  "explanation": "Planets move in elliptical orbits around the Sun."
+ },
+ {
+  "id": "science_0135",
+  "language": "en",
+  "question": "Which part of the neck is called the voice box for holding the vocal cords?",
+  "options": {
+   "a": "The trachea",
+   "b": "The pharynx",
+   "c": "The tongue",
+   "d": "The larynx"
+  },
+  "explanation": "The larynx holds the vocal cords that vibrate to make sound."
+ },
+ {
+  "id": "science_0136",
+  "language": "en",
+  "question": "When dew forms on plant leaves in the morning, what happened to the air's vapor?",
+  "options": {
+   "a": "Evaporation",
+   "b": "Melting",
+   "c": "Freezing",
+   "d": "Condensation"
+  },
+  "explanation": "Condensation turns vapor into liquid, like morning dew."
+ },
+ {
+  "id": "science_0137",
+  "language": "en",
+  "question": "Which galaxy does our solar system belong to?",
+  "options": {
+   "a": "Andromeda",
+   "b": "The Whirlpool Galaxy",
+   "c": "The Milky Way",
+   "d": "The Magellanic Clouds"
+  },
+  "explanation": "Our solar system sits in one of the Milky Way's spiral arms."
+ },
+ {
+  "id": "science_0138",
+  "language": "en",
+  "question": "Which gas gives fizzy drinks their bubbles?",
+  "options": {
+   "a": "Carbon dioxide",
+   "b": "Oxygen",
+   "c": "Nitrogen",
+   "d": "Hydrogen"
+  },
+  "explanation": "Carbon dioxide is dissolved under pressure and escapes as bubbles."
+ },
+ {
+  "id": "science_0139",
+  "language": "en",
+  "question": "Which part of the eye gives it its distinctive color?",
+  "options": {
+   "a": "The pupil",
+   "b": "The retina",
+   "c": "The iris",
+   "d": "The cornea"
+  },
+  "explanation": "The iris is the colored part of the eye and controls pupil size."
+ },
+ {
+  "id": "science_0140",
+  "language": "en",
+  "question": "A deficiency of which vitamin caused scurvy among sailors on long voyages?",
+  "options": {
+   "a": "Vitamin B12",
+   "b": "Vitamin A",
+   "c": "Vitamin C",
+   "d": "Vitamin E"
+  },
+  "explanation": "Scurvy results from vitamin C deficiency; citrus cures it."
+ },
+ {
+  "id": "science_0141",
+  "language": "en",
+  "question": "Which thin layer surrounds the cell and controls what enters and leaves?",
+  "options": {
+   "a": "The nucleus",
+   "b": "The cytoplasm",
+   "c": "The cell membrane",
+   "d": "The cell wall"
+  },
+  "explanation": "The cell membrane selectively controls the passage of substances."
+ },
+ {
+  "id": "science_0142",
+  "language": "en",
+  "question": "Which scientist set the three famous laws of motion in his Principia?",
+  "options": {
+   "a": "Isaac Newton",
+   "b": "Johannes Kepler",
+   "c": "Archimedes",
+   "d": "Galileo Galilei"
+  },
+  "explanation": "Newton published his three laws of motion in 1687."
+ },
+ {
+  "id": "science_0143",
+  "language": "en",
+  "question": "Which gas fills most common fire extinguishers to smother flames?",
+  "options": {
+   "a": "Natural gas",
+   "b": "Carbon dioxide",
+   "c": "Hydrogen",
+   "d": "Compressed oxygen"
+  },
+  "explanation": "CO2 extinguishers starve fires of oxygen and leave no residue."
+ },
+ {
+  "id": "science_0144",
+  "language": "en",
+  "question": "What is the thick rocky layer directly beneath Earth's crust called?",
+  "options": {
+   "a": "The hydrosphere",
+   "b": "The outer core",
+   "c": "The inner core",
+   "d": "The mantle"
+  },
+  "explanation": "The mantle is Earth's thickest layer, between crust and core."
+ },
+ {
+  "id": "science_0145",
+  "language": "en",
+  "question": "The human left lung is smaller to leave room for the heart; how many lobes does it have?",
+  "options": {
+   "a": "Two",
+   "b": "Five",
+   "c": "Three",
+   "d": "Four"
+  },
+  "explanation": "The left lung has two lobes to make room for the heart."
+ },
+ {
+  "id": "science_0146",
+  "language": "en",
+  "question": "Which light metal is used for food wrap foil and drink cans?",
+  "options": {
+   "a": "Tin",
+   "b": "Zinc",
+   "c": "Nickel",
+   "d": "Aluminum"
+  },
+  "explanation": "Aluminum is light, malleable and rust-resistant, ideal for foil and cans."
+ },
+ {
+  "id": "science_0147",
+  "language": "en",
+  "question": "Which element makes up about two-thirds of human body mass, being part of water and organic compounds?",
+  "options": {
+   "a": "Calcium",
+   "b": "Oxygen",
+   "c": "Hydrogen",
+   "d": "Carbon"
+  },
+  "explanation": "Oxygen makes up about 65% of body mass, mostly within water and organic compounds."
+ },
+ {
+  "id": "science_0148",
+  "language": "en",
+  "question": "What force resists a body sliding over a surface and slows it down?",
+  "options": {
+   "a": "Friction",
+   "b": "Centrifugal force",
+   "c": "Surface tension",
+   "d": "Gravity"
+  },
+  "explanation": "Friction acts between touching surfaces opposite to the motion."
+ },
+ {
+  "id": "science_0149",
+  "language": "en",
+  "question": "What is the science concerned with studying the atmosphere and forecasting weather called?",
+  "options": {
+   "a": "Oceanography",
+   "b": "Meteorology",
+   "c": "Astronomy",
+   "d": "Geology"
+  },
+  "explanation": "Meteorology studies the atmosphere and forecasts weather."
+ },
+ {
+  "id": "science_0150",
+  "language": "en",
+  "question": "Which strong acid do stomach cells secrete to digest food and kill germs?",
+  "options": {
+   "a": "Hydrochloric acid",
+   "b": "Citric acid",
+   "c": "Lactic acid",
+   "d": "Acetic acid"
+  },
+  "explanation": "The stomach secretes hydrochloric acid to digest proteins and kill germs."
+ },
+ {
+  "id": "science_0151",
+  "language": "en",
+  "question": "Which unit bears James Watt's name and rates the power of electrical devices?",
+  "options": {
+   "a": "The volt",
+   "b": "The ampere",
+   "c": "The joule",
+   "d": "The watt"
+  },
+  "explanation": "The watt honors James Watt, developer of the steam engine."
+ },
+ {
+  "id": "science_0152",
+  "language": "en",
+  "question": "Which planet is nicknamed the morning and evening star for its bright shine?",
+  "options": {
+   "a": "Jupiter",
+   "b": "Mars",
+   "c": "Venus",
+   "d": "Mercury"
+  },
+  "explanation": "Venus, the brightest planet, appears near sunrise or sunset."
+ },
+ {
+  "id": "science_0153",
+  "language": "en",
+  "question": "What soft black material are pencil leads actually made of?",
+  "options": {
+   "a": "Lead",
+   "b": "Graphite",
+   "c": "Sulfur",
+   "d": "Coal"
+  },
+  "explanation": "Pencil 'leads' are graphite mixed with clay and contain no lead."
+ },
+ {
+  "id": "science_0154",
+  "language": "en",
+  "question": "How does the Sun's heat reach Earth through empty space?",
+  "options": {
+   "a": "Friction",
+   "b": "Conduction",
+   "c": "Radiation",
+   "d": "Convection"
+  },
+  "explanation": "The Sun's heat travels by electromagnetic radiation, needing no medium."
+ },
+ {
+  "id": "science_0155",
+  "language": "en",
+  "question": "How many pairs of ribs are in the human rib cage?",
+  "options": {
+   "a": "Twelve",
+   "b": "Fourteen",
+   "c": "Ten",
+   "d": "Eight"
+  },
+  "explanation": "Humans have 12 pairs of ribs protecting the heart and lungs."
+ },
+ {
+  "id": "science_0156",
+  "language": "en",
+  "question": "What is the positive particle whose number sets each element's atomic number?",
+  "options": {
+   "a": "The photon",
+   "b": "The electron",
+   "c": "The neutron",
+   "d": "The proton"
+  },
+  "explanation": "The proton is positive; its number is the element's atomic number."
+ },
+ {
+  "id": "science_0157",
+  "language": "en",
+  "question": "How many protons does a nitrogen atom's nucleus contain?",
+  "options": {
+   "a": "7",
+   "b": "8",
+   "c": "14",
+   "d": "6"
+  },
+  "explanation": "Nitrogen's atomic number is 7, meaning seven protons."
+ },
+ {
+  "id": "science_0158",
+  "language": "en",
+  "question": "Which French scientist stated that pressure in a confined fluid spreads equally in all directions?",
+  "options": {
+   "a": "Robert Boyle",
+   "b": "Evangelista Torricelli",
+   "c": "Blaise Pascal",
+   "d": "Daniel Bernoulli"
+  },
+  "explanation": "Pascal's principle powers hydraulic lifts and car brakes."
+ },
+ {
+  "id": "science_0159",
+  "language": "en",
+  "question": "What is the bending of a light ray passing from air into water called?",
+  "options": {
+   "a": "Interference",
+   "b": "Dispersion",
+   "c": "Refraction",
+   "d": "Reflection"
+  },
+  "explanation": "Refraction is why a spoon looks bent in a glass of water."
+ },
+ {
+  "id": "science_0160",
+  "language": "en",
+  "question": "Which light metallic element powers modern phone and electric car batteries?",
+  "options": {
+   "a": "Lead",
+   "b": "Cadmium",
+   "c": "Lithium",
+   "d": "Manganese"
+  },
+  "explanation": "Lithium, the lightest metal, stores high energy at low weight."
+ },
+ {
+  "id": "science_0161",
+  "language": "en",
+  "question": "What reaction powers the Sun by fusing hydrogen atoms into helium?",
+  "options": {
+   "a": "Radioactive decay",
+   "b": "Nuclear fusion",
+   "c": "Nuclear fission",
+   "d": "Chemical combustion"
+  },
+  "explanation": "The Sun fuses about 600 million tons of hydrogen every second."
+ },
+ {
+  "id": "science_0162",
+  "language": "en",
+  "question": "Which Egyptian scientist won the 1999 Nobel Prize in Chemistry for femtosecond research?",
+  "options": {
+   "a": "Farouk El-Baz",
+   "b": "Ahmed Zewail",
+   "c": "Mostafa El-Sayed",
+   "d": "Magdi Yacoub"
+  },
+  "explanation": "Ahmed Zewail won the 1999 Nobel for imaging reactions in femtoseconds."
+ },
+ {
+  "id": "science_0163",
+  "language": "en",
+  "question": "Which particle is a quantum packet of light energy?",
+  "options": {
+   "a": "The photon",
+   "b": "The quark",
+   "c": "The neutrino",
+   "d": "The boson"
+  },
+  "explanation": "The photon is the massless particle carrying light's energy."
+ },
+ {
+  "id": "science_0164",
+  "language": "en",
+  "question": "Which element, symbol W, was used in old incandescent bulb filaments for its heat tolerance?",
+  "options": {
+   "a": "Silver",
+   "b": "Platinum",
+   "c": "Titanium",
+   "d": "Tungsten"
+  },
+  "explanation": "Tungsten has the highest melting point of all metals, 3,422 degrees."
+ },
+ {
+  "id": "science_0165",
+  "language": "en",
+  "question": "What is the shift in observed sound or light frequency due to a moving source called?",
+  "options": {
+   "a": "The Doppler effect",
+   "b": "Diffraction",
+   "c": "Polarization",
+   "d": "Resonance"
+  },
+  "explanation": "The Doppler effect explains an ambulance siren's changing pitch."
+ },
+ {
+  "id": "science_0166",
+  "language": "en",
+  "question": "What is the point in a planet's orbit closest to the Sun called?",
+  "options": {
+   "a": "Solstice",
+   "b": "Equinox",
+   "c": "Perihelion",
+   "d": "Aphelion"
+  },
+  "explanation": "Perihelion is the closest orbital point to the Sun; aphelion is the farthest."
+ },
+ {
+  "id": "science_0167",
+  "language": "en",
+  "question": "What nuclear process splits a heavy nucleus into two lighter ones, releasing huge energy?",
+  "options": {
+   "a": "Beta decay",
+   "b": "Nuclear fission",
+   "c": "Nucleosynthesis",
+   "d": "Nuclear fusion"
+  },
+  "explanation": "Nuclear fission powers nuclear reactors that generate electricity."
+ },
+ {
+  "id": "science_0168",
+  "language": "en",
+  "question": "What invisible substance is estimated to make up about a quarter of the universe?",
+  "options": {
+   "a": "Dark matter",
+   "b": "Dark energy",
+   "c": "Cosmic dust",
+   "d": "Background radiation"
+  },
+  "explanation": "Dark matter is unseen but its gravity shapes how galaxies rotate."
+ },
+ {
+  "id": "science_0169",
+  "language": "en",
+  "question": "What is the approximate surface temperature of the Sun?",
+  "options": {
+   "a": "1,500 degrees Celsius",
+   "b": "5,500 degrees Celsius",
+   "c": "15,000 degrees Celsius",
+   "d": "50,000 degrees Celsius"
+  },
+  "explanation": "The Sun's surface is about 5,500 degrees; its core exceeds 15 million."
  }
 ]

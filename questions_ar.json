@@ -71041,5 +71041,1755 @@
   "tags": [
    "birds"
   ]
+ },
+ {
+  "id": "science_0120",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي كوكب هو الأكبر حجمًا في المجموعة الشمسية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "نبتون"
+   },
+   {
+    "id": "b",
+    "text": "زحل"
+   },
+   {
+    "id": "c",
+    "text": "الأرض"
+   },
+   {
+    "id": "d",
+    "text": "المشتري"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "المشتري أكبر الكواكب؛ يتسع لأكثر من 1300 كوكب بحجم الأرض.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0121",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما العضو المزدوج الذي يُلقَّب بفلتر الجسم لتنقيته الدم من السموم والفضلات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الطحال"
+   },
+   {
+    "id": "b",
+    "text": "الكبد"
+   },
+   {
+    "id": "c",
+    "text": "الرئتان"
+   },
+   {
+    "id": "d",
+    "text": "الكليتان"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "تُرشّح الكليتان نحو 180 لترًا من الدم يوميًا لتنقيته من الفضلات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0122",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حاسة نستخدمها لتمييز نكهات الطعام الحلو والمالح والحامض؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الشم"
+   },
+   {
+    "id": "b",
+    "text": "التذوق"
+   },
+   {
+    "id": "c",
+    "text": "اللمس"
+   },
+   {
+    "id": "d",
+    "text": "السمع"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تتعرف براعم التذوق على اللسان إلى النكهات الأساسية للطعام.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0123",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "كم عدد ألوان قوس قزح الأساسية المتعارف عليها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "خمسة"
+   },
+   {
+    "id": "b",
+    "text": "ثمانية"
+   },
+   {
+    "id": "c",
+    "text": "ستة"
+   },
+   {
+    "id": "d",
+    "text": "سبعة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "ألوان قوس قزح السبعة تبدأ بالأحمر وتنتهي بالبنفسجي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0124",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي جسم سماوي يدور حول الأرض ويضيء ليلنا بانعكاس ضوء الشمس؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الزهرة"
+   },
+   {
+    "id": "b",
+    "text": "الشمس"
+   },
+   {
+    "id": "c",
+    "text": "القمر"
+   },
+   {
+    "id": "d",
+    "text": "المذنبات"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "القمر هو القمر الطبيعي الوحيد للأرض ولا يضيء بذاته بل يعكس ضوء الشمس.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0125",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي فلز شائع ينجذب إلى المغناطيس ويُستخدم في صناعة المسامير؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحديد"
+   },
+   {
+    "id": "b",
+    "text": "الألومنيوم"
+   },
+   {
+    "id": "c",
+    "text": "النحاس"
+   },
+   {
+    "id": "d",
+    "text": "الرصاص"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الحديد من الفلزات المغناطيسية التي تنجذب بقوة إلى المغناطيس.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0126",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم النجم الذي تدور حوله الأرض ويمدّنا بالضوء والحرارة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سيريوس"
+   },
+   {
+    "id": "b",
+    "text": "الشمس"
+   },
+   {
+    "id": "c",
+    "text": "النجم القطبي"
+   },
+   {
+    "id": "d",
+    "text": "الشعرى اليمانية"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "الشمس أقرب النجوم إلينا على بعد نحو 150 مليون كيلومتر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0127",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "كم عدد كواكب المجموعة الشمسية المعترف بها حاليًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سبعة"
+   },
+   {
+    "id": "b",
+    "text": "عشرة"
+   },
+   {
+    "id": "c",
+    "text": "ثمانية"
+   },
+   {
+    "id": "d",
+    "text": "تسعة"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "ثمانية كواكب من عطارد إلى نبتون بعد إعادة تصنيف بلوتو كوكبًا قزمًا عام 2006.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0128",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي مادة بسيطة تُصهر لصناعة زجاج النوافذ أساسًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الرمل"
+   },
+   {
+    "id": "b",
+    "text": "الملح"
+   },
+   {
+    "id": "c",
+    "text": "الجير"
+   },
+   {
+    "id": "d",
+    "text": "الطين"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يُصنع الزجاج أساسًا بصهر رمل السيليكا عند درجات حرارة عالية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0129",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما أصغر جزء من العنصر يحتفظ بخصائصه الكيميائية كاملة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الذرة"
+   },
+   {
+    "id": "b",
+    "text": "النواة"
+   },
+   {
+    "id": "c",
+    "text": "الإلكترون"
+   },
+   {
+    "id": "d",
+    "text": "الجزيء"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الذرة أصغر وحدة من العنصر تحمل خصائصه الكيميائية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0130",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما العنصر الكيميائي الذي يرمز له بـ Cu؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الكروم"
+   },
+   {
+    "id": "b",
+    "text": "الكالسيوم"
+   },
+   {
+    "id": "c",
+    "text": "الكوبالت"
+   },
+   {
+    "id": "d",
+    "text": "النحاس"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "رمز النحاس Cu مشتق من اسمه اللاتيني Cuprum.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0131",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي كوكب يشتهر بحلقاته الواسعة اللامعة حوله؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "المريخ"
+   },
+   {
+    "id": "b",
+    "text": "أورانوس"
+   },
+   {
+    "id": "c",
+    "text": "المشتري"
+   },
+   {
+    "id": "d",
+    "text": "زحل"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "حلقات زحل تتكون من مليارات قطع الجليد والصخور وتُرى بتلسكوب صغير.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0132",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "بأي وحدة يُقاس الطول في النظام المتري العالمي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "المتر"
+   },
+   {
+    "id": "b",
+    "text": "السنتيمتر"
+   },
+   {
+    "id": "c",
+    "text": "البوصة"
+   },
+   {
+    "id": "d",
+    "text": "الكيلومتر"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "المتر هو الوحدة الأساسية للطول في النظام الدولي (SI).",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0133",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي غاز يُستخدم وقودًا في مواقد المطابخ المنزلية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بخار الماء"
+   },
+   {
+    "id": "b",
+    "text": "غاز الهيدروجين"
+   },
+   {
+    "id": "c",
+    "text": "الغاز الطبيعي"
+   },
+   {
+    "id": "d",
+    "text": "غاز الأكسجين"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يُستخدم الغاز الطبيعي (الميثان أساسًا) وقودًا نظيفًا في مواقد المطابخ.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0134",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم المسار المنحني الذي تدور فيه الكواكب حول الشمس؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "المدار"
+   },
+   {
+    "id": "b",
+    "text": "الفلك"
+   },
+   {
+    "id": "c",
+    "text": "المحور"
+   },
+   {
+    "id": "d",
+    "text": "الخط الاستوائي"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تتحرك الكواكب في مدارات بيضاوية الشكل حول الشمس.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0135",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي جزء في الرقبة يُسمى صندوق الصوت لاحتوائه على الأحبال الصوتية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القصبة الهوائية"
+   },
+   {
+    "id": "b",
+    "text": "البلعوم"
+   },
+   {
+    "id": "c",
+    "text": "اللسان"
+   },
+   {
+    "id": "d",
+    "text": "الحنجرة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "تحتوي الحنجرة على الأحبال الصوتية التي تهتز لتوليد الصوت.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0136",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "عندما يتكوّن الندى على أوراق النباتات في الصباح، ماذا حدث لبخار الجو؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "التبخر"
+   },
+   {
+    "id": "b",
+    "text": "الانصهار"
+   },
+   {
+    "id": "c",
+    "text": "التجمد"
+   },
+   {
+    "id": "d",
+    "text": "التكاثف"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "الندى ناتج عن تكاثف بخار الجو وتحوله إلى قطرات سائلة على الأسطح الباردة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0137",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما المجرة التي تنتمي إليها مجموعتنا الشمسية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أندروميدا"
+   },
+   {
+    "id": "b",
+    "text": "مجرة الدوامة"
+   },
+   {
+    "id": "c",
+    "text": "درب التبانة"
+   },
+   {
+    "id": "d",
+    "text": "السحابة الماجلانية"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تقع مجموعتنا الشمسية في أحد أذرع مجرة درب التبانة الحلزونية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0138",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي غاز يمنح المشروبات الغازية فورانها وفقاعاتها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ثاني أكسيد الكربون"
+   },
+   {
+    "id": "b",
+    "text": "الأكسجين"
+   },
+   {
+    "id": "c",
+    "text": "النيتروجين"
+   },
+   {
+    "id": "d",
+    "text": "الهيدروجين"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يُذاب غاز ثاني أكسيد الكربون تحت ضغط في المشروبات فتتكون الفقاعات عند فتحها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0139",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي جزء من العين يُعطيها لونها المميز؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحدقة"
+   },
+   {
+    "id": "b",
+    "text": "الشبكية"
+   },
+   {
+    "id": "c",
+    "text": "القزحية"
+   },
+   {
+    "id": "d",
+    "text": "القرنية"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "القزحية هي الجزء الملون من العين وتتحكم في اتساع الحدقة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0140",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "نقص أي فيتامين كان يسبب مرض الإسقربوط لدى البحارة في الرحلات الطويلة قديمًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فيتامين B12"
+   },
+   {
+    "id": "b",
+    "text": "فيتامين A"
+   },
+   {
+    "id": "c",
+    "text": "فيتامين C"
+   },
+   {
+    "id": "d",
+    "text": "فيتامين E"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الإسقربوط مرض ناتج عن نقص فيتامين C ويُعالج بالحمضيات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0141",
+  "category_id": "science",
+  "subcategory_id": "biology",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما الجزء الرقيق الذي يحيط بالخلية ويتحكم في دخول المواد وخروجها منها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "النواة"
+   },
+   {
+    "id": "b",
+    "text": "السيتوبلازم"
+   },
+   {
+    "id": "c",
+    "text": "الغشاء الخلوي"
+   },
+   {
+    "id": "d",
+    "text": "جدار الخلية"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الغشاء الخلوي طبقة رقيقة انتقائية تنظم مرور المواد من الخلية وإليها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "biology"
+  ]
+ },
+ {
+  "id": "science_0142",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي عالم وضع القوانين الثلاثة الشهيرة للحركة في كتابه «الأصول الرياضية»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "إسحاق نيوتن"
+   },
+   {
+    "id": "b",
+    "text": "يوهانس كبلر"
+   },
+   {
+    "id": "c",
+    "text": "أرخميدس"
+   },
+   {
+    "id": "d",
+    "text": "غاليليو غاليلي"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "نشر نيوتن قوانين الحركة الثلاثة في كتابه البرينسيبيا عام 1687.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0143",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي غاز تُملأ به معظم مطافئ الحريق الشائعة لخنق اللهب بعزله عن الأكسجين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغاز الطبيعي"
+   },
+   {
+    "id": "b",
+    "text": "ثاني أكسيد الكربون"
+   },
+   {
+    "id": "c",
+    "text": "الهيدروجين"
+   },
+   {
+    "id": "d",
+    "text": "الأكسجين المضغوط"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "مطافئ ثاني أكسيد الكربون تخنق النار بقطع الأكسجين عنها ولا تترك بقايا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0144",
+  "category_id": "science",
+  "subcategory_id": "earth",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما اسم الطبقة الصخرية السميكة التي تقع مباشرة تحت قشرة الأرض؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغلاف المائي"
+   },
+   {
+    "id": "b",
+    "text": "اللب الخارجي"
+   },
+   {
+    "id": "c",
+    "text": "اللب الداخلي"
+   },
+   {
+    "id": "d",
+    "text": "الوشاح"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "الوشاح (الستار) أكثر طبقات الأرض سماكة ويقع بين القشرة واللب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "earth"
+  ]
+ },
+ {
+  "id": "science_0145",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "رئة الإنسان اليسرى أصغر حجمًا لتترك مجالًا للقلب؛ فكم عدد فصوصها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "اثنان"
+   },
+   {
+    "id": "b",
+    "text": "خمسة"
+   },
+   {
+    "id": "c",
+    "text": "ثلاثة"
+   },
+   {
+    "id": "d",
+    "text": "أربعة"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الرئة اليسرى لها فصان فقط لتترك مكانًا للقلب، بينما اليمنى لها ثلاثة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0146",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي فلز خفيف يُستخدم في رقائق تغليف الطعام وعلب المشروبات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القصدير"
+   },
+   {
+    "id": "b",
+    "text": "الزنك"
+   },
+   {
+    "id": "c",
+    "text": "النيكل"
+   },
+   {
+    "id": "d",
+    "text": "الألومنيوم"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "الألومنيوم خفيف وقابل للطرق ولا يصدأ، لذا يُستخدم في رقائق التغليف والعلب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0147",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي عنصر يشكّل نحو ثلثي كتلة الجسم البشري لدخوله في تركيب الماء والمركبات العضوية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الكالسيوم"
+   },
+   {
+    "id": "b",
+    "text": "الأكسجين"
+   },
+   {
+    "id": "c",
+    "text": "الهيدروجين"
+   },
+   {
+    "id": "d",
+    "text": "الكربون"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "يشكل الأكسجين نحو 65% من كتلة جسم الإنسان لدخوله في الماء والمركبات العضوية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0148",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما اسم القوة التي تقاوم انزلاق جسم على سطح آخر وتُبطئ حركته؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الاحتكاك"
+   },
+   {
+    "id": "b",
+    "text": "الطرد المركزي"
+   },
+   {
+    "id": "c",
+    "text": "التوتر السطحي"
+   },
+   {
+    "id": "d",
+    "text": "الجاذبية"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "قوة الاحتكاك تنشأ بين السطحين المتلامسين وتعاكس اتجاه الحركة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0149",
+  "category_id": "science",
+  "subcategory_id": "earth",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما اسم العلم الذي يهتم بدراسة الغلاف الجوي والتنبؤ بحالة الطقس؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "علم المحيطات"
+   },
+   {
+    "id": "b",
+    "text": "الأرصاد الجوية"
+   },
+   {
+    "id": "c",
+    "text": "علم الفلك"
+   },
+   {
+    "id": "d",
+    "text": "الجيولوجيا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "علم الأرصاد الجوية يدرس الغلاف الجوي وظواهر الطقس للتنبؤ بها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "earth"
+  ]
+ },
+ {
+  "id": "science_0150",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حمض قوي تفرزه خلايا المعدة للمساعدة في هضم الطعام وقتل الجراثيم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "حمض الهيدروكلوريك"
+   },
+   {
+    "id": "b",
+    "text": "حمض الستريك"
+   },
+   {
+    "id": "c",
+    "text": "حمض اللبنيك"
+   },
+   {
+    "id": "d",
+    "text": "حمض الخليك"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تفرز المعدة حمض الهيدروكلوريك الذي يهضم البروتينات ويقتل معظم الجراثيم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0151",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي وحدة تحمل اسم جيمس واط وتوصف بها قدرة الأجهزة الكهربائية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفولت"
+   },
+   {
+    "id": "b",
+    "text": "الأمبير"
+   },
+   {
+    "id": "c",
+    "text": "الجول"
+   },
+   {
+    "id": "d",
+    "text": "الواط"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "سُميت وحدة الواط تكريمًا لجيمس واط مطور المحرك البخاري.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0152",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي كوكب يُلقَّب بنجمة الصباح والمساء لبريقه الشديد قرب الأفق؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "المشتري"
+   },
+   {
+    "id": "b",
+    "text": "المريخ"
+   },
+   {
+    "id": "c",
+    "text": "الزهرة"
+   },
+   {
+    "id": "d",
+    "text": "عطارد"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الزهرة ألمع كواكب السماء ويظهر قرب الشروق أو الغروب فيُلقَّب بنجمة الصباح والمساء.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0153",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما المادة السوداء الناعمة التي تُصنع منها سنون أقلام الرصاص فعليًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الرصاص"
+   },
+   {
+    "id": "b",
+    "text": "الجرافيت"
+   },
+   {
+    "id": "c",
+    "text": "الكبريت"
+   },
+   {
+    "id": "d",
+    "text": "الفحم"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "سنون أقلام الرصاص تُصنع من الجرافيت الممزوج بالطين ولا تحتوي على الرصاص.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0154",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما اسم الطريقة التي تصل بها حرارة الشمس إلى الأرض عبر الفضاء الفارغ؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الاحتكاك"
+   },
+   {
+    "id": "b",
+    "text": "التوصيل"
+   },
+   {
+    "id": "c",
+    "text": "الإشعاع"
+   },
+   {
+    "id": "d",
+    "text": "الحمل الحراري"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تنتقل حرارة الشمس عبر الفضاء بالإشعاع الكهرومغناطيسي الذي لا يحتاج وسطًا ماديًا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0155",
+  "category_id": "science",
+  "subcategory_id": "body",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "كم عدد أزواج الأضلاع في القفص الصدري للإنسان؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "اثنا عشر"
+   },
+   {
+    "id": "b",
+    "text": "أربعة عشر"
+   },
+   {
+    "id": "c",
+    "text": "عشرة"
+   },
+   {
+    "id": "d",
+    "text": "ثمانية"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "لدى الإنسان 12 زوجًا من الأضلاع تحمي القلب والرئتين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "science_0156",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم الجسيم الموجب الذي يحدد عدده العددَ الذري لكل عنصر؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفوتون"
+   },
+   {
+    "id": "b",
+    "text": "الإلكترون"
+   },
+   {
+    "id": "c",
+    "text": "النيوترون"
+   },
+   {
+    "id": "d",
+    "text": "البروتون"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "البروتون جسيم موجب الشحنة في النواة، وعدده هو العدد الذري للعنصر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0157",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "كم بروتونًا تحتوي نواة ذرة النيتروجين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "7"
+   },
+   {
+    "id": "b",
+    "text": "8"
+   },
+   {
+    "id": "c",
+    "text": "14"
+   },
+   {
+    "id": "d",
+    "text": "6"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "العدد الذري للنيتروجين 7 أي إن في نواته سبعة بروتونات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0158",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "من العالم الفرنسي صاحب المبدأ الشهير القائل بأن الضغط في السائل المحصور ينتقل بالتساوي في كل الاتجاهات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "روبرت بويل"
+   },
+   {
+    "id": "b",
+    "text": "إيفانجليستا توريتشيلي"
+   },
+   {
+    "id": "c",
+    "text": "بليز باسكال"
+   },
+   {
+    "id": "d",
+    "text": "دانييل برنولي"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "مبدأ باسكال أساس عمل الرافعات الهيدروليكية وفرامل السيارات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0159",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم انحراف مسار شعاع الضوء عند انتقاله من الهواء إلى الماء؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "التداخل"
+   },
+   {
+    "id": "b",
+    "text": "التشتت"
+   },
+   {
+    "id": "c",
+    "text": "الانكسار"
+   },
+   {
+    "id": "d",
+    "text": "الانعكاس"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الانكسار سبب ظهور الملعقة مكسورة عند غمسها في كوب ماء.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0160",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي عنصر فلزي خفيف يُستخدم في بطاريات الهواتف الذكية والسيارات الكهربائية الحديثة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الرصاص"
+   },
+   {
+    "id": "b",
+    "text": "الكادميوم"
+   },
+   {
+    "id": "c",
+    "text": "الليثيوم"
+   },
+   {
+    "id": "d",
+    "text": "المنغنيز"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الليثيوم أخف الفلزات وبطارياته تخزن طاقة عالية في وزن صغير.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0161",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم التفاعل الذي تولّد به الشمس طاقتها بدمج ذرات الهيدروجين إلى هيليوم؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "التحلل الإشعاعي"
+   },
+   {
+    "id": "b",
+    "text": "الاندماج النووي"
+   },
+   {
+    "id": "c",
+    "text": "الانشطار النووي"
+   },
+   {
+    "id": "d",
+    "text": "الاحتراق الكيميائي"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تدمج الشمس نحو 600 مليون طن من الهيدروجين كل ثانية لتوليد طاقتها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0162",
+  "category_id": "science",
+  "subcategory_id": "arab-scientists",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي عالم مصري حاز جائزة نوبل في الكيمياء عام 1999 عن أبحاثه في الفمتوثانية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فاروق الباز"
+   },
+   {
+    "id": "b",
+    "text": "أحمد زويل"
+   },
+   {
+    "id": "c",
+    "text": "مصطفى السيد"
+   },
+   {
+    "id": "d",
+    "text": "مجدي يعقوب"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "حاز أحمد زويل نوبل 1999 لتصويره التفاعلات الكيميائية بوحدة الفمتوثانية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-scientists"
+  ]
+ },
+ {
+  "id": "science_0163",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما الجسيم الذي يُعد حزمة من طاقة الضوء تسمى كمًّا ضوئيًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفوتون"
+   },
+   {
+    "id": "b",
+    "text": "الكوارك"
+   },
+   {
+    "id": "c",
+    "text": "النيوترينو"
+   },
+   {
+    "id": "d",
+    "text": "البوزون"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الفوتون هو جسيم الضوء عديم الكتلة الذي يحمل الطاقة الكهرومغناطيسية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0164",
+  "category_id": "science",
+  "subcategory_id": "chemistry",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي عنصر رمزه W ويُستخدم في فتائل المصابيح المتوهجة القديمة لتحمله الحرارة العالية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفضة"
+   },
+   {
+    "id": "b",
+    "text": "البلاتين"
+   },
+   {
+    "id": "c",
+    "text": "التيتانيوم"
+   },
+   {
+    "id": "d",
+    "text": "التنغستن"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "التنغستن أعلى الفلزات نقطة انصهار (3422 درجة) لذا استُخدم في فتائل المصابيح.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "chemistry"
+  ]
+ },
+ {
+  "id": "science_0165",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم ظاهرة تغيّر تردد الصوت أو الضوء المرصود بسبب حركة المصدر نحو الراصد أو بعيدًا عنه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "تأثير دوبلر"
+   },
+   {
+    "id": "b",
+    "text": "الحيود"
+   },
+   {
+    "id": "c",
+    "text": "الاستقطاب"
+   },
+   {
+    "id": "d",
+    "text": "الرنين"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تأثير دوبلر يفسر تغير صفارة سيارة الإسعاف كلما اقتربت أو ابتعدت.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0166",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم النقطة في مدار الكوكب التي يكون فيها أقرب ما يمكن إلى الشمس؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الانقلاب"
+   },
+   {
+    "id": "b",
+    "text": "الاعتدال"
+   },
+   {
+    "id": "c",
+    "text": "الحضيض"
+   },
+   {
+    "id": "d",
+    "text": "الأوج"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "نقطة الحضيض هي أقرب نقطة في المدار إلى الشمس، ونقيضتها الأوج هي الأبعد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0167",
+  "category_id": "science",
+  "subcategory_id": "physics",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم العملية النووية التي تنقسم فيها نواة ذرة ثقيلة إلى نواتين أخف مطلقةً طاقة هائلة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الاضمحلال البيتائي"
+   },
+   {
+    "id": "b",
+    "text": "الانشطار النووي"
+   },
+   {
+    "id": "c",
+    "text": "التخليق النووي"
+   },
+   {
+    "id": "d",
+    "text": "الاندماج النووي"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "الانشطار النووي هو أساس عمل المفاعلات النووية لتوليد الكهرباء.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "physics"
+  ]
+ },
+ {
+  "id": "science_0168",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما المادة غير المرئية التي يُقدَّر أنها تشكل نحو ربع محتوى الكون ولا تتفاعل مع الضوء؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "المادة المظلمة"
+   },
+   {
+    "id": "b",
+    "text": "الطاقة المظلمة"
+   },
+   {
+    "id": "c",
+    "text": "الغبار الكوني"
+   },
+   {
+    "id": "d",
+    "text": "الإشعاع الخلفي"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "المادة المظلمة لا تُرى لكن تأثير جاذبيتها يظهر في دوران المجرات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
+ },
+ {
+  "id": "science_0169",
+  "category_id": "science",
+  "subcategory_id": "space",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "كم تبلغ درجة حرارة سطح الشمس التقريبية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1500 درجة مئوية"
+   },
+   {
+    "id": "b",
+    "text": "5500 درجة مئوية"
+   },
+   {
+    "id": "c",
+    "text": "15000 درجة مئوية"
+   },
+   {
+    "id": "d",
+    "text": "50000 درجة مئوية"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تبلغ حرارة سطح الشمس نحو 5500 درجة مئوية بينما يتجاوز لبها 15 مليون درجة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "space"
+  ]
  }
 ]
