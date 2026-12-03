@@ -38998,5 +38998,605 @@
       "d": "3"
     },
     "explanation": "A match ends at three sets won and can reach five sets."
+  },
+  {
+    "id": "food_0181",
+    "language": "en",
+    "question": "Which fruit becomes the dried snack known as a prune?",
+    "options": {
+      "a": "Pear",
+      "b": "Apple",
+      "c": "Grape",
+      "d": "Plum"
+    },
+    "explanation": "A prune is a dried plum."
+  },
+  {
+    "id": "food_0182",
+    "language": "en",
+    "question": "Which tropical fruit holds drinkable liquid inside a hard shell plus white flesh?",
+    "options": {
+      "a": "Papaya",
+      "b": "Coconut",
+      "c": "Pineapple",
+      "d": "Mango"
+    },
+    "explanation": "A coconut holds water inside its shell and white flesh used in sweets."
+  },
+  {
+    "id": "food_0183",
+    "language": "en",
+    "question": "Which vegetable shares the potato's plant family and is the base of ketchup?",
+    "options": {
+      "a": "Tomato",
+      "b": "Zucchini",
+      "c": "Cucumber",
+      "d": "Eggplant"
+    },
+    "explanation": "Tomato is in the nightshade family like the potato and is ketchup's base."
+  },
+  {
+    "id": "food_0184",
+    "language": "en",
+    "question": "Which vegetable is grated raw into salad and turns cakes orange?",
+    "options": {
+      "a": "Beetroot",
+      "b": "Turnip",
+      "c": "Radish",
+      "d": "Carrot"
+    },
+    "explanation": "Carrots are long and orange, peeled and grated raw or cooked."
+  },
+  {
+    "id": "food_0185",
+    "language": "en",
+    "question": "Which dairy product is made by churning cream and spread on bread?",
+    "options": {
+      "a": "Yogurt",
+      "b": "Cheese",
+      "c": "Butter",
+      "d": "Cream"
+    },
+    "explanation": "Butter comes from churning cream until it sets."
+  },
+  {
+    "id": "food_0186",
+    "language": "en",
+    "question": "What is the thick layer skimmed off boiled milk and used in desserts?",
+    "options": {
+      "a": "Yogurt",
+      "b": "Clotted cream",
+      "c": "Cheese",
+      "d": "Ghee"
+    },
+    "explanation": "Clotted cream forms on boiled milk and goes into desserts like kunafa."
+  },
+  {
+    "id": "food_0187",
+    "language": "en",
+    "question": "Which hot drink is made from cocoa powder with milk and sugar?",
+    "options": {
+      "a": "Tea",
+      "b": "Hibiscus tea",
+      "c": "Coffee",
+      "d": "Hot chocolate"
+    },
+    "explanation": "Hot chocolate is cocoa powder whisked with milk and sugar."
+  },
+  {
+    "id": "food_0188",
+    "language": "en",
+    "question": "Which cold drink whips milk with ice cream until thick?",
+    "options": {
+      "a": "Buttermilk",
+      "b": "Juice",
+      "c": "Iced tea",
+      "d": "Milkshake"
+    },
+    "explanation": "A milkshake blends milk with ice cream and flavoring."
+  },
+  {
+    "id": "food_0189",
+    "language": "en",
+    "question": "Which green herb is chopped into guacamole with tomato and onion?",
+    "options": {
+      "a": "Cinnamon",
+      "b": "Cilantro",
+      "c": "Cumin",
+      "d": "Saffron"
+    },
+    "explanation": "Guacamole uses avocado with fresh cilantro, tomato, onion and lime."
+  },
+  {
+    "id": "food_0190",
+    "language": "en",
+    "question": "Which small black seeds are sprinkled on bread and cakes?",
+    "options": {
+      "a": "Caraway",
+      "b": "Nigella seeds",
+      "c": "Anise",
+      "d": "Fennel"
+    },
+    "explanation": "Nigella seeds, also called black cumin, top breads and pastries."
+  },
+  {
+    "id": "food_0191",
+    "language": "en",
+    "question": "Which meal is usually eaten in the middle of the day?",
+    "options": {
+      "a": "Suhoor",
+      "b": "Breakfast",
+      "c": "Dinner",
+      "d": "Lunch"
+    },
+    "explanation": "Lunch is the midday meal."
+  },
+  {
+    "id": "food_0192",
+    "language": "en",
+    "question": "What is sugar cooked with milk and used to coat desserts?",
+    "options": {
+      "a": "Caramel",
+      "b": "Nougat",
+      "c": "Marshmallow",
+      "d": "Fondant"
+    },
+    "explanation": "Caramel is sugar heated until it browns, often with milk or butter."
+  },
+  {
+    "id": "food_0193",
+    "language": "en",
+    "question": "Which country gave the world small tapas plates served with drinks?",
+    "options": {
+      "a": "Spain",
+      "b": "Mexico",
+      "c": "Italy",
+      "d": "Greece"
+    },
+    "explanation": "Tapas is a Spanish custom of small plates with drinks."
+  },
+  {
+    "id": "food_0194",
+    "language": "en",
+    "question": "What is the thin buttered pastry served with honey in Egyptian villages?",
+    "options": {
+      "a": "Raqaq",
+      "b": "Feteer meshaltet",
+      "c": "Kunafa",
+      "d": "Baklava"
+    },
+    "explanation": "Feteer meshaltet is layered buttered dough baked and eaten with honey or cheese."
+  },
+  {
+    "id": "food_0195",
+    "language": "en",
+    "question": "Which fruit tops pizzas in chunks and wears a rough, spiky skin?",
+    "options": {
+      "a": "Papaya",
+      "b": "Banana",
+      "c": "Pineapple",
+      "d": "Mango"
+    },
+    "explanation": "Pineapple is a yellow tropical fruit often added to pizza."
+  },
+  {
+    "id": "food_0196",
+    "language": "en",
+    "question": "Which green vegetable grows in small heads and is boiled to serve with sauce?",
+    "options": {
+      "a": "Spinach",
+      "b": "Broccoli",
+      "c": "Cabbage",
+      "d": "Arugula"
+    },
+    "explanation": "Broccoli forms small green heads and is boiled or roasted."
+  },
+  {
+    "id": "food_0197",
+    "language": "en",
+    "question": "What is the flat Italian bread brushed with oil and herbs?",
+    "options": {
+      "a": "Focaccia",
+      "b": "Tortilla",
+      "c": "Baguette",
+      "d": "Pita"
+    },
+    "explanation": "Focaccia is flat Italian bread with olive oil and herbs."
+  },
+  {
+    "id": "food_0198",
+    "language": "en",
+    "question": "Which small silver fish is canned in oil and eaten with bread?",
+    "options": {
+      "a": "Tuna",
+      "b": "Tilapia",
+      "c": "Grouper",
+      "d": "Sardine"
+    },
+    "explanation": "Sardines are small silver fish canned in oil or tomato."
+  },
+  {
+    "id": "food_0199",
+    "language": "en",
+    "question": "Which liquid makes up most of the human body's weight?",
+    "options": {
+      "a": "Water",
+      "b": "Tea",
+      "c": "Juice",
+      "d": "Milk"
+    },
+    "explanation": "Water makes up about two thirds of body weight."
+  },
+  {
+    "id": "food_0200",
+    "language": "en",
+    "question": "Basbousa uses a coarse flour milled from which field crop?",
+    "options": {
+      "a": "Rice",
+      "b": "Wheat",
+      "c": "Barley",
+      "d": "Corn"
+    },
+    "explanation": "Semolina is coarsely milled durum wheat used in basbousa and kunafa."
+  },
+  {
+    "id": "food_0201",
+    "language": "en",
+    "question": "What Gulf dish cooks cracked wheat with meat until thick and is served in Ramadan?",
+    "options": {
+      "a": "Kabsa",
+      "b": "Madghout",
+      "c": "Mandi",
+      "d": "Harees"
+    },
+    "explanation": "Harees is wheat boiled with meat until thick, popular in Ramadan."
+  },
+  {
+    "id": "food_0202",
+    "language": "en",
+    "question": "What Lebanese dish cooks kibbeh balls in a yogurt sauce?",
+    "options": {
+      "a": "Kibbeh labanieh",
+      "b": "Kibbeh nayyeh",
+      "c": "Fried kibbeh",
+      "d": "Shish barak"
+    },
+    "explanation": "Kibbeh labanieh simmers kibbeh in cooked yogurt with starch and cilantro."
+  },
+  {
+    "id": "food_0203",
+    "language": "en",
+    "question": "Which Palestinian dish is flipped out of the pot with rice, eggplant and chicken?",
+    "options": {
+      "a": "Maqluba",
+      "b": "Maftoul",
+      "c": "Musakhan",
+      "d": "Mansaf"
+    },
+    "explanation": "Maqluba is layered, cooked then flipped, classically with eggplant and chicken."
+  },
+  {
+    "id": "food_0204",
+    "language": "en",
+    "question": "What Egyptian dish wraps rice in cabbage leaves?",
+    "options": {
+      "a": "Stuffed cabbage",
+      "b": "Fatta",
+      "c": "Stuffed vine leaves",
+      "d": "Moussaka"
+    },
+    "explanation": "Stuffed cabbage rolls rice in boiled cabbage leaves cooked in tomato sauce."
+  },
+  {
+    "id": "food_0205",
+    "language": "en",
+    "question": "Which long green vegetable is stewed with tomato and meat in Egypt?",
+    "options": {
+      "a": "Okra",
+      "b": "Eggplant",
+      "c": "Zucchini",
+      "d": "Green beans"
+    },
+    "explanation": "Okra is stewed with tomato, garlic and meat in Egyptian homes."
+  },
+  {
+    "id": "food_0206",
+    "language": "en",
+    "question": "Which soft French cheese has an edible white rind and creamy center?",
+    "options": {
+      "a": "Brie",
+      "b": "Feta",
+      "c": "Cheddar",
+      "d": "Parmesan"
+    },
+    "explanation": "Brie has a soft white rind and a creamy interior."
+  },
+  {
+    "id": "food_0207",
+    "language": "en",
+    "question": "Which yellow Dutch cheese is known for its small holes?",
+    "options": {
+      "a": "Ricotta",
+      "b": "Roquefort",
+      "c": "Mozzarella",
+      "d": "Gouda"
+    },
+    "explanation": "Gouda is a yellow Dutch cheese with small holes and a mild taste."
+  },
+  {
+    "id": "food_0208",
+    "language": "en",
+    "question": "Which strong Italian coffee is served in a very small cup?",
+    "options": {
+      "a": "Latte",
+      "b": "Mocha",
+      "c": "Espresso",
+      "d": "Americano"
+    },
+    "explanation": "Espresso is brewed under pressure and served in a small cup."
+  },
+  {
+    "id": "food_0209",
+    "language": "en",
+    "question": "Which Argentine drink is sipped through a metal straw after steeping leaves?",
+    "options": {
+      "a": "Yerba mate",
+      "b": "Hibiscus tea",
+      "c": "Green tea",
+      "d": "Turkish coffee"
+    },
+    "explanation": "Yerba mate is steeped and sipped through a metal bombilla."
+  },
+  {
+    "id": "food_0210",
+    "language": "en",
+    "question": "What yellow Indian spice blend mixes turmeric, cumin and coriander?",
+    "options": {
+      "a": "Za'atar",
+      "b": "Garam masala",
+      "c": "Ras el hanout",
+      "d": "Sumac"
+    },
+    "explanation": "Garam masala blends roasted turmeric, cumin and coriander."
+  },
+  {
+    "id": "food_0211",
+    "language": "en",
+    "question": "Which natural substance is added to fruit jam so it sets?",
+    "options": {
+      "a": "Gum arabic",
+      "b": "Pectin",
+      "c": "Starch",
+      "d": "Gelatin"
+    },
+    "explanation": "Pectin, found in citrus and apples, makes jam set."
+  },
+  {
+    "id": "food_0212",
+    "language": "en",
+    "question": "Which Andean people first cultivated the potato?",
+    "options": {
+      "a": "The Apache",
+      "b": "The Maya",
+      "c": "The Aztec",
+      "d": "The Inca"
+    },
+    "explanation": "The Inca of the Andes first farmed potatoes."
+  },
+  {
+    "id": "food_0213",
+    "language": "en",
+    "question": "A shortage of which blood element causes anemia and is fixed by liver and lentils?",
+    "options": {
+      "a": "Zinc",
+      "b": "Iron",
+      "c": "Potassium",
+      "d": "Calcium"
+    },
+    "explanation": "Iron builds hemoglobin; too little causes anemia."
+  },
+  {
+    "id": "food_0214",
+    "language": "en",
+    "question": "Which Southeast Asian kingdom is the home of pad thai?",
+    "options": {
+      "a": "Vietnam",
+      "b": "Thailand",
+      "c": "Malaysia",
+      "d": "China"
+    },
+    "explanation": "Pad thai is Thai rice noodles fried with tamarind, egg and peanuts."
+  },
+  {
+    "id": "food_0215",
+    "language": "en",
+    "question": "What Korean dish mixes rice with vegetables, egg and chili paste?",
+    "options": {
+      "a": "Tteokbokki",
+      "b": "Kimchi",
+      "c": "Bibimbap",
+      "d": "Samgyetang"
+    },
+    "explanation": "Bibimbap is rice with vegetables, egg and chili paste in a hot bowl."
+  },
+  {
+    "id": "food_0216",
+    "language": "en",
+    "question": "Which French dessert has a burnt sugar crust over custard?",
+    "options": {
+      "a": "Macaron",
+      "b": "Tarte Tatin",
+      "c": "Creme brulee",
+      "d": "Eclair"
+    },
+    "explanation": "Creme brulee is custard under a torched sugar crust."
+  },
+  {
+    "id": "food_0217",
+    "language": "en",
+    "question": "What Egyptian dish cooks cow feet with chickpeas and garlic?",
+    "options": {
+      "a": "Stuffed pigeon",
+      "b": "Raqaq",
+      "c": "Kawareh",
+      "d": "Fatta"
+    },
+    "explanation": "Kawareh is cow feet simmered with chickpeas, garlic and spices."
+  },
+  {
+    "id": "food_0218",
+    "language": "en",
+    "question": "Which Egyptian cheese is smoked until firm enough to grate?",
+    "options": {
+      "a": "Mish",
+      "b": "Qareesh",
+      "c": "Roumi cheese",
+      "d": "Damietta cheese"
+    },
+    "explanation": "Roumi is a smoked hard Egyptian cheese grated for sandwiches."
+  },
+  {
+    "id": "food_0219",
+    "language": "en",
+    "question": "Which small Portuguese custard tart bakes in crisp pastry?",
+    "options": {
+      "a": "Alfajor",
+      "b": "Pastel de nata",
+      "c": "Choux",
+      "d": "Turron"
+    },
+    "explanation": "Pastel de nata is a small custard tart from Lisbon."
+  },
+  {
+    "id": "food_0220",
+    "language": "en",
+    "question": "What Chinese dish is steamed bun dough filled with meat?",
+    "options": {
+      "a": "Bao",
+      "b": "Dumpling",
+      "c": "Wonton",
+      "d": "Ramen"
+    },
+    "explanation": "Bao is steamed leavened bun filled with meat or vegetables."
+  },
+  {
+    "id": "food_0221",
+    "language": "en",
+    "question": "Which Indian dish cooks chicken in tomato, butter and cream?",
+    "options": {
+      "a": "Chicken tikka masala",
+      "b": "Butter chicken",
+      "c": "Biryani",
+      "d": "Korma"
+    },
+    "explanation": "Butter chicken simmers chicken in tomato, butter, cream and spices."
+  },
+  {
+    "id": "food_0222",
+    "language": "en",
+    "question": "Which Mexican dish stuffs peppers and covers them in tomato sauce and cheese?",
+    "options": {
+      "a": "Chile relleno",
+      "b": "Enchilada",
+      "c": "Tamales",
+      "d": "Pozole"
+    },
+    "explanation": "Chile relleno is a stuffed pepper baked under tomato sauce and cheese."
+  },
+  {
+    "id": "food_0223",
+    "language": "en",
+    "question": "On which continent did quinoa first grow, in the high Andes?",
+    "options": {
+      "a": "Europe",
+      "b": "Africa",
+      "c": "Asia",
+      "d": "South America"
+    },
+    "explanation": "Quinoa originated in the Andean highlands of South America."
+  },
+  {
+    "id": "food_0224",
+    "language": "en",
+    "question": "Which old trade route carried spices between Asia and Europe?",
+    "options": {
+      "a": "The Salt Road",
+      "b": "The Amber Road",
+      "c": "The Incense Route",
+      "d": "The Silk Road"
+    },
+    "explanation": "The Silk Road network moved spices and silk between Asia and Europe."
+  },
+  {
+    "id": "food_0225",
+    "language": "en",
+    "question": "Which natural acid in lemons is used to flavor fizzy drinks?",
+    "options": {
+      "a": "Lactic acid",
+      "b": "Citric acid",
+      "c": "Acetic acid",
+      "d": "Malic acid"
+    },
+    "explanation": "Citric acid is lemons' main acid and flavors soft drinks."
+  },
+  {
+    "id": "food_0226",
+    "language": "en",
+    "question": "What is ground from the cardamom plant into Arabic coffee?",
+    "options": {
+      "a": "Roots",
+      "b": "Leaves",
+      "c": "Seed pods",
+      "d": "Bark"
+    },
+    "explanation": "Cardamom pods hold aromatic seeds ground into Arabic coffee."
+  },
+  {
+    "id": "food_0227",
+    "language": "en",
+    "question": "Which European country leads the world in coffee drunk per person?",
+    "options": {
+      "a": "Italy",
+      "b": "Finland",
+      "c": "France",
+      "d": "Germany"
+    },
+    "explanation": "Finland tops global coffee consumption per capita."
+  },
+  {
+    "id": "food_0228",
+    "language": "en",
+    "question": "Which tea is fully oxidized and served dark with milk?",
+    "options": {
+      "a": "Green tea",
+      "b": "Black tea",
+      "c": "Oolong tea",
+      "d": "White tea"
+    },
+    "explanation": "Black tea is fully oxidized before drying, giving a dark strong brew."
+  },
+  {
+    "id": "food_0229",
+    "language": "en",
+    "question": "Which food component in brown bread passes through the gut unabsorbed?",
+    "options": {
+      "a": "Starch",
+      "b": "Fat",
+      "c": "Protein",
+      "d": "Fiber"
+    },
+    "explanation": "Fiber is a carbohydrate the gut cannot digest, found in whole grains."
+  },
+  {
+    "id": "food_0230",
+    "language": "en",
+    "question": "Which fish is the main source of red caviar?",
+    "options": {
+      "a": "Tilapia",
+      "b": "Salmon",
+      "c": "Sturgeon",
+      "d": "Tuna"
+    },
+    "explanation": "Red caviar is salmon roe; black caviar comes from sturgeon."
   }
 ]
