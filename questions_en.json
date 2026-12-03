@@ -29398,5 +29398,605 @@
       "d": "Sokollu Mehmed Pasha"
     },
     "explanation": "Kara Mustafa Pasha commanded the Ottoman army at the siege of Vienna in 1683, which ended in Ottoman defeat."
+  },
+  {
+    "id": "technology_0129",
+    "language": "en",
+    "question": "In modern lighting, what does LED stand for?",
+    "options": {
+      "a": "Digital Speaker",
+      "b": "Liquid Crystal Display",
+      "c": "Lithium Battery",
+      "d": "Light Emitting Diode"
+    },
+    "explanation": "LED stands for Light Emitting Diode, used in lamps and screens."
+  },
+  {
+    "id": "technology_0130",
+    "language": "en",
+    "question": "Which computer unit is represented by the letters CPU?",
+    "options": {
+      "a": "Graphics Card",
+      "b": "Random Access Memory",
+      "c": "Central Processing Unit",
+      "d": "Storage Unit"
+    },
+    "explanation": "CPU stands for Central Processing Unit, the part that executes instructions."
+  },
+  {
+    "id": "technology_0131",
+    "language": "en",
+    "question": "Which core program is represented by the letters OS on any device?",
+    "options": {
+      "a": "Antivirus program",
+      "b": "Local network",
+      "c": "Operating System",
+      "d": "Storage unit"
+    },
+    "explanation": "OS stands for Operating System, the software that manages the device and runs applications."
+  },
+  {
+    "id": "technology_0132",
+    "language": "en",
+    "question": "Which device turns paper photos and documents into digital files?",
+    "options": {
+      "a": "Printer",
+      "b": "Speaker",
+      "c": "Scanner",
+      "d": "Router"
+    },
+    "explanation": "A scanner reads a page and converts it into a digital image that can be stored or edited."
+  },
+  {
+    "id": "technology_0133",
+    "language": "en",
+    "question": "Which device sends sound from the computer to your ears?",
+    "options": {
+      "a": "Speakers",
+      "b": "Scanner",
+      "c": "Keyboard",
+      "d": "Mouse"
+    },
+    "explanation": "Speakers output sound from the computer, while the keyboard, mouse and scanner are input devices."
+  },
+  {
+    "id": "technology_0134",
+    "language": "en",
+    "question": "Which part supplies power to the computer's components and converts AC to DC?",
+    "options": {
+      "a": "Processor",
+      "b": "Power supply",
+      "c": "Fan",
+      "d": "Hard disk"
+    },
+    "explanation": "The power supply converts alternating current from the outlet into the direct current the components need."
+  },
+  {
+    "id": "technology_0135",
+    "language": "en",
+    "question": "Which program is used mainly for editing images?",
+    "options": {
+      "a": "PowerPoint",
+      "b": "Excel",
+      "c": "Word",
+      "d": "Photoshop"
+    },
+    "explanation": "Photoshop by Adobe is the best-known program for editing and retouching images."
+  },
+  {
+    "id": "technology_0136",
+    "language": "en",
+    "question": "Which program is used to compress files and unpack archives?",
+    "options": {
+      "a": "Siri",
+      "b": "Acrobat",
+      "c": "Chrome",
+      "d": "WinRAR"
+    },
+    "explanation": "WinRAR and similar programs pack files into a smaller archive and unpack them later."
+  },
+  {
+    "id": "technology_0137",
+    "language": "en",
+    "question": "Which Google app is used for navigation, routes and maps?",
+    "options": {
+      "a": "Google Drive",
+      "b": "Google Translate",
+      "c": "Google Maps",
+      "d": "Gmail"
+    },
+    "explanation": "Google Maps shows maps, routes and traffic conditions and is used for daily navigation."
+  },
+  {
+    "id": "technology_0138",
+    "language": "en",
+    "question": "Which app became famous for photos and messages that disappear after being viewed?",
+    "options": {
+      "a": "LinkedIn",
+      "b": "Amazon",
+      "c": "Zoom",
+      "d": "Snapchat"
+    },
+    "explanation": "Snapchat is built around messages and photos that vanish after they are opened, which made it famous."
+  },
+  {
+    "id": "technology_0139",
+    "language": "en",
+    "question": "Which platform is used to stream music and podcasts by subscription?",
+    "options": {
+      "a": "Amazon",
+      "b": "Twitch",
+      "c": "Photoshop",
+      "d": "Spotify"
+    },
+    "explanation": "Spotify is a Swedish platform that streams music and podcasts through subscriptions or ads."
+  },
+  {
+    "id": "technology_0140",
+    "language": "en",
+    "question": "Which social network is dedicated to professional relationships and jobs?",
+    "options": {
+      "a": "Snapchat",
+      "b": "LinkedIn",
+      "c": "TikTok",
+      "d": "Instagram"
+    },
+    "explanation": "LinkedIn is a professional network where people show their experience, look for jobs and reach employers."
+  },
+  {
+    "id": "technology_0141",
+    "language": "en",
+    "question": "Which site is one of the world's best-known online shopping sites?",
+    "options": {
+      "a": "Gmail",
+      "b": "Amazon",
+      "c": "Wikipedia",
+      "d": "Twitch"
+    },
+    "explanation": "Amazon started as an online bookshop and grew into one of the largest e-commerce sites."
+  },
+  {
+    "id": "technology_0142",
+    "language": "en",
+    "question": "What is the name of the search engine developed by Microsoft?",
+    "options": {
+      "a": "Yahoo",
+      "b": "Google",
+      "c": "Bing",
+      "d": "DuckDuckGo"
+    },
+    "explanation": "Microsoft launched the Bing search engine in 2009 to compete with Google in web search."
+  },
+  {
+    "id": "technology_0143",
+    "language": "en",
+    "question": "Which open-source web browser is developed by the Mozilla Foundation?",
+    "options": {
+      "a": "Chrome",
+      "b": "Firefox",
+      "c": "Safari",
+      "d": "Opera"
+    },
+    "explanation": "Firefox is an open-source browser developed by the non-profit Mozilla Foundation."
+  },
+  {
+    "id": "technology_0144",
+    "language": "en",
+    "question": "Which calls and meetings app is developed by Microsoft?",
+    "options": {
+      "a": "Microsoft Teams",
+      "b": "Slack",
+      "c": "Zoom",
+      "d": "Discord"
+    },
+    "explanation": "Microsoft Teams combines chat, calls and video meetings inside the Office environment."
+  },
+  {
+    "id": "technology_0145",
+    "language": "en",
+    "question": "What is the name of the smartwatch made by Apple?",
+    "options": {
+      "a": "Galaxy Watch",
+      "b": "Apple Watch",
+      "c": "Fitbit",
+      "d": "Mi Band"
+    },
+    "explanation": "Apple Watch is a smartwatch that works with the iPhone and offers notifications, health tracking and payments."
+  },
+  {
+    "id": "technology_0146",
+    "language": "en",
+    "question": "What is the process that turns plain text into a code unreadable without a key?",
+    "options": {
+      "a": "Backup",
+      "b": "Compression",
+      "c": "Encryption",
+      "d": "Indexing"
+    },
+    "explanation": "Encryption converts data into an unreadable form that can only be opened with the decryption key."
+  },
+  {
+    "id": "technology_0147",
+    "language": "en",
+    "question": "Which Microsoft cloud service stores your files and syncs them across devices?",
+    "options": {
+      "a": "OneDrive",
+      "b": "Google Drive",
+      "c": "Dropbox",
+      "d": "iCloud"
+    },
+    "explanation": "OneDrive is Microsoft's service for storing files in the cloud and syncing them across devices."
+  },
+  {
+    "id": "technology_0148",
+    "language": "en",
+    "question": "Which device connects a computer to the internet over a telephone line?",
+    "options": {
+      "a": "Modem",
+      "b": "Wireless router",
+      "c": "Graphics card",
+      "d": "Scanner"
+    },
+    "explanation": "A modem converts data signals into a form suited to the telephone line and links to the provider."
+  },
+  {
+    "id": "technology_0149",
+    "language": "en",
+    "question": "Which company designs Snapdragon processors for many phones?",
+    "options": {
+      "a": "Samsung",
+      "b": "Qualcomm",
+      "c": "Intel",
+      "d": "NVIDIA"
+    },
+    "explanation": "Qualcomm develops Snapdragon processors, used by many phone makers."
+  },
+  {
+    "id": "technology_0150",
+    "language": "en",
+    "question": "Which protocol is responsible for sending email messages?",
+    "options": {
+      "a": "FTP",
+      "b": "HTTP",
+      "c": "DNS",
+      "d": "SMTP"
+    },
+    "explanation": "SMTP, Simple Mail Transfer Protocol, is the protocol that sends mail between servers."
+  },
+  {
+    "id": "technology_0151",
+    "language": "en",
+    "question": "Which programming language was created by JetBrains and is an official language for Android?",
+    "options": {
+      "a": "Swift",
+      "b": "Kotlin",
+      "c": "Ruby",
+      "d": "Dart"
+    },
+    "explanation": "Google made Kotlin an official Android language in 2017; JetBrains created it."
+  },
+  {
+    "id": "technology_0152",
+    "language": "en",
+    "question": "Which JavaScript library did Facebook create for building user interfaces?",
+    "options": {
+      "a": "Django",
+      "b": "Angular",
+      "c": "Vue",
+      "d": "React"
+    },
+    "explanation": "Facebook created the React library to render and update user interfaces efficiently in web apps."
+  },
+  {
+    "id": "technology_0153",
+    "language": "en",
+    "question": "What is the name of the cloud computing service offered by Amazon?",
+    "options": {
+      "a": "IBM Cloud",
+      "b": "Google Cloud",
+      "c": "AWS",
+      "d": "Azure"
+    },
+    "explanation": "AWS, Amazon Web Services, is the largest cloud computing platform in the world."
+  },
+  {
+    "id": "technology_0154",
+    "language": "en",
+    "question": "Which type of storage drive uses electronic chips with no moving parts?",
+    "options": {
+      "a": "HDD",
+      "b": "Magnetic tape",
+      "c": "Floppy disk",
+      "d": "SSD"
+    },
+    "explanation": "SSDs store data on flash chips and are faster and quieter than mechanical drives."
+  },
+  {
+    "id": "technology_0155",
+    "language": "en",
+    "question": "Who co-founded Apple with Steve Wozniak?",
+    "options": {
+      "a": "Paul Allen",
+      "b": "Bill Gates",
+      "c": "Michael Dell",
+      "d": "Steve Jobs"
+    },
+    "explanation": "Steve Jobs and Steve Wozniak founded Apple in California in 1976."
+  },
+  {
+    "id": "technology_0156",
+    "language": "en",
+    "question": "In which year did Google first release the Chrome browser?",
+    "options": {
+      "a": "2004",
+      "b": "2008",
+      "c": "2006",
+      "d": "2010"
+    },
+    "explanation": "Google released Chrome in 2008, and it later became the most used browser in the world."
+  },
+  {
+    "id": "technology_0157",
+    "language": "en",
+    "question": "In which year did Microsoft release Windows 95?",
+    "options": {
+      "a": "2000",
+      "b": "1993",
+      "c": "1998",
+      "d": "1995"
+    },
+    "explanation": "Windows 95 was released in August 1995 and introduced the Start menu and taskbar."
+  },
+  {
+    "id": "technology_0158",
+    "language": "en",
+    "question": "Which company owns Instagram?",
+    "options": {
+      "a": "Meta",
+      "b": "ByteDance",
+      "c": "Google",
+      "d": "Twitter"
+    },
+    "explanation": "Facebook bought Instagram in 2012, and the parent company is now called Meta."
+  },
+  {
+    "id": "technology_0159",
+    "language": "en",
+    "question": "Which digital image format supports a transparent background?",
+    "options": {
+      "a": "GIF",
+      "b": "BMP",
+      "c": "JPG",
+      "d": "PNG"
+    },
+    "explanation": "PNG keeps images at high quality and supports transparency, which is why logos and designs use it."
+  },
+  {
+    "id": "technology_0160",
+    "language": "en",
+    "question": "Which format is one of the most common digital video formats?",
+    "options": {
+      "a": "MP4",
+      "b": "XLSX",
+      "c": "DOCX",
+      "d": "PDF"
+    },
+    "explanation": "MP4 is a common video format that packs picture and sound at a practical size and plays on most devices."
+  },
+  {
+    "id": "technology_0161",
+    "language": "en",
+    "question": "Which part cools the processor inside a computer?",
+    "options": {
+      "a": "Heat sink and fan",
+      "b": "Power supply",
+      "c": "RAM",
+      "d": "Hard disk"
+    },
+    "explanation": "The heat sink pulls heat off the processor and the fan pushes the hot air out of the case."
+  },
+  {
+    "id": "technology_0162",
+    "language": "en",
+    "question": "How much is 1111 in decimal?",
+    "options": {
+      "a": "15",
+      "b": "12",
+      "c": "16",
+      "d": "14"
+    },
+    "explanation": "1111 in binary equals 8+4+2+1, which is 15 in decimal."
+  },
+  {
+    "id": "technology_0163",
+    "language": "en",
+    "question": "What is the name of the system that runs on Chromebook laptops?",
+    "options": {
+      "a": "Windows",
+      "b": "Ubuntu",
+      "c": "Chrome OS",
+      "d": "macOS"
+    },
+    "explanation": "Chrome OS is a light system built around the Chrome browser and cloud apps, used on Chromebooks."
+  },
+  {
+    "id": "technology_0164",
+    "language": "en",
+    "question": "Which Microsoft app is dedicated to taking and organizing notes?",
+    "options": {
+      "a": "OneDrive",
+      "b": "Outlook",
+      "c": "OneNote",
+      "d": "Teams"
+    },
+    "explanation": "OneNote is a digital note app for writing, drawing and organizing notebooks, synced across devices."
+  },
+  {
+    "id": "technology_0165",
+    "language": "en",
+    "question": "Who designed the C language at Bell Labs in the early 1970s?",
+    "options": {
+      "a": "Brian Kernighan",
+      "b": "Bjarne Stroustrup",
+      "c": "Dennis Ritchie",
+      "d": "James Gosling"
+    },
+    "explanation": "Dennis Ritchie created C at Bell Labs in the early 1970s, and the Unix system was written in it."
+  },
+  {
+    "id": "technology_0166",
+    "language": "en",
+    "question": "In which year did Linus Torvalds release the first version of the Linux kernel?",
+    "options": {
+      "a": "1999",
+      "b": "1995",
+      "c": "1991",
+      "d": "1985"
+    },
+    "explanation": "Torvalds announced the Linux kernel in 1991, and it grew into a widely used open-source system."
+  },
+  {
+    "id": "technology_0167",
+    "language": "en",
+    "question": "Who co-founded NVIDIA, the graphics card company?",
+    "options": {
+      "a": "Andy Bechtolsheim",
+      "b": "Lisa Su",
+      "c": "Michael Dell",
+      "d": "Jensen Huang"
+    },
+    "explanation": "Jensen Huang co-founded NVIDIA in 1993 and serves as its chief executive."
+  },
+  {
+    "id": "technology_0168",
+    "language": "en",
+    "question": "What is the name of the first object-oriented language developed at Xerox PARC?",
+    "options": {
+      "a": "C#",
+      "b": "Smalltalk",
+      "c": "C++",
+      "d": "Java"
+    },
+    "explanation": "Smalltalk was developed at Xerox PARC and is considered one of the first object-oriented languages."
+  },
+  {
+    "id": "technology_0169",
+    "language": "en",
+    "question": "In which year did C++ first appear in an official release?",
+    "options": {
+      "a": "1998",
+      "b": "1991",
+      "c": "1985",
+      "d": "1979"
+    },
+    "explanation": "Bjarne Stroustrup released the first version of C++ in 1985 after years of work at Bell Labs."
+  },
+  {
+    "id": "technology_0170",
+    "language": "en",
+    "question": "Which asymmetric encryption system was developed in 1977 and named after its inventors' initials?",
+    "options": {
+      "a": "SHA",
+      "b": "DES",
+      "c": "AES",
+      "d": "RSA"
+    },
+    "explanation": "RSA carries the initials of Rivest, Shamir and Adleman and uses a public key for encryption and a private key for decryption."
+  },
+  {
+    "id": "technology_0171",
+    "language": "en",
+    "question": "Which computer network launched in 1969 is considered the ancestor of the internet?",
+    "options": {
+      "a": "Unix",
+      "b": "Ethernet",
+      "c": "ARPANET",
+      "d": "Internet2"
+    },
+    "explanation": "ARPANET was launched by the US Advanced Research Projects Agency in 1969 and later grew into the internet."
+  },
+  {
+    "id": "technology_0172",
+    "language": "en",
+    "question": "Who created JavaScript in ten days in 1995?",
+    "options": {
+      "a": "Brendan Eich",
+      "b": "Anders Hejlsberg",
+      "c": "James Gosling",
+      "d": "Guido van Rossum"
+    },
+    "explanation": "Brendan Eich created JavaScript at Netscape in 1995, and it became the browser's main interaction language."
+  },
+  {
+    "id": "technology_0173",
+    "language": "en",
+    "question": "Which free email service did Microsoft buy in 1997 and later turn into Outlook?",
+    "options": {
+      "a": "Hotmail",
+      "b": "Yahoo Mail",
+      "c": "Outlook",
+      "d": "Gmail"
+    },
+    "explanation": "Hotmail launched in 1996, Microsoft bought it in 1997, and it later became Outlook.com."
+  },
+  {
+    "id": "technology_0174",
+    "language": "en",
+    "question": "Which Taiwanese factory makes Apple's modern chips?",
+    "options": {
+      "a": "Intel",
+      "b": "Qualcomm",
+      "c": "Samsung",
+      "d": "TSMC"
+    },
+    "explanation": "Taiwan's TSMC manufactures Apple's A and M series chips."
+  },
+  {
+    "id": "technology_0175",
+    "language": "en",
+    "question": "Who co-founded Oracle, the database systems company?",
+    "options": {
+      "a": "Marc Benioff",
+      "b": "Scott McNealy",
+      "c": "Larry Ellison",
+      "d": "Bill Gates"
+    },
+    "explanation": "Larry Ellison founded Oracle in 1977, and it grew into one of the world's largest database companies."
+  },
+  {
+    "id": "technology_0176",
+    "language": "en",
+    "question": "Which programming language did Microsoft build to work with the .NET platform?",
+    "options": {
+      "a": "VBScript",
+      "b": "C#",
+      "c": "TypeScript",
+      "d": "F#"
+    },
+    "explanation": "Microsoft built C# to run on the .NET platform, combining features of C++ and Java."
+  },
+  {
+    "id": "technology_0177",
+    "language": "en",
+    "question": "Who chose the @ symbol for email addresses?",
+    "options": {
+      "a": "Paul Baran",
+      "b": "Vint Cerf",
+      "c": "Ray Tomlinson",
+      "d": "Tim Berners-Lee"
+    },
+    "explanation": "Ray Tomlinson sent the first email between two machines on ARPANET and chose the @ symbol for addresses."
+  },
+  {
+    "id": "technology_0178",
+    "language": "en",
+    "question": "Who developed PHP, the language that runs on web servers?",
+    "options": {
+      "a": "James Gosling",
+      "b": "Larry Wall",
+      "c": "Rasmus Lerdorf",
+      "d": "Brendan Eich"
+    },
+    "explanation": "Rasmus Lerdorf began developing PHP in 1994, and it became one of the most used web languages."
   }
 ]

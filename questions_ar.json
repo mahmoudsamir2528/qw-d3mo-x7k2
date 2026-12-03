@@ -83291,5 +83291,1755 @@
     "tags": [
       "ottoman"
     ]
+  },
+  {
+    "id": "technology_0129",
+    "category_id": "technology",
+    "subcategory_id": "acronyms",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في الإضاءة الحديثة، إلى أي شيء يرمز LED؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مكبر صوت رقمي"
+      },
+      {
+        "id": "b",
+        "text": "شاشة بلورية سائلة"
+      },
+      {
+        "id": "c",
+        "text": "بطارية ليثيوم"
+      },
+      {
+        "id": "d",
+        "text": "صمام ثنائي باعث للضوء"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "LED تعني Light Emitting Diode، أي صمام ثنائي باعث للضوء، ويُستخدم في المصابيح والشاشات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "acronyms"
+    ]
+  },
+  {
+    "id": "technology_0130",
+    "category_id": "technology",
+    "subcategory_id": "acronyms",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الوحدة التي يرمز لها CPU داخل الحاسوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بطاقة الرسوميات"
+      },
+      {
+        "id": "b",
+        "text": "ذاكرة الوصول العشوائي"
+      },
+      {
+        "id": "c",
+        "text": "وحدة المعالجة المركزية"
+      },
+      {
+        "id": "d",
+        "text": "وحدة التخزين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "CPU تعني Central Processing Unit، وهي الوحدة التي تنفذ التعليمات في الحاسوب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "acronyms"
+    ]
+  },
+  {
+    "id": "technology_0131",
+    "category_id": "technology",
+    "subcategory_id": "acronyms",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما البرنامج الأساسي الذي يرمز له OS في أي جهاز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "برنامج مضاد للفيروسات"
+      },
+      {
+        "id": "b",
+        "text": "شبكة داخلية"
+      },
+      {
+        "id": "c",
+        "text": "نظام التشغيل"
+      },
+      {
+        "id": "d",
+        "text": "وحدة قياس التخزين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "OS تعني Operating System، وهو البرنامج الذي يدير موارد الجهاز ويشغّل التطبيقات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "acronyms"
+    ]
+  },
+  {
+    "id": "technology_0132",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الجهاز الذي يحوّل الصور والمستندات الورقية إلى ملفات رقمية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطابعة"
+      },
+      {
+        "id": "b",
+        "text": "مكبر الصوت"
+      },
+      {
+        "id": "c",
+        "text": "الماسح الضوئي"
+      },
+      {
+        "id": "d",
+        "text": "الراوتر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الماسح الضوئي يقرأ الورقة ويحوّلها إلى صورة رقمية يمكن حفظها أو تعديلها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0133",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يُخرج الصوت من الحاسوب إلى أذنك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السماعات"
+      },
+      {
+        "id": "b",
+        "text": "الماسح الضوئي"
+      },
+      {
+        "id": "c",
+        "text": "لوحة المفاتيح"
+      },
+      {
+        "id": "d",
+        "text": "الفأرة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السماعات تُخرج الصوت من الحاسوب، أما لوحة المفاتيح والفأرة والماسح فأجهزة إدخال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0134",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجزء الذي يغذي مكونات الحاسوب بالكهرباء ويحوّل التيار المتردد إلى مستمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعالج"
+      },
+      {
+        "id": "b",
+        "text": "مزود الطاقة"
+      },
+      {
+        "id": "c",
+        "text": "المروحة"
+      },
+      {
+        "id": "d",
+        "text": "القرص الصلب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مزود الطاقة يحوّل التيار المتردد من المقبس إلى تيار مستمر تحتاجه مكونات الحاسوب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0135",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي برنامج يُستخدم أساسًا لتحرير الصور وتعديلها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بوربوينت"
+      },
+      {
+        "id": "b",
+        "text": "إكسل"
+      },
+      {
+        "id": "c",
+        "text": "وورد"
+      },
+      {
+        "id": "d",
+        "text": "فوتوشوب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "فوتوشوب من شركة أدوبي هو أشهر برنامج لتحرير الصور ومعالجتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0136",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي برنامج يُستخدم لضغط الملفات وفك ضغطها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سيري"
+      },
+      {
+        "id": "b",
+        "text": "أكروبات"
+      },
+      {
+        "id": "c",
+        "text": "كروم"
+      },
+      {
+        "id": "d",
+        "text": "وينرار"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يُستخدم وينرار وبرامج مشابهة لضغط الملفات في أرشيف واحد أصغر حجمًا وفك ضغطها لاحقًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0137",
+    "category_id": "technology",
+    "subcategory_id": "apps",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي تطبيق من جوجل يُستخدم للتنقل ومعرفة الطرق والخرائط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جوجل درايف"
+      },
+      {
+        "id": "b",
+        "text": "جوجل ترجمة"
+      },
+      {
+        "id": "c",
+        "text": "خرائط جوجل"
+      },
+      {
+        "id": "d",
+        "text": "جيميل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "خرائط جوجل تعرض الخرائط والطرق وحالة المرور وتستخدم في التنقل اليومي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "apps"
+    ]
+  },
+  {
+    "id": "technology_0138",
+    "category_id": "technology",
+    "subcategory_id": "apps",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي تطبيق اشتهر بإرسال صور ورسائل تختفي بعد مشاهدتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لينكدإن"
+      },
+      {
+        "id": "b",
+        "text": "أمازون"
+      },
+      {
+        "id": "c",
+        "text": "زووم"
+      },
+      {
+        "id": "d",
+        "text": "سناب شات"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سناب شات يعتمد على الرسائل والصور التي تزول تلقائيًا بعد فتحها، وهو ما جعله مشهورًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "apps"
+    ]
+  },
+  {
+    "id": "technology_0139",
+    "category_id": "technology",
+    "subcategory_id": "apps",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي منصة تُستخدم لبث الموسيقى والبودكاست بالاشتراك الشهري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أمازون"
+      },
+      {
+        "id": "b",
+        "text": "تويتش"
+      },
+      {
+        "id": "c",
+        "text": "فوتوشوب"
+      },
+      {
+        "id": "d",
+        "text": "سبوتيفاي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سبوتيفاي منصة سويدية تقدم بث الموسيقى والبودكاست بنظام الاشتراك أو الإعلانات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "apps"
+    ]
+  },
+  {
+    "id": "technology_0140",
+    "category_id": "technology",
+    "subcategory_id": "social",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشبكة الاجتماعية المتخصصة في العلاقات المهنية والوظائف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سناب شات"
+      },
+      {
+        "id": "b",
+        "text": "لينكدإن"
+      },
+      {
+        "id": "c",
+        "text": "تيك توك"
+      },
+      {
+        "id": "d",
+        "text": "إنستغرام"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "لينكدإن شبكة مهنية يعرض فيها المستخدمون خبراتهم ويبحثون عن وظائف ويتواصلون مع أصحاب العمل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "technology_0141",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي موقع يُعد من أشهر مواقع التسوق الإلكتروني في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جيميل"
+      },
+      {
+        "id": "b",
+        "text": "أمازون"
+      },
+      {
+        "id": "c",
+        "text": "ويكيبيديا"
+      },
+      {
+        "id": "d",
+        "text": "تويتش"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أمازون بدأت كمتجر كتب على الإنترنت وأصبحت من أكبر مواقع التسوق الإلكتروني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0142",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم محرك البحث الذي طورته شركة مايكروسوفت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ياهو"
+      },
+      {
+        "id": "b",
+        "text": "جوجل"
+      },
+      {
+        "id": "c",
+        "text": "بينغ"
+      },
+      {
+        "id": "d",
+        "text": "دك دك غو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أطلقت مايكروسوفت محرك بحث بينغ عام 2009 لتنافس جوجل في البحث على الويب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0143",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي متصفح ويب مفتوح المصدر تطوره مؤسسة موزيلا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كروم"
+      },
+      {
+        "id": "b",
+        "text": "فايرفوكس"
+      },
+      {
+        "id": "c",
+        "text": "سفاري"
+      },
+      {
+        "id": "d",
+        "text": "أوبرا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فايرفوكس متصفح مفتوح المصدر تطوره مؤسسة موزيلا غير الربحية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0144",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي تطبيق للمكالمات والاجتماعات تطوره شركة مايكروسوفت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مايكروسوفت تيمز"
+      },
+      {
+        "id": "b",
+        "text": "سلاك"
+      },
+      {
+        "id": "c",
+        "text": "زووم"
+      },
+      {
+        "id": "d",
+        "text": "ديسكورد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مايكروسوفت تيمز يجمع المحادثات والمكالمات واجتماعات الفيديو داخل بيئة أوفيس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0145",
+    "category_id": "technology",
+    "subcategory_id": "devices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الساعة الذكية التي تنتجها شركة آبل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جالكسي ووتش"
+      },
+      {
+        "id": "b",
+        "text": "آبل ووتش"
+      },
+      {
+        "id": "c",
+        "text": "فيت بت"
+      },
+      {
+        "id": "d",
+        "text": "مي باند"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "آبل ووتش ساعة ذكية تعمل مع آيفون وتتيح الإشعارات وتتبع الصحة والدفع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devices"
+    ]
+  },
+  {
+    "id": "technology_0146",
+    "category_id": "technology",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العملية التي تحوّل النص العادي إلى شفرة لا يمكن قراءتها دون مفتاح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النسخ الاحتياطي"
+      },
+      {
+        "id": "b",
+        "text": "الضغط"
+      },
+      {
+        "id": "c",
+        "text": "التشفير"
+      },
+      {
+        "id": "d",
+        "text": "الفهرسة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التشفير يحوّل البيانات إلى صيغة غير مفهومة، ولا تُقرأ إلا بمفتاح فك التشفير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "technology_0147",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي خدمة سحابية من مايكروسوفت تحفظ ملفاتك وتزامنها بين الأجهزة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ون درايف"
+      },
+      {
+        "id": "b",
+        "text": "جوجل درايف"
+      },
+      {
+        "id": "c",
+        "text": "دروب بوكس"
+      },
+      {
+        "id": "d",
+        "text": "آي كلاود"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ون درايف خدمة مايكروسوفت لحفظ الملفات في السحابة ومزامنتها مع الأجهزة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0148",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يربط الحاسوب بالإنترنت عبر خط الهاتف الأرضي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المودم"
+      },
+      {
+        "id": "b",
+        "text": "الراوتر اللاسلكي"
+      },
+      {
+        "id": "c",
+        "text": "بطاقة الرسوميات"
+      },
+      {
+        "id": "d",
+        "text": "الماسح الضوئي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المودم يحوّل إشارات البيانات إلى إشارات تناسب خط الهاتف، ثم يوصلها بمزود الخدمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0149",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الشركة التي تصمم معالجات سنابدراغون لهواتف كثيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سامسونغ"
+      },
+      {
+        "id": "b",
+        "text": "كوالكوم"
+      },
+      {
+        "id": "c",
+        "text": "إنتل"
+      },
+      {
+        "id": "d",
+        "text": "إنفيديا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تطور كوالكوم معالجات سنابدراغون، وتستخدمها شركات عديدة في هواتفها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0150",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البروتوكول المسؤول عن إرسال رسائل البريد الإلكتروني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "FTP"
+      },
+      {
+        "id": "b",
+        "text": "HTTP"
+      },
+      {
+        "id": "c",
+        "text": "DNS"
+      },
+      {
+        "id": "d",
+        "text": "SMTP"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "SMTP اختصار Simple Mail Transfer Protocol، وهو البروتوكول الذي يرسل البريد بين الخوادم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0151",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم لغة البرمجة التي طورتها شركة جيت برينز ويستخدمها أندرويد رسميًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سويفت"
+      },
+      {
+        "id": "b",
+        "text": "كوتلن"
+      },
+      {
+        "id": "c",
+        "text": "روبي"
+      },
+      {
+        "id": "d",
+        "text": "دارت"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أعلنت جوجل كوتلن لغة رسمية لتطوير أندرويد عام 2017، وهي من تطوير جيت برينز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0152",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم مكتبة جافاسكريبت التي طورتها فيسبوك لبناء واجهات المستخدم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جانغو"
+      },
+      {
+        "id": "b",
+        "text": "أنغولار"
+      },
+      {
+        "id": "c",
+        "text": "فيو"
+      },
+      {
+        "id": "d",
+        "text": "رياكت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "طورت فيسبوك مكتبة رياكت لعرض واجهات المستخدم وتحديثها بكفاءة في تطبيقات الويب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0153",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم خدمة الحوسبة السحابية التي تقدمها أمازون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "IBM Cloud"
+      },
+      {
+        "id": "b",
+        "text": "Google Cloud"
+      },
+      {
+        "id": "c",
+        "text": "AWS"
+      },
+      {
+        "id": "d",
+        "text": "Azure"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "AWS اختصار Amazon Web Services، وهي أكبر منصة للحوسبة السحابية في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0154",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم نوع أقراص التخزين الذي يعمل بشرائح إلكترونية بلا أجزاء متحركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "HDD"
+      },
+      {
+        "id": "b",
+        "text": "شريط مغناطيسي"
+      },
+      {
+        "id": "c",
+        "text": "قرص مرن"
+      },
+      {
+        "id": "d",
+        "text": "SSD"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أقراص SSD تخزن البيانات على شرائح فلاش، وتعمل أسرع وأهدأ من الأقراص الميكانيكية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0155",
+    "category_id": "technology",
+    "subcategory_id": "people",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من شارك ستيف وزنياك في تأسيس شركة آبل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بول ألين"
+      },
+      {
+        "id": "b",
+        "text": "بيل غيتس"
+      },
+      {
+        "id": "c",
+        "text": "مايكل ديل"
+      },
+      {
+        "id": "d",
+        "text": "ستيف جوبز"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أسس ستيف جوبز وستيف وزنياك شركة آبل عام 1976 في كاليفورنيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "id": "technology_0156",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام أطلقت جوجل متصفح كروم لأول مرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2004"
+      },
+      {
+        "id": "b",
+        "text": "2008"
+      },
+      {
+        "id": "c",
+        "text": "2006"
+      },
+      {
+        "id": "d",
+        "text": "2010"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أطلقت جوجل متصفح كروم عام 2008، وأصبح لاحقًا الأكثر استخدامًا في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0157",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام أطلقت مايكروسوفت نظام ويندوز 95؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2000"
+      },
+      {
+        "id": "b",
+        "text": "1993"
+      },
+      {
+        "id": "c",
+        "text": "1998"
+      },
+      {
+        "id": "d",
+        "text": "1995"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أُطلق ويندوز 95 في أغسطس 1995، وقدم قائمة ابدأ وشريط المهام الشهير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0158",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الشركة التي تملك تطبيق إنستغرام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ميتا"
+      },
+      {
+        "id": "b",
+        "text": "بايت دانس"
+      },
+      {
+        "id": "c",
+        "text": "جوجل"
+      },
+      {
+        "id": "d",
+        "text": "تويتر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اشترت فيسبوك إنستغرام عام 2012، وتسمى الشركة الأم اليوم ميتا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0159",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي صيغة صور رقمية تدعم خلفية شفافة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "GIF"
+      },
+      {
+        "id": "b",
+        "text": "BMP"
+      },
+      {
+        "id": "c",
+        "text": "JPG"
+      },
+      {
+        "id": "d",
+        "text": "PNG"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "صيغة PNG تحفظ الصور بجودة عالية وتدعم الشفافية، ولهذا تُستخدم في الشعارات والتصاميم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0160",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي صيغة تُعد من أشهر صيغ ملفات الفيديو الرقمية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "MP4"
+      },
+      {
+        "id": "b",
+        "text": "XLSX"
+      },
+      {
+        "id": "c",
+        "text": "DOCX"
+      },
+      {
+        "id": "d",
+        "text": "PDF"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "MP4 صيغة فيديو شائعة تجمع الصورة والصوت بحجم مناسب وتعمل على معظم الأجهزة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0161",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الجزء الذي يبرد المعالج داخل الحاسوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المشتت الحراري والمروحة"
+      },
+      {
+        "id": "b",
+        "text": "مزود الطاقة"
+      },
+      {
+        "id": "c",
+        "text": "ذاكرة الوصول العشوائي"
+      },
+      {
+        "id": "d",
+        "text": "القرص الصلب"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "يسحب المشتت الحراري الحرارة من المعالج، ويدفع المروحة الهواء الساخن خارج صندوق الحاسوب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0162",
+    "category_id": "technology",
+    "subcategory_id": "basics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم يساوي 1111 بالنظام العشري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "15"
+      },
+      {
+        "id": "b",
+        "text": "12"
+      },
+      {
+        "id": "c",
+        "text": "16"
+      },
+      {
+        "id": "d",
+        "text": "14"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "1111 في النظام الثنائي تساوي 8+4+2+1، أي 15 في النظام العشري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "technology_0163",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النظام الذي يعمل على أجهزة كروم بوك المحمولة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ويندوز"
+      },
+      {
+        "id": "b",
+        "text": "أوبونتو"
+      },
+      {
+        "id": "c",
+        "text": "كروم أو إس"
+      },
+      {
+        "id": "d",
+        "text": "ماك أو إس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كروم أو إس نظام خفيف يعتمد على متصفح كروم والتطبيقات السحابية، وتنتجه أجهزة كروم بوك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0164",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم تطبيق مايكروسوفت المخصص لتدوين الملاحظات وتنظيمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ون درايف"
+      },
+      {
+        "id": "b",
+        "text": "أوتلوك"
+      },
+      {
+        "id": "c",
+        "text": "ون نوت"
+      },
+      {
+        "id": "d",
+        "text": "تيمز"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ون نوت تطبيق ملاحظات رقمي يتيح الكتابة والرسم وتنظيم الدفاتر ومزامنتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0165",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صمم لغة C في مختبرات بيل مطلع السبعينيات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بريان كيرنيغان"
+      },
+      {
+        "id": "b",
+        "text": "بيارن ستروستروب"
+      },
+      {
+        "id": "c",
+        "text": "دينيس ريتشي"
+      },
+      {
+        "id": "d",
+        "text": "جيمس غوسلينغ"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "طور دينيس ريتشي لغة C في مختبرات بيل مطلع السبعينيات، وكُتب بها نظام يونكس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0166",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام أطلق لينوس تورفالدس أول إصدار من نواة لينكس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1999"
+      },
+      {
+        "id": "b",
+        "text": "1995"
+      },
+      {
+        "id": "c",
+        "text": "1991"
+      },
+      {
+        "id": "d",
+        "text": "1985"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أعلن تورفالدس عن نواة لينكس عام 1991، وتطورت بعدها إلى نظام مفتوح المصدر واسع الانتشار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0167",
+    "category_id": "technology",
+    "subcategory_id": "people",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من شارك في تأسيس شركة إنفيديا لبطاقات الرسوميات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أندي بيفنز"
+      },
+      {
+        "id": "b",
+        "text": "ليزا سو"
+      },
+      {
+        "id": "c",
+        "text": "مايكل ديل"
+      },
+      {
+        "id": "d",
+        "text": "جنسن هوانغ"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أسس جنسن هوانغ شركة إنفيديا عام 1993، وتولى رئاستها التنفيذية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "id": "technology_0168",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم اللغة الكائنية الأولى التي طُورت في مختبرات زيروكس بارك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سي شارب"
+      },
+      {
+        "id": "b",
+        "text": "سمول توك"
+      },
+      {
+        "id": "c",
+        "text": "سي بلس بلس"
+      },
+      {
+        "id": "d",
+        "text": "جافا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "طُورت سمول توك في مختبرات بارك بشركة زيروكس، وتُعد من أوائل لغات البرمجة الكائنية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0169",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام ظهرت لغة C++ للوجود بأول إصدار رسمي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1998"
+      },
+      {
+        "id": "b",
+        "text": "1991"
+      },
+      {
+        "id": "c",
+        "text": "1985"
+      },
+      {
+        "id": "d",
+        "text": "1979"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أصدر بيارن ستروستروب أول إصدار من C++ عام 1985، بعد سنوات من التطوير في مختبرات بيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0170",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم نظام التشفير غير المتماثل الذي طُور عام 1977 وسُمي بأحرف أسماء مخترعيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "SHA"
+      },
+      {
+        "id": "b",
+        "text": "DES"
+      },
+      {
+        "id": "c",
+        "text": "AES"
+      },
+      {
+        "id": "d",
+        "text": "RSA"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نظام RSA يحمل أحرف ريفست وشمير وأدلمان، ويقوم على مفتاحين: عام للتشفير وخاص لفك التشفير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0171",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشبكة الحاسوبية التي أُطلقت عام 1969 وتُعد سلف الإنترنت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يونكس"
+      },
+      {
+        "id": "b",
+        "text": "إيثرنت"
+      },
+      {
+        "id": "c",
+        "text": "أربانت"
+      },
+      {
+        "id": "d",
+        "text": "إنترنت 2"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أربانت شبكة أطلقتها وكالة مشاريع البحوث المتقدمة الأمريكية عام 1969، وتطورت لاحقًا إلى الإنترنت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0172",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مبتكر لغة جافاسكريبت الذي طورها في عشرة أيام عام 1995؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "برندان آيك"
+      },
+      {
+        "id": "b",
+        "text": "أندرس هيلسبرغ"
+      },
+      {
+        "id": "c",
+        "text": "جيمس غوسلينغ"
+      },
+      {
+        "id": "d",
+        "text": "غيدو فان روسوم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "طور برندان آيك جافاسكريبت في شركة نتسكيب عام 1995، وأصبحت لغة التفاعل الأساسية في المتصفحات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0173",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي خدمة بريد مجانية اشترتها مايكروسوفت عام 1997 وحولتها إلى أوت لوك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هوتميل"
+      },
+      {
+        "id": "b",
+        "text": "ياهو ميل"
+      },
+      {
+        "id": "c",
+        "text": "أوتلوك"
+      },
+      {
+        "id": "d",
+        "text": "جيميل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أُطلقت هوتميل عام 1996، واشترتها مايكروسوفت عام 1997 وحولتها لاحقًا إلى أوت لوك دوت كوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0174",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مصنع تايواني يصنع شرائح آبل الحديثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إنتل"
+      },
+      {
+        "id": "b",
+        "text": "كوالكوم"
+      },
+      {
+        "id": "c",
+        "text": "سامسونغ"
+      },
+      {
+        "id": "d",
+        "text": "TSMC"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تصنع شركة TSMC التايوانية شرائح آبل من طراز A وM في مصانعها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0175",
+    "category_id": "technology",
+    "subcategory_id": "people",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من شارك في تأسيس شركة أوراكل لأنظمة قواعد البيانات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مارك بنيوف"
+      },
+      {
+        "id": "b",
+        "text": "سكوت مكنيلي"
+      },
+      {
+        "id": "c",
+        "text": "لاري إليسون"
+      },
+      {
+        "id": "d",
+        "text": "بيل غيتس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أسس لاري إليسون شركة أوراكل عام 1977، وأصبحت من أكبر شركات قواعد البيانات في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "id": "technology_0176",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم لغة البرمجة التي طورتها مايكروسوفت لتعمل مع منصة دوت نت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيجوال بيسك سكربت"
+      },
+      {
+        "id": "b",
+        "text": "سي شارب"
+      },
+      {
+        "id": "c",
+        "text": "تايب سكريبت"
+      },
+      {
+        "id": "d",
+        "text": "إف شارب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "طورت مايكروسوفت لغة سي شارب لتعمل داخل منصة دوت نت، وتجمع بين خصائص سي بلس بلس وجافا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0177",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من اختار رمز @ لصيغة عناوين البريد الإلكتروني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بول باران"
+      },
+      {
+        "id": "b",
+        "text": "فينت سيرف"
+      },
+      {
+        "id": "c",
+        "text": "راي توملينسون"
+      },
+      {
+        "id": "d",
+        "text": "تيم بيرنرز لي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أرسل راي توملينسون أول رسالة بريد إلكتروني بين جهازين على شبكة أربانت، واختار رمز @ للعناوين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "technology_0178",
+    "category_id": "technology",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مطور لغة PHP التي تعمل على خوادم الويب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جيمس غوسلينغ"
+      },
+      {
+        "id": "b",
+        "text": "لاري وال"
+      },
+      {
+        "id": "c",
+        "text": "راسموس ليردورف"
+      },
+      {
+        "id": "d",
+        "text": "برندان آيك"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بدأ راسموس ليردورف تطوير PHP عام 1994، وأصبحت من أكثر لغات برمجة الويب استخدامًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
   }
 ]
