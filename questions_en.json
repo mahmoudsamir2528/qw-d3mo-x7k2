@@ -26998,5 +26998,605 @@
    "d": "The Golden Lion"
   },
   "explanation": "The Golden Bear has gone to the Berlin competition's best film since 1951."
+ },
+ {
+  "id": "music_0119",
+  "language": "en",
+  "question": "Who holds the title Prince of Arabic Singing?",
+  "options": {
+   "a": "Rashed Al Majed",
+   "b": "Abdul Majeed Abdullah",
+   "c": "Majed Al Mohandes",
+   "d": "Nawal Al Kuwaitia"
+  },
+  "explanation": "Majed Al Mohandes started in the Saudi embassy choir in Cairo before becoming a Gulf star."
+ },
+ {
+  "id": "music_0120",
+  "language": "en",
+  "question": "Which instrument does Samir Sorour play in the Egyptian orchestra?",
+  "options": {
+   "a": "The saxophone",
+   "b": "The flute",
+   "c": "The clarinet",
+   "d": "The trombone"
+  },
+  "explanation": "Samir Sorour is among Egypt's leading saxophonists and an orchestra leader at many concerts."
+ },
+ {
+  "id": "music_0121",
+  "language": "en",
+  "question": "Who is the British singer behind Shape of You?",
+  "options": {
+   "a": "Justin Bieber",
+   "b": "Bruno Mars",
+   "c": "Ed Sheeran",
+   "d": "The Weeknd"
+  },
+  "explanation": "Ed Sheeran's Shape of You topped global charts for many weeks in 2017."
+ },
+ {
+  "id": "music_0122",
+  "language": "en",
+  "question": "Enta M3allem w ne7na mennek net3allem; whose famous Moroccan song is this?",
+  "options": {
+   "a": "Hatim Ammor",
+   "b": "Saad Lamjarred",
+   "c": "Douzi",
+   "d": "Asil Hmem"
+  },
+  "explanation": "Saad Lamjarred's Lm3allem earned hundreds of millions of views after its 2015 release."
+ },
+ {
+  "id": "music_0123",
+  "language": "en",
+  "question": "Which string instrument is the largest and lowest-pitched in the orchestra?",
+  "options": {
+   "a": "The viola",
+   "b": "The cello",
+   "c": "The double bass",
+   "d": "The harp"
+  },
+  "explanation": "The double-bass player stands or sits on a tall stool because of the instrument's size."
+ },
+ {
+  "id": "music_0124",
+  "language": "en",
+  "question": "It spread in 2019, sung with Omar Kamal; what is the name of this song?",
+  "options": {
+   "a": "Hassan Shakosh",
+   "b": "Afroto",
+   "c": "Marwan Pablo",
+   "d": "Hamo Bika"
+  },
+  "explanation": "Bent El Geran by Hassan Shakosh and Omar Kamal spread widely in 2019."
+ },
+ {
+  "id": "music_0125",
+  "language": "en",
+  "question": "Which large low-pitched brass instrument has a coiled shape?",
+  "options": {
+   "a": "The cornet",
+   "b": "The tuba",
+   "c": "The trombone",
+   "d": "The French horn"
+  },
+  "explanation": "The tuba carries the bass line in brass bands and orchestras."
+ },
+ {
+  "id": "music_0126",
+  "language": "en",
+  "question": "Who holds the title Queen of Romance in Lebanese singing?",
+  "options": {
+   "a": "Elissa",
+   "b": "Najwa Karam",
+   "c": "Nancy Ajram",
+   "d": "Haifa Wehbe"
+  },
+  "explanation": "Elissa has been known as the Queen of Romance for her love songs since the early 2000s."
+ },
+ {
+  "id": "music_0127",
+  "language": "en",
+  "question": "Which famous Tchaikovsky ballet is set on Christmas Eve?",
+  "options": {
+   "a": "Giselle",
+   "b": "Swan Lake",
+   "c": "The Nutcracker",
+   "d": "The Sleeping Beauty"
+  },
+  "explanation": "In The Nutcracker, Clara receives a wooden toy that comes to life on Christmas Eve."
+ },
+ {
+  "id": "music_0128",
+  "language": "en",
+  "question": "Who sings Bad Guy?",
+  "options": {
+   "a": "Taylor Swift",
+   "b": "Billie Eilish",
+   "c": "Ariana Grande",
+   "d": "Dua Lipa"
+  },
+  "explanation": "Billie Eilish's Bad Guy won the Grammy for Song of the Year in 2020."
+ },
+ {
+  "id": "music_0129",
+  "language": "en",
+  "question": "Its singer won Star Academy in 2010; who sings Bedna Nwalla3 El Jou?",
+  "options": {
+   "a": "Hussein Al Deek",
+   "b": "Hazem Sharif",
+   "c": "Nassif Zeytoun",
+   "d": "Wael Jassar"
+  },
+  "explanation": "Nassif Zeytoun won Star Academy in 2010 before his wide fame."
+ },
+ {
+  "id": "music_0130",
+  "language": "en",
+  "question": "Which American folk string instrument has five strings and a round drum-like body?",
+  "options": {
+   "a": "The banjo",
+   "b": "The ukulele",
+   "c": "The mandolin",
+   "d": "The zither"
+  },
+  "explanation": "The banjo is tied to American country and bluegrass music."
+ },
+ {
+  "id": "music_0131",
+  "language": "en",
+  "question": "Who sings the famous song Ya Rayt?",
+  "options": {
+   "a": "Ragheb Alama",
+   "b": "Waleed Tawfik",
+   "c": "Assi El Hallani",
+   "d": "Fadl Shaker"
+  },
+  "explanation": "Ragheb Alama released Ya Rayt in his Habibi Ya Nasi album in the nineties."
+ },
+ {
+  "id": "music_0132",
+  "language": "en",
+  "question": "Which Swedish band sang Dancing Queen?",
+  "options": {
+   "a": "Europe",
+   "b": "Roxette",
+   "c": "ABBA",
+   "d": "Ace of Base"
+  },
+  "explanation": "ABBA's Dancing Queen topped the world in 1976 and became a disco landmark."
+ },
+ {
+  "id": "music_0133",
+  "language": "en",
+  "question": "Ah W Noss is one of her biggest hits; who is this Lebanese singer?",
+  "options": {
+   "a": "Elissa",
+   "b": "Nancy Ajram",
+   "c": "Myriam Fares",
+   "d": "Yara"
+  },
+  "explanation": "Nancy Ajram released Ah W Noss in 2004, among her greatest successes."
+ },
+ {
+  "id": "music_0134",
+  "language": "en",
+  "question": "Which Latin percussion instrument consists of two small joined drums played with the hands?",
+  "options": {
+   "a": "The cajon",
+   "b": "The bongos",
+   "c": "The conga",
+   "d": "The timbales"
+  },
+  "explanation": "Bongos rest between the player's knees and are struck with fingers and palms."
+ },
+ {
+  "id": "music_0135",
+  "language": "en",
+  "question": "In which country did the melancholic singing style Fado originate?",
+  "options": {
+   "a": "Portugal",
+   "b": "Spain",
+   "c": "Argentina",
+   "d": "Greece"
+  },
+  "explanation": "Fado sings of longing, and its capital Lisbon was home to greats like Amalia Rodrigues."
+ },
+ {
+  "id": "music_0136",
+  "language": "en",
+  "question": "Which Korean girl group became world-famous with How You Like That?",
+  "options": {
+   "a": "Girls' Generation",
+   "b": "Twice",
+   "c": "Blackpink",
+   "d": "Red Velvet"
+  },
+  "explanation": "Blackpink broke YouTube viewing records repeatedly since 2018."
+ },
+ {
+  "id": "music_0137",
+  "language": "en",
+  "question": "What is the goblet-shaped African drum played with bare hands?",
+  "options": {
+   "a": "The maracas",
+   "b": "The gong",
+   "c": "The djembe",
+   "d": "The castanets"
+  },
+  "explanation": "The djembe is carved from a hollowed log topped with animal skin."
+ },
+ {
+  "id": "music_0138",
+  "language": "en",
+  "question": "Who sang Wahshtani Baladi w Dawwi El Amar?",
+  "options": {
+   "a": "Leila Mourad",
+   "b": "Faiza Ahmed",
+   "c": "Hoda Sultan",
+   "d": "Shadia"
+  },
+  "explanation": "Leila Mourad sang it in the 1950 film Shore of Love."
+ },
+ {
+  "id": "music_0139",
+  "language": "en",
+  "question": "Who composed the famous score of The Godfather?",
+  "options": {
+   "a": "Nino Rota",
+   "b": "John Williams",
+   "c": "Ennio Morricone",
+   "d": "Hans Zimmer"
+  },
+  "explanation": "Nino Rota's Godfather theme won a Grammy and became one of cinema's most famous."
+ },
+ {
+  "id": "music_0140",
+  "language": "en",
+  "question": "What is the Arabic name of the flat sign that lowers a note by a semitone?",
+  "options": {
+   "a": "Diese",
+   "b": "Bemol",
+   "c": "Becar",
+   "d": "Rest"
+  },
+  "explanation": "The opposite of the bemol is the diese, which raises a note by a semitone."
+ },
+ {
+  "id": "music_0141",
+  "language": "en",
+  "question": "Which Puerto Rican artist joined Luis Fonsi on Despacito?",
+  "options": {
+   "a": "Maluma",
+   "b": "J Balvin",
+   "c": "Daddy Yankee",
+   "d": "Bad Bunny"
+  },
+  "explanation": "Despacito became the world's most-streamed song of 2017."
+ },
+ {
+  "id": "music_0142",
+  "language": "en",
+  "question": "Which instrument was jazz legend Louis Armstrong famous for?",
+  "options": {
+   "a": "The saxophone",
+   "b": "The piano",
+   "c": "The clarinet",
+   "d": "The trumpet"
+  },
+  "explanation": "Armstrong was famous for his trumpet playing and his gravelly scat singing."
+ },
+ {
+  "id": "music_0143",
+  "language": "en",
+  "question": "Who composed El Donya Risha Fel Hawa, sung by Shadia?",
+  "options": {
+   "a": "Kamal El Tawil",
+   "b": "Riyad Al Sunbati",
+   "c": "Mohamed El Mogy",
+   "d": "Mounir Mourad"
+  },
+  "explanation": "Mounir Mourad and Shadia formed a duo behind the most famous film songs of the sixties."
+ },
+ {
+  "id": "music_0144",
+  "language": "en",
+  "question": "Who sang the famous Am Yamesek Khetay?",
+  "options": {
+   "a": "Samira Said",
+   "b": "Dhekra",
+   "c": "Latifa",
+   "d": "Assala"
+  },
+  "explanation": "Dhekra sang Am Yamesek Khetay in the early nineties before moving to Egypt."
+ },
+ {
+  "id": "music_0145",
+  "language": "en",
+  "question": "Who is the Canadian singer behind Blinding Lights?",
+  "options": {
+   "a": "Post Malone",
+   "b": "Bruno Mars",
+   "c": "The Weeknd",
+   "d": "Drake"
+  },
+  "explanation": "The Weeknd's Blinding Lights broke the record for longest chart run on Billboard."
+ },
+ {
+  "id": "music_0146",
+  "language": "en",
+  "question": "He is called the Prince of Tarab in Saudi Arabia; who sings Taslem Edainak?",
+  "options": {
+   "a": "Rabeh Saqer",
+   "b": "Mohamed Abdu",
+   "c": "Ayed",
+   "d": "Abdul Majeed Abdullah"
+  },
+  "explanation": "Abdul Majeed Abdullah is known as the Prince of Tarab in Saudi Arabia."
+ },
+ {
+  "id": "music_0147",
+  "language": "en",
+  "question": "Which Bizet opera follows a gypsy woman working in a Seville tobacco factory?",
+  "options": {
+   "a": "Tosca",
+   "b": "Carmen",
+   "c": "The Magic Flute",
+   "d": "La Traviata"
+  },
+  "explanation": "Carmen caused a scandal at its 1875 premiere, then became the world's most-performed opera."
+ },
+ {
+  "id": "music_0148",
+  "language": "en",
+  "question": "Who composed the music for the film El Keif and the series Layali El Helmeya?",
+  "options": {
+   "a": "Yehia El Mogy",
+   "b": "Mohamed Sultan",
+   "c": "Hassan Abu El Seoud",
+   "d": "Omar Khairat"
+  },
+  "explanation": "Yehia El Mogy scored prominent films and TV series of the eighties and nineties."
+ },
+ {
+  "id": "music_0149",
+  "language": "en",
+  "question": "He rose from Studio El Fan in the nineties; who sings Albi Ya Moftari?",
+  "options": {
+   "a": "Melhem Zein",
+   "b": "George Wassouf",
+   "c": "Ramy Ayach",
+   "d": "Wael Kfouri"
+  },
+  "explanation": "Wael Kfouri rose from Studio El Fan in the nineties to Lebanese stardom."
+ },
+ {
+  "id": "music_0150",
+  "language": "en",
+  "question": "Which Colombian singer became world-famous with Hips Don't Lie?",
+  "options": {
+   "a": "Rita Ora",
+   "b": "Shakira",
+   "c": "Beyonce",
+   "d": "Jennifer Lopez"
+  },
+  "explanation": "Shakira performed at World Cup ceremonies more than once."
+ },
+ {
+  "id": "music_0151",
+  "language": "en",
+  "question": "In 1967 she stood on the Olympia stage in Paris and dedicated the proceeds to the war effort; whose concert was this?",
+  "options": {
+   "a": "1967",
+   "b": "1975",
+   "c": "1971",
+   "d": "1963"
+  },
+  "explanation": "Umm Kulthum's 1967 Olympia concerts were a major European success, with proceeds supporting the war effort."
+ },
+ {
+  "id": "music_0152",
+  "language": "en",
+  "question": "Which Egyptian artist released Tra Tra and Bambi?",
+  "options": {
+   "a": "Afroto",
+   "b": "Abyusif",
+   "c": "Wegz",
+   "d": "Marwan Moussa"
+  },
+  "explanation": "Afroto blends mahraganat and pop in his youth songs."
+ },
+ {
+  "id": "music_0153",
+  "language": "en",
+  "question": "Sa'alouni el nas 'ank ya habibi; who composed this Fairouz song?",
+  "options": {
+   "a": "Philemon Wehbe",
+   "b": "Ziad Rahbani",
+   "c": "Halim El Roumi",
+   "d": "Mohamed Abdel Wahab"
+  },
+  "explanation": "Philemon Wehbe collaborated with Fairouz on songs outside the Rahbani works."
+ },
+ {
+  "id": "music_0154",
+  "language": "en",
+  "question": "Which double-reed woodwind is known for its melancholic tone in the orchestra?",
+  "options": {
+   "a": "The clarinet",
+   "b": "The piccolo",
+   "c": "The flute",
+   "d": "The bassoon"
+  },
+  "explanation": "The bassoon is the largest and lowest of the standard woodwinds after the contrabassoon."
+ },
+ {
+  "id": "music_0155",
+  "language": "en",
+  "question": "Which Arabic maqam starts on the Duka note with a first jins of three-quarter tones?",
+  "options": {
+   "a": "Bayati",
+   "b": "Nahawand",
+   "c": "Kurd",
+   "d": "Saba"
+  },
+  "explanation": "Bayati is among the most used maqams in Arabic and Iraqi singing."
+ },
+ {
+  "id": "music_0156",
+  "language": "en",
+  "question": "She recorded her first records with Odeon in her early twenties; who is this singer?",
+  "options": {
+   "a": "1930",
+   "b": "1920",
+   "c": "1924",
+   "d": "1935"
+  },
+  "explanation": "Umm Kulthum was in her early twenties when she cut her first records with Odeon."
+ },
+ {
+  "id": "music_0157",
+  "language": "en",
+  "question": "Whose poem did the final movement of Beethoven's Ninth Symphony set to music?",
+  "options": {
+   "a": "Schiller",
+   "b": "Goethe",
+   "c": "Heine",
+   "d": "Holderlin"
+  },
+  "explanation": "Beethoven used Schiller's Ode to Joy in the Ninth's choral finale."
+ },
+ {
+  "id": "music_0158",
+  "language": "en",
+  "question": "How many times has Adele won the Grammy for Album of the Year?",
+  "options": {
+   "a": "Once",
+   "b": "Three times",
+   "c": "Twice",
+   "d": "Four times"
+  },
+  "explanation": "Adele's albums 21 and 25 won Album of the Year in 2012 and 2017."
+ },
+ {
+  "id": "music_0159",
+  "language": "en",
+  "question": "Who is the lead guitarist of Queen?",
+  "options": {
+   "a": "Paul Rodgers",
+   "b": "Roger Taylor",
+   "c": "Brian May",
+   "d": "John Deacon"
+  },
+  "explanation": "Brian May built his famous Red Special guitar with his father."
+ },
+ {
+  "id": "music_0160",
+  "language": "en",
+  "question": "Ya mithel el najm bel sama tale'e; which Kuwaiti singer owns this song?",
+  "options": {
+   "a": "Ahlam",
+   "b": "Asma Lmnawar",
+   "c": "Shams",
+   "d": "Nawal Al Kuwaitia"
+  },
+  "explanation": "Ya Mithel El Najm is among Nawal Al Kuwaitia's most famous nineties songs."
+ },
+ {
+  "id": "music_0161",
+  "language": "en",
+  "question": "How many holes does the traditional Arabic nay have?",
+  "options": {
+   "a": "Eight",
+   "b": "Five",
+   "c": "Six",
+   "d": "Seven"
+  },
+  "explanation": "The nay has six front holes and a seventh thumb hole at the back."
+ },
+ {
+  "id": "music_0162",
+  "language": "en",
+  "question": "Which Mozart work, written for a funeral, was left unfinished at his death in 1791?",
+  "options": {
+   "a": "Don Giovanni",
+   "b": "The Magic Flute",
+   "c": "The Requiem",
+   "d": "The Marriage of Figaro"
+  },
+  "explanation": "His pupil Sussmayr completed the Requiem after Mozart died."
+ },
+ {
+  "id": "music_0163",
+  "language": "en",
+  "question": "In which year did the Beatles officially announce their breakup?",
+  "options": {
+   "a": "1972",
+   "b": "1970",
+   "c": "1968",
+   "d": "1975"
+  },
+  "explanation": "Paul McCartney announced his departure in April 1970, ending the most famous band in history."
+ },
+ {
+  "id": "music_0164",
+  "language": "en",
+  "question": "She sang Ana Ba'sha'ak, composed by Mohamed El Mogy, in the seventies; who is this Syrian singer?",
+  "options": {
+   "a": "Mayada El Hennawy",
+   "b": "Assala Nasri",
+   "c": "Samira Tawfik",
+   "d": "Najat Al Saghira"
+  },
+  "explanation": "Mayada El Hennawy presented Ana Ba'sha'ak, composed by Mohamed El Mogy, in the seventies."
+ },
+ {
+  "id": "music_0165",
+  "language": "en",
+  "question": "In which year was Egypt's Reda Troupe for folk arts founded?",
+  "options": {
+   "a": "1971",
+   "b": "1952",
+   "c": "1959",
+   "d": "1967"
+  },
+  "explanation": "Mahmoud Reda and his brother Ali founded the troupe to present folk heritage on world stages."
+ },
+ {
+  "id": "music_0166",
+  "language": "en",
+  "question": "In which year did composer Riyad Al Sunbati die?",
+  "options": {
+   "a": "1979",
+   "b": "1975",
+   "c": "1981",
+   "d": "1985"
+  },
+  "explanation": "Al Sunbati died in 1981, leaving timeless melodies for Umm Kulthum, Asmahan and Faiza Ahmed."
+ },
+ {
+  "id": "music_0167",
+  "language": "en",
+  "question": "Who composed Sa'at Sa'at, sung by Sabah in Afritet Hanem?",
+  "options": {
+   "a": "Riyad Al Sunbati",
+   "b": "Mohamed Abdel Wahab",
+   "c": "Philemon Wehbe",
+   "d": "Farid Al Atrash"
+  },
+  "explanation": "Sabah sang Sa'at Sa'at, composed by Farid Al Atrash, in 1949."
+ },
+ {
+  "id": "music_0168",
+  "language": "en",
+  "question": "It topped Iraqi charts after its release; who sings Ala Eih?",
+  "options": {
+   "a": "Saadoun Jaber",
+   "b": "Saif Nabeel",
+   "c": "Haitham Yousif",
+   "d": "Ali Jassim"
+  },
+  "explanation": "Saif Nabeel's Ala Eih topped Iraqi charts after its release."
  }
 ]

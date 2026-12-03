@@ -76291,5 +76291,1755 @@
   "tags": [
    "festivals"
   ]
+ },
+ {
+  "id": "music_0119",
+  "category_id": "music",
+  "subcategory_id": "icons",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "من صاحب لقب «برنس الغناء العربي»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "راشد الماجد"
+   },
+   {
+    "id": "b",
+    "text": "عبد المجيد عبد الله"
+   },
+   {
+    "id": "c",
+    "text": "ماجد المهندس"
+   },
+   {
+    "id": "d",
+    "text": "نوال الكويتية"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "انطلق ماجد المهندس من كورال السفارة السعودية بمصر ليصبح من أبرز نجوم الخليج.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "icons"
+  ]
+ },
+ {
+  "id": "music_0120",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "على أي آلة يعزف سمير سرور في الأوركسترا المصرية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الساكسفون"
+   },
+   {
+    "id": "b",
+    "text": "الفلوت"
+   },
+   {
+    "id": "c",
+    "text": "الكلارينيت"
+   },
+   {
+    "id": "d",
+    "text": "الترومبون"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يُعد سمير سرور من أبرز عازفي الساكسفون في مصر وقائدًا للأوركسترا في حفلات كثيرة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0121",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "من المغني البريطاني صاحب أغنية Shape of You؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "جاستن بيبر"
+   },
+   {
+    "id": "b",
+    "text": "برونو مارس"
+   },
+   {
+    "id": "c",
+    "text": "إد شيران"
+   },
+   {
+    "id": "d",
+    "text": "ذا ويكند"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تصدرت Shape of You لإد شيران قوائم الأغاني العالمية عام 2017 لأسابيع طويلة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0122",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "«أنت معلم ونحنا منك نتعلم»؛ لمن هذه الأغنية المغربية الشهيرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "حاتم عمور"
+   },
+   {
+    "id": "b",
+    "text": "سعد لمجرد"
+   },
+   {
+    "id": "c",
+    "text": "دوزي"
+   },
+   {
+    "id": "d",
+    "text": "أصيل هميم"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "حققت «لمعلم» لسعد لمجرد مئات الملايين من المشاهدات بعد صدورها عام 2015.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0123",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما الآلة الوترية الأكبر حجمًا والأخفض صوتًا في الأوركسترا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفيولا"
+   },
+   {
+    "id": "b",
+    "text": "التشيلو"
+   },
+   {
+    "id": "c",
+    "text": "الكونتراباص"
+   },
+   {
+    "id": "d",
+    "text": "الهارب"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يقف عازف الكونتراباص أو يجلس على كرسي مرتفع لضخامة الآلة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0124",
+  "category_id": "music",
+  "subcategory_id": "modern",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "انتشرت عام 2019 وغناها مع عمر كمال؛ ما اسم هذه الأغنية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "حسن شاكوش"
+   },
+   {
+    "id": "b",
+    "text": "عفروتو"
+   },
+   {
+    "id": "c",
+    "text": "مروان بابلو"
+   },
+   {
+    "id": "d",
+    "text": "حمو بيكا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "انتشرت «بنت الجيران» لحسن شاكوش وعمر كمال انتشارًا واسعًا عام 2019.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "modern"
+  ]
+ },
+ {
+  "id": "music_0125",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما الآلة النحاسية الكبيرة منخفضة الصوت ذات الشكل الحلزوني؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الكورنيت"
+   },
+   {
+    "id": "b",
+    "text": "التيوبا"
+   },
+   {
+    "id": "c",
+    "text": "الترومبون"
+   },
+   {
+    "id": "d",
+    "text": "البوق الفرنسي"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تؤدي التيوبا خط الباس في الفرق النحاسية والأوركسترا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0126",
+  "category_id": "music",
+  "subcategory_id": "icons",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "من صاحبة لقب «ملكة الإحساس» في الغناء اللبناني؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "إليسا"
+   },
+   {
+    "id": "b",
+    "text": "نجوى كرم"
+   },
+   {
+    "id": "c",
+    "text": "نانسي عجرم"
+   },
+   {
+    "id": "d",
+    "text": "هيفاء وهبي"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "اشتهرت إليسا بلقب ملكة الإحساس لأغانيها الرومانسية منذ مطلع الألفينات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "icons"
+  ]
+ },
+ {
+  "id": "music_0127",
+  "category_id": "music",
+  "subcategory_id": "classical",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي باليه شهير لتشايكوفسكي تدور أحداثه في ليلة عيد الميلاد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "جيزيل"
+   },
+   {
+    "id": "b",
+    "text": "بحيرة البجع"
+   },
+   {
+    "id": "c",
+    "text": "كسارة البندق"
+   },
+   {
+    "id": "d",
+    "text": "الجمال النائم"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تلقت كلارا في «كسارة البندق» هدية لعبة خشبية تنبض بالحياة ليلة العيد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "classical"
+  ]
+ },
+ {
+  "id": "music_0128",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "من مغنية أغنية Bad Guy؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "تايلور سويفت"
+   },
+   {
+    "id": "b",
+    "text": "بيلي أيليش"
+   },
+   {
+    "id": "c",
+    "text": "أريانا غراندي"
+   },
+   {
+    "id": "d",
+    "text": "دوا ليبا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "فازت Bad Guy لبيلي أيليش بجائزة غرامي لأغنية العام عام 2020.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0129",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "فاز صاحبها بلقب ستار أكاديمي عام 2010؛ من مطرب «بدنا نولّع الجو»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "حسين الديك"
+   },
+   {
+    "id": "b",
+    "text": "حازم شريف"
+   },
+   {
+    "id": "c",
+    "text": "ناصيف زيتون"
+   },
+   {
+    "id": "d",
+    "text": "وائل جسار"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "فاز ناصيف زيتون بلقب ستار أكاديمي عام 2010 قبل انطلاق شهرته الواسعة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0130",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي آلة وترية أمريكية شعبية لها خمسة أوتار وجسم دائري كالدف؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البانجو"
+   },
+   {
+    "id": "b",
+    "text": "اليوكوليلي"
+   },
+   {
+    "id": "c",
+    "text": "الماندولين"
+   },
+   {
+    "id": "d",
+    "text": "القيثارة"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "ارتبط البانجو بموسيقى الريف الأمريكي والبلوغراس.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0131",
+  "category_id": "music",
+  "subcategory_id": "singers",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "مَن مطرب أغنية «يا ريت» الشهيرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "راغب علامة"
+   },
+   {
+    "id": "b",
+    "text": "وليد توفيق"
+   },
+   {
+    "id": "c",
+    "text": "عاصي الحلاني"
+   },
+   {
+    "id": "d",
+    "text": "فضل شاكر"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "صدرت «يا ريت» لراغب علامة ضمن ألبوم «حبيبي يا ناسي» في التسعينيات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "singers"
+  ]
+ },
+ {
+  "id": "music_0132",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي فرقة سويدية غنت Dancing Queen؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أوروبا"
+   },
+   {
+    "id": "b",
+    "text": "روكسيت"
+   },
+   {
+    "id": "c",
+    "text": "أبا"
+   },
+   {
+    "id": "d",
+    "text": "إيس أوف بيس"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تصدرت Dancing Queen لفرقة أبا العالم عام 1976 وأصبحت علامة الديسكو.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0133",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "«آه ونص» من أشهر أغانيها؛ من هذه المطربة اللبنانية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "إليسا"
+   },
+   {
+    "id": "b",
+    "text": "نانسي عجرم"
+   },
+   {
+    "id": "c",
+    "text": "ميريام فارس"
+   },
+   {
+    "id": "d",
+    "text": "يارا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "صدرت «آه ونص» لنانسي عجرم عام 2004 وكانت من أكبر نجاحاتها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0134",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي آلة قرع لاتينية تتكون من طبلين صغيرين ملتصقين يُعزف عليهما باليدين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الكاهون"
+   },
+   {
+    "id": "b",
+    "text": "البونغو"
+   },
+   {
+    "id": "c",
+    "text": "الكونغا"
+   },
+   {
+    "id": "d",
+    "text": "التيمباليس"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "توضع البونغو بين ركبتي العازف وتُقرع بالأصابع وراحة اليد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0135",
+  "category_id": "music",
+  "subcategory_id": "history",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "في أي بلد نشأ فن الفادو الغنائي الحزين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البرتغال"
+   },
+   {
+    "id": "b",
+    "text": "إسبانيا"
+   },
+   {
+    "id": "c",
+    "text": "الأرجنتين"
+   },
+   {
+    "id": "d",
+    "text": "اليونان"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يغني الفادو الشوق والحنين وترتبط عاصمته لشبونة بأعظم نجماته مثل أماليا رودريغز.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "music_0136",
+  "category_id": "music",
+  "subcategory_id": "bands",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي فرقة كورية نسائية اشتهرت عالميًا بأغنية How You Like That؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "غيرلز جينيريشن"
+   },
+   {
+    "id": "b",
+    "text": "توايس"
+   },
+   {
+    "id": "c",
+    "text": "بلاك بينك"
+   },
+   {
+    "id": "d",
+    "text": "ريد فيلفت"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "حطمت بلاك بينك أرقام المشاهدات على يوتيوب مرارًا منذ 2018.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "bands"
+  ]
+ },
+ {
+  "id": "music_0137",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم الآلة الإيقاعية الإفريقية على شكل كأس تُعزف باليدين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الماراكاس"
+   },
+   {
+    "id": "b",
+    "text": "الجونغ"
+   },
+   {
+    "id": "c",
+    "text": "الجمبيه"
+   },
+   {
+    "id": "d",
+    "text": "الكاستانييت"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تصنع الجمبيه من جذع مجوف يشد عليه جلد حيوان.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0138",
+  "category_id": "music",
+  "subcategory_id": "singers",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "من المطربة صاحبة «وحشاني بلادي وضوي القمر»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ليلى مراد"
+   },
+   {
+    "id": "b",
+    "text": "فايزة أحمد"
+   },
+   {
+    "id": "c",
+    "text": "هودا سلطان"
+   },
+   {
+    "id": "d",
+    "text": "شادية"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "غنت ليلى مراد «وحشاني بلادي» في فيلم «شاطئ الغرام» عام 1950.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "singers"
+  ]
+ },
+ {
+  "id": "music_0139",
+  "category_id": "music",
+  "subcategory_id": "composers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من المؤلف صاحب موسيقى فيلم «العرّاب» الشهيرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "نينو روتا"
+   },
+   {
+    "id": "b",
+    "text": "جون ويليامز"
+   },
+   {
+    "id": "c",
+    "text": "إنيو موريكوني"
+   },
+   {
+    "id": "d",
+    "text": "هانز زيمر"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "فازت موسيقى «العرّاب» لنينو روتا بجائزة غرامي وأصبحت من أشهر ثيمات السينما.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "composers"
+  ]
+ },
+ {
+  "id": "music_0140",
+  "category_id": "music",
+  "subcategory_id": "theory",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما التسمية العربية لعلامة ♭ التي تنزل بالنغمة نصف درجة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الدييز"
+   },
+   {
+    "id": "b",
+    "text": "البيمول"
+   },
+   {
+    "id": "c",
+    "text": "البيكار"
+   },
+   {
+    "id": "d",
+    "text": "السكتة"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "عكس البيمول هو الدييز الذي يرفع النغمة نصف درجة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "theory"
+  ]
+ },
+ {
+  "id": "music_0141",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من الفنان البورتوريكي شريك لويس فونسي في أغنية Despacito؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "مالوما"
+   },
+   {
+    "id": "b",
+    "text": "جاي بالفن"
+   },
+   {
+    "id": "c",
+    "text": "دادي يانكي"
+   },
+   {
+    "id": "d",
+    "text": "باد باني"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "أصبحت Despacito أكثر الأغاني استماعًا في العالم عام 2017.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0142",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "على أي آلة اشتهر أسطورة الجاز لويس أرمسترونغ؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الساكسفون"
+   },
+   {
+    "id": "b",
+    "text": "البيانو"
+   },
+   {
+    "id": "c",
+    "text": "الكلارينيت"
+   },
+   {
+    "id": "d",
+    "text": "الترومبيت"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "اشتهر أرمسترونغ بعزف الترومبيت وصوته الأجش في الغناء والسكات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0143",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من لحّن أغنية «الدنيا ريشة في الهوا» التي غنتها شادية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "كمال الطويل"
+   },
+   {
+    "id": "b",
+    "text": "رياض السنباطي"
+   },
+   {
+    "id": "c",
+    "text": "محمد الموجي"
+   },
+   {
+    "id": "d",
+    "text": "منير مراد"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "أبدع منير مراد مع شادية ثنائيًا فنيًا قدّم أغاني الأفلام الأشهر في الستينيات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0144",
+  "category_id": "music",
+  "subcategory_id": "icons",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من صاحبة أغنية «عم يامسك خطاي» الشهيرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سميرة سعيد"
+   },
+   {
+    "id": "b",
+    "text": "ذكرى"
+   },
+   {
+    "id": "c",
+    "text": "لطيفة"
+   },
+   {
+    "id": "d",
+    "text": "أصالة"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "غنت ذكرى «عم يامسك خطاي» في أوائل التسعينيات قبل انتقالها إلى مصر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "icons"
+  ]
+ },
+ {
+  "id": "music_0145",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من المغني الكندي صاحب أغنية Blinding Lights؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بوست مالون"
+   },
+   {
+    "id": "b",
+    "text": "برونو مارس"
+   },
+   {
+    "id": "c",
+    "text": "ذا ويكند"
+   },
+   {
+    "id": "d",
+    "text": "درايك"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "حطمت Blinding Lights لذا ويكند رقم البقاء الأطول في قائمة بيلبورد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0146",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "يُلقب بـ«أمير الطرب» في السعودية؛ من مطرب «تسلم إيدينك»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "رابح صقر"
+   },
+   {
+    "id": "b",
+    "text": "محمد عبده"
+   },
+   {
+    "id": "c",
+    "text": "عايض"
+   },
+   {
+    "id": "d",
+    "text": "عبد المجيد عبد الله"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "يُلقب عبد المجيد عبد الله بـ«أمير الطرب» في السعودية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0147",
+  "category_id": "music",
+  "subcategory_id": "classical",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي أوبرا لبيزيه تدور أحداثها حول غجارية تعمل في مصنع تبغ بإشبيلية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "توسكا"
+   },
+   {
+    "id": "b",
+    "text": "كارمن"
+   },
+   {
+    "id": "c",
+    "text": "الناي السحري"
+   },
+   {
+    "id": "d",
+    "text": "لا ترافياتا"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "أثارت «كارمن» جدلًا عند عرضها عام 1875 ثم صارت الأوبرا الأكثر عرضًا في العالم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "classical"
+  ]
+ },
+ {
+  "id": "music_0148",
+  "category_id": "music",
+  "subcategory_id": "composers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "من الملحن المصري صاحب موسيقى فيلم «الكيف» ومسلسل «ليالي الحلمية»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "يحيى الموجي"
+   },
+   {
+    "id": "b",
+    "text": "محمد سلطان"
+   },
+   {
+    "id": "c",
+    "text": "حسن أبو السعود"
+   },
+   {
+    "id": "d",
+    "text": "عمر خيرت"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "وقّع يحيى الموجي موسيقى أعمال سينمائية وتلفزيونية بارزة في الثمانينيات والتسعينيات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "composers"
+  ]
+ },
+ {
+  "id": "music_0149",
+  "category_id": "music",
+  "subcategory_id": "singers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "انطلق من ستوديو الفن في التسعينيات؛ من صاحب «قلبي يا مفتري»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ملحم زين"
+   },
+   {
+    "id": "b",
+    "text": "جورج وسوف"
+   },
+   {
+    "id": "c",
+    "text": "رامي عياش"
+   },
+   {
+    "id": "d",
+    "text": "وائل كفوري"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "انطلق وائل كفوري من ستوديو الفن في التسعينيات ليصبح من نجوم الغناء اللبناني.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "singers"
+  ]
+ },
+ {
+  "id": "music_0150",
+  "category_id": "music",
+  "subcategory_id": "world-music",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي مغنية كولومبية اشتهرت عالميًا بأغنية Hips Don't Lie؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ريتا أورا"
+   },
+   {
+    "id": "b",
+    "text": "شاكيرا"
+   },
+   {
+    "id": "c",
+    "text": "بيونسيه"
+   },
+   {
+    "id": "d",
+    "text": "جينيفر لوبيز"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "غنت شاكيرا في افتتاح وختام بطولات كأس العالم أكثر من مرة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world-music"
+  ]
+ },
+ {
+  "id": "music_0151",
+  "category_id": "music",
+  "subcategory_id": "history",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "عام 1967 وقفت على مسرح الأولمبيا في باريس وأهدت ريع حفلها للمجهود الحربي؛ من صاحبة هذا الحفل؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1967"
+   },
+   {
+    "id": "b",
+    "text": "1975"
+   },
+   {
+    "id": "c",
+    "text": "1971"
+   },
+   {
+    "id": "d",
+    "text": "1963"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "حققت أم كلثوم في حفلي الأولمبيا عام 1967 نجاحًا أوروبيًا كبيرًا وخصصت ريعه لدعم المجهود الحربي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "music_0152",
+  "category_id": "music",
+  "subcategory_id": "modern",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي فنان مصري قدّم أغنية «ترا ترا» و«بمبي»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "عفروتو"
+   },
+   {
+    "id": "b",
+    "text": "أبيوسف"
+   },
+   {
+    "id": "c",
+    "text": "ويجز"
+   },
+   {
+    "id": "d",
+    "text": "مروان موسى"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يمزج عفروتو بين المهرجانات والبوب في أغانيه الشبابية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "modern"
+  ]
+ },
+ {
+  "id": "music_0153",
+  "category_id": "music",
+  "subcategory_id": "composers",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "«سألوني الناس عنك يا حبيبي»؛ من واضع لحن هذه الأغنية الفيروزية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فيلمون وهبي"
+   },
+   {
+    "id": "b",
+    "text": "زياد الرحباني"
+   },
+   {
+    "id": "c",
+    "text": "حليم الرومي"
+   },
+   {
+    "id": "d",
+    "text": "محمد عبد الوهاب"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تعاون فيلمون وهبي مع فيروز في أغانٍ خارج إطار الرحابنة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "composers"
+  ]
+ },
+ {
+  "id": "music_0154",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي آلة نفخ خشبية تُعزف بلسان مزدوج وتشتهر بلونها الحزين في الأوركسترا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الكلارينيت"
+   },
+   {
+    "id": "b",
+    "text": "البيكولو"
+   },
+   {
+    "id": "c",
+    "text": "الفلوت"
+   },
+   {
+    "id": "d",
+    "text": "الفاغوت"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "يُعد الفاغوت (الباسون) أكبر آلات النفخ الخشبية وأكثرها انخفاضًا بعد الكونتر فاغوت.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0155",
+  "category_id": "music",
+  "subcategory_id": "theory",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي مقام عربي يبدأ بنغمة الدوكة ويبنى ربعه الأول على مسافة ثلاثة أرباع التون؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البياتي"
+   },
+   {
+    "id": "b",
+    "text": "النهاوند"
+   },
+   {
+    "id": "c",
+    "text": "الكرد"
+   },
+   {
+    "id": "d",
+    "text": "الصبا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يُعد البياتي من أشهر المقامات في الغناء العربي والمقام العراقي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "theory"
+  ]
+ },
+ {
+  "id": "music_0156",
+  "category_id": "music",
+  "subcategory_id": "history",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "سجلت أولى أسطواناتها مع شركة أوديون وهي في مطلع العشرينيات؛ من هذه المطربة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1930"
+   },
+   {
+    "id": "b",
+    "text": "1920"
+   },
+   {
+    "id": "c",
+    "text": "1924"
+   },
+   {
+    "id": "d",
+    "text": "1935"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "كانت أم كلثوم في مطلع العشرينيات عندما سجلت أول أسطواناتها مع شركة أوديون.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "music_0157",
+  "category_id": "music",
+  "subcategory_id": "classical",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "قصيدة أي شاعر ألماني غناها الجزء الأخير من سيمفونية بيتهوفن التاسعة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "شيلر"
+   },
+   {
+    "id": "b",
+    "text": "غوته"
+   },
+   {
+    "id": "c",
+    "text": "هاينه"
+   },
+   {
+    "id": "d",
+    "text": "هولدرلين"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "استخدم بيتهوفن قصيدة شيلر «إلى الفرح» في الختام الكورالي للتاسعة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "classical"
+  ]
+ },
+ {
+  "id": "music_0158",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "كم مرة فازت أديل بجائزة غرامي ألبوم العام؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "مرة واحدة"
+   },
+   {
+    "id": "b",
+    "text": "ثلاث مرات"
+   },
+   {
+    "id": "c",
+    "text": "مرتين"
+   },
+   {
+    "id": "d",
+    "text": "أربع مرات"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "فاز ألبوما أديل «21» و«25» بغرامي ألبوم العام عامي 2012 و2017.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0159",
+  "category_id": "music",
+  "subcategory_id": "bands",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "من عازف الجيتار الرئيسي في فرقة كوين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "بول رودجرز"
+   },
+   {
+    "id": "b",
+    "text": "روجر تايلور"
+   },
+   {
+    "id": "c",
+    "text": "برايان ماي"
+   },
+   {
+    "id": "d",
+    "text": "جون ديكون"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "صنع برايان ماي جيتاره الشهير «ريد سبيشل» بيده مع والده.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "bands"
+  ]
+ },
+ {
+  "id": "music_0160",
+  "category_id": "music",
+  "subcategory_id": "singers",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "«يا مثيل النجم بالسما طالع»؛ من المطربة الكويتية صاحبة هذه الأغنية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "أحلام"
+   },
+   {
+    "id": "b",
+    "text": "أسما لمنور"
+   },
+   {
+    "id": "c",
+    "text": "شمس"
+   },
+   {
+    "id": "d",
+    "text": "نوال الكويتية"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "من أشهر أغاني نوال الكويتية في التسعينيات «يا مثيل النجم» و«تتهيألك».",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "singers"
+  ]
+ },
+ {
+  "id": "music_0161",
+  "category_id": "music",
+  "subcategory_id": "instruments",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "كم عدد ثقوب الناي العربي التقليدي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ثمانية"
+   },
+   {
+    "id": "b",
+    "text": "خمسة"
+   },
+   {
+    "id": "c",
+    "text": "ستة"
+   },
+   {
+    "id": "d",
+    "text": "سبعة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "للناي ستة ثقوب أمامية وثقب سابع خلفي للإبهام.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "instruments"
+  ]
+ },
+ {
+  "id": "music_0162",
+  "category_id": "music",
+  "subcategory_id": "classical",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي عمل لموزارت بقي غير مكتمل عند وفاته عام 1791 وكتبه لجنازة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الدون جيوفاني"
+   },
+   {
+    "id": "b",
+    "text": "الناي السحري"
+   },
+   {
+    "id": "c",
+    "text": "الريكوييم"
+   },
+   {
+    "id": "d",
+    "text": "زفاف فيغارو"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "أكمل تلميذه زوسماير الريكوييم بعد وفاة موزارت.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "classical"
+  ]
+ },
+ {
+  "id": "music_0163",
+  "category_id": "music",
+  "subcategory_id": "world",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "في أي عام أعلن أعضاء فرقة البيتلز افتراقهم رسميًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1972"
+   },
+   {
+    "id": "b",
+    "text": "1970"
+   },
+   {
+    "id": "c",
+    "text": "1968"
+   },
+   {
+    "id": "d",
+    "text": "1975"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "أعلن بول مكارتني مغادرته في أبريل 1970 منهيًا أشهر فرقة في التاريخ.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "world"
+  ]
+ },
+ {
+  "id": "music_0164",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "غنت «أنا بعشقك» من ألحان محمد الموجي في السبعينيات؛ من هذه المطربة السورية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "ميادة الحناوي"
+   },
+   {
+    "id": "b",
+    "text": "أصالة نصري"
+   },
+   {
+    "id": "c",
+    "text": "سميرة توفيق"
+   },
+   {
+    "id": "d",
+    "text": "نجاة الصغيرة"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "قدمت ميادة الحناوي «أنا بعشقك» من ألحان محمد الموجي في السبعينيات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
+ },
+ {
+  "id": "music_0165",
+  "category_id": "music",
+  "subcategory_id": "institutions",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "في أي عام تأسست فرقة رضا للفنون الشعبية المصرية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1971"
+   },
+   {
+    "id": "b",
+    "text": "1952"
+   },
+   {
+    "id": "c",
+    "text": "1959"
+   },
+   {
+    "id": "d",
+    "text": "1967"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "أسس محمود رضا وشقيقه علي رضا الفرقة لتقديم التراث الشعبي على المسارح العالمية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "institutions"
+  ]
+ },
+ {
+  "id": "music_0166",
+  "category_id": "music",
+  "subcategory_id": "history",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "في أي عام توفي الموسيقار رياض السنباطي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "1979"
+   },
+   {
+    "id": "b",
+    "text": "1975"
+   },
+   {
+    "id": "c",
+    "text": "1981"
+   },
+   {
+    "id": "d",
+    "text": "1985"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "رحل السنباطي عام 1981 تاركًا ألحانًا خالدة لأم كلثوم وأسمهان وفايزة أحمد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "history"
+  ]
+ },
+ {
+  "id": "music_0167",
+  "category_id": "music",
+  "subcategory_id": "composers",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "من لحّن أغنية «ساعات ساعات» التي غنتها صباح في فيلم «عفريتة هانم»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "رياض السنباطي"
+   },
+   {
+    "id": "b",
+    "text": "محمد عبد الوهاب"
+   },
+   {
+    "id": "c",
+    "text": "فيلمون وهبي"
+   },
+   {
+    "id": "d",
+    "text": "فريد الأطرش"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "غنت صباح «ساعات ساعات» من ألحان فريد الأطرش عام 1949.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "composers"
+  ]
+ },
+ {
+  "id": "music_0168",
+  "category_id": "music",
+  "subcategory_id": "arab-music",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "تصدرت قوائم الأغاني العراقية بعد صدورها؛ من مطرب «على إيه»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سعدون جابر"
+   },
+   {
+    "id": "b",
+    "text": "سيف نبيل"
+   },
+   {
+    "id": "c",
+    "text": "هيثم يوسف"
+   },
+   {
+    "id": "d",
+    "text": "علي جاسم"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تصدرت «على إيه» لسيف نبيل قوائم الأغاني العراقية بعد صدورها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "arab-music"
+  ]
  }
 ]
