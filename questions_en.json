@@ -31198,5 +31198,605 @@
       "d": "Paella"
     },
     "explanation": "Asado is the Argentine method of grilling meat over coals and is the national dish."
+  },
+  {
+    "id": "sports_0133",
+    "language": "en",
+    "question": "Who raises the flag for offside alongside the referee in football?",
+    "options": {
+      "a": "The fourth official",
+      "b": "The match observer",
+      "c": "The assistant referee",
+      "d": "The team coach"
+    },
+    "explanation": "The assistant referee stands on the touchline and raises the flag for offside or the ball leaving the field."
+  },
+  {
+    "id": "sports_0134",
+    "language": "en",
+    "question": "What is the continental competition where European league champions play?",
+    "options": {
+      "a": "UEFA Super Cup",
+      "b": "UEFA Champions League",
+      "c": "Conference League",
+      "d": "Europa League"
+    },
+    "explanation": "The Champions League brings together domestic league champions and the top-placed clubs in Europe each season."
+  },
+  {
+    "id": "sports_0135",
+    "language": "en",
+    "question": "How many seconds does a team get to shoot in one possession in basketball?",
+    "options": {
+      "a": "30 seconds",
+      "b": "20 seconds",
+      "c": "24 seconds",
+      "d": "35 seconds"
+    },
+    "explanation": "The shot clock gives a team 24 seconds to attempt a shot at the basket before losing possession."
+  },
+  {
+    "id": "sports_0136",
+    "language": "en",
+    "question": "What is a serve the opponent cannot touch or return called?",
+    "options": {
+      "a": "Fault",
+      "b": "Ace",
+      "c": "Lob",
+      "d": "Smash"
+    },
+    "explanation": "An ace is a legal serve the receiver never touches, giving the server the point outright."
+  },
+  {
+    "id": "sports_0137",
+    "language": "en",
+    "question": "Which California city hosts the 2028 Olympic Games?",
+    "options": {
+      "a": "San Francisco",
+      "b": "San Diego",
+      "c": "Los Angeles",
+      "d": "Sacramento"
+    },
+    "explanation": "Los Angeles was chosen for the 2028 Games, the third time the city has hosted the Olympics."
+  },
+  {
+    "id": "sports_0138",
+    "language": "en",
+    "question": "In which Egyptian city is Borg El Arab Stadium located?",
+    "options": {
+      "a": "Port Said",
+      "b": "Ismailia",
+      "c": "Cairo",
+      "d": "Alexandria"
+    },
+    "explanation": "Borg El Arab Stadium lies west of Alexandria and is one of Egypt's largest grounds."
+  },
+  {
+    "id": "sports_0139",
+    "language": "en",
+    "question": "What is the men's Olympic event that combines ten different disciplines?",
+    "options": {
+      "a": "Triathlon",
+      "b": "Decathlon",
+      "c": "Pentathlon",
+      "d": "Heptathlon"
+    },
+    "explanation": "The decathlon is a men's event spread over two days combining running, jumping and throwing."
+  },
+  {
+    "id": "sports_0140",
+    "language": "en",
+    "question": "If a knockout match is level after normal time, how many extra periods are played?",
+    "options": {
+      "a": "One",
+      "b": "Four",
+      "c": "Three",
+      "d": "Two"
+    },
+    "explanation": "An extra time of two 15-minute periods is played, then a penalty shootout if the score is still level."
+  },
+  {
+    "id": "sports_0141",
+    "language": "en",
+    "question": "What is the kick taken from the centre spot to start a match called?",
+    "options": {
+      "a": "Kick-off",
+      "b": "Free kick",
+      "c": "Penalty kick",
+      "d": "Throw-in"
+    },
+    "explanation": "The kick-off is taken from the centre mark at the start of the match and after each goal."
+  },
+  {
+    "id": "sports_0142",
+    "language": "en",
+    "question": "What is the area near the basket where an attacker cannot stay more than three seconds?",
+    "options": {
+      "a": "Centre circle",
+      "b": "The paint",
+      "c": "Sideline",
+      "d": "Three-point arc"
+    },
+    "explanation": "An attacker may not remain in the paint under the basket for more than three consecutive seconds."
+  },
+  {
+    "id": "sports_0143",
+    "language": "en",
+    "question": "Which swimming stroke is swum on the stomach with a dolphin kick?",
+    "options": {
+      "a": "Backstroke",
+      "b": "Freestyle",
+      "c": "Breaststroke",
+      "d": "Butterfly"
+    },
+    "explanation": "Butterfly is swum on the stomach with both arms moving together and a dolphin kick."
+  },
+  {
+    "id": "sports_0144",
+    "language": "en",
+    "question": "What is the closely mown grass area around a golf hole called?",
+    "options": {
+      "a": "The bunker",
+      "b": "The rough",
+      "c": "The hazard",
+      "d": "The green"
+    },
+    "explanation": "The green is the very short grass around the hole, used for precise putting toward the flag."
+  },
+  {
+    "id": "sports_0145",
+    "language": "en",
+    "question": "How many stages make up the Tour de France?",
+    "options": {
+      "a": "12 stages",
+      "b": "15 stages",
+      "c": "30 stages",
+      "d": "21 stages"
+    },
+    "explanation": "The Tour de France consists of 21 stages ridden over roughly three weeks."
+  },
+  {
+    "id": "sports_0146",
+    "language": "en",
+    "question": "How many players take part in a doubles tennis match?",
+    "options": {
+      "a": "Eight",
+      "b": "Two",
+      "c": "Six",
+      "d": "Four"
+    },
+    "explanation": "Doubles is two teams of two players, so four players are on court."
+  },
+  {
+    "id": "sports_0147",
+    "language": "en",
+    "question": "How many touches may a volleyball team use before sending the ball back?",
+    "options": {
+      "a": "Two touches",
+      "b": "Three touches",
+      "c": "Four touches",
+      "d": "Five touches"
+    },
+    "explanation": "A team is allowed a maximum of three touches before returning the ball, and no player may touch it twice in a row."
+  },
+  {
+    "id": "sports_0148",
+    "language": "en",
+    "question": "What is lit at the opening ceremony and kept burning throughout the Olympic Games?",
+    "options": {
+      "a": "The trophy",
+      "b": "The Olympic flag",
+      "c": "The Olympic flame",
+      "d": "The opening medal"
+    },
+    "explanation": "The Olympic flame is lit at the opening ceremony and burns in the stadium until the closing ceremony."
+  },
+  {
+    "id": "sports_0149",
+    "language": "en",
+    "question": "How many players from each team are on the ice in ice hockey?",
+    "options": {
+      "a": "Five",
+      "b": "Seven",
+      "c": "Eight",
+      "d": "Six"
+    },
+    "explanation": "Each ice hockey team fields five skaters plus a goaltender, so six players are on the ice."
+  },
+  {
+    "id": "sports_0150",
+    "language": "en",
+    "question": "What popular nickname for Zamalek refers to its white fortress?",
+    "options": {
+      "a": "The White Knights",
+      "b": "The Red Devils",
+      "c": "The White Castle",
+      "d": "The Red Castle"
+    },
+    "explanation": "Zamalek is known as the White Castle in Egyptian football circles."
+  },
+  {
+    "id": "sports_0151",
+    "language": "en",
+    "question": "In which month is the Champions League final usually played?",
+    "options": {
+      "a": "August",
+      "b": "January",
+      "c": "May",
+      "d": "March"
+    },
+    "explanation": "The competition normally ends with a final in late May or early June, after the domestic leagues finish."
+  },
+  {
+    "id": "sports_0152",
+    "language": "en",
+    "question": "What device starts a sprint race at the Olympics?",
+    "options": {
+      "a": "Whistle",
+      "b": "Bell",
+      "c": "Starting pistol",
+      "d": "Flag"
+    },
+    "explanation": "A sprint starts with the firing of the starting pistol, and any movement before it is a false start."
+  },
+  {
+    "id": "sports_0153",
+    "language": "en",
+    "question": "After the 2022 title, how many stars appear on Argentina's shirts?",
+    "options": {
+      "a": "Two",
+      "b": "Four",
+      "c": "One",
+      "d": "Three"
+    },
+    "explanation": "A star is added for each world title, and Argentina won in 1978, 1986 and 2022."
+  },
+  {
+    "id": "sports_0154",
+    "language": "en",
+    "question": "Which stadium hosted the 2022 Qatar World Cup final?",
+    "options": {
+      "a": "Al Janoub Stadium",
+      "b": "Al Bayt Stadium",
+      "c": "Lusail Stadium",
+      "d": "Education City Stadium"
+    },
+    "explanation": "Lusail Stadium hosted the 2022 final between Argentina and France, the biggest venue of the tournament."
+  },
+  {
+    "id": "sports_0155",
+    "language": "en",
+    "question": "The 1992 Olympics featured the US basketball Dream Team, so which city hosted them?",
+    "options": {
+      "a": "Atlanta",
+      "b": "Barcelona",
+      "c": "Seoul",
+      "d": "Sydney"
+    },
+    "explanation": "The Dream Team appeared at the 1992 Barcelona Olympics, the first US squad built from NBA stars."
+  },
+  {
+    "id": "sports_0156",
+    "language": "en",
+    "question": "Who won the 2023-24 Champions League?",
+    "options": {
+      "a": "Bayern Munich",
+      "b": "Manchester City",
+      "c": "Borussia Dortmund",
+      "d": "Real Madrid"
+    },
+    "explanation": "Real Madrid beat Borussia Dortmund 2-0 in the 2024 final at Wembley."
+  },
+  {
+    "id": "sports_0157",
+    "language": "en",
+    "question": "Who holds the most Wimbledon men's singles titles?",
+    "options": {
+      "a": "Rafael Nadal",
+      "b": "Novak Djokovic",
+      "c": "Roger Federer",
+      "d": "Pete Sampras"
+    },
+    "explanation": "Federer won eight Wimbledon titles, the record in men's singles."
+  },
+  {
+    "id": "sports_0158",
+    "language": "en",
+    "question": "Who lost the 2021 Africa Cup of Nations final to Senegal on penalties?",
+    "options": {
+      "a": "Algeria",
+      "b": "Tunisia",
+      "c": "Morocco",
+      "d": "Egypt"
+    },
+    "explanation": "Egypt lost the 2021 final in Cameroon to Senegal on penalties after a goalless draw."
+  },
+  {
+    "id": "sports_0159",
+    "language": "en",
+    "question": "Who won the 2019 AFC Asian Cup after beating Japan in the final?",
+    "options": {
+      "a": "South Korea",
+      "b": "Qatar",
+      "c": "Iran",
+      "d": "Japan"
+    },
+    "explanation": "Qatar beat Japan 3-1 in the 2019 final in the UAE, their first Asian title."
+  },
+  {
+    "id": "sports_0160",
+    "language": "en",
+    "question": "What annual award goes to the best player of an NBA season?",
+    "options": {
+      "a": "The Golden Boot",
+      "b": "The Champions Shield",
+      "c": "The Ballon d'Or",
+      "d": "The MVP award"
+    },
+    "explanation": "The MVP award goes to the best player of the NBA regular season."
+  },
+  {
+    "id": "sports_0161",
+    "language": "en",
+    "question": "Who won the 2024 Ballon d'Or after winning Euro 2024 with Spain?",
+    "options": {
+      "a": "Vinicius Junior",
+      "b": "Rodri",
+      "c": "Erling Haaland",
+      "d": "Jude Bellingham"
+    },
+    "explanation": "Manchester City's Rodri won the 2024 Ballon d'Or after winning Euro 2024 with Spain."
+  },
+  {
+    "id": "sports_0162",
+    "language": "en",
+    "question": "How many sets must a man win in a Grand Slam singles match?",
+    "options": {
+      "a": "Five sets",
+      "b": "Four sets",
+      "c": "Three sets",
+      "d": "Two sets"
+    },
+    "explanation": "Men's Grand Slam singles are best of five sets, so three sets are needed to win."
+  },
+  {
+    "id": "sports_0163",
+    "language": "en",
+    "question": "How many rounds are scheduled for a professional world title boxing bout?",
+    "options": {
+      "a": "12 rounds",
+      "b": "15 rounds",
+      "c": "8 rounds",
+      "d": "10 rounds"
+    },
+    "explanation": "Men's professional world title bouts are scheduled for 12 rounds."
+  },
+  {
+    "id": "sports_0164",
+    "language": "en",
+    "question": "Who won the Premier League in 2023-24?",
+    "options": {
+      "a": "Liverpool",
+      "b": "Arsenal",
+      "c": "Chelsea",
+      "d": "Manchester City"
+    },
+    "explanation": "Manchester City won the 2023-24 Premier League, their fourth title in a row."
+  },
+  {
+    "id": "sports_0165",
+    "language": "en",
+    "question": "How many CAF Champions League titles had Al Ahly won by the end of 2024?",
+    "options": {
+      "a": "12",
+      "b": "14",
+      "c": "10",
+      "d": "9"
+    },
+    "explanation": "Al Ahly reached 12 Champions League titles after their 2024 triumph."
+  },
+  {
+    "id": "sports_0166",
+    "language": "en",
+    "question": "What is a punch that immediately ends a boxing bout called?",
+    "options": {
+      "a": "A defensive punch",
+      "b": "A jab",
+      "c": "A knockout",
+      "d": "A free punch"
+    },
+    "explanation": "A knockout drops the opponent and ends the bout at once if he cannot rise before the count of ten."
+  },
+  {
+    "id": "sports_0167",
+    "language": "en",
+    "question": "What is the height of a football goal in metres?",
+    "options": {
+      "a": "2 m",
+      "b": "2.44 m",
+      "c": "1.8 m",
+      "d": "3 m"
+    },
+    "explanation": "A football goal is 7.32 m wide and 2.44 m high under the laws of the game."
+  },
+  {
+    "id": "sports_0168",
+    "language": "en",
+    "question": "Which Chinese city hosted the 2022 Winter Olympics?",
+    "options": {
+      "a": "Beijing",
+      "b": "Harbin",
+      "c": "Shanghai",
+      "d": "Guangzhou"
+    },
+    "explanation": "Beijing hosted the 2022 Winter Games, becoming the first city to host both Summer and Winter editions."
+  },
+  {
+    "id": "sports_0169",
+    "language": "en",
+    "question": "Which team beat Hungary in the 1954 World Cup final?",
+    "options": {
+      "a": "Italy",
+      "b": "Brazil",
+      "c": "West Germany",
+      "d": "Uruguay"
+    },
+    "explanation": "West Germany beat Hungary 3-2 in the 1954 final, a match known as the Miracle of Bern."
+  },
+  {
+    "id": "sports_0170",
+    "language": "en",
+    "question": "How many countries took part in the first World Cup in 1930?",
+    "options": {
+      "a": "8",
+      "b": "13",
+      "c": "21",
+      "d": "16"
+    },
+    "explanation": "Only 13 countries played at Uruguay 1930, seven of them from South America."
+  },
+  {
+    "id": "sports_0171",
+    "language": "en",
+    "question": "Which French resort hosted the first Winter Olympics?",
+    "options": {
+      "a": "St. Moritz",
+      "b": "Oslo",
+      "c": "Grenoble",
+      "d": "Chamonix"
+    },
+    "explanation": "The French resort of Chamonix hosted the first Winter Olympics in 1924."
+  },
+  {
+    "id": "sports_0172",
+    "language": "en",
+    "question": "Which goalkeeper is the only one to have won the Ballon d'Or?",
+    "options": {
+      "a": "Iker Casillas",
+      "b": "Manuel Neuer",
+      "c": "Gianluigi Buffon",
+      "d": "Lev Yashin"
+    },
+    "explanation": "Lev Yashin of the Soviet Union won the Ballon d'Or in 1963 and remains the only goalkeeper to do so."
+  },
+  {
+    "id": "sports_0173",
+    "language": "en",
+    "question": "How many goals did Germany score at the 2014 World Cup?",
+    "options": {
+      "a": "14",
+      "b": "11",
+      "c": "22",
+      "d": "18"
+    },
+    "explanation": "Germany scored 18 goals in seven matches on the way to the 2014 title in Brazil."
+  },
+  {
+    "id": "sports_0174",
+    "language": "en",
+    "question": "Who was the first man to win all four Grand Slams in one calendar year in the Open Era?",
+    "options": {
+      "a": "Rod Laver",
+      "b": "Novak Djokovic",
+      "c": "Rafael Nadal",
+      "d": "Roger Federer"
+    },
+    "explanation": "Rod Laver completed the calendar Grand Slam in 1969, having also done it in 1962 before the Open Era."
+  },
+  {
+    "id": "sports_0175",
+    "language": "en",
+    "question": "Who won the 2013 Africa Cup of Nations after beating Burkina Faso in the final?",
+    "options": {
+      "a": "Zambia",
+      "b": "Ghana",
+      "c": "Nigeria",
+      "d": "Burkina Faso"
+    },
+    "explanation": "Nigeria beat Burkina Faso 1-0 in the 2013 final in South Africa."
+  },
+  {
+    "id": "sports_0176",
+    "language": "en",
+    "question": "How many rounds are boxed in men's Olympic bouts?",
+    "options": {
+      "a": "4 rounds",
+      "b": "3 rounds",
+      "c": "6 rounds",
+      "d": "5 rounds"
+    },
+    "explanation": "Men's Olympic boxing bouts are three rounds of three minutes each."
+  },
+  {
+    "id": "sports_0177",
+    "language": "en",
+    "question": "Who has won the most NBA Most Valuable Player awards?",
+    "options": {
+      "a": "Kareem Abdul-Jabbar",
+      "b": "Bill Russell",
+      "c": "LeBron James",
+      "d": "Michael Jordan"
+    },
+    "explanation": "Kareem Abdul-Jabbar won six MVP awards, the record in league history."
+  },
+  {
+    "id": "sports_0178",
+    "language": "en",
+    "question": "Who scored the first goal in World Cup history?",
+    "options": {
+      "a": "Guillermo Stabile",
+      "b": "Lucien Laurent",
+      "c": "Pele",
+      "d": "Otto Shaw"
+    },
+    "explanation": "France's Lucien Laurent scored the first World Cup goal in 1930 during the France-Mexico match."
+  },
+  {
+    "id": "sports_0179",
+    "language": "en",
+    "question": "Who was the first runner to break four minutes for the mile?",
+    "options": {
+      "a": "Roger Bannister",
+      "b": "Emil Zatopek",
+      "c": "Sebastian Coe",
+      "d": "Hicham El Guerrouj"
+    },
+    "explanation": "Britain's Roger Bannister ran 3:59.4 for the mile in Oxford in 1954."
+  },
+  {
+    "id": "sports_0180",
+    "language": "en",
+    "question": "Which club won the first Champions League in its current format in 1993?",
+    "options": {
+      "a": "Real Madrid",
+      "b": "AC Milan",
+      "c": "Ajax",
+      "d": "Marseille"
+    },
+    "explanation": "France's Marseille beat AC Milan 1-0 in the 1993 final, the first under the Champions League name."
+  },
+  {
+    "id": "sports_0181",
+    "language": "en",
+    "question": "Which Moroccan runner won 400 m hurdles gold at the 1984 Olympics?",
+    "options": {
+      "a": "Neżha Bidouane",
+      "b": "Ghada Shouaa",
+      "c": "Nawal El Moutawakel",
+      "d": "Hassiba Boulmerka"
+    },
+    "explanation": "Nawal El Moutawakel won 400 m hurdles gold at Los Angeles 1984, the first Olympic gold for an Arab woman."
+  },
+  {
+    "id": "sports_0182",
+    "language": "en",
+    "question": "Which team won the first Women's World Cup in China in 1991?",
+    "options": {
+      "a": "Norway",
+      "b": "United States",
+      "c": "China",
+      "d": "Germany"
+    },
+    "explanation": "The United States won the first Women's World Cup in 1991 in China."
   }
 ]

@@ -88541,5 +88541,1755 @@
     "tags": [
       "world"
     ]
+  },
+  {
+    "id": "sports_0133",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من يرفع راية التسلل إلى جانب حكم الساحة في كرة القدم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحكم الرابع"
+      },
+      {
+        "id": "b",
+        "text": "مراقب المباراة"
+      },
+      {
+        "id": "c",
+        "text": "الحكم المساعد"
+      },
+      {
+        "id": "d",
+        "text": "مدرب الفريق"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الحكم المساعد يقف على خط التماس ويرفع رايته عند التسلل أو خروج الكرة من الملعب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0134",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البطولة القارية التي يتنافس فيها أبطال الدوريات الأوروبية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كأس السوبر الأوروبي"
+      },
+      {
+        "id": "b",
+        "text": "دوري أبطال أوروبا"
+      },
+      {
+        "id": "c",
+        "text": "دوري المؤتمر"
+      },
+      {
+        "id": "d",
+        "text": "الدوري الأوروبي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "دوري أبطال أوروبا يجمع أبطال الدوريات المحلية وأصحاب المراكز الأولى في القارة كل موسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0135",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم ثانية يملكها الفريق لتنفيذ هجمة واحدة في كرة السلة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "30 ثانية"
+      },
+      {
+        "id": "b",
+        "text": "20 ثانية"
+      },
+      {
+        "id": "c",
+        "text": "24 ثانية"
+      },
+      {
+        "id": "d",
+        "text": "35 ثانية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ساعة الهجمة تمنح الفريق 24 ثانية لتصويب الكرة على السلة قبل فقدان الحيازة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0136",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الإرسال الذي لا يلمسه الخصم ولا يستطيع ردّه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فولت"
+      },
+      {
+        "id": "b",
+        "text": "أيس"
+      },
+      {
+        "id": "c",
+        "text": "لوب"
+      },
+      {
+        "id": "d",
+        "text": "سماش"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأيس إرسال سليم لا يلمسه المستقبل، فيحصل المرسل على نقطة مباشرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0137",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في مدينة كاليفورنيا الأمريكية تُقام أولمبياد 2028، فما اسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سان فرانسيسكو"
+      },
+      {
+        "id": "b",
+        "text": "سان دييغو"
+      },
+      {
+        "id": "c",
+        "text": "لوس أنجلوس"
+      },
+      {
+        "id": "d",
+        "text": "ساكرامنتو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اختيرت لوس أنجلوس لاستضافة ألعاب 2028، وهي المرة الثالثة التي تستضيف فيها المدينة الأولمبياد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0138",
+    "category_id": "sports",
+    "subcategory_id": "egyptian",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في أي مدينة مصرية يقع استاد برج العرب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بورسعيد"
+      },
+      {
+        "id": "b",
+        "text": "الإسماعيلية"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "الإسكندرية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يقع استاد برج العرب غرب الإسكندرية، وهو من أكبر ملاعب مصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "sports_0139",
+    "category_id": "sports",
+    "subcategory_id": "athletics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المسابقة التي تجمع عشرة ألعاب مختلفة للرجال في الأولمبياد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثلاثي"
+      },
+      {
+        "id": "b",
+        "text": "العشاري"
+      },
+      {
+        "id": "c",
+        "text": "الخماسي"
+      },
+      {
+        "id": "d",
+        "text": "السباعي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "العشاري مسابقة للرجال تُلعب على يومين وتضم الجري والقفز والرمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "athletics"
+    ]
+  },
+  {
+    "id": "sports_0140",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "إذا انتهى الوقت الأصلي بالتعادل في مباراة إقصائية، إلى كم شوط إضافي تذهب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شوط واحد"
+      },
+      {
+        "id": "b",
+        "text": "أربعة أشواط"
+      },
+      {
+        "id": "c",
+        "text": "ثلاثة أشواط"
+      },
+      {
+        "id": "d",
+        "text": "شوطان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تُلعب فترة إضافية من شوطين مدة كل منهما 15 دقيقة، ثم ركلات الترجيح إن استمر التعادل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0141",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الركلة التي تُنفَّذ من نقطة المنتصف لبدء المباراة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ضربة البداية"
+      },
+      {
+        "id": "b",
+        "text": "الركلة الحرة"
+      },
+      {
+        "id": "c",
+        "text": "ركلة الجزاء"
+      },
+      {
+        "id": "d",
+        "text": "رمية التماس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ضربة البداية تُنفَّذ من علامة المنتصف عند انطلاق المباراة وبعد كل هدف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0142",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المنطقة القريبة من السلة التي يُمنع البقاء فيها أكثر من ثلاث ثوانٍ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دائرة المنتصف"
+      },
+      {
+        "id": "b",
+        "text": "المنطقة المحظورة"
+      },
+      {
+        "id": "c",
+        "text": "خط التماس"
+      },
+      {
+        "id": "d",
+        "text": "قوس الثلاث نقاط"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المنطقة المحظورة تحت السلة لا يجوز أن يبقى فيها المهاجم أكثر من ثلاث ثوانٍ متصلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0143",
+    "category_id": "sports",
+    "subcategory_id": "swimming",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نمط سباحة يُؤدَّى على البطن بحركة دلفين للقدمين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الظهر"
+      },
+      {
+        "id": "b",
+        "text": "الحرة"
+      },
+      {
+        "id": "c",
+        "text": "الصدر"
+      },
+      {
+        "id": "d",
+        "text": "الفراشة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سباحة الفراشة تُؤدَّى على البطن بحركة ذراعين متزامنة وضربة دلفين للقدمين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "swimming"
+    ]
+  },
+  {
+    "id": "sports_0144",
+    "category_id": "sports",
+    "subcategory_id": "other",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المنطقة العشبية القصيرة المحيطة بحفرة الغولف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البنكر"
+      },
+      {
+        "id": "b",
+        "text": "الرديف"
+      },
+      {
+        "id": "c",
+        "text": "الهاوارد"
+      },
+      {
+        "id": "d",
+        "text": "الغرين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الغرين هو العشب القصير جدًا حول الحفرة، ويُستخدم للرمي الدقيق نحو العلم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "id": "sports_0145",
+    "category_id": "sports",
+    "subcategory_id": "other",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم عدد المراحل في سباق طواف فرنسا للدراجات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 مرحلة"
+      },
+      {
+        "id": "b",
+        "text": "15 مرحلة"
+      },
+      {
+        "id": "c",
+        "text": "30 مرحلة"
+      },
+      {
+        "id": "d",
+        "text": "21 مرحلة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يتكون طواف فرنسا من 21 مرحلة تُقطع على نحو ثلاثة أسابيع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "id": "sports_0146",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم لاعبًا يشارك في مباراة الزوجي بالتنس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثمانية"
+      },
+      {
+        "id": "b",
+        "text": "اثنان"
+      },
+      {
+        "id": "c",
+        "text": "ستة"
+      },
+      {
+        "id": "d",
+        "text": "أربعة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مباراة الزوجي تجمع فريقين، كل فريق من لاعبين، أي أربعة لاعبين في الملعب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0147",
+    "category_id": "sports",
+    "subcategory_id": "other",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم لمسة يستطيع الفريق استخدامها قبل إعادة الكرة إلى الخصم في الكرة الطائرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لمستان"
+      },
+      {
+        "id": "b",
+        "text": "ثلاث لمسات"
+      },
+      {
+        "id": "c",
+        "text": "أربع لمسات"
+      },
+      {
+        "id": "d",
+        "text": "خمس لمسات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يُسمح للفريق بثلاث لمسات كحد أقصى قبل إعادة الكرة، ولا يجوز أن يلمسها لاعب مرتين متتاليتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "id": "sports_0148",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرمز الذي يُشعل في حفل افتتاح الألعاب الأولمبية ويبقى مشتعلًا طوال الدورة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كأس البطولة"
+      },
+      {
+        "id": "b",
+        "text": "علم الأولمبياد"
+      },
+      {
+        "id": "c",
+        "text": "الشعلة الأولمبية"
+      },
+      {
+        "id": "d",
+        "text": "ميدالية الافتتاح"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تُشعل الشعلة الأولمبية في حفل الافتتاح وتظل مشتعلة في الاستاد حتى حفل الختام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0149",
+    "category_id": "sports",
+    "subcategory_id": "other",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم لاعبًا من كل فريق يكون على الجليد في هوكي الجليد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خمسة"
+      },
+      {
+        "id": "b",
+        "text": "سبعة"
+      },
+      {
+        "id": "c",
+        "text": "ثمانية"
+      },
+      {
+        "id": "d",
+        "text": "ستة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يلعب كل فريق في هوكي الجليد بخمسة لاعبين وحارس مرمى، أي ستة على الجليد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "id": "sports_0150",
+    "category_id": "sports",
+    "subcategory_id": "egyptian",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اللقب الشائع لنادي الزمالك والذي يشير إلى قلعته البيضاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفرسان البيض"
+      },
+      {
+        "id": "b",
+        "text": "الشياطين الحمر"
+      },
+      {
+        "id": "c",
+        "text": "القلعة البيضاء"
+      },
+      {
+        "id": "d",
+        "text": "القلعة الحمراء"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يُعرف نادي الزمالك بلقب «القلعة البيضاء» في الوسط الرياضي المصري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "sports_0151",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في أي شهر تُقام عادة المباراة النهائية لدوري أبطال أوروبا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أغسطس"
+      },
+      {
+        "id": "b",
+        "text": "يناير"
+      },
+      {
+        "id": "c",
+        "text": "مايو"
+      },
+      {
+        "id": "d",
+        "text": "مارس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تُختتم النسخة عادة بنهائي في أواخر مايو أو مطلع يونيو بعد انتهاء الدوريات المحلية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0152",
+    "category_id": "sports",
+    "subcategory_id": "athletics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يُطلق منه سباق العدو السريع في الأولمبياد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصافرة"
+      },
+      {
+        "id": "b",
+        "text": "الجرس"
+      },
+      {
+        "id": "c",
+        "text": "مسدس الإطلاق"
+      },
+      {
+        "id": "d",
+        "text": "الراية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يبدأ سباق العدو بإطلاق مسدس الإطلاق، وأي حركة قبله تُعد بداية خاطئة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "athletics"
+    ]
+  },
+  {
+    "id": "sports_0153",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بعد لقب 2022، كم نجمة تحملها شعارات قمصان منتخب الأرجنتين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نجمتان"
+      },
+      {
+        "id": "b",
+        "text": "أربع نجوم"
+      },
+      {
+        "id": "c",
+        "text": "نجمة واحدة"
+      },
+      {
+        "id": "d",
+        "text": "ثلاث نجوم"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تُضاف نجمة لكل لقب عالمي، والأرجنتين فازت بأعوام 1978 و1986 و2022.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0154",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي استاد لُعب نهائي مونديال قطر 2022؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "استاد الجنوب"
+      },
+      {
+        "id": "b",
+        "text": "استاد البيت"
+      },
+      {
+        "id": "c",
+        "text": "استاد لوسيل"
+      },
+      {
+        "id": "d",
+        "text": "استاد المدينة التعليمية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "احتضن استاد لوسيل نهائي 2022 بين الأرجنتين وفرنسا، وهو أكبر ملاعب البطولة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0155",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "شهد أولمبياد 1992 ظهور «فريق الأحلام» الأمريكي، فما المدينة المضيفة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أتلانتا"
+      },
+      {
+        "id": "b",
+        "text": "برشلونة"
+      },
+      {
+        "id": "c",
+        "text": "سيول"
+      },
+      {
+        "id": "d",
+        "text": "سيدني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ظهر «فريق الأحلام» في أولمبياد برشلونة 1992، وهو أول فريق أمريكي يضم نجوم الدوري NBA.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0156",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من فاز بلقب دوري أبطال أوروبا موسم 2023-2024؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بايرن ميونخ"
+      },
+      {
+        "id": "b",
+        "text": "مانشستر سيتي"
+      },
+      {
+        "id": "c",
+        "text": "بوروسيا دورتموند"
+      },
+      {
+        "id": "d",
+        "text": "ريال مدريد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "فاز ريال مدريد على بوروسيا دورتموند في نهائي ويمبلي 2024 بهدفين دون رد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0157",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من صاحب أكبر عدد من ألقاب ويمبلدون في فردي الرجال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رافائيل نادال"
+      },
+      {
+        "id": "b",
+        "text": "نوفاك ديوكوفيتش"
+      },
+      {
+        "id": "c",
+        "text": "روجر فيدرر"
+      },
+      {
+        "id": "d",
+        "text": "بيت سامبراس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "حصد فيدرر ثمانية ألقاب في ويمبلدون، وهو الرقم القياسي في فردي الرجال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0158",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من خسر نهائي أمم إفريقيا 2021 أمام السنغال بركلات الترجيح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجزائر"
+      },
+      {
+        "id": "b",
+        "text": "تونس"
+      },
+      {
+        "id": "c",
+        "text": "المغرب"
+      },
+      {
+        "id": "d",
+        "text": "مصر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "خسرت مصر نهائي 2021 في الكاميرون أمام السنغال بركلات الترجيح بعد تعادل سلبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0159",
+    "category_id": "sports",
+    "subcategory_id": "other",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من تُوّج بلقب كأس آسيا 2019 بعد فوزه على اليابان في النهائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كوريا الجنوبية"
+      },
+      {
+        "id": "b",
+        "text": "قطر"
+      },
+      {
+        "id": "c",
+        "text": "إيران"
+      },
+      {
+        "id": "d",
+        "text": "اليابان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فازت قطر على اليابان 3-1 في نهائي 2019 بالإمارات، وهو أول لقب آسيوي لها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "other"
+    ]
+  },
+  {
+    "id": "sports_0160",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الجائزة السنوية التي يحصل عليها أفضل لاعب في موسم NBA؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحذاء الذهبي"
+      },
+      {
+        "id": "b",
+        "text": "درع الأبطال"
+      },
+      {
+        "id": "c",
+        "text": "الكرة الذهبية"
+      },
+      {
+        "id": "d",
+        "text": "جائزة MVP"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تُمنح جائزة MVP لأفضل لاعب في الموسم العادي في الدوري الأمريكي لكرة السلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0161",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من نال الكرة الذهبية 2024 بعد تتويجه بيورو 2024 مع إسبانيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فينيسيوس جونيور"
+      },
+      {
+        "id": "b",
+        "text": "رودري"
+      },
+      {
+        "id": "c",
+        "text": "إيرلينغ هالاند"
+      },
+      {
+        "id": "d",
+        "text": "جود بيلينغهام"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فاز رودري لاعب مانشستر سيتي بالكرة الذهبية 2024 بعد فوزه بيورو 2024 مع منتخب إسبانيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0162",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم مجموعة يجب أن يفوز بها اللاعب في مباريات فردي الرجال ببطولات الغراند سلام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خمس مجموعات"
+      },
+      {
+        "id": "b",
+        "text": "أربع مجموعات"
+      },
+      {
+        "id": "c",
+        "text": "ثلاث مجموعات"
+      },
+      {
+        "id": "d",
+        "text": "مجموعتان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مباريات الرجال في الغراند سلام تُلعب على أفضل من خمس مجموعات، أي الفوز بثلاث.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0163",
+    "category_id": "sports",
+    "subcategory_id": "boxing",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "على كم جولة يُلعب نزال ملاكمة احترافي على حزام عالمي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 جولة"
+      },
+      {
+        "id": "b",
+        "text": "15 جولة"
+      },
+      {
+        "id": "c",
+        "text": "8 جولات"
+      },
+      {
+        "id": "d",
+        "text": "10 جولات"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نزالات اللقب العالمي في الملاكمة الاحترافية للرجال تُلعب على 12 جولة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "boxing"
+    ]
+  },
+  {
+    "id": "sports_0164",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من حصد لقب البريميرليغ موسم 2023-2024؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ليفربول"
+      },
+      {
+        "id": "b",
+        "text": "أرسنال"
+      },
+      {
+        "id": "c",
+        "text": "تشيلسي"
+      },
+      {
+        "id": "d",
+        "text": "مانشستر سيتي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "فاز مانشستر سيتي بلقب البريميرليغ 2023-2024 للمرة الرابعة على التوالي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0165",
+    "category_id": "sports",
+    "subcategory_id": "egyptian",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم مرة فاز الأهلي بدوري أبطال إفريقيا حتى نهاية 2024؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "12 مرة"
+      },
+      {
+        "id": "b",
+        "text": "14 مرة"
+      },
+      {
+        "id": "c",
+        "text": "10 مرات"
+      },
+      {
+        "id": "d",
+        "text": "9 مرات"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "وصل الأهلي إلى 12 لقبًا في دوري أبطال إفريقيا بعد تتويجه عام 2024.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "sports_0166",
+    "category_id": "sports",
+    "subcategory_id": "boxing",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الضربة التي تُنهي نزال الملاكمة فورًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الضربة الدفاعية"
+      },
+      {
+        "id": "b",
+        "text": "الضربة الجانبية"
+      },
+      {
+        "id": "c",
+        "text": "الضربة القاضية"
+      },
+      {
+        "id": "d",
+        "text": "الضربة الحرة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الضربة القاضية تُسقط الخصم وتنهي النزال فورًا إذا عجز عن الوقوف قبل العد العاشر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "boxing"
+    ]
+  },
+  {
+    "id": "sports_0167",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم يبلغ ارتفاع المرمى في كرة القدم بالأمتار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 متر"
+      },
+      {
+        "id": "b",
+        "text": "2.44 متر"
+      },
+      {
+        "id": "c",
+        "text": "1.8 متر"
+      },
+      {
+        "id": "d",
+        "text": "3 أمتار"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "عرض المرمى 7.32 متر وارتفاعه 2.44 متر وفق قوانين اللعبة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0168",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مدينة صينية استضافت الأولمبياد الشتوي 2022؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بكين"
+      },
+      {
+        "id": "b",
+        "text": "هاربين"
+      },
+      {
+        "id": "c",
+        "text": "شنغهاي"
+      },
+      {
+        "id": "d",
+        "text": "غوانغجو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "استضافت بكين أولمبياد 2022 الشتوي، لتصبح أول مدينة تستضيف النسختين الصيفية والشتوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0169",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي منتخب أطاح بمنتخب المجر في نهائي مونديال 1954؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "b",
+        "text": "البرازيل"
+      },
+      {
+        "id": "c",
+        "text": "ألمانيا الغربية"
+      },
+      {
+        "id": "d",
+        "text": "أوروغواي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فازت ألمانيا الغربية على المجر 3-2 في نهائي 1954، في مباراة عُرفت بـ«معجزة برن».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0170",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم دولة شاركت في أول نسخة من كأس العالم عام 1930؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "8 دول"
+      },
+      {
+        "id": "b",
+        "text": "13 دولة"
+      },
+      {
+        "id": "c",
+        "text": "21 دولة"
+      },
+      {
+        "id": "d",
+        "text": "16 دولة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شاركت 13 دولة فقط في مونديال أوروغواي 1930، سبع منها من أمريكا الجنوبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0171",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المنتجع الفرنسي الذي احتضن أول أولمبياد شتوي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سان موريتز"
+      },
+      {
+        "id": "b",
+        "text": "أوسلو"
+      },
+      {
+        "id": "c",
+        "text": "غرينوبل"
+      },
+      {
+        "id": "d",
+        "text": "شاموني"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "احتضن منتجع شاموني الفرنسي أول دورة أولمبية شتوية عام 1924.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0172",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الحارس الوحيد الذي فاز بالكرة الذهبية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيكر كاسياس"
+      },
+      {
+        "id": "b",
+        "text": "مانويل نوير"
+      },
+      {
+        "id": "c",
+        "text": "جيانلويجي بوفون"
+      },
+      {
+        "id": "d",
+        "text": "ليف ياشين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "فاز السوفييتي ليف ياشين بالكرة الذهبية عام 1963، وهو الحارس الوحيد الذي نالها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0173",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم هدفًا سجل منتخب ألمانيا في مونديال 2014؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "14 هدفًا"
+      },
+      {
+        "id": "b",
+        "text": "11 هدفًا"
+      },
+      {
+        "id": "c",
+        "text": "22 هدفًا"
+      },
+      {
+        "id": "d",
+        "text": "18 هدفًا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سجلت ألمانيا 18 هدفًا في سبع مباريات حتى تتويجها بلقب 2014 في البرازيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0174",
+    "category_id": "sports",
+    "subcategory_id": "tennis",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من أول لاعب يفوز ببطولات الغراند سلام الأربع في سنة تقويمية واحدة في العصر المفتوح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رود ليبر"
+      },
+      {
+        "id": "b",
+        "text": "نوفاك ديوكوفيتش"
+      },
+      {
+        "id": "c",
+        "text": "رافائيل نادال"
+      },
+      {
+        "id": "d",
+        "text": "روجر فيدرر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أنجز رود ليبر الجراند سلام في سنة واحدة عام 1969، بعد أن حققه أيضًا عام 1962 قبل العصر المفتوح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tennis"
+    ]
+  },
+  {
+    "id": "sports_0175",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من تُوّج بأمم إفريقيا 2013 بعد فوزه على بوركينا فاسو في النهائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "زامبيا"
+      },
+      {
+        "id": "b",
+        "text": "غانا"
+      },
+      {
+        "id": "c",
+        "text": "نيجيريا"
+      },
+      {
+        "id": "d",
+        "text": "بوركينا فاسو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فازت نيجيريا على بوركينا فاسو بهدف دون رد في نهائي 2013 بجنوب إفريقيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0176",
+    "category_id": "sports",
+    "subcategory_id": "boxing",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم عدد الجولات في نزالات الملاكمة الأولمبية للرجال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4 جولات"
+      },
+      {
+        "id": "b",
+        "text": "3 جولات"
+      },
+      {
+        "id": "c",
+        "text": "6 جولات"
+      },
+      {
+        "id": "d",
+        "text": "5 جولات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تُلعب نزالات الملاكمة الأولمبية للرجال على ثلاث جولات مدة كل منها ثلاث دقائق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "boxing"
+    ]
+  },
+  {
+    "id": "sports_0177",
+    "category_id": "sports",
+    "subcategory_id": "basketball",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من اللاعب الذي فاز بأكبر عدد من جوائز أفضل لاعب في الدوري الأمريكي NBA؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كريم عبد الجبار"
+      },
+      {
+        "id": "b",
+        "text": "بيل راسل"
+      },
+      {
+        "id": "c",
+        "text": "ليبرون جيمس"
+      },
+      {
+        "id": "d",
+        "text": "مايكل جوردان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "حصد كريم عبد الجبار ست جوائز MVP، وهو الرقم القياسي في تاريخ الدوري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basketball"
+    ]
+  },
+  {
+    "id": "sports_0178",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب أول هدف في تاريخ كأس العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غييرمو ستابيلي"
+      },
+      {
+        "id": "b",
+        "text": "لوسيان لوران"
+      },
+      {
+        "id": "c",
+        "text": "بيليه"
+      },
+      {
+        "id": "d",
+        "text": "أوتو شو"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سجل الفرنسي لوسيان لوران أول هدف في مونديال 1930 خلال مباراة فرنسا والمكسيك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0179",
+    "category_id": "sports",
+    "subcategory_id": "athletics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من أول عدّاء يقطع مسافة الميل في أقل من أربع دقائق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "روجر بانيستر"
+      },
+      {
+        "id": "b",
+        "text": "إميل زاتوبك"
+      },
+      {
+        "id": "c",
+        "text": "سيباستيان كو"
+      },
+      {
+        "id": "d",
+        "text": "هشام الكروج"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "قطع البريطاني روجر بانيستر الميل في 3:59.4 عام 1954 في أكسفورد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "athletics"
+    ]
+  },
+  {
+    "id": "sports_0180",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نادٍ فاز بأول نسخة من دوري أبطال أوروبا بصيغته الحديثة عام 1993؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريال مدريد"
+      },
+      {
+        "id": "b",
+        "text": "ميلان"
+      },
+      {
+        "id": "c",
+        "text": "أياكس"
+      },
+      {
+        "id": "d",
+        "text": "مارسيليا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "فاز مارسيليا الفرنسي على ميلان 1-0 في نهائي 1993، أول نسخة باسم دوري الأبطال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
+  },
+  {
+    "id": "sports_0181",
+    "category_id": "sports",
+    "subcategory_id": "olympics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عدّاءة مغربية نالت ذهبية 400 متر حواجز في أولمبياد 1984؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نزهة بيدوان"
+      },
+      {
+        "id": "b",
+        "text": "غادة شعاع"
+      },
+      {
+        "id": "c",
+        "text": "نوال المتوكل"
+      },
+      {
+        "id": "d",
+        "text": "حسيبة بولمرقة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فازت نوال المتوكل بذهبية 400 متر حواجز في لوس أنجلوس 1984، أول ذهبية أولمبية لامرأة عربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "olympics"
+    ]
+  },
+  {
+    "id": "sports_0182",
+    "category_id": "sports",
+    "subcategory_id": "football",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي منتخب تُوّج بأول مونديال نسائي في الصين عام 1991؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النرويج"
+      },
+      {
+        "id": "b",
+        "text": "الولايات المتحدة"
+      },
+      {
+        "id": "c",
+        "text": "الصين"
+      },
+      {
+        "id": "d",
+        "text": "ألمانيا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فازت الولايات المتحدة بأول كأس عالم لكرة القدم للنساء عام 1991 في الصين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "football"
+    ]
   }
 ]
