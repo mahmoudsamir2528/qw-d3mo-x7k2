@@ -93791,5 +93791,1755 @@
     "tags": [
       "colors"
     ]
+  },
+  {
+    "id": "egypt_0190",
+    "category_id": "egypt",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم عدد المحافظات التي تنقسم إليها مصر إداريًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "22 محافظة"
+      },
+      {
+        "id": "b",
+        "text": "27 محافظة"
+      },
+      {
+        "id": "c",
+        "text": "30 محافظة"
+      },
+      {
+        "id": "d",
+        "text": "25 محافظة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تضم مصر 27 محافظة، أربع منها مدن حضرية هي القاهرة والإسكندرية وبورسعيد والسويس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "egypt_0191",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أكبر ميناء مصري على البحر المتوسط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مرسى مطروح"
+      },
+      {
+        "id": "b",
+        "text": "دمياط"
+      },
+      {
+        "id": "c",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "d",
+        "text": "بورسعيد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ميناء الإسكندرية أكبر الموانئ المصرية على المتوسط، ويخدم معظم التجارة الخارجية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0192",
+    "category_id": "egypt",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فاكهة تشتهر بها محافظة الإسماعيلية في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرمان"
+      },
+      {
+        "id": "b",
+        "text": "المانجو"
+      },
+      {
+        "id": "c",
+        "text": "العنب"
+      },
+      {
+        "id": "d",
+        "text": "البرتقال"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تشتهر الإسماعيلية بمزارع المانجو، ويُقام لها مهرجان سنوي في المحافظة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "egypt_0193",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المدينة الصناعية الشهيرة بصناعة الغزل والنسيج في دلتا النيل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحلة الكبرى"
+      },
+      {
+        "id": "b",
+        "text": "طنطا"
+      },
+      {
+        "id": "c",
+        "text": "دمنهور"
+      },
+      {
+        "id": "d",
+        "text": "المنصورة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المحلة الكبرى في محافظة الغربية من أقدم مراكز صناعة الغزل والنسيج في مصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0194",
+    "category_id": "egypt",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المشروب الرمضاني المصري الحامض المصنوع من التمر هندي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قمر الدين"
+      },
+      {
+        "id": "b",
+        "text": "الخروب"
+      },
+      {
+        "id": "c",
+        "text": "العرقسوس"
+      },
+      {
+        "id": "d",
+        "text": "التمر هندي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "شراب التمر هندي من مشروبات رمضان الشعبية في مصر، ويُحضَّر بنقعه وتحليته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "egypt_0195",
+    "category_id": "egypt",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحلوى المصرية المصنوعة من السميد والسمن وتُقطع مربعات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكحك"
+      },
+      {
+        "id": "b",
+        "text": "القطايف"
+      },
+      {
+        "id": "c",
+        "text": "البسبوسة"
+      },
+      {
+        "id": "d",
+        "text": "الكنافة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البسبوسة تُصنع من السميد والسمن والزبادي وتُسقى بالشربات بعد الخبز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "egypt_0196",
+    "category_id": "egypt",
+    "subcategory_id": "sports",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البطولة المحلية الأولى لكرة القدم في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كأس السوبر المصري"
+      },
+      {
+        "id": "b",
+        "text": "الدوري المصري الممتاز"
+      },
+      {
+        "id": "c",
+        "text": "دوري أبطال إفريقيا"
+      },
+      {
+        "id": "d",
+        "text": "كأس مصر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الدوري المصري الممتاز هو المسابقة المحلية الأولى، ويُقام بنظام الدوري من دور واحد أو دورين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sports"
+    ]
+  },
+  {
+    "id": "egypt_0197",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في أي مدينة مصرية تقع حدائق المنتزه وقصرها الملكي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "السويس"
+      },
+      {
+        "id": "c",
+        "text": "بورسعيد"
+      },
+      {
+        "id": "d",
+        "text": "الإسماعيلية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تقع حدائق المنتزه وقصرها على ساحل الإسكندرية الشرقي، وكانت مصيفًا للأسرة العلوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0198",
+    "category_id": "egypt",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المحافظة التي يحدها السودان من الجنوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قنا"
+      },
+      {
+        "id": "b",
+        "text": "الأقصر"
+      },
+      {
+        "id": "c",
+        "text": "أسوان"
+      },
+      {
+        "id": "d",
+        "text": "سوهاج"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أسوان هي المحافظة الواقعة في أقصى جنوب مصر، وتحدها السودان من الجنوب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "egypt_0199",
+    "category_id": "egypt",
+    "subcategory_id": "institutions",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهة الحكومية المصرية التي تُصدر بطاقات الرقم القومي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مصلحة الجوازات"
+      },
+      {
+        "id": "b",
+        "text": "الشهر العقاري"
+      },
+      {
+        "id": "c",
+        "text": "وزارة الداخلية"
+      },
+      {
+        "id": "d",
+        "text": "مصلحة الأحوال المدنية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مصلحة الأحوال المدنية تتبع وزارة الداخلية وتتولى تسجيل المواليد وإصدار الرقم القومي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "institutions"
+    ]
+  },
+  {
+    "id": "egypt_0200",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة مصرية على البحر الأحمر تشتهر بالغوص والشعاب المرجانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السويس"
+      },
+      {
+        "id": "b",
+        "text": "رأس غارب"
+      },
+      {
+        "id": "c",
+        "text": "شرم الشيخ"
+      },
+      {
+        "id": "d",
+        "text": "بورسعيد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تشتهر شرم الشيخ بشعابها المرجانية ومحمية رأس محمد، وهي من أشهر مقاصد الغوص في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0201",
+    "category_id": "egypt",
+    "subcategory_id": "economy",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي محصول زراعي تُعد مصر من أكبر منتجيه عالميًا ويُستخدم في صناعة الملابس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القطن"
+      },
+      {
+        "id": "b",
+        "text": "القمح"
+      },
+      {
+        "id": "c",
+        "text": "الأرز"
+      },
+      {
+        "id": "d",
+        "text": "قصب السكر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القطن المصري طويل التيلة مشهور عالميًا بجودته، ومصر من أكبر منتجيه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "egypt_0202",
+    "category_id": "egypt",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المحمية الطبيعية المصرية في جنوب سيناء المشهورة بالشعاب المرجانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجلف الكبير"
+      },
+      {
+        "id": "b",
+        "text": "سانت كاترين"
+      },
+      {
+        "id": "c",
+        "text": "رأس محمد"
+      },
+      {
+        "id": "d",
+        "text": "وادي الريان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "محمية رأس محمد عند التقاء خليجي العقبة والسويس من أشهر محميات مصر البحرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "egypt_0203",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المطار الدولي الرئيسي الذي يخدم العاصمة المصرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مطار العلمين"
+      },
+      {
+        "id": "b",
+        "text": "مطار سفنكس"
+      },
+      {
+        "id": "c",
+        "text": "مطار برج العرب"
+      },
+      {
+        "id": "d",
+        "text": "مطار القاهرة الدولي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مطار القاهرة الدولي هو المطار الرئيسي لمصر ويقع شمال شرق المدينة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0204",
+    "category_id": "egypt",
+    "subcategory_id": "culture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المدينة المصرية التي تُلقب بـ«مدينة الألف مئذنة»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "طنطا"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "أسيوط"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تُلقب القاهرة بمدينة الألف مئذنة لكثرة مساجدها التاريخية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "egypt_0205",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي منطقة في القاهرة تشتهر بمحلات الذهب والمجوهرات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصاغة"
+      },
+      {
+        "id": "b",
+        "text": "المعادي"
+      },
+      {
+        "id": "c",
+        "text": "المرج"
+      },
+      {
+        "id": "d",
+        "text": "شبرا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "منطقة الصاغة في وسط القاهرة القديمة مركز تقليدي لتجارة الذهب والمجوهرات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0206",
+    "category_id": "egypt",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المشروب المصري الساخن الذي يُقدَّم في كوب صغير ويُشرب عادة في المقاهي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشاي"
+      },
+      {
+        "id": "b",
+        "text": "الينسون"
+      },
+      {
+        "id": "c",
+        "text": "الكركديه"
+      },
+      {
+        "id": "d",
+        "text": "القهوة التركية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الشاي المصري يُقدَّم في كوب صغير قويًا في المقاهي الشعبية، وكثيرًا ما يُشرب مع النعناع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "egypt_0207",
+    "category_id": "egypt",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المدينة المصرية التي تقع عند مصب فرع دمياط من النيل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كفر الشيخ"
+      },
+      {
+        "id": "b",
+        "text": "دمياط"
+      },
+      {
+        "id": "c",
+        "text": "رشيد"
+      },
+      {
+        "id": "d",
+        "text": "بلطيم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تقع دمياط عند مصب فرع دمياط في البحر المتوسط، وتشتهر بالأثاث والحلويات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "egypt_0208",
+    "category_id": "egypt",
+    "subcategory_id": "culture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الشهر الذي تُعلَّق فيه الفوانيس وتُزيَّن الشوارع المصرية ليلًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شم النسيم"
+      },
+      {
+        "id": "b",
+        "text": "عيد الميلاد"
+      },
+      {
+        "id": "c",
+        "text": "رمضان"
+      },
+      {
+        "id": "d",
+        "text": "عيد الأضحى"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يرتبط فانوس رمضان بتقاليد مصرية قديمة، وتُعلَّق الزينات في الشوارع طوال الشهر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "egypt_0209",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من أول رئيس لمصر بعد إلغاء الملكية وإعلان الجمهورية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حسني مبارك"
+      },
+      {
+        "id": "b",
+        "text": "أنور السادات"
+      },
+      {
+        "id": "c",
+        "text": "جمال عبد الناصر"
+      },
+      {
+        "id": "d",
+        "text": "محمد نجيب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تولى اللواء محمد نجيب رئاسة مصر بعد إعلان الجمهورية عام 1953، ثم خلفه عبد الناصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0210",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام أصبحت مصر مستقلة اسميًا عن بريطانيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1945"
+      },
+      {
+        "id": "b",
+        "text": "1919"
+      },
+      {
+        "id": "c",
+        "text": "1922"
+      },
+      {
+        "id": "d",
+        "text": "1936"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أعلنت بريطانيا استقلال مصر الاسمي في 28 فبراير 1922 مع احتفاظها بملفات محددة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0211",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام سُمح للملاحة الدولية بالعودة إلى مجرى القناة بعد توقف سنوات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1973"
+      },
+      {
+        "id": "b",
+        "text": "1975"
+      },
+      {
+        "id": "c",
+        "text": "1967"
+      },
+      {
+        "id": "d",
+        "text": "1979"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أُعيد افتتاح القناة في يونيو 1975 بعد تطهيرها من مخلفات حرب أكتوبر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0212",
+    "category_id": "egypt",
+    "subcategory_id": "transport",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام بدأ مترو القاهرة نقل الركاب بين حلوان والمرج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2005"
+      },
+      {
+        "id": "b",
+        "text": "1987"
+      },
+      {
+        "id": "c",
+        "text": "1975"
+      },
+      {
+        "id": "d",
+        "text": "1996"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "افتُتح الخط الأول لمترو القاهرة عام 1987 بين حلوان والمرج، وهو أول مترو في إفريقيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "transport"
+    ]
+  },
+  {
+    "id": "egypt_0213",
+    "category_id": "egypt",
+    "subcategory_id": "economy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أكبر حقل غاز طبيعي اكتُشف في مصر عام 2015 في البحر المتوسط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حقل أتول"
+      },
+      {
+        "id": "b",
+        "text": "حقل ظهر"
+      },
+      {
+        "id": "c",
+        "text": "حقل نورس"
+      },
+      {
+        "id": "d",
+        "text": "حقل غاز غرب البرلس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اكتُشف حقل ظهر عام 2015 في المياه العميقة بالمتوسط، وبدأ الإنتاج نهاية 2017.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "egypt_0214",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من رجل الأعمال المصري مؤسس مجموعة أوراسكوم للاتصالات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نجيب ساويرس"
+      },
+      {
+        "id": "b",
+        "text": "سميح ساويرس"
+      },
+      {
+        "id": "c",
+        "text": "محمد الفايد"
+      },
+      {
+        "id": "d",
+        "text": "أحمد عز"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أسس نجيب ساويرس مجموعة أوراسكوم للاتصالات، وكانت من أكبر مشغلي الهاتف في المنطقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0215",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من العالم المصري الذي عمل مع ناسا في تحليل صور برنامج أبولو للقمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فاروق الباز"
+      },
+      {
+        "id": "b",
+        "text": "مصطفى السيد"
+      },
+      {
+        "id": "c",
+        "text": "مجدى يعقوب"
+      },
+      {
+        "id": "d",
+        "text": "أحمد زويل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "عمل فاروق الباز مديرًا لبحوث التخطيط العلمي في برنامج أبولو، ودرس جيولوجيا سطح القمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0216",
+    "category_id": "egypt",
+    "subcategory_id": "culture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الكاتب المصري صاحب مسرحية «أهل الكهف»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صلاح عبد الصبور"
+      },
+      {
+        "id": "b",
+        "text": "نجيب محفوظ"
+      },
+      {
+        "id": "c",
+        "text": "يوسف إدريس"
+      },
+      {
+        "id": "d",
+        "text": "توفيق الحكيم"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كتب توفيق الحكيم «أهل الكهف» عام 1933، وهي من أشهر المسرحيات العربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "egypt_0217",
+    "category_id": "egypt",
+    "subcategory_id": "culture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من نحات تمثال «نهضة مصر» أمام جامعة القاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صلاح عبد الكريم"
+      },
+      {
+        "id": "b",
+        "text": "جمال السجيني"
+      },
+      {
+        "id": "c",
+        "text": "محمود مختار"
+      },
+      {
+        "id": "d",
+        "text": "أحمد عثمان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نحت محمود مختار تمثال «نهضة مصر» عام 1928، ويقف أمام بوابة جامعة القاهرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "egypt_0218",
+    "category_id": "egypt",
+    "subcategory_id": "institutions",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عام بدأت الجامعة الأمريكية بالقاهرة قبول أول طلابها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1935"
+      },
+      {
+        "id": "b",
+        "text": "1919"
+      },
+      {
+        "id": "c",
+        "text": "1952"
+      },
+      {
+        "id": "d",
+        "text": "1908"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تأسست الجامعة الأمريكية بالقاهرة عام 1919، وبدأت الدراسة فيها بمقر صغير وسط القاهرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "institutions"
+    ]
+  },
+  {
+    "id": "egypt_0219",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من أول سيدة مصرية تدخل البرلمان بعد حصول المرأة على حق التصويت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رويا عطية"
+      },
+      {
+        "id": "b",
+        "text": "عائشة راتب"
+      },
+      {
+        "id": "c",
+        "text": "درية شفيق"
+      },
+      {
+        "id": "d",
+        "text": "حكمت أبو زيد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "انتُخبت رويا عطية عام 1957 عضوة في مجلس الأمة، وكانت أول برلمانية في مصر والعالم العربي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0220",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي مدينة افتُتح المتحف المخصص لتراث النوبة عام 1997؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأقصر"
+      },
+      {
+        "id": "b",
+        "text": "أبوسمبل"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "أسوان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يقع متحف النوبة في أسوان، ويوثق ثقافة النوبة التي تأثرت ببناء السد العالي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0221",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أين يقع المتحف الذي يعرض مجوهرات أسرة محمد علي في قصر بزيزينيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "بورسعيد"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "المنصورة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "يقع متحف المجوهرات الملكية في قصر الأميرة فاطمة الزهراء بحي زيزينيا في الإسكندرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0222",
+    "category_id": "egypt",
+    "subcategory_id": "economy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المشروع القومي المصري لاستزراع أراضي جنوب الوادي غرب بحيرة ناصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مشروع مستقبل مصر"
+      },
+      {
+        "id": "b",
+        "text": "مشروع توشكى"
+      },
+      {
+        "id": "c",
+        "text": "مشروع الدلتا الجديدة"
+      },
+      {
+        "id": "d",
+        "text": "مشروع شرق العوينات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مشروع توشكى يهدف إلى استزراع أراضٍ في جنوب الوادي غرب بحيرة ناصر بمياه من بحيرة السد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "egypt_0223",
+    "category_id": "egypt",
+    "subcategory_id": "economy",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المنطقة الاقتصادية التي أُطلقت عام 2015 حول قناة السويس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "منطقة العلمين الاقتصادية"
+      },
+      {
+        "id": "b",
+        "text": "منطقة العين السخنة الصناعية"
+      },
+      {
+        "id": "c",
+        "text": "منطقة شرق بورسعيد الحرة"
+      },
+      {
+        "id": "d",
+        "text": "المنطقة الاقتصادية لقناة السويس"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أُطلقت المنطقة الاقتصادية لقناة السويس عام 2015 لجذب الاستثمار حول محور القناة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "egypt_0224",
+    "category_id": "egypt",
+    "subcategory_id": "culture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أول فيلم مصري ناطق صدر مطلع ثلاثينيات القرن العشرين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أولاد الذوات"
+      },
+      {
+        "id": "b",
+        "text": "العزيمة"
+      },
+      {
+        "id": "c",
+        "text": "ليلى"
+      },
+      {
+        "id": "d",
+        "text": "وداد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«أولاد الذوات» عام 1932 أول فيلم مصري ناطق، وأخرجه محمد كريم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "egypt_0225",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام أُسر الملك الفرنسي لويس التاسع في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1291"
+      },
+      {
+        "id": "b",
+        "text": "1187"
+      },
+      {
+        "id": "c",
+        "text": "1250"
+      },
+      {
+        "id": "d",
+        "text": "1140"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "وقعت معركة المنصورة عام 1250 وأسفرت عن أسر الملك الفرنسي لويس التاسع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0226",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤسس الدولة الطولونية التي حكمت مصر في القرن التاسع الميلادي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جوهر الصقلي"
+      },
+      {
+        "id": "b",
+        "text": "محمد بن طغج"
+      },
+      {
+        "id": "c",
+        "text": "أحمد بن طولون"
+      },
+      {
+        "id": "d",
+        "text": "كفرور الإخشيدي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أسس أحمد بن طولون دولته في مصر عام 868م، وبنى جامعه الشهير في القاهرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0227",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤسس الدولة الإخشيدية في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أحمد بن طولون"
+      },
+      {
+        "id": "b",
+        "text": "محمد بن طغج الإخشيد"
+      },
+      {
+        "id": "c",
+        "text": "صلاح الدين"
+      },
+      {
+        "id": "d",
+        "text": "العزيز بالله"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أسس محمد بن طغج الإخشيد الدولة الإخشيدية عام 935م وحكمت مصر حتى دخول الفاطميين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0228",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من آخر خليفة فاطمي حكم مصر قبل انتهاء الدولة الفاطمية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحاكم بأمر الله"
+      },
+      {
+        "id": "b",
+        "text": "العاضد لدين الله"
+      },
+      {
+        "id": "c",
+        "text": "الظاهر بيبرس"
+      },
+      {
+        "id": "d",
+        "text": "المستنصر بالله"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "كان العاضد لدين الله آخر الخلفاء الفاطميين، وانتهت دولته بدخول صلاح الدين عام 1171.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0229",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام دخل العثمانيون مصر بقيادة السلطان سليم الأول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1798"
+      },
+      {
+        "id": "b",
+        "text": "1517"
+      },
+      {
+        "id": "c",
+        "text": "1453"
+      },
+      {
+        "id": "d",
+        "text": "1258"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "دخل سليم الأول القاهرة عام 1517 بعد هزيمة المماليك في معركة الريدانية، فصارت مصر ولاية عثمانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0230",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من قائد الحملة الفرنسية التي وصلت إلى مصر عام 1798؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كليبر"
+      },
+      {
+        "id": "b",
+        "text": "مينو"
+      },
+      {
+        "id": "c",
+        "text": "ديبوي"
+      },
+      {
+        "id": "d",
+        "text": "نابليون بونابرت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قاد نابليون الحملة الفرنسية على مصر عام 1798، ثم خلفه كليبر ومينو قبل الجلاء عام 1801.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0231",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التصريح البريطاني الذي أعلن استقلال مصر وحلّ الحماية عام 1922؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تصريح 28 فبراير"
+      },
+      {
+        "id": "b",
+        "text": "معاهدة 1904"
+      },
+      {
+        "id": "c",
+        "text": "معاهدة 1936"
+      },
+      {
+        "id": "d",
+        "text": "قرار 1914"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صدر تصريح 28 فبراير 1922 بإنهاء الحماية البريطانية وإعلان مصر مملكة مستقلة اسميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0232",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤسس دار الكتب المصرية عام 1870؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "طه حسين"
+      },
+      {
+        "id": "b",
+        "text": "رفاعة الطهطاوي"
+      },
+      {
+        "id": "c",
+        "text": "أحمد لطفي السيد"
+      },
+      {
+        "id": "d",
+        "text": "علي مبارك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أسس علي مبارك دار الكتب المصرية عام 1870، وهي من أقدم المكتبات الوطنية في المنطقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0233",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من أول رئيس لجامعة القاهرة عند تحولها إلى جامعة حكومية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "طه حسين"
+      },
+      {
+        "id": "b",
+        "text": "علي مبارك"
+      },
+      {
+        "id": "c",
+        "text": "مصطفى مشرفة"
+      },
+      {
+        "id": "d",
+        "text": "أحمد لطفي السيد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كان أحمد لطفي السيد أول رئيس لجامعة القاهرة، ولُقب بأستاذ الجيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0234",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام وُقّعت اتفاقية الجلاء التي أنهت الوجود البريطاني في مصر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1956"
+      },
+      {
+        "id": "b",
+        "text": "1954"
+      },
+      {
+        "id": "c",
+        "text": "1946"
+      },
+      {
+        "id": "d",
+        "text": "1936"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "وُقّعت اتفاقية الجلاء في أكتوبر 1954، ورحل آخر جندي بريطاني في يونيو 1956.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0235",
+    "category_id": "egypt",
+    "subcategory_id": "figures",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من رائد النهضة التعليمية المصرية الذي كتب «تخليص الإبريز في تلخيص باريز»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جمال الدين الأفغاني"
+      },
+      {
+        "id": "b",
+        "text": "علي مبارك"
+      },
+      {
+        "id": "c",
+        "text": "محمد عبده"
+      },
+      {
+        "id": "d",
+        "text": "رفاعة الطهطاوي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "كتب رفاعة الطهطاوي «تخليص الإبريز» عن رحلته إلى باريس، وكان من رواد الترجمة والتعليم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "figures"
+    ]
+  },
+  {
+    "id": "egypt_0236",
+    "category_id": "egypt",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المحمية التي تقع في أقصى الجنوب الغربي وتضم تكوينات جيولوجية نادرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "محمية وادي الريان"
+      },
+      {
+        "id": "b",
+        "text": "محمية رأس محمد"
+      },
+      {
+        "id": "c",
+        "text": "محمية الجلف الكبير"
+      },
+      {
+        "id": "d",
+        "text": "محمية سانت كاترين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "محمية الجلف الكبير في أقصى الجنوب الغربي أكبر محميات مصر مساحة، وتضم تكوينات جيولوجية نادرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "egypt_0237",
+    "category_id": "egypt",
+    "subcategory_id": "places",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القصر الرئاسي المصري الذي يقع في حي مصر الجديدة بالقاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قصر الاتحادية"
+      },
+      {
+        "id": "b",
+        "text": "قصر القبة"
+      },
+      {
+        "id": "c",
+        "text": "قصر عابدين"
+      },
+      {
+        "id": "d",
+        "text": "قصر البارون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "قصر الاتحادية في مصر الجديدة مقر رئاسة الجمهورية ومكتب الرئيس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "places"
+    ]
+  },
+  {
+    "id": "egypt_0238",
+    "category_id": "egypt",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الاتفاقية التي رسمت الحدود بين مصر والسودان عام 1899؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معاهدة 1936"
+      },
+      {
+        "id": "b",
+        "text": "اتفاقية مونتريه"
+      },
+      {
+        "id": "c",
+        "text": "معاهدة لوزان"
+      },
+      {
+        "id": "d",
+        "text": "اتفاقية الحكم الثنائي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اتفاقية الحكم الثنائي عام 1899 وضعت خط عرض 22 شمالًا حدًا بين مصر والسودان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "egypt_0239",
+    "category_id": "egypt",
+    "subcategory_id": "institutions",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام تحول الأزهر إلى جامعة حديثة بكليات مدنية إلى جانب العلوم الشرعية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1961"
+      },
+      {
+        "id": "b",
+        "text": "1952"
+      },
+      {
+        "id": "c",
+        "text": "1936"
+      },
+      {
+        "id": "d",
+        "text": "1971"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صدر قانون تطوير الأزهر عام 1961 فأضاف كليات الطب والهندسة والتجارة إلى جانب الدراسات الشرعية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "institutions"
+    ]
   }
 ]

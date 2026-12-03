@@ -32998,5 +32998,605 @@
       "d": "Orange"
     },
     "explanation": "Mixing blue and yellow gives green, one of the best-known colour mixes."
+  },
+  {
+    "id": "egypt_0190",
+    "language": "en",
+    "question": "How many governorates is Egypt divided into administratively?",
+    "options": {
+      "a": "22",
+      "b": "27",
+      "c": "30",
+      "d": "25"
+    },
+    "explanation": "Egypt has 27 governorates, four of them urban: Cairo, Alexandria, Port Said and Suez."
+  },
+  {
+    "id": "egypt_0191",
+    "language": "en",
+    "question": "What is Egypt's largest Mediterranean port?",
+    "options": {
+      "a": "Marsa Matruh",
+      "b": "Damietta",
+      "c": "Alexandria",
+      "d": "Port Said"
+    },
+    "explanation": "Alexandria is Egypt's largest Mediterranean port and handles most of its foreign trade."
+  },
+  {
+    "id": "egypt_0192",
+    "language": "en",
+    "question": "Which fruit is Ismailia governorate famous for?",
+    "options": {
+      "a": "Pomegranate",
+      "b": "Mango",
+      "c": "Grapes",
+      "d": "Orange"
+    },
+    "explanation": "Ismailia is known for its mango farms and holds an annual mango festival."
+  },
+  {
+    "id": "egypt_0193",
+    "language": "en",
+    "question": "Which Delta city is famous for spinning and weaving?",
+    "options": {
+      "a": "El Mahalla El Kubra",
+      "b": "Tanta",
+      "c": "Damanhour",
+      "d": "Mansoura"
+    },
+    "explanation": "El Mahalla El Kubra in Gharbia is one of Egypt's oldest textile centres."
+  },
+  {
+    "id": "egypt_0194",
+    "language": "en",
+    "question": "Which sour Egyptian Ramadan drink is made from tamarind?",
+    "options": {
+      "a": "Apricot drink",
+      "b": "Carob drink",
+      "c": "Liquorice drink",
+      "d": "Tamarind drink"
+    },
+    "explanation": "Tamarind juice is a popular Egyptian Ramadan drink, made by soaking and sweetening the pulp."
+  },
+  {
+    "id": "egypt_0195",
+    "language": "en",
+    "question": "Which Egyptian sweet is made from semolina and ghee and cut into squares?",
+    "options": {
+      "a": "Kahk",
+      "b": "Qatayef",
+      "c": "Basbousa",
+      "d": "Konafa"
+    },
+    "explanation": "Basbousa is made from semolina, ghee and yoghurt, then soaked in syrup after baking."
+  },
+  {
+    "id": "egypt_0196",
+    "language": "en",
+    "question": "What is Egypt's top domestic football league called?",
+    "options": {
+      "a": "The Egyptian Super Cup",
+      "b": "The Egyptian Premier League",
+      "c": "The CAF Champions League",
+      "d": "The Egypt Cup"
+    },
+    "explanation": "The Egyptian Premier League is the country's top domestic competition."
+  },
+  {
+    "id": "egypt_0197",
+    "language": "en",
+    "question": "In which Egyptian city are the Montazah gardens and palace?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Suez",
+      "c": "Port Said",
+      "d": "Ismailia"
+    },
+    "explanation": "The Montazah gardens and palace sit on Alexandria's eastern coast and were a royal summer retreat."
+  },
+  {
+    "id": "egypt_0198",
+    "language": "en",
+    "question": "Which governorate borders Sudan to the south?",
+    "options": {
+      "a": "Qena",
+      "b": "Luxor",
+      "c": "Aswan",
+      "d": "Sohag"
+    },
+    "explanation": "Aswan is Egypt's southernmost governorate, bordering Sudan to the south."
+  },
+  {
+    "id": "egypt_0199",
+    "language": "en",
+    "question": "Which Egyptian body issues national ID cards?",
+    "options": {
+      "a": "The passports office",
+      "b": "The notary office",
+      "c": "The interior ministry",
+      "d": "The civil registry"
+    },
+    "explanation": "The civil registry under the interior ministry records births and issues national ID numbers."
+  },
+  {
+    "id": "egypt_0200",
+    "language": "en",
+    "question": "Which Egyptian Red Sea city is known for diving and coral reefs?",
+    "options": {
+      "a": "Suez",
+      "b": "Ras Gharib",
+      "c": "Sharm El Sheikh",
+      "d": "Port Said"
+    },
+    "explanation": "Sharm El Sheikh is known for its coral reefs and Ras Mohammed reserve, a world diving destination."
+  },
+  {
+    "id": "egypt_0201",
+    "language": "en",
+    "question": "Which Egyptian crop, used for clothing, is among the world's finest?",
+    "options": {
+      "a": "Cotton",
+      "b": "Wheat",
+      "c": "Rice",
+      "d": "Sugar cane"
+    },
+    "explanation": "Egyptian long-staple cotton is world-famous for quality and Egypt is a major producer."
+  },
+  {
+    "id": "egypt_0202",
+    "language": "en",
+    "question": "Which Egyptian reserve in South Sinai is famous for coral reefs?",
+    "options": {
+      "a": "Gilf Kebir",
+      "b": "Saint Catherine",
+      "c": "Ras Mohammed",
+      "d": "Wadi El Rayan"
+    },
+    "explanation": "Ras Mohammed, where the Gulf of Aqaba meets the Gulf of Suez, is among Egypt's best-known marine reserves."
+  },
+  {
+    "id": "egypt_0203",
+    "language": "en",
+    "question": "Which main international airport serves Egypt's capital?",
+    "options": {
+      "a": "Alamein Airport",
+      "b": "Sphinx Airport",
+      "c": "Borg El Arab",
+      "d": "Cairo International"
+    },
+    "explanation": "Cairo International is Egypt's main airport, north-east of the city."
+  },
+  {
+    "id": "egypt_0204",
+    "language": "en",
+    "question": "Which Egyptian city is nicknamed the city of a thousand minarets?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Tanta",
+      "c": "Cairo",
+      "d": "Asyut"
+    },
+    "explanation": "Cairo is called the city of a thousand minarets for its many historic mosques."
+  },
+  {
+    "id": "egypt_0205",
+    "language": "en",
+    "question": "Which Cairo district is known for gold and jewellery shops?",
+    "options": {
+      "a": "El Sagha",
+      "b": "Maadi",
+      "c": "El Marg",
+      "d": "Shubra"
+    },
+    "explanation": "El Sagha in old central Cairo is the traditional gold and jewellery market."
+  },
+  {
+    "id": "egypt_0206",
+    "language": "en",
+    "question": "Which hot drink is served in a small glass in Egyptian cafes?",
+    "options": {
+      "a": "Tea",
+      "b": "Anise tea",
+      "c": "Hibiscus",
+      "d": "Turkish coffee"
+    },
+    "explanation": "Egyptian tea is served strong in a small glass in popular cafes, often with mint."
+  },
+  {
+    "id": "egypt_0207",
+    "language": "en",
+    "question": "Which Egyptian city sits at the mouth of the Damietta branch of the Nile?",
+    "options": {
+      "a": "Kafr El Sheikh",
+      "b": "Damietta",
+      "c": "Rosetta",
+      "d": "Baltim"
+    },
+    "explanation": "Damietta sits at the mouth of the Damietta branch on the Mediterranean, known for furniture and sweets."
+  },
+  {
+    "id": "egypt_0208",
+    "language": "en",
+    "question": "In which month do Egyptian streets hang lanterns and stay decorated at night?",
+    "options": {
+      "a": "Sham El Nessim",
+      "b": "Christmas",
+      "c": "Ramadan",
+      "d": "Eid al-Adha"
+    },
+    "explanation": "The Ramadan lantern is an old Egyptian tradition, with streets decorated through the month."
+  },
+  {
+    "id": "egypt_0209",
+    "language": "en",
+    "question": "Who was Egypt's first president after the monarchy was abolished?",
+    "options": {
+      "a": "Hosni Mubarak",
+      "b": "Anwar Sadat",
+      "c": "Gamal Abdel Nasser",
+      "d": "Mohamed Naguib"
+    },
+    "explanation": "General Mohamed Naguib became president after the republic was declared in 1953, followed by Nasser."
+  },
+  {
+    "id": "egypt_0210",
+    "language": "en",
+    "question": "In which year did Egypt become nominally independent from Britain?",
+    "options": {
+      "a": "1945",
+      "b": "1919",
+      "c": "1922",
+      "d": "1936"
+    },
+    "explanation": "Britain declared Egypt nominally independent on 28 February 1922 while keeping reserved matters."
+  },
+  {
+    "id": "egypt_0211",
+    "language": "en",
+    "question": "In which year did international shipping return to the canal after years of closure?",
+    "options": {
+      "a": "1973",
+      "b": "1975",
+      "c": "1967",
+      "d": "1979"
+    },
+    "explanation": "The canal reopened in June 1975 after clearance of the 1973 war debris."
+  },
+  {
+    "id": "egypt_0212",
+    "language": "en",
+    "question": "In which year did Cairo's metro start carrying passengers between Helwan and El Marg?",
+    "options": {
+      "a": "2005",
+      "b": "1987",
+      "c": "1975",
+      "d": "1996"
+    },
+    "explanation": "Cairo's Line 1 opened in 1987 between Helwan and El Marg, the first metro in Africa."
+  },
+  {
+    "id": "egypt_0213",
+    "language": "en",
+    "question": "What is Egypt's largest gas field, discovered offshore in 2015?",
+    "options": {
+      "a": "Atoll",
+      "b": "Zohr",
+      "c": "Nouras",
+      "d": "West Burullus"
+    },
+    "explanation": "Zohr was found in deep Mediterranean water in 2015 and started production in late 2017."
+  },
+  {
+    "id": "egypt_0214",
+    "language": "en",
+    "question": "Which Egyptian businessman founded Orascom Telecom?",
+    "options": {
+      "a": "Naguib Sawiris",
+      "b": "Samih Sawiris",
+      "c": "Mohamed Al Fayed",
+      "d": "Ahmed Ezz"
+    },
+    "explanation": "Naguib Sawiris founded Orascom Telecom, one of the region's biggest mobile operators."
+  },
+  {
+    "id": "egypt_0215",
+    "language": "en",
+    "question": "Which Egyptian scientist worked with NASA analysing Apollo lunar images?",
+    "options": {
+      "a": "Farouk El-Baz",
+      "b": "Mostafa El-Sayed",
+      "c": "Magdi Yacoub",
+      "d": "Ahmed Zewail"
+    },
+    "explanation": "Farouk El-Baz directed planning research for Apollo and studied the Moon's geology."
+  },
+  {
+    "id": "egypt_0216",
+    "language": "en",
+    "question": "Who wrote the Egyptian play The People of the Cave?",
+    "options": {
+      "a": "Salah Abdel Sabour",
+      "b": "Naguib Mahfouz",
+      "c": "Yusuf Idris",
+      "d": "Tawfiq al-Hakim"
+    },
+    "explanation": "Tawfiq al-Hakim wrote The People of the Cave in 1933, among the best-known Arabic plays."
+  },
+  {
+    "id": "egypt_0217",
+    "language": "en",
+    "question": "Who sculpted Egypt's Renaissance statue in front of Cairo University?",
+    "options": {
+      "a": "Salah Abdel Karim",
+      "b": "Gamal El Sagini",
+      "c": "Mahmoud Mokhtar",
+      "d": "Ahmed Othman"
+    },
+    "explanation": "Mahmoud Mokhtar sculpted Egypt's Renaissance in 1928; it stands at Cairo University's gate."
+  },
+  {
+    "id": "egypt_0218",
+    "language": "en",
+    "question": "In which year did the American University in Cairo admit its first students?",
+    "options": {
+      "a": "1935",
+      "b": "1919",
+      "c": "1952",
+      "d": "1908"
+    },
+    "explanation": "AUC was founded in 1919 and began teaching in a small building in central Cairo."
+  },
+  {
+    "id": "egypt_0219",
+    "language": "en",
+    "question": "Who was the first Egyptian woman elected to parliament?",
+    "options": {
+      "a": "Rawya Ateya",
+      "b": "Aisha Rateb",
+      "c": "Doria Shafik",
+      "d": "Hekmat Abu Zeid"
+    },
+    "explanation": "Rawya Ateya was elected in 1957, the first woman MP in Egypt and the Arab world."
+  },
+  {
+    "id": "egypt_0220",
+    "language": "en",
+    "question": "In which city did the museum devoted to Nubian heritage open in 1997?",
+    "options": {
+      "a": "Luxor",
+      "b": "Abu Simbel",
+      "c": "Cairo",
+      "d": "Aswan"
+    },
+    "explanation": "The Nubian Museum is in Aswan and documents Nubian culture affected by the High Dam."
+  },
+  {
+    "id": "egypt_0221",
+    "language": "en",
+    "question": "Where is the museum showing the Muhammad Ali family jewels in the Zizenia palace?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Port Said",
+      "c": "Cairo",
+      "d": "Mansoura"
+    },
+    "explanation": "The Royal Jewellery Museum is in Princess Fatima Al-Zahraa's palace in Zizenia, Alexandria."
+  },
+  {
+    "id": "egypt_0222",
+    "language": "en",
+    "question": "What is Egypt's national project to farm land south-west of Lake Nasser?",
+    "options": {
+      "a": "Future of Egypt",
+      "b": "Toshka",
+      "c": "The New Delta",
+      "d": "East Oweinat"
+    },
+    "explanation": "Toshka aims to farm land south-west of Lake Nasser using water from the dam's lake."
+  },
+  {
+    "id": "egypt_0223",
+    "language": "en",
+    "question": "Which economic zone was launched around the Suez Canal in 2015?",
+    "options": {
+      "a": "Alamein economic zone",
+      "b": "Ain Sokhna industrial zone",
+      "c": "East Port Said free zone",
+      "d": "The Suez Canal Economic Zone"
+    },
+    "explanation": "The Suez Canal Economic Zone was launched in 2015 to attract investment around the canal axis."
+  },
+  {
+    "id": "egypt_0224",
+    "language": "en",
+    "question": "What was Egypt's first sound film, released in the early 1930s?",
+    "options": {
+      "a": "Awlad El-Zawat",
+      "b": "Al-Azima",
+      "c": "Laila",
+      "d": "Widad"
+    },
+    "explanation": "Awlad El-Zawat (1932), directed by Mohamed Karim, was Egypt's first sound film."
+  },
+  {
+    "id": "egypt_0225",
+    "language": "en",
+    "question": "In which year was King Louis IX of France captured in Egypt?",
+    "options": {
+      "a": "1291",
+      "b": "1187",
+      "c": "1250",
+      "d": "1140"
+    },
+    "explanation": "The Battle of Mansoura in 1250 ended with the capture of King Louis IX of France."
+  },
+  {
+    "id": "egypt_0226",
+    "language": "en",
+    "question": "Who founded the Tulunid state in ninth-century Egypt?",
+    "options": {
+      "a": "Gawhar al-Siqilli",
+      "b": "Muhammad ibn Tughj",
+      "c": "Ahmad ibn Tulun",
+      "d": "Kafur al-Ikhshidi"
+    },
+    "explanation": "Ahmad ibn Tulun founded his state in Egypt in 868 and built its famous mosque in Cairo."
+  },
+  {
+    "id": "egypt_0227",
+    "language": "en",
+    "question": "Who founded the Ikhshidid state in Egypt?",
+    "options": {
+      "a": "Ahmad ibn Tulun",
+      "b": "Muhammad ibn Tughj al-Ikhshid",
+      "c": "Saladin",
+      "d": "Al-Aziz Billah"
+    },
+    "explanation": "Muhammad ibn Tughj al-Ikhshid founded the Ikhshidid state in 935; it ruled until the Fatimids arrived."
+  },
+  {
+    "id": "egypt_0228",
+    "language": "en",
+    "question": "Who was the last Fatimid caliph to rule Egypt?",
+    "options": {
+      "a": "Al-Hakim",
+      "b": "Al-Adid",
+      "c": "Al-Zahir Baybars",
+      "d": "Al-Mustansir"
+    },
+    "explanation": "Al-Adid was the last Fatimid caliph; his state ended with Saladin's entry in 1171."
+  },
+  {
+    "id": "egypt_0229",
+    "language": "en",
+    "question": "In which year did the Ottomans enter Egypt under Selim I?",
+    "options": {
+      "a": "1798",
+      "b": "1517",
+      "c": "1453",
+      "d": "1258"
+    },
+    "explanation": "Selim I entered Cairo in 1517 after defeating the Mamluks at Ridaniya, making Egypt an Ottoman province."
+  },
+  {
+    "id": "egypt_0230",
+    "language": "en",
+    "question": "Who led the French expedition that reached Egypt in 1798?",
+    "options": {
+      "a": "Kleber",
+      "b": "Menou",
+      "c": "Desaix",
+      "d": "Napoleon Bonaparte"
+    },
+    "explanation": "Napoleon led the 1798 expedition; Kleber and Menou followed before the 1801 withdrawal."
+  },
+  {
+    "id": "egypt_0231",
+    "language": "en",
+    "question": "Which British declaration ended the protectorate and made Egypt nominally independent in 1922?",
+    "options": {
+      "a": "The 28 February Declaration",
+      "b": "The 1904 agreement",
+      "c": "The 1936 treaty",
+      "d": "The 1914 decision"
+    },
+    "explanation": "The 28 February 1922 declaration ended the protectorate and made Egypt a nominally independent kingdom."
+  },
+  {
+    "id": "egypt_0232",
+    "language": "en",
+    "question": "Who founded the Egyptian National Library in 1870?",
+    "options": {
+      "a": "Taha Hussein",
+      "b": "Rifa'a al-Tahtawi",
+      "c": "Ahmed Lutfi el-Sayed",
+      "d": "Ali Mubarak"
+    },
+    "explanation": "Ali Mubarak founded the Egyptian National Library in 1870, among the region's oldest."
+  },
+  {
+    "id": "egypt_0233",
+    "language": "en",
+    "question": "Who was Cairo University's first president?",
+    "options": {
+      "a": "Taha Hussein",
+      "b": "Ali Mubarak",
+      "c": "Mostafa Mosharafa",
+      "d": "Ahmed Lutfi el-Sayed"
+    },
+    "explanation": "Ahmed Lutfi el-Sayed was Cairo University's first president and was called the professor of a generation."
+  },
+  {
+    "id": "egypt_0234",
+    "language": "en",
+    "question": "In which year was the evacuation agreement ending the British presence in Egypt signed?",
+    "options": {
+      "a": "1956",
+      "b": "1954",
+      "c": "1946",
+      "d": "1936"
+    },
+    "explanation": "The evacuation agreement was signed in October 1954, and the last British soldier left in June 1956."
+  },
+  {
+    "id": "egypt_0235",
+    "language": "en",
+    "question": "Which educational reformer wrote Takhlis al-Ibriz about his years in Paris?",
+    "options": {
+      "a": "Jamal al-Din al-Afghani",
+      "b": "Ali Mubarak",
+      "c": "Muhammad Abduh",
+      "d": "Rifa'a al-Tahtawi"
+    },
+    "explanation": "Rifa'a al-Tahtawi wrote Takhlis al-Ibriz on his Paris years and led translation and education reform."
+  },
+  {
+    "id": "egypt_0236",
+    "language": "en",
+    "question": "Which reserve lies in the far south-west and holds rare geological formations?",
+    "options": {
+      "a": "Wadi El Rayan",
+      "b": "Ras Mohammed",
+      "c": "Gilf Kebir",
+      "d": "Saint Catherine"
+    },
+    "explanation": "Gilf Kebir in the far south-west is Egypt's largest reserve and holds rare geological formations."
+  },
+  {
+    "id": "egypt_0237",
+    "language": "en",
+    "question": "Which Egyptian presidential palace stands in Heliopolis, Cairo?",
+    "options": {
+      "a": "Ittihadiya Palace",
+      "b": "Koubbeh Palace",
+      "c": "Abdeen Palace",
+      "d": "Baron Palace"
+    },
+    "explanation": "Ittihadiya Palace in Heliopolis houses the presidency and the president's office."
+  },
+  {
+    "id": "egypt_0238",
+    "language": "en",
+    "question": "Which agreement drew the Egypt-Sudan border in 1899?",
+    "options": {
+      "a": "The 1936 treaty",
+      "b": "The Montreux Convention",
+      "c": "The Treaty of Lausanne",
+      "d": "The Condominium Agreement"
+    },
+    "explanation": "The 1899 Condominium Agreement set the 22nd parallel as the border between Egypt and Sudan."
+  },
+  {
+    "id": "egypt_0239",
+    "language": "en",
+    "question": "In which year did Al-Azhar become a modern university with civil faculties?",
+    "options": {
+      "a": "1961",
+      "b": "1952",
+      "c": "1936",
+      "d": "1971"
+    },
+    "explanation": "The 1961 reform law added medicine, engineering and commerce faculties alongside religious studies."
   }
 ]
