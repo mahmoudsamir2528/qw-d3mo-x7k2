@@ -92041,5 +92041,1755 @@
     "tags": [
       "finance"
     ]
+  },
+  {
+    "id": "general_0132",
+    "category_id": "general",
+    "subcategory_id": "flags",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي علم عربي يضم الأحمر والأخضر والأبيض والأسود؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اثنان"
+      },
+      {
+        "id": "b",
+        "text": "خمسة"
+      },
+      {
+        "id": "c",
+        "text": "ثلاثة"
+      },
+      {
+        "id": "d",
+        "text": "أربعة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "علم الإمارات أربعة ألوان: الأحمر والأخضر والأبيض والأسود.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "flags"
+    ]
+  },
+  {
+    "id": "general_0133",
+    "category_id": "general",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم رجلًا يمتلك العنكبوت في المجموع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عشر أرجل"
+      },
+      {
+        "id": "b",
+        "text": "ست أرجل"
+      },
+      {
+        "id": "c",
+        "text": "ثماني أرجل"
+      },
+      {
+        "id": "d",
+        "text": "أربع أرجل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "العنكبوت من العنكبوتيات وله ثماني أرجل، أما الحشرات فلها ست.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "general_0134",
+    "category_id": "general",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم عدد أرجل النملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اثنتا عشرة"
+      },
+      {
+        "id": "b",
+        "text": "أربع أرجل"
+      },
+      {
+        "id": "c",
+        "text": "ست أرجل"
+      },
+      {
+        "id": "d",
+        "text": "ثماني أرجل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "النملة حشرة، وللحشرات جميعًا ست أرجل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "general_0135",
+    "category_id": "general",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حيوان بري كبير يُوصف صوته بالزئير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القرد"
+      },
+      {
+        "id": "b",
+        "text": "الكلب"
+      },
+      {
+        "id": "c",
+        "text": "الأسد"
+      },
+      {
+        "id": "d",
+        "text": "الحصان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الزئير صوت الأسد، ويُسمع على مسافة عدة كيلومترات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "general_0136",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقيس درجة حرارة الجسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميزان"
+      },
+      {
+        "id": "b",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "c",
+        "text": "البارومتر"
+      },
+      {
+        "id": "d",
+        "text": "الأمبيرمتر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الترمومتر يقيس الحرارة، أما البارومتر فيقيس الضغط الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0137",
+    "category_id": "general",
+    "subcategory_id": "seasons",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم فصلًا يتعاقب على مدار العام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ستة"
+      },
+      {
+        "id": "b",
+        "text": "أربعة"
+      },
+      {
+        "id": "c",
+        "text": "خمسة"
+      },
+      {
+        "id": "d",
+        "text": "ثلاثة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فصول السنة أربعة: الربيع والصيف والخريف والشتاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "seasons"
+    ]
+  },
+  {
+    "id": "general_0138",
+    "category_id": "general",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العضو الذي يتحكم في الجسم ويفكر ويحفظ الذكريات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكبد"
+      },
+      {
+        "id": "b",
+        "text": "الدماغ"
+      },
+      {
+        "id": "c",
+        "text": "القلب"
+      },
+      {
+        "id": "d",
+        "text": "الرئة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الدماغ مركز الجهاز العصبي، وهو المسؤول عن التفكير والحركة والذاكرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "general_0139",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي أداة تُستخدم لرؤية الأجرام البعيدة في الفضاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكبرة"
+      },
+      {
+        "id": "b",
+        "text": "التلسكوب"
+      },
+      {
+        "id": "c",
+        "text": "البوصلة"
+      },
+      {
+        "id": "d",
+        "text": "المجهر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التلسكوب يجمع الضوء من الأجرام البعيدة ويكبّرها، أما المجهر فيكبّر الأجسام الصغيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0140",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أوسع صحراء حارة تمتد في شمال إفريقيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صحراء غوبي"
+      },
+      {
+        "id": "b",
+        "text": "الصحراء الكبرى"
+      },
+      {
+        "id": "c",
+        "text": "صحراء كالاهاري"
+      },
+      {
+        "id": "d",
+        "text": "صحراء الربع الخالي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الصحراء الكبرى في شمال إفريقيا هي أكبر صحراء حارة، وتمتد عبر نحو عشر دول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0141",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بحر يفصل مصر عن السعودية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بحر العرب"
+      },
+      {
+        "id": "b",
+        "text": "الخليج العربي"
+      },
+      {
+        "id": "c",
+        "text": "البحر الأحمر"
+      },
+      {
+        "id": "d",
+        "text": "البحر المتوسط"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يفصل البحر الأحمر بين مصر والسودان غربًا والسعودية شرقًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0142",
+    "category_id": "general",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة هي مقر الحكم في السعودية وتضم وزاراتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جدة"
+      },
+      {
+        "id": "b",
+        "text": "مكة المكرمة"
+      },
+      {
+        "id": "c",
+        "text": "الرياض"
+      },
+      {
+        "id": "d",
+        "text": "الدمام"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الرياض عاصمة السعودية وأكبر مدنها، وتقع في وسط شبه الجزيرة العربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "general_0143",
+    "category_id": "general",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة مغربية تحمل صفة العاصمة الإدارية للبلاد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدار البيضاء"
+      },
+      {
+        "id": "b",
+        "text": "مراكش"
+      },
+      {
+        "id": "c",
+        "text": "فاس"
+      },
+      {
+        "id": "d",
+        "text": "الرباط"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرباط عاصمة المغرب، أما الدار البيضاء فهي أكبر مدنه من حيث السكان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "general_0144",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم أكبر جزيرة في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدغشقر"
+      },
+      {
+        "id": "b",
+        "text": "بورنيو"
+      },
+      {
+        "id": "c",
+        "text": "غرينلاند"
+      },
+      {
+        "id": "d",
+        "text": "أستراليا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "غرينلاند أكبر جزيرة في العالم، وتتبع الدنمارك وليست قارة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0145",
+    "category_id": "general",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عدد القلوب التي يمتلكها الأخطبوط في جسمه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثلاثة"
+      },
+      {
+        "id": "b",
+        "text": "أربعة"
+      },
+      {
+        "id": "c",
+        "text": "قلب واحد"
+      },
+      {
+        "id": "d",
+        "text": "قلبان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "للأخطبوط ثلاثة قلوب: قلبان يضخان الدم إلى الخياشيم وقلب رئيسي للجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "general_0146",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البركان الإيطالي الذي دمر مدينة بومبي القديمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سترومبولي"
+      },
+      {
+        "id": "b",
+        "text": "إتنا"
+      },
+      {
+        "id": "c",
+        "text": "فيزوفو الصغير"
+      },
+      {
+        "id": "d",
+        "text": "فيزوف"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ثور فيزوف عام 79 ميلادية ودفن مدينة بومبي تحت الرماد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0147",
+    "category_id": "general",
+    "subcategory_id": "space",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي كوكب من كواكب المجموعة الشمسية يبدو أحمر اللون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المشتري"
+      },
+      {
+        "id": "b",
+        "text": "المريخ"
+      },
+      {
+        "id": "c",
+        "text": "عطارد"
+      },
+      {
+        "id": "d",
+        "text": "الزهرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "لون المريخ أحمر بسبب أكسيد الحديد في ترابه وصخوره.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "general_0148",
+    "category_id": "general",
+    "subcategory_id": "space",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم كوكبًا يدور حول الشمس بعد إعادة تصنيف بلوتو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سبعة"
+      },
+      {
+        "id": "b",
+        "text": "ثمانية"
+      },
+      {
+        "id": "c",
+        "text": "تسعة"
+      },
+      {
+        "id": "d",
+        "text": "عشرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المجموعة الشمسية تضم ثمانية كواكب بعد استبعاد بلوتو من قائمة الكواكب عام 2006.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "general_0149",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "في أي قارة يقع وادي النيل المصري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أستراليا"
+      },
+      {
+        "id": "b",
+        "text": "أوروبا"
+      },
+      {
+        "id": "c",
+        "text": "آسيا"
+      },
+      {
+        "id": "d",
+        "text": "إفريقيا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تقع مصر في شمال شرق إفريقيا، ولها جزء صغير في قارة آسيا هو سيناء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0150",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي نستخدمه لقياس الوزن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسطرة"
+      },
+      {
+        "id": "b",
+        "text": "الساعة"
+      },
+      {
+        "id": "c",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "d",
+        "text": "الميزان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الميزان يقيس الكتلة أو الوزن، وتختلف أنواعه بين الميزان التقليدي والرقمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0151",
+    "category_id": "general",
+    "subcategory_id": "capitals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مدينة أسترالية بُنيت لتكون العاصمة الاتحادية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كانبرا"
+      },
+      {
+        "id": "b",
+        "text": "ملبورن"
+      },
+      {
+        "id": "c",
+        "text": "سيدني"
+      },
+      {
+        "id": "d",
+        "text": "بيرث"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كانبرا هي العاصمة، وقد بُنيت خصيصًا لتكون عاصمة بين سيدني وملبورن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "general_0152",
+    "category_id": "general",
+    "subcategory_id": "capitals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مدينة كندية هي مقر البرلمان والحكومة الاتحادية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوتاوا"
+      },
+      {
+        "id": "b",
+        "text": "فانكوفر"
+      },
+      {
+        "id": "c",
+        "text": "تورونتو"
+      },
+      {
+        "id": "d",
+        "text": "مونتريال"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أوتاوا عاصمة كندا وتقع في مقاطعة أونتاريو على حدود كيبيك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "general_0153",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي قارة تقع دولة تشيلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إفريقيا"
+      },
+      {
+        "id": "b",
+        "text": "آسيا"
+      },
+      {
+        "id": "c",
+        "text": "أمريكا الجنوبية"
+      },
+      {
+        "id": "d",
+        "text": "أمريكا الشمالية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تشيلي دولة طويلة ضيقة على الساحل الغربي لأمريكا الجنوبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0154",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المضيق الذي يفصل بين المغرب وإسبانيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قناة السويس"
+      },
+      {
+        "id": "b",
+        "text": "مضيق البوسفور"
+      },
+      {
+        "id": "c",
+        "text": "مضيق هرمز"
+      },
+      {
+        "id": "d",
+        "text": "مضيق جبل طارق"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يفصل مضيق جبل طارق بين المغرب وإسبانيا ويربط المتوسط بالمحيط الأطلسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0155",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي دولة يقع أكبر عدد من البراكين النشطة على حزام النار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "b",
+        "text": "المكسيك"
+      },
+      {
+        "id": "c",
+        "text": "إندونيسيا"
+      },
+      {
+        "id": "d",
+        "text": "اليابان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تقع إندونيسيا على حزام النار في المحيط الهادئ، وفيها أكبر عدد من البراكين النشطة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0156",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أعلى قمة جبلية في إفريقيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كينيا"
+      },
+      {
+        "id": "b",
+        "text": "أطلس"
+      },
+      {
+        "id": "c",
+        "text": "كليمنجارو"
+      },
+      {
+        "id": "d",
+        "text": "روفنزوري"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كليمنجارو في تنزانيا أعلى قمة في إفريقيا بارتفاع نحو 5895 مترًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0157",
+    "category_id": "general",
+    "subcategory_id": "languages",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي لغة يتحدث معظم سكان الأرجنتين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسبانية"
+      },
+      {
+        "id": "b",
+        "text": "الفرنسية"
+      },
+      {
+        "id": "c",
+        "text": "الإيطالية"
+      },
+      {
+        "id": "d",
+        "text": "البرتغالية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الأرجنتين دولة ناطقة بالإسبانية، وهي اللغة الرسمية فيها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "languages"
+    ]
+  },
+  {
+    "id": "general_0158",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي محيط تقع فيه جزر المالديف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحيط الهادئ"
+      },
+      {
+        "id": "b",
+        "text": "المحيط الأطلسي"
+      },
+      {
+        "id": "c",
+        "text": "المحيط المتجمد الشمالي"
+      },
+      {
+        "id": "d",
+        "text": "المحيط الهندي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المالديف دولة جزرية في المحيط الهندي جنوب غرب الهند.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0159",
+    "category_id": "general",
+    "subcategory_id": "organizations",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي مدينة يقع مقر الاتحاد الإفريقي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أديس أبابا"
+      },
+      {
+        "id": "b",
+        "text": "نيروبي"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "جوهانسبرغ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "يقع مقر الاتحاد الإفريقي في أديس أبابا بإثيوبيا منذ تأسيسه عام 2002.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "organizations"
+    ]
+  },
+  {
+    "id": "general_0160",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الخندق الأعمق في المحيط الهادئ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خندق جاوة"
+      },
+      {
+        "id": "b",
+        "text": "خندق تونغا"
+      },
+      {
+        "id": "c",
+        "text": "خندق بورتو ريكو"
+      },
+      {
+        "id": "d",
+        "text": "خندق ماريانا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "خندق ماريانا في المحيط الهادئ يبلغ عمقه نحو 11 كيلومترًا، وهو أعمق نقطة معروفة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0161",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة عربية تمتلك أكبر احتياطي مؤكد من النفط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكويت"
+      },
+      {
+        "id": "b",
+        "text": "السعودية"
+      },
+      {
+        "id": "c",
+        "text": "الإمارات"
+      },
+      {
+        "id": "d",
+        "text": "العراق"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تمتلك السعودية أكبر احتياطي مؤكد من النفط في العالم العربي، ومن أكبر الاحتياطيات عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0162",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة لا يتجاوز عدد سكانها ألف نسمة ويقع مقرها داخل مدينة روما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفاتيكان"
+      },
+      {
+        "id": "b",
+        "text": "ليختنشتاين"
+      },
+      {
+        "id": "c",
+        "text": "سان مارينو"
+      },
+      {
+        "id": "d",
+        "text": "موناكو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الفاتيكان أصغر دولة في العالم سكانًا ومساحة، وتقع داخل مدينة روما.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0163",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نهر يعبر القاهرة قبل أن يتفرع إلى فرعي رشيد ودمياط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيل"
+      },
+      {
+        "id": "b",
+        "text": "الفرات"
+      },
+      {
+        "id": "c",
+        "text": "دجلة"
+      },
+      {
+        "id": "d",
+        "text": "الأردن"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "يمر نهر النيل بالقاهرة ويتفرع شمالها إلى فرعي رشيد ودمياط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0164",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي قارة تخلو من الصحارى الرملية تمامًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوروبا"
+      },
+      {
+        "id": "b",
+        "text": "إفريقيا"
+      },
+      {
+        "id": "c",
+        "text": "آسيا"
+      },
+      {
+        "id": "d",
+        "text": "أستراليا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أوروبا القارة الوحيدة الخالية من الصحارى الحقيقية، وإن وُجدت فيها مناطق جافة محدودة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0165",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم السور الذي بناه الصينيون لحماية حدودهم الشمالية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سور هادريان"
+      },
+      {
+        "id": "b",
+        "text": "سور بابل"
+      },
+      {
+        "id": "c",
+        "text": "سور الصين العظيم"
+      },
+      {
+        "id": "d",
+        "text": "سور برلين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سور الصين العظيم سلسلة أسوار بُنيت على مدى قرون لحماية الحدود الشمالية للإمبراطورية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0166",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة تُعرف ببلاد الألف بحيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فنلندا"
+      },
+      {
+        "id": "b",
+        "text": "كندا"
+      },
+      {
+        "id": "c",
+        "text": "السويد"
+      },
+      {
+        "id": "d",
+        "text": "النرويج"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تُلقب فنلندا ببلاد الألف بحيرة، وفيها أكثر من 180 ألف بحيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0167",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أقدم جامعة ما زالت تعمل حتى اليوم ومقرها مدينة فاس المغربية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جامعة القرويين"
+      },
+      {
+        "id": "b",
+        "text": "جامعة الأزهر"
+      },
+      {
+        "id": "c",
+        "text": "جامعة بولونيا"
+      },
+      {
+        "id": "d",
+        "text": "جامعة الزيتونة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "جامعة القرويين في فاس أُسست في القرن التاسع الميلادي وتُعد أقدم مؤسسة تعليمية عاملة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0168",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام وصل المستكشف النرويجي أموندسن إلى القطب الجنوبي أول مرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1905"
+      },
+      {
+        "id": "b",
+        "text": "1911"
+      },
+      {
+        "id": "c",
+        "text": "1935"
+      },
+      {
+        "id": "d",
+        "text": "1920"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "وصل روالد أموندسن وفريقه إلى القطب الجنوبي في ديسمبر 1911 قبل سكوت بأكثر من شهر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0169",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المستكشف البرتغالي الذي قاد أول رحلة بحرية دارت حول العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كولومبوس"
+      },
+      {
+        "id": "b",
+        "text": "كابوت"
+      },
+      {
+        "id": "c",
+        "text": "ماجلان"
+      },
+      {
+        "id": "d",
+        "text": "فاسكو دا غاما"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "قاد ماجلان الرحلة عام 1519 وأكملها إلكانو بعد مقتله، فكانت أول دورة حول الأرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0170",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أعمق بحيرة في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بحيرة بايكال"
+      },
+      {
+        "id": "b",
+        "text": "بحيرة فيكتوريا"
+      },
+      {
+        "id": "c",
+        "text": "بحيرة تنجانيقا"
+      },
+      {
+        "id": "d",
+        "text": "البحر الميت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بحيرة بايكال في سيبيريا أعمق بحيرة في العالم بعمق يتجاوز 1600 متر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0171",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي بلد يضم أكثر من ستين بالمئة من بحيرات الدنيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فنلندا"
+      },
+      {
+        "id": "b",
+        "text": "روسيا"
+      },
+      {
+        "id": "c",
+        "text": "الولايات المتحدة"
+      },
+      {
+        "id": "d",
+        "text": "كندا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تضم كندا أكثر من ستين بالمئة من بحيرات العالم، وهو أكبر عدد في دولة واحدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0172",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم النهر الذي يمر بعشر دول إفريقية قبل أن يصب في البحر المتوسط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيجر"
+      },
+      {
+        "id": "b",
+        "text": "الزمبيزي"
+      },
+      {
+        "id": "c",
+        "text": "النيل"
+      },
+      {
+        "id": "d",
+        "text": "الكونغو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "حوض النيل يضم إحدى عشرة دولة، ويمر نهر النيل بعشر منها قبل مصبه في المتوسط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0173",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم خط الطول الذي تُقاس منه المناطق الزمنية في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خط الاستواء"
+      },
+      {
+        "id": "b",
+        "text": "مدار السرطان"
+      },
+      {
+        "id": "c",
+        "text": "خط غرينتش"
+      },
+      {
+        "id": "d",
+        "text": "خط التاريخ الدولي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "خط غرينتش هو خط الطول صفر الذي تُحسب منه المناطق الزمنية، ويمر بمرصد غرينتش في لندن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0174",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم منطقة زمنية تغطيها الأراضي الروسية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "7 مناطق"
+      },
+      {
+        "id": "b",
+        "text": "11 منطقة"
+      },
+      {
+        "id": "c",
+        "text": "9 مناطق"
+      },
+      {
+        "id": "d",
+        "text": "13 منطقة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تمتد روسيا عبر 11 منطقة زمنية من كالينينغراد إلى كامشاتكا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0175",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي دولة كانت أول من منح المرأة حق التصويت على المستوى الوطني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بريطانيا"
+      },
+      {
+        "id": "b",
+        "text": "نيوزيلندا"
+      },
+      {
+        "id": "c",
+        "text": "فرنسا"
+      },
+      {
+        "id": "d",
+        "text": "الولايات المتحدة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "منحت نيوزيلندا المرأة حق التصويت عام 1893، وكانت الأولى في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0176",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب نظرية التطور بالانتخاب الطبيعي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تشارلز داروين"
+      },
+      {
+        "id": "b",
+        "text": "غريغور مندل"
+      },
+      {
+        "id": "c",
+        "text": "لويس باستور"
+      },
+      {
+        "id": "d",
+        "text": "كارل لينيوس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "طرح داروين نظرية التطور بالانتخاب الطبيعي في كتاب «أصل الأنواع» عام 1859.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0177",
+    "category_id": "general",
+    "subcategory_id": "languages",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم اللغة التي تُكتب من اليمين إلى اليسار وتُستخدم رسميًا في إيران؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العربية"
+      },
+      {
+        "id": "b",
+        "text": "الأردية"
+      },
+      {
+        "id": "c",
+        "text": "الكردية"
+      },
+      {
+        "id": "d",
+        "text": "الفارسية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الفارسية لغة إيران الرسمية، وتُكتب بالحرف العربي من اليمين إلى اليسار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "languages"
+    ]
+  },
+  {
+    "id": "general_0178",
+    "category_id": "general",
+    "subcategory_id": "space",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام هبط الإنسان على سطح القمر أول مرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1961"
+      },
+      {
+        "id": "b",
+        "text": "1972"
+      },
+      {
+        "id": "c",
+        "text": "1969"
+      },
+      {
+        "id": "d",
+        "text": "1958"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "هبطت رحلة أبولو 11 على القمر في يوليو 1969، وخطا نيل أرمسترونغ أول خطوة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "general_0179",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول حاسوب إلكتروني رقمي عام 1945 في الولايات المتحدة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يونيفاك"
+      },
+      {
+        "id": "b",
+        "text": "إينياك"
+      },
+      {
+        "id": "c",
+        "text": "آي بي إم 360"
+      },
+      {
+        "id": "d",
+        "text": "ماكنتوش"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إينياك (ENIAC) أول حاسوب إلكتروني رقمي واسع النطاق، اكتمل عام 1945 بجامعة بنسلفانيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0180",
+    "category_id": "general",
+    "subcategory_id": "organizations",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المنظمة الدولية المسؤولة عن الصحة العامة ومقرها جنيف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليونيسف"
+      },
+      {
+        "id": "b",
+        "text": "الصليب الأحمر"
+      },
+      {
+        "id": "c",
+        "text": "اليونسكو"
+      },
+      {
+        "id": "d",
+        "text": "منظمة الصحة العالمية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "منظمة الصحة العالمية تأسست عام 1948 ومقرها جنيف، وتُصدر التحذيرات الصحية الدولية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "organizations"
+    ]
+  },
+  {
+    "id": "general_0181",
+    "category_id": "general",
+    "subcategory_id": "colors",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اللون الناتج عن مزج الأصفر بالأزرق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأخضر"
+      },
+      {
+        "id": "b",
+        "text": "البني"
+      },
+      {
+        "id": "c",
+        "text": "البنفسجي"
+      },
+      {
+        "id": "d",
+        "text": "البرتقالي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "خلط الأزرق مع الأصفر ينتج الأخضر، وهو من أشهر نتائج خلط الألوان الأساسية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
   }
 ]

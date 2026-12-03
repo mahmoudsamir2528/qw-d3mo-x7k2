@@ -32398,5 +32398,605 @@
       "d": "The bond market"
     },
     "explanation": "The OTC market trades shares of smaller companies that do not meet main-board listing rules."
+  },
+  {
+    "id": "general_0132",
+    "language": "en",
+    "question": "Which Arab flag has red, green, white and black?",
+    "options": {
+      "a": "Two",
+      "b": "Five",
+      "c": "Three",
+      "d": "Four"
+    },
+    "explanation": "The UAE flag has four colours: red, green, white and black."
+  },
+  {
+    "id": "general_0133",
+    "language": "en",
+    "question": "How many legs does a spider have in total?",
+    "options": {
+      "a": "Ten",
+      "b": "Six",
+      "c": "Eight",
+      "d": "Four"
+    },
+    "explanation": "Spiders are arachnids with eight legs, while insects have six."
+  },
+  {
+    "id": "general_0134",
+    "language": "en",
+    "question": "How many legs does an ant have?",
+    "options": {
+      "a": "Twelve",
+      "b": "Four",
+      "c": "Six",
+      "d": "Eight"
+    },
+    "explanation": "The ant is an insect, and all insects have six legs."
+  },
+  {
+    "id": "general_0135",
+    "language": "en",
+    "question": "Which large wild animal's call is described as a roar?",
+    "options": {
+      "a": "The monkey",
+      "b": "The dog",
+      "c": "The lion",
+      "d": "The horse"
+    },
+    "explanation": "The roar is the lion's call and can be heard several kilometres away."
+  },
+  {
+    "id": "general_0136",
+    "language": "en",
+    "question": "What device measures body temperature?",
+    "options": {
+      "a": "Scale",
+      "b": "Thermometer",
+      "c": "Barometer",
+      "d": "Ammeter"
+    },
+    "explanation": "A thermometer measures temperature, while a barometer measures air pressure."
+  },
+  {
+    "id": "general_0137",
+    "language": "en",
+    "question": "How many seasons follow one another through the year?",
+    "options": {
+      "a": "Six",
+      "b": "Four",
+      "c": "Five",
+      "d": "Three"
+    },
+    "explanation": "There are four seasons: spring, summer, autumn and winter."
+  },
+  {
+    "id": "general_0138",
+    "language": "en",
+    "question": "Which organ controls the body, thinks and stores memories?",
+    "options": {
+      "a": "The liver",
+      "b": "The brain",
+      "c": "The heart",
+      "d": "The lung"
+    },
+    "explanation": "The brain is the centre of the nervous system, handling thought, movement and memory."
+  },
+  {
+    "id": "general_0139",
+    "language": "en",
+    "question": "Which instrument is used to see distant objects in space?",
+    "options": {
+      "a": "Magnifier",
+      "b": "Telescope",
+      "c": "Compass",
+      "d": "Microscope"
+    },
+    "explanation": "A telescope gathers light from distant objects and magnifies them; a microscope magnifies tiny things."
+  },
+  {
+    "id": "general_0140",
+    "language": "en",
+    "question": "Which vast hot desert stretches across North Africa?",
+    "options": {
+      "a": "The Gobi",
+      "b": "The Sahara",
+      "c": "The Kalahari",
+      "d": "The Empty Quarter"
+    },
+    "explanation": "The Sahara in North Africa is the largest hot desert, stretching across about ten countries."
+  },
+  {
+    "id": "general_0141",
+    "language": "en",
+    "question": "Which sea separates Egypt from Saudi Arabia?",
+    "options": {
+      "a": "The Arabian Sea",
+      "b": "The Arabian Gulf",
+      "c": "The Red Sea",
+      "d": "The Mediterranean"
+    },
+    "explanation": "The Red Sea lies between Egypt and Sudan on the west and Saudi Arabia on the east."
+  },
+  {
+    "id": "general_0142",
+    "language": "en",
+    "question": "Which Saudi city is the seat of government and its ministries?",
+    "options": {
+      "a": "Jeddah",
+      "b": "Mecca",
+      "c": "Riyadh",
+      "d": "Dammam"
+    },
+    "explanation": "Riyadh is the capital and largest city of Saudi Arabia, in the centre of the peninsula."
+  },
+  {
+    "id": "general_0143",
+    "language": "en",
+    "question": "Which Moroccan city is the country's administrative capital?",
+    "options": {
+      "a": "Casablanca",
+      "b": "Marrakesh",
+      "c": "Fez",
+      "d": "Rabat"
+    },
+    "explanation": "Rabat is Morocco's capital, while Casablanca is its largest city by population."
+  },
+  {
+    "id": "general_0144",
+    "language": "en",
+    "question": "What is the largest island in the world?",
+    "options": {
+      "a": "Madagascar",
+      "b": "Borneo",
+      "c": "Greenland",
+      "d": "Australia"
+    },
+    "explanation": "Greenland is the world's largest island, belonging to Denmark and not counted as a continent."
+  },
+  {
+    "id": "general_0145",
+    "language": "en",
+    "question": "How many hearts does an octopus have in its body?",
+    "options": {
+      "a": "Three",
+      "b": "Four",
+      "c": "One",
+      "d": "Two"
+    },
+    "explanation": "An octopus has three hearts: two pump blood to the gills and one serves the body."
+  },
+  {
+    "id": "general_0146",
+    "language": "en",
+    "question": "Which Italian volcano destroyed the ancient city of Pompeii?",
+    "options": {
+      "a": "Stromboli",
+      "b": "Etna",
+      "c": "Vulcano",
+      "d": "Vesuvius"
+    },
+    "explanation": "Vesuvius erupted in AD 79 and buried Pompeii under ash."
+  },
+  {
+    "id": "general_0147",
+    "language": "en",
+    "question": "Which solar system planet looks red?",
+    "options": {
+      "a": "Jupiter",
+      "b": "Mars",
+      "c": "Mercury",
+      "d": "Venus"
+    },
+    "explanation": "Mars looks red because of iron oxide in its soil and rocks."
+  },
+  {
+    "id": "general_0148",
+    "language": "en",
+    "question": "How many planets orbit the Sun since Pluto was reclassified?",
+    "options": {
+      "a": "Seven",
+      "b": "Eight",
+      "c": "Nine",
+      "d": "Ten"
+    },
+    "explanation": "There are eight planets since Pluto was reclassified in 2006."
+  },
+  {
+    "id": "general_0149",
+    "language": "en",
+    "question": "On which continent does Egypt's Nile valley lie?",
+    "options": {
+      "a": "Australia",
+      "b": "Europe",
+      "c": "Asia",
+      "d": "Africa"
+    },
+    "explanation": "Egypt lies in north-east Africa, with a small part in Asia, the Sinai."
+  },
+  {
+    "id": "general_0150",
+    "language": "en",
+    "question": "What instrument is used to measure weight?",
+    "options": {
+      "a": "A ruler",
+      "b": "A clock",
+      "c": "A thermometer",
+      "d": "A scale"
+    },
+    "explanation": "A scale measures mass or weight, in traditional or digital forms."
+  },
+  {
+    "id": "general_0151",
+    "language": "en",
+    "question": "Which Australian city was purpose-built as the federal capital?",
+    "options": {
+      "a": "Canberra",
+      "b": "Melbourne",
+      "c": "Sydney",
+      "d": "Perth"
+    },
+    "explanation": "Canberra is the capital, purpose-built as a compromise between Sydney and Melbourne."
+  },
+  {
+    "id": "general_0152",
+    "language": "en",
+    "question": "Which Canadian city holds the parliament and federal government?",
+    "options": {
+      "a": "Ottawa",
+      "b": "Vancouver",
+      "c": "Toronto",
+      "d": "Montreal"
+    },
+    "explanation": "Ottawa is Canada's capital, in Ontario on the border with Quebec."
+  },
+  {
+    "id": "general_0153",
+    "language": "en",
+    "question": "On which continent is Chile?",
+    "options": {
+      "a": "Africa",
+      "b": "Asia",
+      "c": "South America",
+      "d": "North America"
+    },
+    "explanation": "Chile is a long, narrow country on South America's west coast."
+  },
+  {
+    "id": "general_0154",
+    "language": "en",
+    "question": "Which strait separates Morocco from Spain?",
+    "options": {
+      "a": "Suez Canal",
+      "b": "Bosphorus",
+      "c": "Strait of Hormuz",
+      "d": "Strait of Gibraltar"
+    },
+    "explanation": "The Strait of Gibraltar separates Morocco from Spain and links the Mediterranean to the Atlantic."
+  },
+  {
+    "id": "general_0155",
+    "language": "en",
+    "question": "Which country has the most active volcanoes on the Ring of Fire?",
+    "options": {
+      "a": "Italy",
+      "b": "Mexico",
+      "c": "Indonesia",
+      "d": "Japan"
+    },
+    "explanation": "Indonesia sits on the Pacific Ring of Fire and has the most active volcanoes."
+  },
+  {
+    "id": "general_0156",
+    "language": "en",
+    "question": "What is the highest mountain in Africa?",
+    "options": {
+      "a": "Mount Kenya",
+      "b": "Atlas",
+      "c": "Kilimanjaro",
+      "d": "Rwenzori"
+    },
+    "explanation": "Kilimanjaro in Tanzania is Africa's highest peak at about 5,895 m."
+  },
+  {
+    "id": "general_0157",
+    "language": "en",
+    "question": "Which language do most Argentinians speak?",
+    "options": {
+      "a": "Spanish",
+      "b": "French",
+      "c": "Italian",
+      "d": "Portuguese"
+    },
+    "explanation": "Argentina is Spanish-speaking, with Spanish as its official language."
+  },
+  {
+    "id": "general_0158",
+    "language": "en",
+    "question": "In which ocean are the Maldives?",
+    "options": {
+      "a": "Pacific Ocean",
+      "b": "Atlantic Ocean",
+      "c": "Arctic Ocean",
+      "d": "Indian Ocean"
+    },
+    "explanation": "The Maldives is an island nation in the Indian Ocean south-west of India."
+  },
+  {
+    "id": "general_0159",
+    "language": "en",
+    "question": "In which city is the African Union headquartered?",
+    "options": {
+      "a": "Addis Ababa",
+      "b": "Nairobi",
+      "c": "Cairo",
+      "d": "Johannesburg"
+    },
+    "explanation": "The African Union has been based in Addis Ababa, Ethiopia since it was founded in 2002."
+  },
+  {
+    "id": "general_0160",
+    "language": "en",
+    "question": "Which is the deepest trench in the Pacific?",
+    "options": {
+      "a": "Java Trench",
+      "b": "Tonga Trench",
+      "c": "Puerto Rico Trench",
+      "d": "Mariana Trench"
+    },
+    "explanation": "The Mariana Trench in the Pacific reaches about 11 km, the deepest known point."
+  },
+  {
+    "id": "general_0161",
+    "language": "en",
+    "question": "Which Arab country holds the largest proven oil reserves?",
+    "options": {
+      "a": "Kuwait",
+      "b": "Saudi Arabia",
+      "c": "UAE",
+      "d": "Iraq"
+    },
+    "explanation": "Saudi Arabia holds the largest proven oil reserves in the Arab world, among the biggest globally."
+  },
+  {
+    "id": "general_0162",
+    "language": "en",
+    "question": "Which state has fewer than a thousand residents and sits inside Rome?",
+    "options": {
+      "a": "Vatican City",
+      "b": "Liechtenstein",
+      "c": "San Marino",
+      "d": "Monaco"
+    },
+    "explanation": "Vatican City is the smallest state by population and area, located inside Rome."
+  },
+  {
+    "id": "general_0163",
+    "language": "en",
+    "question": "Which river crosses Cairo before splitting into the Rosetta and Damietta branches?",
+    "options": {
+      "a": "The Nile",
+      "b": "The Euphrates",
+      "c": "The Tigris",
+      "d": "The Jordan"
+    },
+    "explanation": "The Nile runs through Cairo and splits north of it into the Rosetta and Damietta branches."
+  },
+  {
+    "id": "general_0164",
+    "language": "en",
+    "question": "Which continent has no sandy deserts at all?",
+    "options": {
+      "a": "Europe",
+      "b": "Africa",
+      "c": "Asia",
+      "d": "Australia"
+    },
+    "explanation": "Europe is the only continent without true deserts, though it has small dry areas."
+  },
+  {
+    "id": "general_0165",
+    "language": "en",
+    "question": "What is the wall the Chinese built to guard their northern border?",
+    "options": {
+      "a": "Hadrian's Wall",
+      "b": "The Walls of Babylon",
+      "c": "The Great Wall of China",
+      "d": "The Berlin Wall"
+    },
+    "explanation": "The Great Wall is a series of walls built over centuries to guard the empire's northern frontier."
+  },
+  {
+    "id": "general_0166",
+    "language": "en",
+    "question": "Which country is known as the land of a thousand lakes?",
+    "options": {
+      "a": "Finland",
+      "b": "Canada",
+      "c": "Sweden",
+      "d": "Norway"
+    },
+    "explanation": "Finland is called the land of a thousand lakes and has more than 180,000 of them."
+  },
+  {
+    "id": "general_0167",
+    "language": "en",
+    "question": "Which university, still running today, was founded in Fez, Morocco?",
+    "options": {
+      "a": "Al-Qarawiyyin",
+      "b": "Al-Azhar",
+      "c": "Bologna",
+      "d": "Al-Zaytouna"
+    },
+    "explanation": "Al-Qarawiyyin in Fez was founded in the ninth century and is considered the oldest working university."
+  },
+  {
+    "id": "general_0168",
+    "language": "en",
+    "question": "In which year did Amundsen first reach the South Pole?",
+    "options": {
+      "a": "1905",
+      "b": "1911",
+      "c": "1935",
+      "d": "1920"
+    },
+    "explanation": "Roald Amundsen and his team reached the South Pole in December 1911, over a month before Scott."
+  },
+  {
+    "id": "general_0169",
+    "language": "en",
+    "question": "Which Portuguese explorer led the first voyage around the world?",
+    "options": {
+      "a": "Columbus",
+      "b": "Cabot",
+      "c": "Magellan",
+      "d": "Vasco da Gama"
+    },
+    "explanation": "Magellan led the 1519 expedition, completed by Elcano after his death, the first circumnavigation."
+  },
+  {
+    "id": "general_0170",
+    "language": "en",
+    "question": "What is the deepest lake in the world?",
+    "options": {
+      "a": "Lake Baikal",
+      "b": "Lake Victoria",
+      "c": "Lake Tanganyika",
+      "d": "The Dead Sea"
+    },
+    "explanation": "Lake Baikal in Siberia is the world's deepest lake, over 1,600 m deep."
+  },
+  {
+    "id": "general_0171",
+    "language": "en",
+    "question": "Which country holds over sixty percent of the world's lakes?",
+    "options": {
+      "a": "Finland",
+      "b": "Russia",
+      "c": "United States",
+      "d": "Canada"
+    },
+    "explanation": "Canada holds more than 60 percent of the world's lakes, the most in any single country."
+  },
+  {
+    "id": "general_0172",
+    "language": "en",
+    "question": "Which river crosses ten African countries before reaching the Mediterranean?",
+    "options": {
+      "a": "The Niger",
+      "b": "The Zambezi",
+      "c": "The Nile",
+      "d": "The Congo"
+    },
+    "explanation": "The Nile basin covers eleven countries, and the river crosses ten of them before the Mediterranean."
+  },
+  {
+    "id": "general_0173",
+    "language": "en",
+    "question": "Which line of longitude is the reference for the world's time zones?",
+    "options": {
+      "a": "The equator",
+      "b": "The Tropic of Cancer",
+      "c": "The Greenwich meridian",
+      "d": "The International Date Line"
+    },
+    "explanation": "The Greenwich meridian is the zero line of longitude used for time zones, passing the Greenwich observatory."
+  },
+  {
+    "id": "general_0174",
+    "language": "en",
+    "question": "How many time zones do Russian lands cover?",
+    "options": {
+      "a": "7",
+      "b": "11",
+      "c": "9",
+      "d": "13"
+    },
+    "explanation": "Russia spans 11 time zones from Kaliningrad to Kamchatka."
+  },
+  {
+    "id": "general_0175",
+    "language": "en",
+    "question": "Which country first gave women the national vote?",
+    "options": {
+      "a": "Britain",
+      "b": "New Zealand",
+      "c": "France",
+      "d": "United States"
+    },
+    "explanation": "New Zealand gave women the vote in 1893, the first country to do so."
+  },
+  {
+    "id": "general_0176",
+    "language": "en",
+    "question": "Who proposed evolution by natural selection?",
+    "options": {
+      "a": "Charles Darwin",
+      "b": "Gregor Mendel",
+      "c": "Louis Pasteur",
+      "d": "Carl Linnaeus"
+    },
+    "explanation": "Darwin set out evolution by natural selection in On the Origin of Species in 1859."
+  },
+  {
+    "id": "general_0177",
+    "language": "en",
+    "question": "Which right-to-left script language is Iran's official tongue?",
+    "options": {
+      "a": "Arabic",
+      "b": "Urdu",
+      "c": "Kurdish",
+      "d": "Persian"
+    },
+    "explanation": "Persian is Iran's official language, written in the Arabic script from right to left."
+  },
+  {
+    "id": "general_0178",
+    "language": "en",
+    "question": "In which year did humans first land on the Moon?",
+    "options": {
+      "a": "1961",
+      "b": "1972",
+      "c": "1969",
+      "d": "1958"
+    },
+    "explanation": "Apollo 11 landed in July 1969, and Neil Armstrong took the first step."
+  },
+  {
+    "id": "general_0179",
+    "language": "en",
+    "question": "What was the first electronic digital computer, completed in the US in 1945?",
+    "options": {
+      "a": "UNIVAC",
+      "b": "ENIAC",
+      "c": "IBM 360",
+      "d": "Macintosh"
+    },
+    "explanation": "ENIAC was the first large-scale electronic digital computer, completed in 1945 at the University of Pennsylvania."
+  },
+  {
+    "id": "general_0180",
+    "language": "en",
+    "question": "Which international body for public health is based in Geneva?",
+    "options": {
+      "a": "UNICEF",
+      "b": "The Red Cross",
+      "c": "UNESCO",
+      "d": "The World Health Organization"
+    },
+    "explanation": "The WHO was founded in 1948 in Geneva and issues international health warnings."
+  },
+  {
+    "id": "general_0181",
+    "language": "en",
+    "question": "What colour comes from mixing yellow with blue?",
+    "options": {
+      "a": "Green",
+      "b": "Brown",
+      "c": "Purple",
+      "d": "Orange"
+    },
+    "explanation": "Mixing blue and yellow gives green, one of the best-known colour mixes."
   }
 ]
