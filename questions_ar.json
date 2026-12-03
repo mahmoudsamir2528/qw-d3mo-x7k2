@@ -121791,5 +121791,1755 @@
     "tags": [
       "egypt-art"
     ]
+  },
+  {
+    "id": "business_0182",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العملية التي تنقل بها مبلغًا من حسابك إلى حساب شخص آخر عبر البنك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التحويل البنكي"
+      },
+      {
+        "id": "b",
+        "text": "السحب"
+      },
+      {
+        "id": "c",
+        "text": "الإيداع"
+      },
+      {
+        "id": "d",
+        "text": "الشيك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التحويل البنكي ينقل المال بين حسابين دون نقد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0183",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي القرض الذي لا يُطلب فيه فائدة من المقترض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السحب على المكشوف"
+      },
+      {
+        "id": "b",
+        "text": "التسهيل الائتماني"
+      },
+      {
+        "id": "c",
+        "text": "القرض الحسن"
+      },
+      {
+        "id": "d",
+        "text": "القرض الربوي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "القرض الحسن يُرد فيه أصل المبلغ دون زيادة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0184",
+    "category_id": "business",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الوثيقة التي تصدرها الدولة للتصريح بمزاولة نشاط تجاري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفاتورة الضريبية"
+      },
+      {
+        "id": "b",
+        "text": "السجل التجاري"
+      },
+      {
+        "id": "c",
+        "text": "عقد الإيجار"
+      },
+      {
+        "id": "d",
+        "text": "شهادة الميلاد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "السجل التجاري يثبت قيد النشاط التجاري قانونيًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "business_0185",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المشروع الصغير الذي يملكه شخص واحد ويديره بنفسه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشركة المساهمة"
+      },
+      {
+        "id": "b",
+        "text": "شركة التضامن"
+      },
+      {
+        "id": "c",
+        "text": "التعاونية"
+      },
+      {
+        "id": "d",
+        "text": "المؤسسة الفردية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المؤسسة الفردية ملك لشخص واحد ومسؤوليته كاملة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0186",
+    "category_id": "business",
+    "subcategory_id": "retail",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من المتاجر يبيع السلع مباشرة إلى المستهلك النهائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المصنع"
+      },
+      {
+        "id": "b",
+        "text": "الموزع"
+      },
+      {
+        "id": "c",
+        "text": "متجر التجزئة"
+      },
+      {
+        "id": "d",
+        "text": "تاجر الجملة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التجزئة تبيع بكميات صغيرة للمستهلك النهائي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "retail"
+    ]
+  },
+  {
+    "id": "business_0187",
+    "category_id": "business",
+    "subcategory_id": "accounting",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم السجل الذي تُدوّن فيه كل معاملات الشركة المالية يومًا بيوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دفتر اليومية"
+      },
+      {
+        "id": "b",
+        "text": "الفاتورة"
+      },
+      {
+        "id": "c",
+        "text": "كشف الحساب"
+      },
+      {
+        "id": "d",
+        "text": "الميزانية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "دفتر اليومية يسجل القيود بترتيب تواريخها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "business_0188",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البطاقة التي تحمل رصيدًا مسبقًا ويمكن إهداؤها للشراء من متجر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بطاقة العضوية"
+      },
+      {
+        "id": "b",
+        "text": "بطاقة الائتمان"
+      },
+      {
+        "id": "c",
+        "text": "بطاقة الصراف"
+      },
+      {
+        "id": "d",
+        "text": "بطاقة الهدايا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بطاقة الهدايا مشحونة برصيد يُستهلك عند الشراء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0189",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الخصم الذي يُمنح للعميل إذا دفع الثمن نقدًا فورًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخصم الموسمي"
+      },
+      {
+        "id": "b",
+        "text": "الخصم النقدي"
+      },
+      {
+        "id": "c",
+        "text": "خصم الوفاء"
+      },
+      {
+        "id": "d",
+        "text": "خصم الكمية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الخصم النقدي مقابل السداد الفوري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0190",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المبلغ الذي تخصصه الشركة من ميزانيتها للدعاية والإعلان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ميزانية التدريب"
+      },
+      {
+        "id": "b",
+        "text": "ميزانية الرواتب"
+      },
+      {
+        "id": "c",
+        "text": "ميزانية التسويق"
+      },
+      {
+        "id": "d",
+        "text": "ميزانية الصيانة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ميزانية التسويق تغطي الحملات الإعلانية والترويج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0191",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البيان الذي يحدد بلد تصنيع السلعة ويوضع على عبوتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تاريخ الصلاحية"
+      },
+      {
+        "id": "b",
+        "text": "بلد المنشأ"
+      },
+      {
+        "id": "c",
+        "text": "الوزن الصافي"
+      },
+      {
+        "id": "d",
+        "text": "السعر المقترح"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "بلد المنشأ يبين مكان التصنيع ويُطلب جمركيًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0192",
+    "category_id": "business",
+    "subcategory_id": "accounting",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الموظف الذي يدير الحسابات والقيود المالية في الشركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أمين المخزن"
+      },
+      {
+        "id": "b",
+        "text": "المهندس"
+      },
+      {
+        "id": "c",
+        "text": "المحاسب"
+      },
+      {
+        "id": "d",
+        "text": "المسوّق"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المحاسب يمسك الدفاتر ويعد القوائم المالية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "business_0193",
+    "category_id": "business",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المستند الذي يوقعه الطرفان لتنظيم التزاماتهما في صفقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكتالوج"
+      },
+      {
+        "id": "b",
+        "text": "الإعلان"
+      },
+      {
+        "id": "c",
+        "text": "الإيصال"
+      },
+      {
+        "id": "d",
+        "text": "العقد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العقد يحدد الحقوق والالتزامات ويُلزم الطرفين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "business_0194",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم التاجر الذي يشتري البضائع بكميات كبيرة ويبيعها للمحلات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المستهلك النهائي"
+      },
+      {
+        "id": "b",
+        "text": "تاجر الجملة"
+      },
+      {
+        "id": "c",
+        "text": "بائع التجزئة"
+      },
+      {
+        "id": "d",
+        "text": "المندوب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تاجر الجملة يشتري بالكميات ويوزع على المحلات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0195",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشخص الذي يضمن سداد قرض آخر أمام البنك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشريك"
+      },
+      {
+        "id": "b",
+        "text": "الكفيل"
+      },
+      {
+        "id": "c",
+        "text": "المحاسب"
+      },
+      {
+        "id": "d",
+        "text": "المراجع"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكفيل يلتزم بالسداد إذا تعثر المقترض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0196",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الورقة التي ترافق الشحنة وتوضح محتواها ووجهتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شهادة المنشأ"
+      },
+      {
+        "id": "b",
+        "text": "الفاتورة الضريبية"
+      },
+      {
+        "id": "c",
+        "text": "إيصال الدفع"
+      },
+      {
+        "id": "d",
+        "text": "بوليصة الشحن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بوليصة الشحن مستند النقل الذي يصف الشحنة ووجهتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0197",
+    "category_id": "business",
+    "subcategory_id": "retail",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أين تُحفظ البضائع قبل نقلها إلى المتاجر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعرض"
+      },
+      {
+        "id": "b",
+        "text": "المصنع"
+      },
+      {
+        "id": "c",
+        "text": "المكتب"
+      },
+      {
+        "id": "d",
+        "text": "المخزن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المخزن يحفظ البضائع حتى تُطلب أو تُعرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "retail"
+    ]
+  },
+  {
+    "id": "business_0198",
+    "category_id": "business",
+    "subcategory_id": "work",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القسم الذي يتلقى شكاوى العملاء ويحلها في الشركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحسابات"
+      },
+      {
+        "id": "b",
+        "text": "المشتريات"
+      },
+      {
+        "id": "c",
+        "text": "الموارد البشرية"
+      },
+      {
+        "id": "d",
+        "text": "خدمة العملاء"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "خدمة العملاء تتعامل مع الاستفسارات والشكاوى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "business_0199",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا ندفع لشركة النقل مقابل تحريك الشحنة من ميناء إلى آخر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أجرة الشحن"
+      },
+      {
+        "id": "b",
+        "text": "الفائدة"
+      },
+      {
+        "id": "c",
+        "text": "العمولة"
+      },
+      {
+        "id": "d",
+        "text": "الضريبة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أجرة الشحن مقابل نقل البضاعة من مكان لآخر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0200",
+    "category_id": "business",
+    "subcategory_id": "tax",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الرقم الذي تُسجل به الشركة لدى مصلحة الضرائب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رقم الهاتف"
+      },
+      {
+        "id": "b",
+        "text": "الرقم القومي"
+      },
+      {
+        "id": "c",
+        "text": "رقم الحساب البنكي"
+      },
+      {
+        "id": "d",
+        "text": "الرقم الضريبي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرقم الضريبي معرف الشركة أمام مصلحة الضرائب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tax"
+    ]
+  },
+  {
+    "id": "business_0201",
+    "category_id": "business",
+    "subcategory_id": "hr",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البند في عقد العمل الذي يمنع الموظف من العمل لدى منافس بعد تركه الشركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بند المكافأة"
+      },
+      {
+        "id": "b",
+        "text": "بند السرية"
+      },
+      {
+        "id": "c",
+        "text": "بند عدم المنافسة"
+      },
+      {
+        "id": "d",
+        "text": "بند الإجازة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بند عدم المنافسة يقيد انتقال الموظف إلى منافس لفترة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hr"
+    ]
+  },
+  {
+    "id": "business_0202",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مالك تطبيق إنستغرام بعد استحواذ 2012؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مايكروسوفت"
+      },
+      {
+        "id": "b",
+        "text": "جوجل"
+      },
+      {
+        "id": "c",
+        "text": "تويتر"
+      },
+      {
+        "id": "d",
+        "text": "ميتا (فيسبوك)"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اشترت فيسبوك إنستغرام عام 2012 وأصبحت لاحقًا شركة ميتا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0203",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أكبر شركة أوروبية لصناعة الطائرات المدنية ومنافسة بوينغ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بومباردييه"
+      },
+      {
+        "id": "b",
+        "text": "إمبراير"
+      },
+      {
+        "id": "c",
+        "text": "داسو"
+      },
+      {
+        "id": "d",
+        "text": "إيرباص"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "إيرباص الأوروبية تنافس بوينغ الأمريكية في الطائرات المدنية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0204",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي شركة يابانية طوّرت جهاز بلايستيشن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "باناسونيك"
+      },
+      {
+        "id": "b",
+        "text": "نينتندو"
+      },
+      {
+        "id": "c",
+        "text": "سوني"
+      },
+      {
+        "id": "d",
+        "text": "سيجا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سوني أطلقت بلايستيشن عام 1994.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0205",
+    "category_id": "business",
+    "subcategory_id": "retail",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أكبر سلسلة تجزئة في العالم ومقرها ولاية أركنساس الأمريكية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كارفور"
+      },
+      {
+        "id": "b",
+        "text": "كوستكو"
+      },
+      {
+        "id": "c",
+        "text": "تارجت"
+      },
+      {
+        "id": "d",
+        "text": "وول مارت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "وول مارت تأسست في أركنساس وتُعد الأكبر عالميًا بالإيرادات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "retail"
+    ]
+  },
+  {
+    "id": "business_0206",
+    "category_id": "business",
+    "subcategory_id": "brands",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من أسس شركة أديداس الألمانية للأحذية الرياضية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هنري فورد"
+      },
+      {
+        "id": "b",
+        "text": "فيل نايت"
+      },
+      {
+        "id": "c",
+        "text": "أدولف داسلر"
+      },
+      {
+        "id": "d",
+        "text": "رودولف داسلر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أدولف داسلر أسس أديداس، وأخوه رودولف أسس بوما.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "brands"
+    ]
+  },
+  {
+    "id": "business_0207",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي اسم بدأ محرك بحث جوجل قبل تغييره إلى جوجل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إنك تايم"
+      },
+      {
+        "id": "b",
+        "text": "باك رَب"
+      },
+      {
+        "id": "c",
+        "text": "ألتافيستا"
+      },
+      {
+        "id": "d",
+        "text": "ويب كرولر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "بدأ المشروع باسم باك رَب قبل اختيار اسم جوجل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0208",
+    "category_id": "business",
+    "subcategory_id": "markets",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البورصة الرئيسية في بريطانيا ومقرها لندن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بورصة لندن"
+      },
+      {
+        "id": "b",
+        "text": "بورصة طوكيو"
+      },
+      {
+        "id": "c",
+        "text": "بورصة نيويورك"
+      },
+      {
+        "id": "d",
+        "text": "يورونكست"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بورصة لندن أكبر سوق للأسهم في بريطانيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "markets"
+    ]
+  },
+  {
+    "id": "business_0209",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المنظمة التي تضم دولًا مصدرة للنفط ومقرها فيينا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاتحاد الأوروبي"
+      },
+      {
+        "id": "b",
+        "text": "صندوق النقد الدولي"
+      },
+      {
+        "id": "c",
+        "text": "منظمة التجارة العالمية"
+      },
+      {
+        "id": "d",
+        "text": "أوبك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أوبك تنسق سياسات إنتاج النفط بين الدول الأعضاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0210",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي مدينة ألمانية يقع مقر البنك المركزي الأوروبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرانكفورت"
+      },
+      {
+        "id": "b",
+        "text": "برلين"
+      },
+      {
+        "id": "c",
+        "text": "ميونخ"
+      },
+      {
+        "id": "d",
+        "text": "هامبورغ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مقر البنك المركزي الأوروبي في فرانكفورت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0211",
+    "category_id": "business",
+    "subcategory_id": "crypto",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم ثاني أكبر عملة رقمية من حيث القيمة السوقية بعد بيتكوين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريبل"
+      },
+      {
+        "id": "b",
+        "text": "لايتكوين"
+      },
+      {
+        "id": "c",
+        "text": "إيثيريوم"
+      },
+      {
+        "id": "d",
+        "text": "دوجكوين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "إيثيريوم الثانية سوقيًا بعد بيتكوين وتدعم العقود الذكية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "business_0212",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي شركة اشترت سلسلة هول فودز عام 2017؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أمازون"
+      },
+      {
+        "id": "b",
+        "text": "وول مارت"
+      },
+      {
+        "id": "c",
+        "text": "كروجر"
+      },
+      {
+        "id": "d",
+        "text": "كوستكو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أمازون اشترت هول فودز عام 2017 مقابل نحو 13.7 مليار دولار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0213",
+    "category_id": "business",
+    "subcategory_id": "retail",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المجموعة اليابانية التي تملك حقوق متاجر سفن إليفن عالميًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سوني"
+      },
+      {
+        "id": "b",
+        "text": "نيسان"
+      },
+      {
+        "id": "c",
+        "text": "تويوتا"
+      },
+      {
+        "id": "d",
+        "text": "سفن آند آي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سفن آند آي هولدينغز تملك سفن إليفن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "retail"
+    ]
+  },
+  {
+    "id": "business_0214",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من ينتج أكبر كمية من حبوب البن سنويًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إثيوبيا"
+      },
+      {
+        "id": "b",
+        "text": "فيتنام"
+      },
+      {
+        "id": "c",
+        "text": "البرازيل"
+      },
+      {
+        "id": "d",
+        "text": "كولومبيا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البرازيل أكبر منتج للبن منذ عقود.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0215",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "مرسيدس بنز علامة تابعة لأي مجموعة ألمانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بورشه"
+      },
+      {
+        "id": "b",
+        "text": "بي إم دبليو"
+      },
+      {
+        "id": "c",
+        "text": "مجموعة مرسيدس بنز"
+      },
+      {
+        "id": "d",
+        "text": "أودي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مجموعة مرسيدس بنز هي الشركة الأم للعلامة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0216",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مصرف يتصدر العالم بحجم الأصول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جي بي مورغان"
+      },
+      {
+        "id": "b",
+        "text": "البنك الصناعي والتجاري الصيني"
+      },
+      {
+        "id": "c",
+        "text": "إتش إس بي سي"
+      },
+      {
+        "id": "d",
+        "text": "بنك أوف أمريكا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البنك الصناعي والتجاري الصيني يتصدر البنوك بحجم الأصول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0217",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم شركة الطاقة البريطانية التي كانت تُعرف سابقًا باسم رويال داتش شل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إكسون موبيل"
+      },
+      {
+        "id": "b",
+        "text": "توتال"
+      },
+      {
+        "id": "c",
+        "text": "شل"
+      },
+      {
+        "id": "d",
+        "text": "بي بي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "رويال داتش شل اختصرت اسمها إلى شل عام 2022.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0218",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشركة التي أسسها ستيف جوبز بعد خروجه من آبل واشترتها آبل لاحقًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بيكسار"
+      },
+      {
+        "id": "b",
+        "text": "أدوبي"
+      },
+      {
+        "id": "c",
+        "text": "سيسكو"
+      },
+      {
+        "id": "d",
+        "text": "نكست"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أسس جوبز نكست عام 1985 واشترتها آبل عام 1996.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0219",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي شركة طوّرت أول معالج دقيق تجاري عام 1971؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آي بي إم"
+      },
+      {
+        "id": "b",
+        "text": "إنتل"
+      },
+      {
+        "id": "c",
+        "text": "تكساس إنسترومنتس"
+      },
+      {
+        "id": "d",
+        "text": "موتورولا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إنتل أطلقت معالج 4004 عام 1971.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0220",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي شركة استحوذت على لينكدإن عام 2016؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوراكل"
+      },
+      {
+        "id": "b",
+        "text": "جوجل"
+      },
+      {
+        "id": "c",
+        "text": "سيلزفورس"
+      },
+      {
+        "id": "d",
+        "text": "مايكروسوفت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مايكروسوفت اشترت لينكدإن مقابل 26.2 مليار دولار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0221",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول بطاقة ائتمان أُصدرت عام 1950 في نيويورك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيزا"
+      },
+      {
+        "id": "b",
+        "text": "دينرز كلوب"
+      },
+      {
+        "id": "c",
+        "text": "أمريكان إكسبريس"
+      },
+      {
+        "id": "d",
+        "text": "ماستركارد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "دينرز كلوب أطلقت أول بطاقة ائتمان متعددة الاستخدام عام 1950.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0222",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أكبر صندوق ثروة سيادي في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صندوق النرويج"
+      },
+      {
+        "id": "b",
+        "text": "صندوق أبوظبي للاستثمار"
+      },
+      {
+        "id": "c",
+        "text": "جهاز قطر للاستثمار"
+      },
+      {
+        "id": "d",
+        "text": "صندوق الكويت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صندوق التقاعد الحكومي النرويجي أكبر صندوق سيادي عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0223",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم اتفاقية التجارة التي حلت محل نافتا عام 2020؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "منطقة التجارة الحرة الأفريقية"
+      },
+      {
+        "id": "b",
+        "text": "اتفاقية ميركوسور"
+      },
+      {
+        "id": "c",
+        "text": "اتفاقية الشراكة عبر المحيط الهادئ"
+      },
+      {
+        "id": "d",
+        "text": "اتفاقية الولايات المتحدة والمكسيك وكندا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اتفاقية USMCA حلت محل نافتا في يوليو 2020.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0224",
+    "category_id": "business",
+    "subcategory_id": "retail",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي سلسلة تجزئة أمريكية تعتمد على عضوية سنوية وعلامتها الخاصة كيركلاند؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تارجت"
+      },
+      {
+        "id": "b",
+        "text": "سامز كلوب"
+      },
+      {
+        "id": "c",
+        "text": "كوستكو"
+      },
+      {
+        "id": "d",
+        "text": "وول مارت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كوستكو تبيع بأسعار الجملة لأعضاء مقابل رسم سنوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "retail"
+    ]
+  },
+  {
+    "id": "business_0225",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشركة الكندية التي طوّرت هواتف بلاك بيري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريسيرش إن موشن"
+      },
+      {
+        "id": "b",
+        "text": "إريكسون"
+      },
+      {
+        "id": "c",
+        "text": "موتورولا"
+      },
+      {
+        "id": "d",
+        "text": "نوكيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ريسيرش إن موشن الكندية طوّرت بلاك بيري ثم غيّرت اسمها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0226",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي دولة لديها أكبر احتياطي من النقد الأجنبي في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السعودية"
+      },
+      {
+        "id": "b",
+        "text": "اليابان"
+      },
+      {
+        "id": "c",
+        "text": "سويسرا"
+      },
+      {
+        "id": "d",
+        "text": "الصين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الصين تتصدر العالم في احتياطي النقد الأجنبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0227",
+    "category_id": "business",
+    "subcategory_id": "markets",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم البورصة الأمريكية التي تأسست عام 1971 وتعمل إلكترونيًا بالكامل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ناسداك"
+      },
+      {
+        "id": "b",
+        "text": "البورصة الأمريكية"
+      },
+      {
+        "id": "c",
+        "text": "بورصة شيكاغو"
+      },
+      {
+        "id": "d",
+        "text": "بورصة نيويورك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ناسداك بدأت كأول سوق إلكتروني بالكامل عام 1971.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "markets"
+    ]
+  },
+  {
+    "id": "business_0228",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي شركة أتمّت شراء أكتفيجن بليزارد عام 2023؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مايكروسوفت"
+      },
+      {
+        "id": "b",
+        "text": "إلكترونيك آرتس"
+      },
+      {
+        "id": "c",
+        "text": "سوني"
+      },
+      {
+        "id": "d",
+        "text": "تينسنت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مايكروسوفت أكملت صفقة أكتفيجن بنحو 69 مليار دولار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0229",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أكبر شركة لإدارة الأصول في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيديليتي"
+      },
+      {
+        "id": "b",
+        "text": "ستيت ستريت"
+      },
+      {
+        "id": "c",
+        "text": "فانغارد"
+      },
+      {
+        "id": "d",
+        "text": "بلاك روك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بلاك روك تدير أكبر حجم أصول في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0230",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشركة الصينية المالكة لتطبيق تيك توك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بايت دانس"
+      },
+      {
+        "id": "b",
+        "text": "علي بابا"
+      },
+      {
+        "id": "c",
+        "text": "بايدو"
+      },
+      {
+        "id": "d",
+        "text": "تينسنت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بايت دانس تملك تيك توك ودوين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0231",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشبكة الدولية لنقل الرسائل المالية بين البنوك ومقرها بلجيكا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيزا"
+      },
+      {
+        "id": "b",
+        "text": "تشيبس"
+      },
+      {
+        "id": "c",
+        "text": "سويفت"
+      },
+      {
+        "id": "d",
+        "text": "يوروكليير"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سويفت شبكة رسائل بين البنوك ومقرها بروكسل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
   }
 ]

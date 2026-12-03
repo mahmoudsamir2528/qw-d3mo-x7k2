@@ -42598,5 +42598,605 @@
       "d": "Damascening"
     },
     "explanation": "Sunken relief incises outlines below the flat surface."
+  },
+  {
+    "id": "business_0182",
+    "language": "en",
+    "question": "What is moving money from your account to another person's account through a bank called?",
+    "options": {
+      "a": "Bank transfer",
+      "b": "Withdrawal",
+      "c": "Deposit",
+      "d": "Cheque"
+    },
+    "explanation": "A bank transfer moves money between accounts without cash."
+  },
+  {
+    "id": "business_0183",
+    "language": "en",
+    "question": "What is a loan on which no interest is charged called?",
+    "options": {
+      "a": "An overdraft",
+      "b": "A credit facility",
+      "c": "An interest-free loan",
+      "d": "An interest-bearing loan"
+    },
+    "explanation": "An interest-free loan returns only the principal."
+  },
+  {
+    "id": "business_0184",
+    "language": "en",
+    "question": "What document does the state issue to authorise running a business?",
+    "options": {
+      "a": "Tax invoice",
+      "b": "Commercial register",
+      "c": "Lease contract",
+      "d": "Birth certificate"
+    },
+    "explanation": "A commercial register records the business legally."
+  },
+  {
+    "id": "business_0185",
+    "language": "en",
+    "question": "What is a small business owned and run by one person called?",
+    "options": {
+      "a": "Joint-stock company",
+      "b": "General partnership",
+      "c": "Cooperative",
+      "d": "Sole proprietorship"
+    },
+    "explanation": "A sole proprietorship is owned and run by one person."
+  },
+  {
+    "id": "business_0186",
+    "language": "en",
+    "question": "Which kind of shop sells goods directly to the final consumer?",
+    "options": {
+      "a": "Factory",
+      "b": "Distributor",
+      "c": "Retail store",
+      "d": "Wholesaler"
+    },
+    "explanation": "Retail sells in small quantities to end consumers."
+  },
+  {
+    "id": "business_0187",
+    "language": "en",
+    "question": "What is the record where a company logs its financial transactions day by day?",
+    "options": {
+      "a": "Journal",
+      "b": "Invoice",
+      "c": "Bank statement",
+      "d": "Balance sheet"
+    },
+    "explanation": "A journal records entries in date order."
+  },
+  {
+    "id": "business_0188",
+    "language": "en",
+    "question": "What card carries a prepaid balance and can be given as a gift for a shop?",
+    "options": {
+      "a": "Membership card",
+      "b": "Credit card",
+      "c": "Debit card",
+      "d": "Gift card"
+    },
+    "explanation": "A gift card holds a prepaid balance."
+  },
+  {
+    "id": "business_0189",
+    "language": "en",
+    "question": "What discount is given when a customer pays cash immediately?",
+    "options": {
+      "a": "Seasonal discount",
+      "b": "Cash discount",
+      "c": "Loyalty discount",
+      "d": "Volume discount"
+    },
+    "explanation": "A cash discount rewards immediate payment."
+  },
+  {
+    "id": "business_0190",
+    "language": "en",
+    "question": "What is the money a company sets aside for advertising and promotion called?",
+    "options": {
+      "a": "Training budget",
+      "b": "Payroll budget",
+      "c": "Marketing budget",
+      "d": "Maintenance budget"
+    },
+    "explanation": "A marketing budget funds campaigns and promotion."
+  },
+  {
+    "id": "business_0191",
+    "language": "en",
+    "question": "What label states the country where a product was made?",
+    "options": {
+      "a": "Best-before date",
+      "b": "Country of origin",
+      "c": "Net weight",
+      "d": "Suggested price"
+    },
+    "explanation": "The country of origin shows where goods were made."
+  },
+  {
+    "id": "business_0192",
+    "language": "en",
+    "question": "Who keeps the books and financial records in a company?",
+    "options": {
+      "a": "Storekeeper",
+      "b": "Engineer",
+      "c": "Accountant",
+      "d": "Marketer"
+    },
+    "explanation": "An accountant keeps the books and prepares statements."
+  },
+  {
+    "id": "business_0193",
+    "language": "en",
+    "question": "What document do two parties sign to set out their obligations in a deal?",
+    "options": {
+      "a": "Catalogue",
+      "b": "Advertisement",
+      "c": "Receipt",
+      "d": "Contract"
+    },
+    "explanation": "A contract binds both parties to stated obligations."
+  },
+  {
+    "id": "business_0194",
+    "language": "en",
+    "question": "Who buys goods in bulk and sells them on to shops?",
+    "options": {
+      "a": "End consumer",
+      "b": "Wholesaler",
+      "c": "Retailer",
+      "d": "Sales agent"
+    },
+    "explanation": "A wholesaler buys in bulk and supplies shops."
+  },
+  {
+    "id": "business_0195",
+    "language": "en",
+    "question": "Who guarantees repayment of someone else's loan to a bank?",
+    "options": {
+      "a": "Partner",
+      "b": "Guarantor",
+      "c": "Accountant",
+      "d": "Auditor"
+    },
+    "explanation": "A guarantor repays if the borrower defaults."
+  },
+  {
+    "id": "business_0196",
+    "language": "en",
+    "question": "What document travels with a shipment and states its contents and destination?",
+    "options": {
+      "a": "Certificate of origin",
+      "b": "Tax invoice",
+      "c": "Payment receipt",
+      "d": "Bill of lading"
+    },
+    "explanation": "A bill of lading describes the shipment and its destination."
+  },
+  {
+    "id": "business_0197",
+    "language": "en",
+    "question": "What is the place where goods are stored before sale called?",
+    "options": {
+      "a": "Showroom",
+      "b": "Factory",
+      "c": "Office",
+      "d": "Warehouse"
+    },
+    "explanation": "A warehouse holds goods until they are sold."
+  },
+  {
+    "id": "business_0198",
+    "language": "en",
+    "question": "Which department handles and resolves customer complaints?",
+    "options": {
+      "a": "Accounts",
+      "b": "Purchasing",
+      "c": "Human resources",
+      "d": "Customer service"
+    },
+    "explanation": "Customer service handles queries and complaints."
+  },
+  {
+    "id": "business_0199",
+    "language": "en",
+    "question": "What is the amount paid to a carrier to move goods called?",
+    "options": {
+      "a": "Freight charge",
+      "b": "Interest",
+      "c": "Commission",
+      "d": "Tax"
+    },
+    "explanation": "A freight charge pays for moving goods."
+  },
+  {
+    "id": "business_0200",
+    "language": "en",
+    "question": "What is the number a company is registered under with the tax authority called?",
+    "options": {
+      "a": "Phone number",
+      "b": "National ID",
+      "c": "Bank account number",
+      "d": "Tax number"
+    },
+    "explanation": "A tax number identifies the company to the tax office."
+  },
+  {
+    "id": "business_0201",
+    "language": "en",
+    "question": "Which contract clause stops an employee joining a competitor after leaving?",
+    "options": {
+      "a": "Bonus clause",
+      "b": "Confidentiality clause",
+      "c": "Non-compete clause",
+      "d": "Leave clause"
+    },
+    "explanation": "A non-compete clause restricts joining a rival for a period."
+  },
+  {
+    "id": "business_0202",
+    "language": "en",
+    "question": "Who owns Instagram after the 2012 acquisition?",
+    "options": {
+      "a": "Microsoft",
+      "b": "Google",
+      "c": "Twitter",
+      "d": "Meta (Facebook)"
+    },
+    "explanation": "Facebook bought Instagram in 2012 and later became Meta."
+  },
+  {
+    "id": "business_0203",
+    "language": "en",
+    "question": "What is Europe's largest civil aircraft maker and Boeing's rival?",
+    "options": {
+      "a": "Bombardier",
+      "b": "Embraer",
+      "c": "Dassault",
+      "d": "Airbus"
+    },
+    "explanation": "Airbus is Boeing's European rival in civil aircraft."
+  },
+  {
+    "id": "business_0204",
+    "language": "en",
+    "question": "Which Japanese company developed the PlayStation console?",
+    "options": {
+      "a": "Panasonic",
+      "b": "Nintendo",
+      "c": "Sony",
+      "d": "Sega"
+    },
+    "explanation": "Sony launched the PlayStation in 1994."
+  },
+  {
+    "id": "business_0205",
+    "language": "en",
+    "question": "Which retail chain is the world's largest and is based in Arkansas?",
+    "options": {
+      "a": "Carrefour",
+      "b": "Costco",
+      "c": "Target",
+      "d": "Walmart"
+    },
+    "explanation": "Walmart is based in Arkansas and leads retail by revenue."
+  },
+  {
+    "id": "business_0206",
+    "language": "en",
+    "question": "Who founded the German sportswear company Adidas?",
+    "options": {
+      "a": "Henry Ford",
+      "b": "Phil Knight",
+      "c": "Adolf Dassler",
+      "d": "Rudolf Dassler"
+    },
+    "explanation": "Adolf Dassler founded Adidas; his brother Rudolf founded Puma."
+  },
+  {
+    "id": "business_0207",
+    "language": "en",
+    "question": "What was the Google search engine called before it took that name?",
+    "options": {
+      "a": "Inktomi",
+      "b": "BackRub",
+      "c": "AltaVista",
+      "d": "WebCrawler"
+    },
+    "explanation": "The project started as BackRub before being named Google."
+  },
+  {
+    "id": "business_0208",
+    "language": "en",
+    "question": "What is the main UK stock exchange, based in London?",
+    "options": {
+      "a": "London Stock Exchange",
+      "b": "Tokyo Stock Exchange",
+      "c": "New York Stock Exchange",
+      "d": "Euronext"
+    },
+    "explanation": "The London Stock Exchange is the UK's main market."
+  },
+  {
+    "id": "business_0209",
+    "language": "en",
+    "question": "Which organisation of oil-exporting countries is based in Vienna?",
+    "options": {
+      "a": "European Union",
+      "b": "International Monetary Fund",
+      "c": "World Trade Organization",
+      "d": "OPEC"
+    },
+    "explanation": "OPEC coordinates oil output among members."
+  },
+  {
+    "id": "business_0210",
+    "language": "en",
+    "question": "In which German city is the European Central Bank headquartered?",
+    "options": {
+      "a": "Frankfurt",
+      "b": "Berlin",
+      "c": "Munich",
+      "d": "Hamburg"
+    },
+    "explanation": "The ECB is headquartered in Frankfurt."
+  },
+  {
+    "id": "business_0211",
+    "language": "en",
+    "question": "Which cryptocurrency ranks second by market value after Bitcoin?",
+    "options": {
+      "a": "Ripple",
+      "b": "Litecoin",
+      "c": "Ethereum",
+      "d": "Dogecoin"
+    },
+    "explanation": "Ethereum is second to Bitcoin and supports smart contracts."
+  },
+  {
+    "id": "business_0212",
+    "language": "en",
+    "question": "Which company bought the Whole Foods chain in 2017?",
+    "options": {
+      "a": "Amazon",
+      "b": "Walmart",
+      "c": "Kroger",
+      "d": "Costco"
+    },
+    "explanation": "Amazon bought Whole Foods in 2017 for about 13.7 billion dollars."
+  },
+  {
+    "id": "business_0213",
+    "language": "en",
+    "question": "Which Japanese group holds the rights to 7-Eleven stores worldwide?",
+    "options": {
+      "a": "Sony",
+      "b": "Nissan",
+      "c": "Toyota",
+      "d": "Seven and i Holdings"
+    },
+    "explanation": "Seven and i Holdings owns 7-Eleven."
+  },
+  {
+    "id": "business_0214",
+    "language": "en",
+    "question": "Which country is the world's largest coffee producer?",
+    "options": {
+      "a": "Ethiopia",
+      "b": "Vietnam",
+      "c": "Brazil",
+      "d": "Colombia"
+    },
+    "explanation": "Brazil has led coffee production for decades."
+  },
+  {
+    "id": "business_0215",
+    "language": "en",
+    "question": "Which German company makes Mercedes-Benz cars?",
+    "options": {
+      "a": "Porsche",
+      "b": "BMW",
+      "c": "Mercedes-Benz Group",
+      "d": "Audi"
+    },
+    "explanation": "Mercedes-Benz Group is the brand's parent company."
+  },
+  {
+    "id": "business_0216",
+    "language": "en",
+    "question": "Which bank is the world's largest by assets?",
+    "options": {
+      "a": "JPMorgan Chase",
+      "b": "Industrial and Commercial Bank of China",
+      "c": "HSBC",
+      "d": "Bank of America"
+    },
+    "explanation": "ICBC leads global banks by assets."
+  },
+  {
+    "id": "business_0217",
+    "language": "en",
+    "question": "Which British energy company was formerly known as Royal Dutch Shell?",
+    "options": {
+      "a": "ExxonMobil",
+      "b": "Total",
+      "c": "Shell",
+      "d": "BP"
+    },
+    "explanation": "Royal Dutch Shell shortened its name to Shell in 2022."
+  },
+  {
+    "id": "business_0218",
+    "language": "en",
+    "question": "What company did Steve Jobs found after leaving Apple, later bought by Apple?",
+    "options": {
+      "a": "Pixar",
+      "b": "Adobe",
+      "c": "Cisco",
+      "d": "NeXT"
+    },
+    "explanation": "Jobs founded NeXT in 1985; Apple bought it in 1996."
+  },
+  {
+    "id": "business_0219",
+    "language": "en",
+    "question": "Which company made the first commercial microprocessor in 1971?",
+    "options": {
+      "a": "IBM",
+      "b": "Intel",
+      "c": "Texas Instruments",
+      "d": "Motorola"
+    },
+    "explanation": "Intel released the 4004 microprocessor in 1971."
+  },
+  {
+    "id": "business_0220",
+    "language": "en",
+    "question": "Which company acquired LinkedIn in 2016?",
+    "options": {
+      "a": "Oracle",
+      "b": "Google",
+      "c": "Salesforce",
+      "d": "Microsoft"
+    },
+    "explanation": "Microsoft bought LinkedIn for 26.2 billion dollars."
+  },
+  {
+    "id": "business_0221",
+    "language": "en",
+    "question": "What was the first credit card, issued in New York in 1950?",
+    "options": {
+      "a": "Visa",
+      "b": "Diners Club",
+      "c": "American Express",
+      "d": "Mastercard"
+    },
+    "explanation": "Diners Club issued the first multi-use credit card in 1950."
+  },
+  {
+    "id": "business_0222",
+    "language": "en",
+    "question": "What is the world's largest sovereign wealth fund?",
+    "options": {
+      "a": "Norway's fund",
+      "b": "Abu Dhabi Investment Authority",
+      "c": "Qatar Investment Authority",
+      "d": "Kuwait Investment Authority"
+    },
+    "explanation": "Norway's government pension fund is the largest sovereign fund."
+  },
+  {
+    "id": "business_0223",
+    "language": "en",
+    "question": "Which trade deal replaced NAFTA in 2020?",
+    "options": {
+      "a": "African Continental Free Trade Area",
+      "b": "Mercosur",
+      "c": "Trans-Pacific Partnership",
+      "d": "US-Mexico-Canada Agreement"
+    },
+    "explanation": "The USMCA replaced NAFTA in July 2020."
+  },
+  {
+    "id": "business_0224",
+    "language": "en",
+    "question": "Which US retailer runs on annual membership and sells its own Kirkland brand?",
+    "options": {
+      "a": "Target",
+      "b": "Sam's Club",
+      "c": "Costco",
+      "d": "Walmart"
+    },
+    "explanation": "Costco sells in bulk to paying members under its Kirkland brand."
+  },
+  {
+    "id": "business_0225",
+    "language": "en",
+    "question": "Which Canadian company developed BlackBerry phones?",
+    "options": {
+      "a": "Research In Motion",
+      "b": "Ericsson",
+      "c": "Motorola",
+      "d": "Nokia"
+    },
+    "explanation": "Research In Motion built BlackBerry and later renamed itself."
+  },
+  {
+    "id": "business_0226",
+    "language": "en",
+    "question": "Which country holds the world's largest foreign exchange reserves?",
+    "options": {
+      "a": "Saudi Arabia",
+      "b": "Japan",
+      "c": "Switzerland",
+      "d": "China"
+    },
+    "explanation": "China holds the largest foreign exchange reserves."
+  },
+  {
+    "id": "business_0227",
+    "language": "en",
+    "question": "Which US exchange was founded in 1971 and runs entirely electronically?",
+    "options": {
+      "a": "Nasdaq",
+      "b": "American Stock Exchange",
+      "c": "Chicago Stock Exchange",
+      "d": "New York Stock Exchange"
+    },
+    "explanation": "Nasdaq began as a fully electronic market in 1971."
+  },
+  {
+    "id": "business_0228",
+    "language": "en",
+    "question": "Which company completed its purchase of Activision Blizzard in 2023?",
+    "options": {
+      "a": "Microsoft",
+      "b": "Electronic Arts",
+      "c": "Sony",
+      "d": "Tencent"
+    },
+    "explanation": "Microsoft closed the Activision deal at about 69 billion dollars."
+  },
+  {
+    "id": "business_0229",
+    "language": "en",
+    "question": "What is the world's largest asset management firm?",
+    "options": {
+      "a": "Fidelity",
+      "b": "State Street",
+      "c": "Vanguard",
+      "d": "BlackRock"
+    },
+    "explanation": "BlackRock manages the largest pool of assets globally."
+  },
+  {
+    "id": "business_0230",
+    "language": "en",
+    "question": "Which Chinese company owns TikTok?",
+    "options": {
+      "a": "ByteDance",
+      "b": "Alibaba",
+      "c": "Baidu",
+      "d": "Tencent"
+    },
+    "explanation": "ByteDance owns TikTok and Douyin."
+  },
+  {
+    "id": "business_0231",
+    "language": "en",
+    "question": "What is the international bank messaging network headquartered in Belgium?",
+    "options": {
+      "a": "Visa",
+      "b": "CHIPS",
+      "c": "SWIFT",
+      "d": "Euroclear"
+    },
+    "explanation": "SWIFT is a bank messaging network based in Brussels."
   }
 ]
