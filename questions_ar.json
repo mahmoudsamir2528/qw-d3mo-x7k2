@@ -102541,5 +102541,1755 @@
     "tags": [
       "numbers"
     ]
+  },
+  {
+    "id": "geography_0171",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة ماليزيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مانيلا"
+      },
+      {
+        "id": "b",
+        "text": "كوالالمبور"
+      },
+      {
+        "id": "c",
+        "text": "بانكوك"
+      },
+      {
+        "id": "d",
+        "text": "جاكرتا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "كوالالمبور عاصمة ماليزيا وأكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0172",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة الفلبين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مانيلا"
+      },
+      {
+        "id": "b",
+        "text": "سنغافورة"
+      },
+      {
+        "id": "c",
+        "text": "كوالالمبور"
+      },
+      {
+        "id": "d",
+        "text": "هانوي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مانيلا عاصمة الفلبين، وتقع على جزيرة لوزون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0173",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة فيتنام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بنوم بنه"
+      },
+      {
+        "id": "b",
+        "text": "هانوي"
+      },
+      {
+        "id": "c",
+        "text": "بانكوك"
+      },
+      {
+        "id": "d",
+        "text": "هو تشي منه"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "هانوي عاصمة فيتنام، أما هو تشي منه فهي أكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0174",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة تايلاند؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بانكوك"
+      },
+      {
+        "id": "b",
+        "text": "مانيلا"
+      },
+      {
+        "id": "c",
+        "text": "يانغون"
+      },
+      {
+        "id": "d",
+        "text": "هانوي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بانكوك عاصمة تايلاند وأكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0175",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة تشيلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سانتياغو"
+      },
+      {
+        "id": "b",
+        "text": "ليما"
+      },
+      {
+        "id": "c",
+        "text": "كاراكاس"
+      },
+      {
+        "id": "d",
+        "text": "بوغوتا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "سانتياغو عاصمة تشيلي وأكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0176",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة بيرو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ليما"
+      },
+      {
+        "id": "b",
+        "text": "سانتياغو"
+      },
+      {
+        "id": "c",
+        "text": "لاباز"
+      },
+      {
+        "id": "d",
+        "text": "كيتو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ليما عاصمة بيرو وتقع على ساحل المحيط الهادئ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0177",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة كولومبيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بوغوتا"
+      },
+      {
+        "id": "b",
+        "text": "كاراكاس"
+      },
+      {
+        "id": "c",
+        "text": "ليما"
+      },
+      {
+        "id": "d",
+        "text": "كيتو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "بوغوتا عاصمة كولومبيا وترتفع نحو 2600 متر عن سطح البحر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0178",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما عاصمة فنزويلا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كاراكاس"
+      },
+      {
+        "id": "b",
+        "text": "هافانا"
+      },
+      {
+        "id": "c",
+        "text": "بوغوتا"
+      },
+      {
+        "id": "d",
+        "text": "سانتو دومينغو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كاراكاس عاصمة فنزويلا وأكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0179",
+    "category_id": "geography",
+    "subcategory_id": "cities",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة أسترالية يزيد سكانها على خمسة ملايين وتضم دار الأوبرا الشهيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بيرث"
+      },
+      {
+        "id": "b",
+        "text": "كانبرا"
+      },
+      {
+        "id": "c",
+        "text": "سيدني"
+      },
+      {
+        "id": "d",
+        "text": "ملبورن"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سيدني أكبر مدن أستراليا، أما العاصمة فهي كانبرا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cities"
+    ]
+  },
+  {
+    "id": "geography_0180",
+    "category_id": "geography",
+    "subcategory_id": "cities",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة برازيلية تُعد الأكبر في البلاد وتقع في الجنوب الشرقي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سالفادور"
+      },
+      {
+        "id": "b",
+        "text": "برازيليا"
+      },
+      {
+        "id": "c",
+        "text": "ريو دي جانيرو"
+      },
+      {
+        "id": "d",
+        "text": "ساو باولو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ساو باولو أكبر مدن البرازيل، وعاصمتها برازيليا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cities"
+    ]
+  },
+  {
+    "id": "geography_0181",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بلد يتصدر قائمة دول العالم بعدد السكان اليوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إندونيسيا"
+      },
+      {
+        "id": "b",
+        "text": "الهند"
+      },
+      {
+        "id": "c",
+        "text": "الصين"
+      },
+      {
+        "id": "d",
+        "text": "الولايات المتحدة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تجاوزت الهند الصين في عدد السكان عام 2023 وأصبحت الأكثر سكانًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0182",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "الدولة الشمالية بين دول أمريكا الشمالية الثلاث الكبرى هي الأوسع مساحة؛ ما اسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غرينلاند"
+      },
+      {
+        "id": "b",
+        "text": "الولايات المتحدة"
+      },
+      {
+        "id": "c",
+        "text": "كندا"
+      },
+      {
+        "id": "d",
+        "text": "المكسيك"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "كندا أكبر دول أمريكا الشمالية مساحة، والثانية عالميًا بعد روسيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0183",
+    "category_id": "geography",
+    "subcategory_id": "continents",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "بعد أستراليا، ما القارة التالية في صغر المساحة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوروبا"
+      },
+      {
+        "id": "b",
+        "text": "أمريكا الجنوبية"
+      },
+      {
+        "id": "c",
+        "text": "أنتاركتيكا"
+      },
+      {
+        "id": "d",
+        "text": "أستراليا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بعد أستراليا تأتي أوروبا كأصغر قارة مساحة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "continents"
+    ]
+  },
+  {
+    "id": "geography_0184",
+    "category_id": "geography",
+    "subcategory_id": "oceans",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي محيط يقع بين إفريقيا وأستراليا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحيط الأطلسي"
+      },
+      {
+        "id": "b",
+        "text": "المحيط الهادئ"
+      },
+      {
+        "id": "c",
+        "text": "المحيط المتجمد الجنوبي"
+      },
+      {
+        "id": "d",
+        "text": "المحيط الهندي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المحيط الهندي يقع بين إفريقيا وآسيا وأستراليا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geography_0185",
+    "category_id": "geography",
+    "subcategory_id": "oceans",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي محيط تطل عليه البرازيل من جهة الشرق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحيط الهندي"
+      },
+      {
+        "id": "b",
+        "text": "المحيط الهادئ"
+      },
+      {
+        "id": "c",
+        "text": "المحيط الأطلسي"
+      },
+      {
+        "id": "d",
+        "text": "البحر الكاريبي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البرازيل تطل على المحيط الأطلسي بطول ساحل يقارب 7400 كيلومتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geography_0186",
+    "category_id": "geography",
+    "subcategory_id": "continents",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "العالم مقسم إلى كم قارة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خمس"
+      },
+      {
+        "id": "b",
+        "text": "ثماني"
+      },
+      {
+        "id": "c",
+        "text": "سبع"
+      },
+      {
+        "id": "d",
+        "text": "ست"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "القارات سبع: آسيا وإفريقيا وأوروبا وأمريكا الشمالية وأمريكا الجنوبية وأستراليا وأنتاركتيكا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "continents"
+    ]
+  },
+  {
+    "id": "geography_0187",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "بين الدول العربية، أيها يضم العدد الأكبر من الناس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السعودية"
+      },
+      {
+        "id": "b",
+        "text": "مصر"
+      },
+      {
+        "id": "c",
+        "text": "المغرب"
+      },
+      {
+        "id": "d",
+        "text": "الجزائر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مصر أكبر الدول العربية سكانًا بتجاوز عدد سكانها 105 ملايين نسمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0188",
+    "category_id": "geography",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "عند طرف قناة السويس المطل على البحر الأحمر توجد مدينة مصرية؛ ما اسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السويس"
+      },
+      {
+        "id": "b",
+        "text": "بورسعيد"
+      },
+      {
+        "id": "c",
+        "text": "الإسماعيلية"
+      },
+      {
+        "id": "d",
+        "text": "دمياط"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السويس عند الطرف الجنوبي للقناة، وبورسعيد عند طرفها الشمالي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "geography_0189",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي دولة أوروبية يشبه شكلها الحذاء الطويل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليونان"
+      },
+      {
+        "id": "b",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "c",
+        "text": "البرتغال"
+      },
+      {
+        "id": "d",
+        "text": "كرواتيا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شكل إيطاليا على الخريطة يشبه الحذاء، وصقلية عند طرفه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0190",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "شبه الجزيرة العربية تضم عدة دول؛ أيها يشغل المساحة الأكبر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عُمان"
+      },
+      {
+        "id": "b",
+        "text": "الإمارات"
+      },
+      {
+        "id": "c",
+        "text": "السعودية"
+      },
+      {
+        "id": "d",
+        "text": "اليمن"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السعودية تشغل نحو 80% من مساحة شبه الجزيرة العربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0191",
+    "category_id": "geography",
+    "subcategory_id": "seas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المسطح البحري الذي يفصل شبه الجزيرة الكورية عن جزر اليابان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البحر الأصفر"
+      },
+      {
+        "id": "b",
+        "text": "بحر الصين الشرقي"
+      },
+      {
+        "id": "c",
+        "text": "بحر أوخوتسك"
+      },
+      {
+        "id": "d",
+        "text": "بحر اليابان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بحر اليابان يفصل شبه الجزيرة الكورية واليابان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "seas"
+    ]
+  },
+  {
+    "id": "geography_0192",
+    "category_id": "geography",
+    "subcategory_id": "borders",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة تحدّ مصر من جهة الغرب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيجر"
+      },
+      {
+        "id": "b",
+        "text": "السودان"
+      },
+      {
+        "id": "c",
+        "text": "تشاد"
+      },
+      {
+        "id": "d",
+        "text": "ليبيا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "ليبيا تحد مصر غربًا، والسودان جنوبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "borders"
+    ]
+  },
+  {
+    "id": "geography_0193",
+    "category_id": "geography",
+    "subcategory_id": "borders",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة تحدّ مصر من جهة الجنوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السودان"
+      },
+      {
+        "id": "b",
+        "text": "ليبيا"
+      },
+      {
+        "id": "c",
+        "text": "إثيوبيا"
+      },
+      {
+        "id": "d",
+        "text": "الأردن"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السودان تحد مصر جنوبًا، ويفصلهما عند أسوان جزء من النيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "borders"
+    ]
+  },
+  {
+    "id": "geography_0194",
+    "category_id": "geography",
+    "subcategory_id": "mountains",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي سلسلة جبال تفصل بين أوروبا وآسيا داخل روسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جبال الأورال"
+      },
+      {
+        "id": "b",
+        "text": "جبال القوقاز"
+      },
+      {
+        "id": "c",
+        "text": "جبال الألب"
+      },
+      {
+        "id": "d",
+        "text": "جبال الهيمالايا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "جبال الأورال تُعد الحد الفاصل التقليدي بين أوروبا وآسيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "geography_0195",
+    "category_id": "geography",
+    "subcategory_id": "rivers",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما أكبر نهر في أستراليا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "موراي"
+      },
+      {
+        "id": "b",
+        "text": "دارلينغ"
+      },
+      {
+        "id": "c",
+        "text": "أورد"
+      },
+      {
+        "id": "d",
+        "text": "مورومبيدجي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نهر موراي أطول أنهار أستراليا وأهمها للزراعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rivers"
+    ]
+  },
+  {
+    "id": "geography_0196",
+    "category_id": "geography",
+    "subcategory_id": "cities",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي دولة تقع مدينة البتراء المنحوتة في الصخر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأردن"
+      },
+      {
+        "id": "b",
+        "text": "سوريا"
+      },
+      {
+        "id": "c",
+        "text": "لبنان"
+      },
+      {
+        "id": "d",
+        "text": "اليمن"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البتراء في جنوب الأردن، وهي من عجائب الدنيا السبع الجديدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cities"
+    ]
+  },
+  {
+    "id": "geography_0197",
+    "category_id": "geography",
+    "subcategory_id": "cities",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي دولة تقع مدينة تيمبكتو التاريخية في الصحراء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيجر"
+      },
+      {
+        "id": "b",
+        "text": "مالي"
+      },
+      {
+        "id": "c",
+        "text": "موريتانيا"
+      },
+      {
+        "id": "d",
+        "text": "تشاد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تيمبكتو في مالي، وكانت مركزًا للتجارة والعلوم في العصور الوسطى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cities"
+    ]
+  },
+  {
+    "id": "geography_0198",
+    "category_id": "geography",
+    "subcategory_id": "seas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي بحر يفصل بين تركيا واليونان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البحر الأسود"
+      },
+      {
+        "id": "b",
+        "text": "بحر مرمرة"
+      },
+      {
+        "id": "c",
+        "text": "بحر إيجه"
+      },
+      {
+        "id": "d",
+        "text": "البحر الأدرياتيكي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بحر إيجه يقع بين تركيا واليونان وتنتشر فيه الجزر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "seas"
+    ]
+  },
+  {
+    "id": "geography_0199",
+    "category_id": "geography",
+    "subcategory_id": "countries",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة أوروبية صغيرة تحيط بها سويسرا والنمسا ولا تطل على البحر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "موناكو"
+      },
+      {
+        "id": "b",
+        "text": "أندورا"
+      },
+      {
+        "id": "c",
+        "text": "ليختنشتاين"
+      },
+      {
+        "id": "d",
+        "text": "لوكسمبورغ"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ليختنشتاين تقع بين سويسرا والنمسا وليس لها ساحل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geography_0200",
+    "category_id": "geography",
+    "subcategory_id": "seas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البحر الداخلي المغلق الذي تطل عليه كازاخستان وإيران وروسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البحر الميت"
+      },
+      {
+        "id": "b",
+        "text": "بحر قزوين"
+      },
+      {
+        "id": "c",
+        "text": "بحر آرال"
+      },
+      {
+        "id": "d",
+        "text": "البحر الأسود"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "بحر قزوين أكبر مسطح مائي مغلق في العالم، ويُعد بحيرة لا بحرًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "seas"
+    ]
+  },
+  {
+    "id": "geography_0201",
+    "category_id": "geography",
+    "subcategory_id": "seas",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي خليج تطل عليه السعودية من جهة الشرق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خليج السويس"
+      },
+      {
+        "id": "b",
+        "text": "الخليج العربي"
+      },
+      {
+        "id": "c",
+        "text": "خليج العقبة"
+      },
+      {
+        "id": "d",
+        "text": "خليج عدن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "السعودية تطل شرقًا على الخليج العربي، وغربًا على البحر الأحمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "seas"
+    ]
+  },
+  {
+    "id": "geography_0202",
+    "category_id": "geography",
+    "subcategory_id": "climate",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المنطقة المناخية الواقعة بين مدار السرطان ومدار الجدي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المنطقة المدارية"
+      },
+      {
+        "id": "b",
+        "text": "المنطقة الجبلية"
+      },
+      {
+        "id": "c",
+        "text": "المنطقة المعتدلة"
+      },
+      {
+        "id": "d",
+        "text": "المنطقة القطبية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المنطقة المدارية تقع بين المدارين وتتميز بالحرارة والرطوبة معظم العام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "climate"
+    ]
+  },
+  {
+    "id": "geography_0203",
+    "category_id": "geography",
+    "subcategory_id": "cities",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "المرصد الملكي الذي يُقاس منه التوقيت العالمي يقع في أي مدينة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أمستردام"
+      },
+      {
+        "id": "b",
+        "text": "باريس"
+      },
+      {
+        "id": "c",
+        "text": "غرينتش في لندن"
+      },
+      {
+        "id": "d",
+        "text": "دبلن"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "خط الطول صفر يمر بمرصد غرينتش جنوب شرق لندن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cities"
+    ]
+  },
+  {
+    "id": "geography_0204",
+    "category_id": "geography",
+    "subcategory_id": "deserts",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "الصحراء الرملية المتصلة الأكبر على الأرض توجد في جنوب السعودية؛ ما اسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صحراء غوبي"
+      },
+      {
+        "id": "b",
+        "text": "صحراء كلهاري"
+      },
+      {
+        "id": "c",
+        "text": "الصحراء الكبرى"
+      },
+      {
+        "id": "d",
+        "text": "الربع الخالي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الربع الخالي في جنوب السعودية أكبر صحراء رملية متصلة في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "deserts"
+    ]
+  },
+  {
+    "id": "geography_0205",
+    "category_id": "geography",
+    "subcategory_id": "borders",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي دولة تحدّ الأردن من جهة الجنوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العراق"
+      },
+      {
+        "id": "b",
+        "text": "سوريا"
+      },
+      {
+        "id": "c",
+        "text": "مصر"
+      },
+      {
+        "id": "d",
+        "text": "السعودية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الأردن تحدّه السعودية جنوبًا وشرقًا، وسوريا شمالًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "borders"
+    ]
+  },
+  {
+    "id": "geography_0206",
+    "category_id": "geography",
+    "subcategory_id": "capitals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما عاصمة سلوفاكيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيينا"
+      },
+      {
+        "id": "b",
+        "text": "بودابست"
+      },
+      {
+        "id": "c",
+        "text": "براتيسلافا"
+      },
+      {
+        "id": "d",
+        "text": "براغ"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "براتيسلافا عاصمة سلوفاكيا وتقع على نهر الدانوب قرب فيينا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "geography_0207",
+    "category_id": "geography",
+    "subcategory_id": "geodesy",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم خط الطول الرئيسي الذي يمر بمرصد غرينتش؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خط الاستواء"
+      },
+      {
+        "id": "b",
+        "text": "مدار السرطان"
+      },
+      {
+        "id": "c",
+        "text": "خط الطول صفر"
+      },
+      {
+        "id": "d",
+        "text": "خط الطول 180"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "خط الطول صفر هو المرجع لقياس خطوط الطول شرقًا وغربًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geodesy"
+    ]
+  },
+  {
+    "id": "geography_0208",
+    "category_id": "geography",
+    "subcategory_id": "time",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم عدد المناطق الزمنية التي تمتد عليها روسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "13"
+      },
+      {
+        "id": "b",
+        "text": "11"
+      },
+      {
+        "id": "c",
+        "text": "7"
+      },
+      {
+        "id": "d",
+        "text": "9"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "روسيا تمتد على 11 منطقة زمنية من كالينينغراد إلى كامتشاتكا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "geography_0209",
+    "category_id": "geography",
+    "subcategory_id": "water",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "المياه العذبة المتجددة على الأرض تتركز أكثر ما تتركز في دولة واحدة؛ فما هي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البرازيل"
+      },
+      {
+        "id": "b",
+        "text": "روسيا"
+      },
+      {
+        "id": "c",
+        "text": "الصين"
+      },
+      {
+        "id": "d",
+        "text": "كندا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البرازيل تتصدر الدول في المياه العذبة المتجددة بفضل حوض الأمازون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "water"
+    ]
+  },
+  {
+    "id": "geography_0210",
+    "category_id": "geography",
+    "subcategory_id": "lakes",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما أخفض مسطح مائي على سطح الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بحيرة طبريا"
+      },
+      {
+        "id": "b",
+        "text": "البحر الميت"
+      },
+      {
+        "id": "c",
+        "text": "البحر الأحمر"
+      },
+      {
+        "id": "d",
+        "text": "بحر قزوين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سطح البحر الميت ينخفض نحو 430 مترًا تحت مستوى سطح البحر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "lakes"
+    ]
+  },
+  {
+    "id": "geography_0211",
+    "category_id": "geography",
+    "subcategory_id": "continents",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي قارة لا توجد فيها صحارى حقيقية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوروبا"
+      },
+      {
+        "id": "b",
+        "text": "آسيا"
+      },
+      {
+        "id": "c",
+        "text": "إفريقيا"
+      },
+      {
+        "id": "d",
+        "text": "أستراليا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أوروبا القارة الوحيدة الخالية من صحارى حقيقية، وإن وجدت فيها مناطق جافة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "continents"
+    ]
+  },
+  {
+    "id": "geography_0212",
+    "category_id": "geography",
+    "subcategory_id": "climate",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الرياح الحارة الجافة التي تهب على مصر في فصل الربيع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رياح الخماسين"
+      },
+      {
+        "id": "b",
+        "text": "الرياح الموسمية"
+      },
+      {
+        "id": "c",
+        "text": "الرياح التجارية"
+      },
+      {
+        "id": "d",
+        "text": "رياح الهبوب"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الخماسين رياح جنوبية حارة جافة تهب على مصر في الربيع وتحمل الغبار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "climate"
+    ]
+  },
+  {
+    "id": "geography_0213",
+    "category_id": "geography",
+    "subcategory_id": "climate",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي ظاهرة مناخية دورية ترفع حرارة مياه المحيط الهادئ وتؤثر على الأمطار عالميًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النينو"
+      },
+      {
+        "id": "b",
+        "text": "الاحتباس الحراري"
+      },
+      {
+        "id": "c",
+        "text": "النينيا"
+      },
+      {
+        "id": "d",
+        "text": "الإعصار المداري"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "النينو ارتفاع غير معتاد في حرارة سطح المحيط الهادئ يغير أنماط الأمطار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "climate"
+    ]
+  },
+  {
+    "id": "geography_0214",
+    "category_id": "geography",
+    "subcategory_id": "oceans",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "سلسلة جبال مغمورة تمتد نحو 16 ألف كيلومتر وسط المحيط الأطلسي؛ ما اسمها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سلسلة هاواي"
+      },
+      {
+        "id": "b",
+        "text": "خندق ماريانا"
+      },
+      {
+        "id": "c",
+        "text": "حيد وسط المحيط الهندي"
+      },
+      {
+        "id": "d",
+        "text": "الظهر الأطلسي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الظهر الأطلسي يمتد نحو 16 ألف كيلومتر وسط المحيط الأطلسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geography_0215",
+    "category_id": "geography",
+    "subcategory_id": "lakes",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أكثر من نصف البحيرات الطبيعية على الأرض توجد داخل دولة واحدة؛ فما هي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كندا"
+      },
+      {
+        "id": "b",
+        "text": "السويد"
+      },
+      {
+        "id": "c",
+        "text": "فنلندا"
+      },
+      {
+        "id": "d",
+        "text": "روسيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كندا تضم أكثر من 60% من بحيرات العالم الطبيعي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "lakes"
+    ]
+  },
+  {
+    "id": "geography_0216",
+    "category_id": "geography",
+    "subcategory_id": "atmosphere",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "بكم تنخفض درجة الحرارة تقريبًا كلما صعدنا 150 مترًا في طبقة التروبوسفير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "درجة مئوية واحدة"
+      },
+      {
+        "id": "b",
+        "text": "خمس درجات"
+      },
+      {
+        "id": "c",
+        "text": "نصف درجة"
+      },
+      {
+        "id": "d",
+        "text": "ثلاث درجات"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المعدل التقريبي درجة مئوية لكل 150 مترًا صعودًا في طبقة التروبوسفير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "atmosphere"
+    ]
+  },
+  {
+    "id": "geography_0217",
+    "category_id": "geography",
+    "subcategory_id": "coasts",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي دولة عربية تمتلك أطول ساحل على البحر الأحمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليمن"
+      },
+      {
+        "id": "b",
+        "text": "مصر"
+      },
+      {
+        "id": "c",
+        "text": "السودان"
+      },
+      {
+        "id": "d",
+        "text": "السعودية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "السعودية تمتلك أطول ساحل على البحر الأحمر بنحو 1800 كيلومتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "coasts"
+    ]
+  },
+  {
+    "id": "geography_0218",
+    "category_id": "geography",
+    "subcategory_id": "oceans",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التيار المحيطي الدافئ الذي يدفئ مناخ غرب أوروبا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تيار الخليج"
+      },
+      {
+        "id": "b",
+        "text": "تيار لابرادور"
+      },
+      {
+        "id": "c",
+        "text": "تيار همبولت"
+      },
+      {
+        "id": "d",
+        "text": "تيار كاليفورنيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تيار الخليج دافئ ويجعل مناخ غرب أوروبا أدفأ من مثيله في خطوط العرض نفسها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geography_0219",
+    "category_id": "geography",
+    "subcategory_id": "mountains",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "قمة توبقال هي الأعلى عربيًا؛ وفي أي دولة تقع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليمن"
+      },
+      {
+        "id": "b",
+        "text": "لبنان"
+      },
+      {
+        "id": "c",
+        "text": "الجزائر"
+      },
+      {
+        "id": "d",
+        "text": "المغرب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قمة توبقال في جبال الأطلس بالمغرب أعلى قمة عربية بنحو 4167 مترًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "geography_0220",
+    "category_id": "geography",
+    "subcategory_id": "borders",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "حدود تمتد نحو 8900 كيلومتر تفصل بين دولتين جارتين في أمريكا الشمالية؛ ما هما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهند والصين"
+      },
+      {
+        "id": "b",
+        "text": "كندا والولايات المتحدة"
+      },
+      {
+        "id": "c",
+        "text": "روسيا والصين"
+      },
+      {
+        "id": "d",
+        "text": "تشيلي والأرجنتين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الحدود بين كندا والولايات المتحدة تمتد نحو 8900 كيلومتر وتُعد الأطول عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "borders"
+    ]
   }
 ]

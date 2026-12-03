@@ -35998,5 +35998,605 @@
       "d": "5"
     },
     "explanation": "The primes between 60 and 80 are 61, 67, 71, 73 and 79, so five."
+  },
+  {
+    "id": "geography_0171",
+    "language": "en",
+    "question": "What is the capital of Malaysia?",
+    "options": {
+      "a": "Manila",
+      "b": "Kuala Lumpur",
+      "c": "Bangkok",
+      "d": "Jakarta"
+    },
+    "explanation": "Kuala Lumpur is Malaysia's capital and largest city."
+  },
+  {
+    "id": "geography_0172",
+    "language": "en",
+    "question": "What is the capital of the Philippines?",
+    "options": {
+      "a": "Manila",
+      "b": "Singapore",
+      "c": "Kuala Lumpur",
+      "d": "Hanoi"
+    },
+    "explanation": "Manila is the capital of the Philippines, on Luzon island."
+  },
+  {
+    "id": "geography_0173",
+    "language": "en",
+    "question": "What is the capital of Vietnam?",
+    "options": {
+      "a": "Phnom Penh",
+      "b": "Hanoi",
+      "c": "Bangkok",
+      "d": "Ho Chi Minh City"
+    },
+    "explanation": "Hanoi is Vietnam's capital, while Ho Chi Minh City is its largest city."
+  },
+  {
+    "id": "geography_0174",
+    "language": "en",
+    "question": "What is the capital of Thailand?",
+    "options": {
+      "a": "Bangkok",
+      "b": "Manila",
+      "c": "Yangon",
+      "d": "Hanoi"
+    },
+    "explanation": "Bangkok is Thailand's capital and largest city."
+  },
+  {
+    "id": "geography_0175",
+    "language": "en",
+    "question": "What is the capital of Chile?",
+    "options": {
+      "a": "Santiago",
+      "b": "Lima",
+      "c": "Caracas",
+      "d": "Bogota"
+    },
+    "explanation": "Santiago is Chile's capital and largest city."
+  },
+  {
+    "id": "geography_0176",
+    "language": "en",
+    "question": "What is the capital of Peru?",
+    "options": {
+      "a": "Lima",
+      "b": "Santiago",
+      "c": "La Paz",
+      "d": "Quito"
+    },
+    "explanation": "Lima is Peru's capital, on the Pacific coast."
+  },
+  {
+    "id": "geography_0177",
+    "language": "en",
+    "question": "What is the capital of Colombia?",
+    "options": {
+      "a": "Bogota",
+      "b": "Caracas",
+      "c": "Lima",
+      "d": "Quito"
+    },
+    "explanation": "Bogota is Colombia's capital, about 2,600 m above sea level."
+  },
+  {
+    "id": "geography_0178",
+    "language": "en",
+    "question": "What is the capital of Venezuela?",
+    "options": {
+      "a": "Caracas",
+      "b": "Havana",
+      "c": "Bogota",
+      "d": "Santo Domingo"
+    },
+    "explanation": "Caracas is Venezuela's capital and largest city."
+  },
+  {
+    "id": "geography_0179",
+    "language": "en",
+    "question": "Which Australian city has over five million people and the famous Opera House?",
+    "options": {
+      "a": "Perth",
+      "b": "Canberra",
+      "c": "Sydney",
+      "d": "Melbourne"
+    },
+    "explanation": "Sydney is Australia's largest city, while the capital is Canberra."
+  },
+  {
+    "id": "geography_0180",
+    "language": "en",
+    "question": "Which Brazilian city is the country's largest, in the southeast?",
+    "options": {
+      "a": "Salvador",
+      "b": "Brasilia",
+      "c": "Rio de Janeiro",
+      "d": "Sao Paulo"
+    },
+    "explanation": "Sao Paulo is Brazil's largest city; the capital is Brasilia."
+  },
+  {
+    "id": "geography_0181",
+    "language": "en",
+    "question": "Which country tops today's world population list?",
+    "options": {
+      "a": "Indonesia",
+      "b": "India",
+      "c": "China",
+      "d": "United States"
+    },
+    "explanation": "India passed China in population in 2023 and is now the most populous."
+  },
+  {
+    "id": "geography_0182",
+    "language": "en",
+    "question": "The northernmost of North America's three big states is the widest. Name it.",
+    "options": {
+      "a": "Greenland",
+      "b": "United States",
+      "c": "Canada",
+      "d": "Mexico"
+    },
+    "explanation": "Canada is the largest in North America and second in the world after Russia."
+  },
+  {
+    "id": "geography_0183",
+    "language": "en",
+    "question": "After Australia, which continent is the next smallest by area?",
+    "options": {
+      "a": "Europe",
+      "b": "South America",
+      "c": "Antarctica",
+      "d": "Australia"
+    },
+    "explanation": "After Australia, Europe is the next smallest continent."
+  },
+  {
+    "id": "geography_0184",
+    "language": "en",
+    "question": "Which ocean lies between Africa and Australia?",
+    "options": {
+      "a": "The Atlantic Ocean",
+      "b": "The Pacific Ocean",
+      "c": "The Southern Ocean",
+      "d": "The Indian Ocean"
+    },
+    "explanation": "The Indian Ocean lies between Africa, Asia and Australia."
+  },
+  {
+    "id": "geography_0185",
+    "language": "en",
+    "question": "Which ocean borders Brazil on the east?",
+    "options": {
+      "a": "The Indian Ocean",
+      "b": "The Pacific Ocean",
+      "c": "The Atlantic Ocean",
+      "d": "The Caribbean Sea"
+    },
+    "explanation": "Brazil's east coast runs along the Atlantic for about 7,400 km."
+  },
+  {
+    "id": "geography_0186",
+    "language": "en",
+    "question": "Into how many continents is the world divided?",
+    "options": {
+      "a": "Five",
+      "b": "Eight",
+      "c": "Seven",
+      "d": "Six"
+    },
+    "explanation": "There are seven continents, including Antarctica."
+  },
+  {
+    "id": "geography_0187",
+    "language": "en",
+    "question": "Among Arab states, which holds the most people?",
+    "options": {
+      "a": "Saudi Arabia",
+      "b": "Egypt",
+      "c": "Morocco",
+      "d": "Algeria"
+    },
+    "explanation": "Egypt is the most populous Arab country, above 105 million."
+  },
+  {
+    "id": "geography_0188",
+    "language": "en",
+    "question": "An Egyptian city stands where the Suez Canal meets the Red Sea. Name it.",
+    "options": {
+      "a": "Suez",
+      "b": "Port Said",
+      "c": "Ismailia",
+      "d": "Damietta"
+    },
+    "explanation": "Suez is at the canal's southern end, Port Said at the northern."
+  },
+  {
+    "id": "geography_0189",
+    "language": "en",
+    "question": "Which European country is shaped like a long boot?",
+    "options": {
+      "a": "Greece",
+      "b": "Italy",
+      "c": "Portugal",
+      "d": "Croatia"
+    },
+    "explanation": "Italy looks like a boot on the map, with Sicily at its toe."
+  },
+  {
+    "id": "geography_0190",
+    "language": "en",
+    "question": "Which state covers most of the Arabian Peninsula?",
+    "options": {
+      "a": "Oman",
+      "b": "UAE",
+      "c": "Saudi Arabia",
+      "d": "Yemen"
+    },
+    "explanation": "Saudi Arabia covers about 80% of the peninsula."
+  },
+  {
+    "id": "geography_0191",
+    "language": "en",
+    "question": "Which body of water separates the Korean peninsula from Japan?",
+    "options": {
+      "a": "The Yellow Sea",
+      "b": "The East China Sea",
+      "c": "The Sea of Okhotsk",
+      "d": "The Sea of Japan"
+    },
+    "explanation": "The Sea of Japan separates the Korean peninsula from Japan."
+  },
+  {
+    "id": "geography_0192",
+    "language": "en",
+    "question": "Which country borders Egypt to the west?",
+    "options": {
+      "a": "Niger",
+      "b": "Sudan",
+      "c": "Chad",
+      "d": "Libya"
+    },
+    "explanation": "Libya is west of Egypt and Sudan is to the south."
+  },
+  {
+    "id": "geography_0193",
+    "language": "en",
+    "question": "Which country borders Egypt to the south?",
+    "options": {
+      "a": "Sudan",
+      "b": "Libya",
+      "c": "Ethiopia",
+      "d": "Jordan"
+    },
+    "explanation": "Sudan lies south of Egypt."
+  },
+  {
+    "id": "geography_0194",
+    "language": "en",
+    "question": "Which mountain range divides Europe from Asia inside Russia?",
+    "options": {
+      "a": "The Urals",
+      "b": "The Caucasus",
+      "c": "The Alps",
+      "d": "The Himalayas"
+    },
+    "explanation": "The Urals are the traditional boundary between Europe and Asia."
+  },
+  {
+    "id": "geography_0195",
+    "language": "en",
+    "question": "Which is Australia's largest river?",
+    "options": {
+      "a": "The Murray",
+      "b": "The Darling",
+      "c": "The Ord",
+      "d": "The Murrumbidgee"
+    },
+    "explanation": "The Murray is Australia's longest and most important river."
+  },
+  {
+    "id": "geography_0196",
+    "language": "en",
+    "question": "In which country is the rock-carved city of Petra?",
+    "options": {
+      "a": "Jordan",
+      "b": "Syria",
+      "c": "Lebanon",
+      "d": "Yemen"
+    },
+    "explanation": "Petra is in southern Jordan, one of the new seven wonders."
+  },
+  {
+    "id": "geography_0197",
+    "language": "en",
+    "question": "In which country is the historic desert city of Timbuktu?",
+    "options": {
+      "a": "Niger",
+      "b": "Mali",
+      "c": "Mauritania",
+      "d": "Chad"
+    },
+    "explanation": "Timbuktu is in Mali, once a medieval centre of trade and learning."
+  },
+  {
+    "id": "geography_0198",
+    "language": "en",
+    "question": "Which sea separates Turkey from Greece?",
+    "options": {
+      "a": "The Black Sea",
+      "b": "The Sea of Marmara",
+      "c": "The Aegean Sea",
+      "d": "The Adriatic Sea"
+    },
+    "explanation": "The Aegean lies between Turkey and Greece, dotted with islands."
+  },
+  {
+    "id": "geography_0199",
+    "language": "en",
+    "question": "Which small European country lies between Switzerland and Austria with no coast?",
+    "options": {
+      "a": "Monaco",
+      "b": "Andorra",
+      "c": "Liechtenstein",
+      "d": "Luxembourg"
+    },
+    "explanation": "Liechtenstein sits between Switzerland and Austria, landlocked."
+  },
+  {
+    "id": "geography_0200",
+    "language": "en",
+    "question": "Which enclosed inland water body borders Kazakhstan, Iran and Russia?",
+    "options": {
+      "a": "The Dead Sea",
+      "b": "The Caspian Sea",
+      "c": "The Aral Sea",
+      "d": "The Black Sea"
+    },
+    "explanation": "The Caspian is the world's largest enclosed water body, technically a lake."
+  },
+  {
+    "id": "geography_0201",
+    "language": "en",
+    "question": "Which gulf borders Saudi Arabia on the east?",
+    "options": {
+      "a": "The Gulf of Suez",
+      "b": "The Arabian Gulf",
+      "c": "The Gulf of Aqaba",
+      "d": "The Gulf of Aden"
+    },
+    "explanation": "Saudi Arabia faces the Arabian Gulf to the east and the Red Sea to the west."
+  },
+  {
+    "id": "geography_0202",
+    "language": "en",
+    "question": "What is the climate zone between the tropics of Cancer and Capricorn called?",
+    "options": {
+      "a": "The tropical zone",
+      "b": "The alpine zone",
+      "c": "The temperate zone",
+      "d": "The polar zone"
+    },
+    "explanation": "The tropical zone lies between the two tropics, hot and humid most of the year."
+  },
+  {
+    "id": "geography_0203",
+    "language": "en",
+    "question": "The royal observatory that sets world time stands in which city?",
+    "options": {
+      "a": "Amsterdam",
+      "b": "Paris",
+      "c": "Greenwich in London",
+      "d": "Dublin"
+    },
+    "explanation": "The prime meridian runs through the Greenwich observatory in London."
+  },
+  {
+    "id": "geography_0204",
+    "language": "en",
+    "question": "Earth's largest continuous sand desert lies in southern Saudi Arabia. Name it.",
+    "options": {
+      "a": "The Gobi",
+      "b": "The Kalahari",
+      "c": "The Sahara",
+      "d": "The Rub al Khali"
+    },
+    "explanation": "The Rub al Khali in southern Saudi Arabia is the largest continuous sand desert."
+  },
+  {
+    "id": "geography_0205",
+    "language": "en",
+    "question": "Which country borders Jordan to the south?",
+    "options": {
+      "a": "Iraq",
+      "b": "Syria",
+      "c": "Egypt",
+      "d": "Saudi Arabia"
+    },
+    "explanation": "Saudi Arabia borders Jordan to the south and east, Syria to the north."
+  },
+  {
+    "id": "geography_0206",
+    "language": "en",
+    "question": "What is the capital of Slovakia?",
+    "options": {
+      "a": "Vienna",
+      "b": "Budapest",
+      "c": "Bratislava",
+      "d": "Prague"
+    },
+    "explanation": "Bratislava is Slovakia's capital, on the Danube near Vienna."
+  },
+  {
+    "id": "geography_0207",
+    "language": "en",
+    "question": "What is the prime meridian passing through Greenwich called?",
+    "options": {
+      "a": "The equator",
+      "b": "The Tropic of Cancer",
+      "c": "Zero degrees longitude",
+      "d": "180 degrees longitude"
+    },
+    "explanation": "Zero longitude is the reference for measuring east and west."
+  },
+  {
+    "id": "geography_0208",
+    "language": "en",
+    "question": "How many time zones does Russia span?",
+    "options": {
+      "a": "13",
+      "b": "11",
+      "c": "7",
+      "d": "9"
+    },
+    "explanation": "Russia spans 11 time zones from Kaliningrad to Kamchatka."
+  },
+  {
+    "id": "geography_0209",
+    "language": "en",
+    "question": "Renewable fresh water is concentrated most in one country. Which one?",
+    "options": {
+      "a": "Brazil",
+      "b": "Russia",
+      "c": "China",
+      "d": "Canada"
+    },
+    "explanation": "Brazil leads in renewable fresh water thanks to the Amazon basin."
+  },
+  {
+    "id": "geography_0210",
+    "language": "en",
+    "question": "What is the lowest water surface on Earth?",
+    "options": {
+      "a": "Lake Tiberias",
+      "b": "The Dead Sea",
+      "c": "The Red Sea",
+      "d": "The Caspian Sea"
+    },
+    "explanation": "The Dead Sea surface lies about 430 m below sea level."
+  },
+  {
+    "id": "geography_0211",
+    "language": "en",
+    "question": "Which continent has no true deserts?",
+    "options": {
+      "a": "Europe",
+      "b": "Asia",
+      "c": "Africa",
+      "d": "Australia"
+    },
+    "explanation": "Europe is the only continent without true deserts."
+  },
+  {
+    "id": "geography_0212",
+    "language": "en",
+    "question": "What are the hot dry spring winds over Egypt called?",
+    "options": {
+      "a": "Khamsin winds",
+      "b": "Monsoon winds",
+      "c": "Trade winds",
+      "d": "Habub winds"
+    },
+    "explanation": "Khamsin are hot dry southerly spring winds that carry dust."
+  },
+  {
+    "id": "geography_0213",
+    "language": "en",
+    "question": "Which periodic climate pattern warms Pacific waters and shifts rainfall worldwide?",
+    "options": {
+      "a": "El Nino",
+      "b": "Global warming",
+      "c": "La Nina",
+      "d": "A tropical cyclone"
+    },
+    "explanation": "El Nino is an unusual warming of the Pacific surface that shifts rainfall."
+  },
+  {
+    "id": "geography_0214",
+    "language": "en",
+    "question": "A submerged range runs about 16,000 km down the Atlantic. What is it called?",
+    "options": {
+      "a": "The Hawaiian chain",
+      "b": "The Mariana Trench",
+      "c": "The Indian Ocean Ridge",
+      "d": "The Mid-Atlantic Ridge"
+    },
+    "explanation": "The Mid-Atlantic Ridge runs about 16,000 km down the Atlantic."
+  },
+  {
+    "id": "geography_0215",
+    "language": "en",
+    "question": "More than half of Earth's natural lakes sit in one country. Which?",
+    "options": {
+      "a": "Canada",
+      "b": "Sweden",
+      "c": "Finland",
+      "d": "Russia"
+    },
+    "explanation": "Canada holds more than 60% of the world's natural lakes."
+  },
+  {
+    "id": "geography_0216",
+    "language": "en",
+    "question": "Roughly how much does temperature drop per 150 m of ascent in the troposphere?",
+    "options": {
+      "a": "One degree Celsius",
+      "b": "Five degrees",
+      "c": "Half a degree",
+      "d": "Three degrees"
+    },
+    "explanation": "It drops about one degree Celsius per 150 m in the troposphere."
+  },
+  {
+    "id": "geography_0217",
+    "language": "en",
+    "question": "Which Arab country has the longest Red Sea coastline?",
+    "options": {
+      "a": "Yemen",
+      "b": "Egypt",
+      "c": "Sudan",
+      "d": "Saudi Arabia"
+    },
+    "explanation": "Saudi Arabia's Red Sea coast runs about 1,800 km."
+  },
+  {
+    "id": "geography_0218",
+    "language": "en",
+    "question": "Which warm ocean current moderates western Europe's climate?",
+    "options": {
+      "a": "The Gulf Stream",
+      "b": "The Labrador Current",
+      "c": "The Humboldt Current",
+      "d": "The California Current"
+    },
+    "explanation": "The warm Gulf Stream keeps western Europe milder than its latitude suggests."
+  },
+  {
+    "id": "geography_0219",
+    "language": "en",
+    "question": "Mount Toubkal is the highest Arab peak. In which country is it?",
+    "options": {
+      "a": "Yemen",
+      "b": "Lebanon",
+      "c": "Algeria",
+      "d": "Morocco"
+    },
+    "explanation": "Mount Toubkal in Morocco's Atlas is the highest Arab peak at about 4,167 m."
+  },
+  {
+    "id": "geography_0220",
+    "language": "en",
+    "question": "An 8,900 km border separates two neighbours in North America. Which two?",
+    "options": {
+      "a": "India and China",
+      "b": "Canada and the United States",
+      "c": "Russia and China",
+      "d": "Chile and Argentina"
+    },
+    "explanation": "The Canada-US border runs about 8,900 km, the world's longest."
   }
 ]
