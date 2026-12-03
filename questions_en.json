@@ -34198,5 +34198,605 @@
       "d": "Synthetic oil paints"
     },
     "explanation": "Ancient Egyptians used ochre and natural mineral oxides mixed with binders to paint tomb walls."
+  },
+  {
+    "id": "nature_0169",
+    "language": "en",
+    "question": "How many wings does a bee have?",
+    "options": {
+      "a": "Six",
+      "b": "Two",
+      "c": "Eight",
+      "d": "Four"
+    },
+    "explanation": "A bee has four wings, two pairs working together in flight."
+  },
+  {
+    "id": "nature_0170",
+    "language": "en",
+    "question": "What is a sheep's newborn called?",
+    "options": {
+      "a": "A calf",
+      "b": "A kid",
+      "c": "A foal",
+      "d": "A lamb"
+    },
+    "explanation": "A sheep's newborn is a lamb, while a goat's is a kid."
+  },
+  {
+    "id": "nature_0171",
+    "language": "en",
+    "question": "Which bird hunts at night with large eyes and is seen as a bad omen?",
+    "options": {
+      "a": "The bat",
+      "b": "The owl",
+      "c": "The crow",
+      "d": "The hoopoe"
+    },
+    "explanation": "The owl hunts at night with sharp hearing and large eyes that see in dim light."
+  },
+  {
+    "id": "nature_0172",
+    "language": "en",
+    "question": "What do we call a female horse in the stable?",
+    "options": {
+      "a": "A mare",
+      "b": "A jenny",
+      "c": "A cow",
+      "d": "A she-camel"
+    },
+    "explanation": "A female horse is a mare; the male is a stallion and the young a foal."
+  },
+  {
+    "id": "nature_0173",
+    "language": "en",
+    "question": "Which bird crows at dawn and has a red comb?",
+    "options": {
+      "a": "The pigeon",
+      "b": "The duck",
+      "c": "The rooster",
+      "d": "The peacock"
+    },
+    "explanation": "The rooster crows at dawn and is known for its red comb and coloured feathers."
+  },
+  {
+    "id": "nature_0174",
+    "language": "en",
+    "question": "Which insect eats wood and is known as the termite?",
+    "options": {
+      "a": "The ant",
+      "b": "The dragonfly",
+      "c": "The locust",
+      "d": "The termite"
+    },
+    "explanation": "Termites are social insects that feed on wood and damage buildings."
+  },
+  {
+    "id": "nature_0175",
+    "language": "en",
+    "question": "Which sea creature has five arms and moves along the sea floor?",
+    "options": {
+      "a": "Starfish",
+      "b": "Jellyfish",
+      "c": "Octopus",
+      "d": "Crab"
+    },
+    "explanation": "A starfish usually has five arms and moves on rocks with tiny tube feet."
+  },
+  {
+    "id": "nature_0176",
+    "language": "en",
+    "question": "From which tree are pine nuts collected?",
+    "options": {
+      "a": "Oak",
+      "b": "Beech",
+      "c": "Pine",
+      "d": "Mulberry"
+    },
+    "explanation": "Pine nuts come from the cones of the pine tree, an evergreen."
+  },
+  {
+    "id": "nature_0177",
+    "language": "en",
+    "question": "Which part absorbs water and salts from the soil?",
+    "options": {
+      "a": "The stem",
+      "b": "The root",
+      "c": "The leaf",
+      "d": "The flower"
+    },
+    "explanation": "The root anchors the plant and absorbs water and minerals from the soil."
+  },
+  {
+    "id": "nature_0178",
+    "language": "en",
+    "question": "Which part carries water from the root to the leaves?",
+    "options": {
+      "a": "The petal",
+      "b": "The stem",
+      "c": "The root",
+      "d": "The seed"
+    },
+    "explanation": "The stem supports the leaves and moves water and food between roots and leaves."
+  },
+  {
+    "id": "nature_0179",
+    "language": "en",
+    "question": "Which brightly coloured flower part draws bees from afar?",
+    "options": {
+      "a": "Petals",
+      "b": "Roots",
+      "c": "Thorns",
+      "d": "Stems"
+    },
+    "explanation": "Petals are coloured flower leaves that attract pollinators with colour and scent."
+  },
+  {
+    "id": "nature_0180",
+    "language": "en",
+    "question": "In which season do most wild flowers bloom?",
+    "options": {
+      "a": "Autumn",
+      "b": "Summer",
+      "c": "Spring",
+      "d": "Winter"
+    },
+    "explanation": "Most wild flowers bloom in spring as temperatures rise and light increases."
+  },
+  {
+    "id": "nature_0181",
+    "language": "en",
+    "question": "Where does a camel store the fat that helps it survive hunger?",
+    "options": {
+      "a": "In its foot",
+      "b": "In its tail",
+      "c": "In its hump",
+      "d": "In its ear"
+    },
+    "explanation": "A camel's hump stores fat that becomes energy and water when needed."
+  },
+  {
+    "id": "nature_0182",
+    "language": "en",
+    "question": "Which insect jumps on its hind legs and buzzes in summer?",
+    "options": {
+      "a": "The ant",
+      "b": "The locust",
+      "c": "The beetle",
+      "d": "The butterfly"
+    },
+    "explanation": "Locusts jump on powerful hind legs, buzz, and swarm to devour crops."
+  },
+  {
+    "id": "nature_0183",
+    "language": "en",
+    "question": "Which part becomes the fruit after pollination?",
+    "options": {
+      "a": "The stamen",
+      "b": "The leaf",
+      "c": "The ovary",
+      "d": "The petal"
+    },
+    "explanation": "The ovary at the flower's base grows after pollination into the fruit that protects the seeds."
+  },
+  {
+    "id": "nature_0184",
+    "language": "en",
+    "question": "Which frog larval stage swims with a tail and breathes through gills?",
+    "options": {
+      "a": "A lizard",
+      "b": "A gecko",
+      "c": "A tadpole",
+      "d": "A large larva"
+    },
+    "explanation": "A tadpole is the frog's larval stage, breathing through gills with a tail that later disappears."
+  },
+  {
+    "id": "nature_0185",
+    "language": "en",
+    "question": "Which insect lives in colonies with a queen, workers and soldiers?",
+    "options": {
+      "a": "Ants",
+      "b": "Cockroaches",
+      "c": "Flies",
+      "d": "Mosquitoes"
+    },
+    "explanation": "Ants are social insects dividing labour among queen, workers and soldiers."
+  },
+  {
+    "id": "nature_0186",
+    "language": "en",
+    "question": "What are the small ice pellets that fall during storms?",
+    "options": {
+      "a": "Hail",
+      "b": "Frost",
+      "c": "Dew",
+      "d": "Snow"
+    },
+    "explanation": "Hail forms inside strong cumulonimbus clouds and falls during thunderstorms."
+  },
+  {
+    "id": "nature_0187",
+    "language": "en",
+    "question": "What is the green or blue fungus that grows on old bread?",
+    "options": {
+      "a": "Mould",
+      "b": "Algae",
+      "c": "Yeast",
+      "d": "Slime"
+    },
+    "explanation": "Mould is a tiny fungus that grows on old damp food and spreads by spores."
+  },
+  {
+    "id": "nature_0188",
+    "language": "en",
+    "question": "Which force deflects wind direction because of Earth's rotation?",
+    "options": {
+      "a": "The Coriolis force",
+      "b": "Buoyancy",
+      "c": "Friction",
+      "d": "Gravity"
+    },
+    "explanation": "The Coriolis force comes from Earth's rotation, deflecting winds and currents right in the north and left in the south."
+  },
+  {
+    "id": "nature_0189",
+    "language": "en",
+    "question": "What is the largest species of penguin?",
+    "options": {
+      "a": "Little penguin",
+      "b": "African penguin",
+      "c": "Magellanic penguin",
+      "d": "Emperor penguin"
+    },
+    "explanation": "The emperor penguin is the largest, about 1.2 m tall in Antarctica."
+  },
+  {
+    "id": "nature_0190",
+    "language": "en",
+    "question": "Which organism lives in colonies and builds reef structures in warm seas?",
+    "options": {
+      "a": "Shellfish",
+      "b": "Algae",
+      "c": "Coral",
+      "d": "Sponge"
+    },
+    "explanation": "Coral animals live in colonies and build the limestone reefs of warm seas."
+  },
+  {
+    "id": "nature_0191",
+    "language": "en",
+    "question": "How does sea water turn into the vapour that forms clouds?",
+    "options": {
+      "a": "Condensation",
+      "b": "Freezing",
+      "c": "Evaporation",
+      "d": "Deposition"
+    },
+    "explanation": "Evaporation turns liquid water into vapour, driven mainly by solar heat in the water cycle."
+  },
+  {
+    "id": "nature_0192",
+    "language": "en",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "options": {
+      "a": "Nitrogen",
+      "b": "Carbon dioxide",
+      "c": "Argon",
+      "d": "Oxygen"
+    },
+    "explanation": "Nitrogen is about 78% of the atmosphere and oxygen about 21%."
+  },
+  {
+    "id": "nature_0193",
+    "language": "en",
+    "question": "In which atmospheric layer is the ozone layer?",
+    "options": {
+      "a": "The stratosphere",
+      "b": "The mesosphere",
+      "c": "The thermosphere",
+      "d": "The troposphere"
+    },
+    "explanation": "The ozone layer sits in the stratosphere and blocks most ultraviolet radiation."
+  },
+  {
+    "id": "nature_0194",
+    "language": "en",
+    "question": "Which force causes the tides?",
+    "options": {
+      "a": "The Sun's heat",
+      "b": "The Moon's gravity",
+      "c": "Earth's rotation alone",
+      "d": "Wind"
+    },
+    "explanation": "The Moon's gravity drives the tides, with the Sun's gravity contributing less."
+  },
+  {
+    "id": "nature_0195",
+    "language": "en",
+    "question": "Which Venezuelan falls drop nearly a kilometre?",
+    "options": {
+      "a": "Victoria Falls",
+      "b": "Angel Falls",
+      "c": "Niagara Falls",
+      "d": "Iguazu Falls"
+    },
+    "explanation": "Angel Falls in Venezuela is the tallest, dropping about 979 m."
+  },
+  {
+    "id": "nature_0196",
+    "language": "en",
+    "question": "What is the largest enclosed body of water on Earth by area?",
+    "options": {
+      "a": "The Dead Sea",
+      "b": "The Caspian Sea",
+      "c": "Lake Superior",
+      "d": "Lake Victoria"
+    },
+    "explanation": "The Caspian Sea is the largest enclosed water body, bordered by five countries."
+  },
+  {
+    "id": "nature_0197",
+    "language": "en",
+    "question": "Which member of a lion pride usually does the group hunting?",
+    "options": {
+      "a": "A tigress",
+      "b": "A lioness",
+      "c": "A hyena",
+      "d": "A cheetah"
+    },
+    "explanation": "The lioness usually hunts in groups while the male lion guards the pride."
+  },
+  {
+    "id": "nature_0198",
+    "language": "en",
+    "question": "Which dense dark cloud type brings rain and thunder?",
+    "options": {
+      "a": "Small cumulus",
+      "b": "Stratus",
+      "c": "Cumulonimbus",
+      "d": "Cirrus"
+    },
+    "explanation": "Cumulonimbus clouds are dense and dark, bringing heavy rain, thunder and lightning."
+  },
+  {
+    "id": "nature_0199",
+    "language": "en",
+    "question": "Which bird weaves its nest skilfully from grass and fibres?",
+    "options": {
+      "a": "The woodpecker",
+      "b": "The hoopoe",
+      "c": "The weaver bird",
+      "d": "The nightingale"
+    },
+    "explanation": "Weaver birds build intricately woven nests from grass and fibres to attract mates."
+  },
+  {
+    "id": "nature_0200",
+    "language": "en",
+    "question": "Which animal has sticky feet that let it walk on ceilings?",
+    "options": {
+      "a": "The tortoise",
+      "b": "The gecko",
+      "c": "The snake",
+      "d": "The crocodile"
+    },
+    "explanation": "Geckos have toe hairs so fine that they grip smooth surfaces."
+  },
+  {
+    "id": "nature_0201",
+    "language": "en",
+    "question": "Which plant hormone bends the stem toward light?",
+    "options": {
+      "a": "Adrenaline",
+      "b": "Insulin",
+      "c": "Auxin",
+      "d": "Melatonin"
+    },
+    "explanation": "Auxin gathers on the shaded side, lengthening cells so the stem bends toward light."
+  },
+  {
+    "id": "nature_0202",
+    "language": "en",
+    "question": "What is the loss of water vapour through a plant's leaves called?",
+    "options": {
+      "a": "Photosynthesis",
+      "b": "Transpiration",
+      "c": "Absorption",
+      "d": "Respiration"
+    },
+    "explanation": "Transpiration is water vapour leaving leaf pores, helping pull water up from the roots."
+  },
+  {
+    "id": "nature_0203",
+    "language": "en",
+    "question": "Which primate is genetically closest to humans?",
+    "options": {
+      "a": "The baboon",
+      "b": "The orangutan",
+      "c": "The gorilla",
+      "d": "The chimpanzee"
+    },
+    "explanation": "Humans and chimpanzees share about 98% of their genes, making it our closest primate relative."
+  },
+  {
+    "id": "nature_0204",
+    "language": "en",
+    "question": "Which bird chases insects in flight with a wide beak and builds a mud nest?",
+    "options": {
+      "a": "The pelican",
+      "b": "The stork",
+      "c": "The seagull",
+      "d": "The swallow"
+    },
+    "explanation": "Swallows catch insects in flight and build mud nests on walls and ceilings."
+  },
+  {
+    "id": "nature_0205",
+    "language": "en",
+    "question": "What is it called when coral reefs lose colour as water warms?",
+    "options": {
+      "a": "Coral calcification",
+      "b": "Coral bleaching",
+      "c": "Coral swelling",
+      "d": "Coral migration"
+    },
+    "explanation": "When water warms, coral expels the coloured algae living inside it, turning white and weak."
+  },
+  {
+    "id": "nature_0206",
+    "language": "en",
+    "question": "Which microbes live in hot springs and are among the oldest life forms?",
+    "options": {
+      "a": "Fungi",
+      "b": "Green algae",
+      "c": "Protozoa",
+      "d": "Archaea"
+    },
+    "explanation": "Archaea are single-celled microbes of extreme environments such as hot springs and among the oldest life forms."
+  },
+  {
+    "id": "nature_0207",
+    "language": "en",
+    "question": "Which gas is released by organic matter decaying in swamps and burns easily?",
+    "options": {
+      "a": "Nitrogen",
+      "b": "Helium",
+      "c": "Methane",
+      "d": "Oxygen"
+    },
+    "explanation": "Methane comes from organic matter decaying without air and is the main part of natural gas."
+  },
+  {
+    "id": "nature_0208",
+    "language": "en",
+    "question": "Which cold Pacific climate pattern shifts rainfall worldwide?",
+    "options": {
+      "a": "Tropical cyclone",
+      "b": "The Indian monsoon",
+      "c": "El Nino",
+      "d": "La Nina"
+    },
+    "explanation": "La Nina cools the eastern Pacific and shifts rainfall and drought patterns in many regions."
+  },
+  {
+    "id": "nature_0209",
+    "language": "en",
+    "question": "What is the tallest waterfall in Africa?",
+    "options": {
+      "a": "Tugela Falls",
+      "b": "Kalambo Falls",
+      "c": "Victoria Falls",
+      "d": "Boyoma Falls"
+    },
+    "explanation": "Tugela Falls in South Africa is Africa's tallest, dropping nearly 948 m."
+  },
+  {
+    "id": "nature_0210",
+    "language": "en",
+    "question": "Which heat-sensing organ helps a snake catch prey in the dark?",
+    "options": {
+      "a": "Spine",
+      "b": "Heat pits",
+      "c": "Forked tongue",
+      "d": "Belly scales"
+    },
+    "explanation": "Some snakes have pits between eye and nostril that sense prey body heat in darkness."
+  },
+  {
+    "id": "nature_0211",
+    "language": "en",
+    "question": "What is the loose surface layer of Earth in which plants grow?",
+    "options": {
+      "a": "Lava",
+      "b": "Groundwater",
+      "c": "Parent rock",
+      "d": "Soil"
+    },
+    "explanation": "Soil is a mix of rock fragments, organic matter, water and air in which plants grow."
+  },
+  {
+    "id": "nature_0212",
+    "language": "en",
+    "question": "What is the process by which legumes turn air nitrogen into usable compounds?",
+    "options": {
+      "a": "Photosynthesis",
+      "b": "Decomposition",
+      "c": "Combustion",
+      "d": "Nitrogen fixation"
+    },
+    "explanation": "Nitrogen fixation by bacteria on legume roots turns air nitrogen into nitrogen compounds."
+  },
+  {
+    "id": "nature_0213",
+    "language": "en",
+    "question": "What phenomenon raises sea levels through ice melt and warming?",
+    "options": {
+      "a": "Global warming",
+      "b": "The solar cycle",
+      "c": "Global cooling",
+      "d": "Climate moderation"
+    },
+    "explanation": "Global warming is rising average temperature from greenhouse gases, melting ice and raising seas."
+  },
+  {
+    "id": "nature_0214",
+    "language": "en",
+    "question": "Which microbes live in the human gut and aid digestion?",
+    "options": {
+      "a": "Algae",
+      "b": "Viruses",
+      "c": "Beneficial bacteria",
+      "d": "Archaea"
+    },
+    "explanation": "Millions of beneficial bacteria in the gut aid digestion and make some vitamins."
+  },
+  {
+    "id": "nature_0215",
+    "language": "en",
+    "question": "What group includes animals with a backbone such as mammals, birds and reptiles?",
+    "options": {
+      "a": "Vertebrates",
+      "b": "Invertebrates",
+      "c": "Molluscs",
+      "d": "Arthropods"
+    },
+    "explanation": "Vertebrates have a backbone and include mammals, birds, reptiles, amphibians and fish."
+  },
+  {
+    "id": "nature_0216",
+    "language": "en",
+    "question": "What relationship benefits both sides, as with a bee and a flower?",
+    "options": {
+      "a": "Competition",
+      "b": "Parasitism",
+      "c": "Mutualism",
+      "d": "Predation"
+    },
+    "explanation": "Mutualism benefits both: the bee gets nectar and the flower gets pollinated."
+  },
+  {
+    "id": "nature_0217",
+    "language": "en",
+    "question": "What is the large white water bird with a broad bill that swims in lakes?",
+    "options": {
+      "a": "The hoopoe",
+      "b": "The duck",
+      "c": "The nightingale",
+      "d": "The pigeon"
+    },
+    "explanation": "Ducks are water birds with broad bills and webbed feet for swimming."
+  },
+  {
+    "id": "nature_0218",
+    "language": "en",
+    "question": "Which wild animal lives in packs and howls at night?",
+    "options": {
+      "a": "The wolf",
+      "b": "The leopard",
+      "c": "The lion",
+      "d": "The bear"
+    },
+    "explanation": "Wolves live in packs and howl at night to communicate and mark hunting grounds."
   }
 ]
