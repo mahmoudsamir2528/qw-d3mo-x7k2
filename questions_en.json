@@ -43798,5 +43798,605 @@
       "d": "London"
     },
     "explanation": "The first modern Olympics were held in Athens in 1896."
+  },
+  {
+    "id": "science_0220",
+    "language": "en",
+    "question": "Which kitchen liquid contains acetic acid?",
+    "options": {
+      "a": "Vinegar",
+      "b": "Honey",
+      "c": "Milk",
+      "d": "Olive oil"
+    },
+    "explanation": "Vinegar is a dilute solution of acetic acid."
+  },
+  {
+    "id": "science_0221",
+    "language": "en",
+    "question": "Which white powder used in baking is chemically sodium bicarbonate?",
+    "options": {
+      "a": "Icing sugar",
+      "b": "Starch",
+      "c": "Coarse salt",
+      "d": "Baking soda"
+    },
+    "explanation": "Sodium bicarbonate is baking soda, which lifts dough."
+  },
+  {
+    "id": "science_0222",
+    "language": "en",
+    "question": "Which simple machine is a wheel with a rope used to lift loads?",
+    "options": {
+      "a": "Screw",
+      "b": "Pulley",
+      "c": "Wheel and axle",
+      "d": "Inclined plane"
+    },
+    "explanation": "A pulley is a wheel with a rope that redirects lifting force."
+  },
+  {
+    "id": "science_0223",
+    "language": "en",
+    "question": "What is hearing a sound again after it bounces off a distant surface called?",
+    "options": {
+      "a": "Refraction",
+      "b": "Noise",
+      "c": "Resonance",
+      "d": "Echo"
+    },
+    "explanation": "An echo is sound reflected from a distant surface."
+  },
+  {
+    "id": "science_0224",
+    "language": "en",
+    "question": "Which part of the ear vibrates first when sound arrives?",
+    "options": {
+      "a": "Eardrum",
+      "b": "Eustachian tube",
+      "c": "Cochlea",
+      "d": "Pinna"
+    },
+    "explanation": "The eardrum vibrates first and passes sound to the ossicles."
+  },
+  {
+    "id": "science_0225",
+    "language": "en",
+    "question": "Which gas does human breathing release and plants need?",
+    "options": {
+      "a": "Carbon dioxide",
+      "b": "Oxygen",
+      "c": "Methane",
+      "d": "Nitrogen"
+    },
+    "explanation": "Humans exhale carbon dioxide, which plants use in photosynthesis."
+  },
+  {
+    "id": "science_0226",
+    "language": "en",
+    "question": "Which force makes magnets attract pieces of iron?",
+    "options": {
+      "a": "Gravity",
+      "b": "Friction",
+      "c": "Buoyancy",
+      "d": "Magnetic force"
+    },
+    "explanation": "A magnet attracts iron through its magnetic field."
+  },
+  {
+    "id": "science_0227",
+    "language": "en",
+    "question": "Which living thing is made of just one cell?",
+    "options": {
+      "a": "Amoeba",
+      "b": "Oak tree",
+      "c": "Ant",
+      "d": "Frog"
+    },
+    "explanation": "An amoeba carries out all life functions in a single cell."
+  },
+  {
+    "id": "science_0228",
+    "language": "en",
+    "question": "Which group do insects and spiders belong to, having no backbone?",
+    "options": {
+      "a": "Invertebrates",
+      "b": "Mammals",
+      "c": "Vertebrates",
+      "d": "Reptiles"
+    },
+    "explanation": "Invertebrates have no backbone, including insects and spiders."
+  },
+  {
+    "id": "science_0229",
+    "language": "en",
+    "question": "Which organ filters blood and produces urine?",
+    "options": {
+      "a": "Lung",
+      "b": "Stomach",
+      "c": "Spleen",
+      "d": "Kidney"
+    },
+    "explanation": "The kidneys filter blood and make urine."
+  },
+  {
+    "id": "science_0230",
+    "language": "en",
+    "question": "Which organ stores the bile produced by the liver?",
+    "options": {
+      "a": "Liver",
+      "b": "Gallbladder",
+      "c": "Spleen",
+      "d": "Pancreas"
+    },
+    "explanation": "The gallbladder stores bile and releases it into the gut."
+  },
+  {
+    "id": "science_0231",
+    "language": "en",
+    "question": "Which fluid is released in the mouth and starts digesting starch?",
+    "options": {
+      "a": "Saliva",
+      "b": "Gastric juice",
+      "c": "Bile",
+      "d": "Phlegm"
+    },
+    "explanation": "Saliva contains amylase, which begins starch digestion."
+  },
+  {
+    "id": "science_0232",
+    "language": "en",
+    "question": "What is frozen water falling from clouds as white crystals called?",
+    "options": {
+      "a": "Fog",
+      "b": "Snow",
+      "c": "Hail",
+      "d": "Dew"
+    },
+    "explanation": "Snow is ice crystals that form in cold clouds."
+  },
+  {
+    "id": "science_0233",
+    "language": "en",
+    "question": "Which device turns the kinetic energy of wind into electricity on wind farms?",
+    "options": {
+      "a": "Steam engine",
+      "b": "Wind turbine",
+      "c": "Solar cell",
+      "d": "Transformer"
+    },
+    "explanation": "A wind turbine drives a generator to make electricity."
+  },
+  {
+    "id": "science_0234",
+    "language": "en",
+    "question": "Which unit measures the energy we get from food?",
+    "options": {
+      "a": "Newton",
+      "b": "Calorie",
+      "c": "Litre",
+      "d": "Watt"
+    },
+    "explanation": "Food energy is measured in calories."
+  },
+  {
+    "id": "science_0235",
+    "language": "en",
+    "question": "Which vitamin is abundant in lemons and oranges?",
+    "options": {
+      "a": "Vitamin C",
+      "b": "Vitamin K",
+      "c": "Vitamin B12",
+      "d": "Vitamin D"
+    },
+    "explanation": "Citrus fruit is rich in vitamin C."
+  },
+  {
+    "id": "science_0236",
+    "language": "en",
+    "question": "Which metal is part of table salt and needed in limited amounts?",
+    "options": {
+      "a": "Iron",
+      "b": "Sodium",
+      "c": "Calcium",
+      "d": "Zinc"
+    },
+    "explanation": "Table salt is sodium chloride; sodium balances body fluids."
+  },
+  {
+    "id": "science_0237",
+    "language": "en",
+    "question": "Which silvery liquid was traditionally used inside a clinical thermometer?",
+    "options": {
+      "a": "Water",
+      "b": "Oil",
+      "c": "Alcohol",
+      "d": "Mercury"
+    },
+    "explanation": "Mercury expands evenly with heat and was long used in thermometers."
+  },
+  {
+    "id": "science_0238",
+    "language": "en",
+    "question": "Which rock type forms from layers of sediment built up over time?",
+    "options": {
+      "a": "Sedimentary",
+      "b": "Volcanic",
+      "c": "Igneous",
+      "d": "Metamorphic"
+    },
+    "explanation": "Sedimentary rock forms from layered deposits."
+  },
+  {
+    "id": "science_0239",
+    "language": "en",
+    "question": "Which science studies living things and their interactions?",
+    "options": {
+      "a": "Biology",
+      "b": "Astronomy",
+      "c": "Sociology",
+      "d": "Psychology"
+    },
+    "explanation": "Biology studies living organisms."
+  },
+  {
+    "id": "science_0240",
+    "language": "en",
+    "question": "Which gas from burning coal and oil contributes to acid rain?",
+    "options": {
+      "a": "Helium",
+      "b": "Methane",
+      "c": "Sulphur dioxide",
+      "d": "Ozone"
+    },
+    "explanation": "Sulphur dioxide forms acid that falls in rain."
+  },
+  {
+    "id": "science_0241",
+    "language": "en",
+    "question": "Which alloy of copper and zinc is used for brass instruments?",
+    "options": {
+      "a": "Bronze",
+      "b": "Brass",
+      "c": "Steel",
+      "d": "Aluminium"
+    },
+    "explanation": "Brass is copper and zinc; bronze is copper and tin."
+  },
+  {
+    "id": "science_0242",
+    "language": "en",
+    "question": "What is extracting metals from their salt solutions using electric current called?",
+    "options": {
+      "a": "Electrolysis",
+      "b": "Distillation",
+      "c": "Filtration",
+      "d": "Sublimation"
+    },
+    "explanation": "Electrolysis uses current to separate metal from solution."
+  },
+  {
+    "id": "science_0243",
+    "language": "en",
+    "question": "Why does food boil-cook more slowly on high mountain peaks?",
+    "options": {
+      "a": "Water boils at a lower temperature there",
+      "b": "Heat travels slowly on mountains",
+      "c": "Water freezes faster",
+      "d": "Air blocks boiling"
+    },
+    "explanation": "Lower pressure lowers water's boiling point."
+  },
+  {
+    "id": "science_0244",
+    "language": "en",
+    "question": "Which law states current is proportional to voltage and inversely to resistance?",
+    "options": {
+      "a": "Boyle's law",
+      "b": "Ohm's law",
+      "c": "Newton's second law",
+      "d": "Faraday's law"
+    },
+    "explanation": "Ohm's law: current equals voltage divided by resistance."
+  },
+  {
+    "id": "science_0245",
+    "language": "en",
+    "question": "Which device raises or lowers AC voltage in power grids?",
+    "options": {
+      "a": "Resistor",
+      "b": "Capacitor",
+      "c": "Diode",
+      "d": "Transformer"
+    },
+    "explanation": "A transformer changes voltage using coils with different turns."
+  },
+  {
+    "id": "science_0246",
+    "language": "en",
+    "question": "Which material blocks electric current and coats wires?",
+    "options": {
+      "a": "Insulator",
+      "b": "Alloy",
+      "c": "Conductor",
+      "d": "Semiconductor"
+    },
+    "explanation": "Insulators such as plastic keep current inside wires."
+  },
+  {
+    "id": "science_0247",
+    "language": "en",
+    "question": "Which unit measures electricity consumed on a household bill?",
+    "options": {
+      "a": "Ohm",
+      "b": "Ampere",
+      "c": "Volt",
+      "d": "Kilowatt-hour"
+    },
+    "explanation": "Kilowatt-hours combine power and time on bills."
+  },
+  {
+    "id": "science_0248",
+    "language": "en",
+    "question": "What is heat transfer in liquids and gases through rising and sinking currents called?",
+    "options": {
+      "a": "Conduction",
+      "b": "Evaporation",
+      "c": "Convection",
+      "d": "Radiation"
+    },
+    "explanation": "Convection moves heat with the fluid itself."
+  },
+  {
+    "id": "science_0249",
+    "language": "en",
+    "question": "Which lens type diverges light and corrects short-sightedness?",
+    "options": {
+      "a": "Flat lens",
+      "b": "Cylindrical lens",
+      "c": "Convex lens",
+      "d": "Concave lens"
+    },
+    "explanation": "A concave lens diverges light for short-sighted eyes."
+  },
+  {
+    "id": "science_0250",
+    "language": "en",
+    "question": "Which bacteria live in legume roots and fix nitrogen for the soil?",
+    "options": {
+      "a": "Gut bacteria",
+      "b": "Rhizobia",
+      "c": "Pickling bacteria",
+      "d": "Lactic acid bacteria"
+    },
+    "explanation": "Rhizobia fix nitrogen inside legume root nodules."
+  },
+  {
+    "id": "science_0251",
+    "language": "en",
+    "question": "Which organisms break down dead remains and return nutrients to soil?",
+    "options": {
+      "a": "Decomposers",
+      "b": "Primary consumers",
+      "c": "Producers",
+      "d": "Predators"
+    },
+    "explanation": "Decomposers release nutrients from dead matter."
+  },
+  {
+    "id": "science_0252",
+    "language": "en",
+    "question": "What shows energy passing from a producer to consumers?",
+    "options": {
+      "a": "Population pyramid",
+      "b": "Circulation",
+      "c": "Neural network",
+      "d": "Food chain"
+    },
+    "explanation": "A food chain traces energy from producer to consumer."
+  },
+  {
+    "id": "science_0253",
+    "language": "en",
+    "question": "What is the changing apparent shape of the Moon during a month called?",
+    "options": {
+      "a": "Lunar orbit",
+      "b": "Lunar eclipse",
+      "c": "Solar eclipse",
+      "d": "Moon phases"
+    },
+    "explanation": "Moon phases come from the changing lit portion we see."
+  },
+  {
+    "id": "science_0254",
+    "language": "en",
+    "question": "What is it called when the Moon enters Earth's shadow and darkens?",
+    "options": {
+      "a": "Lunar eclipse",
+      "b": "Conjunction",
+      "c": "Equinox",
+      "d": "Solar eclipse"
+    },
+    "explanation": "A lunar eclipse happens when Earth blocks sunlight to the Moon."
+  },
+  {
+    "id": "science_0255",
+    "language": "en",
+    "question": "Which unit measures the vast distances between stars and galaxies?",
+    "options": {
+      "a": "Astronomical unit",
+      "b": "Parsec",
+      "c": "Kilometre",
+      "d": "Light-year"
+    },
+    "explanation": "A light-year is the distance light travels in a year."
+  },
+  {
+    "id": "science_0256",
+    "language": "en",
+    "question": "What is the reaction between an acid and a base producing salt and water called?",
+    "options": {
+      "a": "Polymerisation",
+      "b": "Evaporation",
+      "c": "Combustion",
+      "d": "Neutralisation"
+    },
+    "explanation": "Neutralisation yields a salt and water."
+  },
+  {
+    "id": "science_0257",
+    "language": "en",
+    "question": "What is a reaction that absorbs heat from its surroundings called?",
+    "options": {
+      "a": "Reversible",
+      "b": "Endothermic",
+      "c": "Oxidation",
+      "d": "Exothermic"
+    },
+    "explanation": "Endothermic reactions draw heat from their surroundings."
+  },
+  {
+    "id": "science_0258",
+    "language": "en",
+    "question": "Which law states energy is neither created nor destroyed, only converted?",
+    "options": {
+      "a": "Boyle's law",
+      "b": "Archimedes' principle",
+      "c": "Ohm's law",
+      "d": "Conservation of energy"
+    },
+    "explanation": "Energy in a closed system is conserved, only converted."
+  },
+  {
+    "id": "science_0259",
+    "language": "en",
+    "question": "Which effect bends wind and storm paths because Earth rotates?",
+    "options": {
+      "a": "Coriolis effect",
+      "b": "Tidal effect",
+      "c": "Greenhouse effect",
+      "d": "Albedo effect"
+    },
+    "explanation": "Earth's rotation deflects winds via the Coriolis effect."
+  },
+  {
+    "id": "science_0260",
+    "language": "en",
+    "question": "In which atmospheric layer is the ozone layer concentrated?",
+    "options": {
+      "a": "Mesosphere",
+      "b": "Stratosphere",
+      "c": "Thermosphere",
+      "d": "Troposphere"
+    },
+    "explanation": "Ozone gathers in the stratosphere and blocks UV rays."
+  },
+  {
+    "id": "science_0261",
+    "language": "en",
+    "question": "What is converting atmospheric nitrogen into compounds plants can use called?",
+    "options": {
+      "a": "Anaerobic respiration",
+      "b": "Nitrogen fixation",
+      "c": "Transpiration",
+      "d": "Photosynthesis"
+    },
+    "explanation": "Nitrogen fixation turns nitrogen gas into usable compounds."
+  },
+  {
+    "id": "science_0262",
+    "language": "en",
+    "question": "Which organelle holds digestive enzymes and acts as the cell's waste bag?",
+    "options": {
+      "a": "Endoplasmic reticulum",
+      "b": "Mitochondrion",
+      "c": "Lysosome",
+      "d": "Ribosome"
+    },
+    "explanation": "Lysosomes digest large molecules and cell waste."
+  },
+  {
+    "id": "science_0263",
+    "language": "en",
+    "question": "Which division produces four cells each with half the chromosomes?",
+    "options": {
+      "a": "Budding",
+      "b": "Meiosis",
+      "c": "Binary fission",
+      "d": "Mitosis"
+    },
+    "explanation": "Meiosis makes four haploid cells."
+  },
+  {
+    "id": "science_0264",
+    "language": "en",
+    "question": "Which immune cells produce antibodies?",
+    "options": {
+      "a": "T cells",
+      "b": "Platelets",
+      "c": "Red blood cells",
+      "d": "B cells"
+    },
+    "explanation": "B cells release antibodies that neutralise microbes."
+  },
+  {
+    "id": "science_0265",
+    "language": "en",
+    "question": "What substance in a vaccine triggers the immune system?",
+    "options": {
+      "a": "Antibody",
+      "b": "Enzyme",
+      "c": "Antigen",
+      "d": "Hormone"
+    },
+    "explanation": "A vaccine carries an antigen that primes immunity."
+  },
+  {
+    "id": "science_0266",
+    "language": "en",
+    "question": "Which stomach enzyme digests proteins in acid?",
+    "options": {
+      "a": "Amylase",
+      "b": "Lipase",
+      "c": "Trypsin",
+      "d": "Pepsin"
+    },
+    "explanation": "Pepsin breaks down proteins in the stomach."
+  },
+  {
+    "id": "science_0267",
+    "language": "en",
+    "question": "Which hormone does the pancreas release to raise blood sugar?",
+    "options": {
+      "a": "Thyroxine",
+      "b": "Glucagon",
+      "c": "Adrenaline",
+      "d": "Insulin"
+    },
+    "explanation": "Glucagon raises blood sugar by releasing glucose from the liver."
+  },
+  {
+    "id": "science_0268",
+    "language": "en",
+    "question": "Which part of the brain handles balance and movement coordination?",
+    "options": {
+      "a": "Cerebellum",
+      "b": "Hypothalamus",
+      "c": "Medulla",
+      "d": "Cerebrum"
+    },
+    "explanation": "The cerebellum coordinates movement and balance."
+  },
+  {
+    "id": "science_0269",
+    "language": "en",
+    "question": "Which part of the nervous system controls involuntary actions like heartbeat and gut movement?",
+    "options": {
+      "a": "Autonomic nervous system",
+      "b": "Somatic nervous system",
+      "c": "Central nervous system",
+      "d": "Sensory nervous system"
+    },
+    "explanation": "The autonomic system runs organs without conscious control."
   }
 ]

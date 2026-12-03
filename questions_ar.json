@@ -125291,5 +125291,1755 @@
     "tags": [
       "records"
     ]
+  },
+  {
+    "id": "science_0220",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي سائل نستخدمه في المطبخ ويحتوي على حمض الأسيتيك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخل"
+      },
+      {
+        "id": "b",
+        "text": "العسل"
+      },
+      {
+        "id": "c",
+        "text": "الحليب"
+      },
+      {
+        "id": "d",
+        "text": "زيت الزيتون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الخل محلول مخفف من حمض الأسيتيك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0221",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المسحوق الأبيض المستخدم في الخبز والمعروف كيميائيًا ببيكربونات الصوديوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السكر البودرة"
+      },
+      {
+        "id": "b",
+        "text": "النشا"
+      },
+      {
+        "id": "c",
+        "text": "الملح الخشن"
+      },
+      {
+        "id": "d",
+        "text": "صودا الخبز"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بيكربونات الصوديوم هي صودا الخبز التي تنفخ العجين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0222",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الآلة البسيطة المكونة من عجلة وحبل تُستخدم لرفع الأثقال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البرغي"
+      },
+      {
+        "id": "b",
+        "text": "البكرة"
+      },
+      {
+        "id": "c",
+        "text": "العجلة والمحور"
+      },
+      {
+        "id": "d",
+        "text": "السطح المائل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البكرة عجلة يمر عليها حبل فتحول اتجاه القوة وتخفف الحمل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0223",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الظاهرة التي نسمع فيها الصوت مرة أخرى بعد ارتداده عن سطح بعيد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الانكسار"
+      },
+      {
+        "id": "b",
+        "text": "التشويش"
+      },
+      {
+        "id": "c",
+        "text": "الرنين"
+      },
+      {
+        "id": "d",
+        "text": "الصدى"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الصدى هو الصوت المرتد عن سطح بعيد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0224",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي جزء من الأذن يهتز أولًا عند وصول موجات الصوت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "طبلة الأذن"
+      },
+      {
+        "id": "b",
+        "text": "قناة استاكيوس"
+      },
+      {
+        "id": "c",
+        "text": "القوقعة"
+      },
+      {
+        "id": "d",
+        "text": "الصيوان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "طبلة الأذن غشاء يهتز بالصوت وينقل الاهتزاز للعظيمات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0225",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الغاز الذي ينتج عن تنفس الإنسان وتحتاجه النباتات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثاني أكسيد الكربون"
+      },
+      {
+        "id": "b",
+        "text": "الأكسجين"
+      },
+      {
+        "id": "c",
+        "text": "الميثان"
+      },
+      {
+        "id": "d",
+        "text": "النيتروجين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الإنسان يخرج ثاني أكسيد الكربون، والنبات يستخدمه في البناء الضوئي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0226",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القوة التي تجعل المغانط تجذب قطع الحديد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قوة الجذب الأرضي"
+      },
+      {
+        "id": "b",
+        "text": "قوة الاحتكاك"
+      },
+      {
+        "id": "c",
+        "text": "قوة الطفو"
+      },
+      {
+        "id": "d",
+        "text": "القوة المغناطيسية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المغناطيس يجذب الحديد بقوة مغناطيسية تنشأ عن مجاله.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0227",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي كائن حي يتكون جسمه من خلية واحدة فقط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأميبا"
+      },
+      {
+        "id": "b",
+        "text": "البلوط"
+      },
+      {
+        "id": "c",
+        "text": "النملة"
+      },
+      {
+        "id": "d",
+        "text": "الضفدع"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الأميبا كائن وحيد الخلية يقوم بكل وظائف الحياة داخل خلية واحدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0228",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المجموعة التي تنتمي إليها الحشرات والعناكب لعدم امتلاكها عمودًا فقريًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللافقاريات"
+      },
+      {
+        "id": "b",
+        "text": "الثدييات"
+      },
+      {
+        "id": "c",
+        "text": "الفقاريات"
+      },
+      {
+        "id": "d",
+        "text": "الزواحف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اللافقاريات حيوانات بلا عمود فقري، ومنها الحشرات والعناكب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0229",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عضو في الجسم يرشّح الدم ويكوّن البول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرئة"
+      },
+      {
+        "id": "b",
+        "text": "المعدة"
+      },
+      {
+        "id": "c",
+        "text": "الطحال"
+      },
+      {
+        "id": "d",
+        "text": "الكلية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكليتان ترشحان الدم وتخرجان الفضلات في البول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0230",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العضو الذي يخزن الصفراء التي يفرزها الكبد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكبد"
+      },
+      {
+        "id": "b",
+        "text": "المرارة"
+      },
+      {
+        "id": "c",
+        "text": "الطحال"
+      },
+      {
+        "id": "d",
+        "text": "البنكرياس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المرارة كيس صغير يخزن الصفراء ويصبها في الأمعاء عند الحاجة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0231",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي سائل يُفرز في الفم ويبدأ هضم النشويات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللعاب"
+      },
+      {
+        "id": "b",
+        "text": "العصارة المعدية"
+      },
+      {
+        "id": "c",
+        "text": "الصفراء"
+      },
+      {
+        "id": "d",
+        "text": "البلغم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اللعاب يحتوي إنزيم الأميليز الذي يبدأ هضم النشا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0232",
+    "category_id": "science",
+    "subcategory_id": "earth",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الماء المتجمد الذي يتساقط من السحب على شكل بلورات بيضاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الضباب"
+      },
+      {
+        "id": "b",
+        "text": "الثلج"
+      },
+      {
+        "id": "c",
+        "text": "البرد"
+      },
+      {
+        "id": "d",
+        "text": "الندى"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الثلج بلورات جليد تتكون في السحب الباردة وتتساقط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "earth"
+    ]
+  },
+  {
+    "id": "science_0233",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الآلة التي تدير مولدًا في محطات طاقة الرياح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحرك البخاري"
+      },
+      {
+        "id": "b",
+        "text": "التوربين الهوائي"
+      },
+      {
+        "id": "c",
+        "text": "الخلية الشمسية"
+      },
+      {
+        "id": "d",
+        "text": "المحول"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "توربين الرياح يدير مولدًا يحول الحركة إلى كهرباء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0234",
+    "category_id": "science",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "بأي وحدة يُعبَّر عن طاقة الغذاء على عبوات الطعام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيوتن"
+      },
+      {
+        "id": "b",
+        "text": "السعر الحراري"
+      },
+      {
+        "id": "c",
+        "text": "اللتر"
+      },
+      {
+        "id": "d",
+        "text": "الواط"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "طاقة الغذاء تُقاس بالسعرات الحرارية (الكالوري).",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "science_0235",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فيتامين يوجد بكثرة في الليمون والبرتقال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيتامين C"
+      },
+      {
+        "id": "b",
+        "text": "فيتامين K"
+      },
+      {
+        "id": "c",
+        "text": "فيتامين B12"
+      },
+      {
+        "id": "d",
+        "text": "فيتامين D"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الحمضيات غنية بفيتامين C الذي يقوي المناعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0236",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي معدن يدخل في تركيب ملح الطعام ويحتاجه الجسم بكميات محدودة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحديد"
+      },
+      {
+        "id": "b",
+        "text": "الصوديوم"
+      },
+      {
+        "id": "c",
+        "text": "الكالسيوم"
+      },
+      {
+        "id": "d",
+        "text": "الزنك"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ملح الطعام كلوريد الصوديوم، والصوديوم ينظم ضغط السوائل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0237",
+    "category_id": "science",
+    "subcategory_id": "tools",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي سائل فضي يُستخدم تقليديًا داخل ميزان الحرارة الطبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الماء"
+      },
+      {
+        "id": "b",
+        "text": "الزيت"
+      },
+      {
+        "id": "c",
+        "text": "الكحول"
+      },
+      {
+        "id": "d",
+        "text": "الزئبق"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الزئبق يتمدد بالحرارة بانتظام، وقد استُبدل في موازين حديثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tools"
+    ]
+  },
+  {
+    "id": "science_0238",
+    "category_id": "science",
+    "subcategory_id": "geology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الصخور يتكوّن من طبقات ترسبت فوق بعضها مع الزمن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصخور الرسوبية"
+      },
+      {
+        "id": "b",
+        "text": "الصخور البركانية"
+      },
+      {
+        "id": "c",
+        "text": "الصخور النارية"
+      },
+      {
+        "id": "d",
+        "text": "الصخور المتحولة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الصخور الرسوبية تتكون من تراكم رواسب وترسيبها في طبقات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geology"
+    ]
+  },
+  {
+    "id": "science_0239",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي علم يبحث في وظائف الأعضاء والكائنات وعلاقتها بمحيطها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "علم الأحياء"
+      },
+      {
+        "id": "b",
+        "text": "علم الفلك"
+      },
+      {
+        "id": "c",
+        "text": "علم الاجتماع"
+      },
+      {
+        "id": "d",
+        "text": "علم النفس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "علم الأحياء يدرس الكائنات الحية ووظائفها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0240",
+    "category_id": "science",
+    "subcategory_id": "environment",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي غاز ينتج عن حرق الفحم والنفط ويسهم في تكوّن المطر الحمضي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهيليوم"
+      },
+      {
+        "id": "b",
+        "text": "الميثان"
+      },
+      {
+        "id": "c",
+        "text": "ثاني أكسيد الكبريت"
+      },
+      {
+        "id": "d",
+        "text": "الأوزون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ثاني أكسيد الكبريت يتحد مع بخار الماء ويكوّن حمضًا يهطل مع المطر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "environment"
+    ]
+  },
+  {
+    "id": "science_0241",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي سبيكة تتكون من النحاس والزنك وتُستخدم في الآلات الموسيقية النحاسية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البرونز"
+      },
+      {
+        "id": "b",
+        "text": "النحاس الأصفر"
+      },
+      {
+        "id": "c",
+        "text": "الفولاذ"
+      },
+      {
+        "id": "d",
+        "text": "الألومنيوم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "النحاس الأصفر سبيكة نحاس وزنك، والبرونز نحاس وقصدير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0242",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العملية التي تُستخرج بها بعض المعادن من محاليل أملاحها بالتيار الكهربائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التحليل الكهربائي"
+      },
+      {
+        "id": "b",
+        "text": "التقطير"
+      },
+      {
+        "id": "c",
+        "text": "الترشيح"
+      },
+      {
+        "id": "d",
+        "text": "التسامي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التحليل الكهربائي يفصل المعدن عن محلوله بالتيار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0243",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "لماذا ينضج الطعام في الماء المغلي أبطأ على قمم الجبال العالية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لأن الماء يغلي عند درجة حرارة أقل هناك"
+      },
+      {
+        "id": "b",
+        "text": "لأن الحرارة تنتقل ببطء في الجبل"
+      },
+      {
+        "id": "c",
+        "text": "لأن الماء يتجمد أسرع"
+      },
+      {
+        "id": "d",
+        "text": "لأن الهواء يمنع الغليان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الضغط الجوي المنخفض يخفض درجة غليان الماء، فيقل حرارته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0244",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي قانون ينص على أن شدة التيار تتناسب طرديًا مع الجهد وعكسيًا مع المقاومة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قانون بويل"
+      },
+      {
+        "id": "b",
+        "text": "قانون أوم"
+      },
+      {
+        "id": "c",
+        "text": "قانون نيوتن الثاني"
+      },
+      {
+        "id": "d",
+        "text": "قانون فاراداي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "قانون أوم: التيار يساوي الجهد مقسومًا على المقاومة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0245",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يرفع جهد التيار المتردد أو يخفضه في شبكات الكهرباء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المقاومة"
+      },
+      {
+        "id": "b",
+        "text": "المكثف"
+      },
+      {
+        "id": "c",
+        "text": "الدايود"
+      },
+      {
+        "id": "d",
+        "text": "المحوّل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المحول يغيّر الجهد عبر ملفين بعدد مختلف من اللفات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0246",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المادة التي لا تسمح للتيار الكهربائي بالمرور وتُغلّف بها الأسلاك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العازل"
+      },
+      {
+        "id": "b",
+        "text": "السبيكة"
+      },
+      {
+        "id": "c",
+        "text": "الموصل"
+      },
+      {
+        "id": "d",
+        "text": "شبه الموصل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "العازل مثل البلاستيك والمطاط يمنع تسرب التيار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0247",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي وحدة تُحسب كمية الكهرباء المستهلكة في فاتورة المنزل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأوم"
+      },
+      {
+        "id": "b",
+        "text": "الأمبير"
+      },
+      {
+        "id": "c",
+        "text": "الفولت"
+      },
+      {
+        "id": "d",
+        "text": "الكيلوواط ساعة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكيلوواط ساعة تجمع القدرة والزمن وتظهر في فاتورة الكهرباء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0248",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم انتقال الحرارة في السوائل والغازات عبر تيارات صاعدة وهابطة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التوصيل"
+      },
+      {
+        "id": "b",
+        "text": "التبخر"
+      },
+      {
+        "id": "c",
+        "text": "الحمل"
+      },
+      {
+        "id": "d",
+        "text": "الإشعاع"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الحمل ينقل الحرارة بتحرك السائل أو الغاز نفسه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0249",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي عدسة تُصحح قصر النظر لأنها تفرّق الأشعة الساقطة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العدسة المستوية"
+      },
+      {
+        "id": "b",
+        "text": "العدسة الأسطوانية"
+      },
+      {
+        "id": "c",
+        "text": "العدسة المحدبة"
+      },
+      {
+        "id": "d",
+        "text": "العدسة المقعرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المقعرة تفرّق الأشعة وتصحح رؤية البعيد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0250",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي بكتيريا تعيش في جذور البقوليات وتثبت نيتروجين الهواء للتربة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بكتيريا الأمعاء"
+      },
+      {
+        "id": "b",
+        "text": "البكتيريا الجذرية"
+      },
+      {
+        "id": "c",
+        "text": "بكتيريا التخليل"
+      },
+      {
+        "id": "d",
+        "text": "بكتيريا الحمض اللبني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البكتيريا الجذرية تحول النيتروجين إلى مركبات يستفيد منها النبات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0251",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الكائنات التي تحلل بقايا الأحياء وتعيد العناصر إلى التربة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحللات"
+      },
+      {
+        "id": "b",
+        "text": "المستهلكات الأولى"
+      },
+      {
+        "id": "c",
+        "text": "المنتجات"
+      },
+      {
+        "id": "d",
+        "text": "المفترسات"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المحللات كالفطريات والبكتيريا تفتت البقايا وتحرر العناصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0252",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التسلسل الذي يوضح انتقال الطاقة من كائن منتج إلى مستهلك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهرم السكاني"
+      },
+      {
+        "id": "b",
+        "text": "الدورة الدموية"
+      },
+      {
+        "id": "c",
+        "text": "الشبكة العصبية"
+      },
+      {
+        "id": "d",
+        "text": "السلسلة الغذائية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "السلسلة الغذائية تبدأ بالمنتج وتنتقل إلى المستهلكات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0253",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم تغيّر شكل القمر الظاهر لنا خلال الشهر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدار القمر"
+      },
+      {
+        "id": "b",
+        "text": "خسوف القمر"
+      },
+      {
+        "id": "c",
+        "text": "كسوف الشمس"
+      },
+      {
+        "id": "d",
+        "text": "أطوار القمر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أطوار القمر تنتج عن تغير الجزء المضاء المرئي لنا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0254",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الظاهرة التي يختفي فيها القمر عند دخوله ظل الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخسوف"
+      },
+      {
+        "id": "b",
+        "text": "الاقتران"
+      },
+      {
+        "id": "c",
+        "text": "الاعتدال"
+      },
+      {
+        "id": "d",
+        "text": "الكسوف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "خسوف القمر يحدث عندما تقع الأرض بين الشمس والقمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0255",
+    "category_id": "science",
+    "subcategory_id": "space",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الوحدة التي يعبّر بها الفلكيون عن المسافات بين النجوم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوحدة الفلكية"
+      },
+      {
+        "id": "b",
+        "text": "الفرسخ النجمي"
+      },
+      {
+        "id": "c",
+        "text": "الكيلومتر"
+      },
+      {
+        "id": "d",
+        "text": "السنة الضوئية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "السنة الضوئية مسافة يقطعها الضوء في سنة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "science_0256",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التفاعل بين حمض وقاعدة الذي ينتج ملحًا وماء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البلمرة"
+      },
+      {
+        "id": "b",
+        "text": "التبخر"
+      },
+      {
+        "id": "c",
+        "text": "الاحتراق"
+      },
+      {
+        "id": "d",
+        "text": "التعادل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تفاعل التعادل ينتج ملحًا وماء وينهي حموضة المحلول أو قاعديته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0257",
+    "category_id": "science",
+    "subcategory_id": "chemistry",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التفاعل الذي يمتص الحرارة من محيطه فيبرد الوسط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التفاعل الانعكاسي"
+      },
+      {
+        "id": "b",
+        "text": "التفاعل الماص للحرارة"
+      },
+      {
+        "id": "c",
+        "text": "تفاعل الأكسدة"
+      },
+      {
+        "id": "d",
+        "text": "التفاعل الطارد للحرارة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التفاعل الماص للحرارة يسحب طاقة من المحيط فتقل حرارته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "chemistry"
+    ]
+  },
+  {
+    "id": "science_0258",
+    "category_id": "science",
+    "subcategory_id": "physics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم القانون الذي ينص على أن الطاقة لا تفنى ولا تُستحدث من العدم بل تتحول بين صورها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قانون بويل"
+      },
+      {
+        "id": "b",
+        "text": "قانون أرخميدس"
+      },
+      {
+        "id": "c",
+        "text": "قانون أوم"
+      },
+      {
+        "id": "d",
+        "text": "قانون حفظ الطاقة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قانون حفظ الطاقة: مجموع الطاقة في نظام مغلق يبقى ثابتًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "physics"
+    ]
+  },
+  {
+    "id": "science_0259",
+    "category_id": "science",
+    "subcategory_id": "earth",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التأثير الذي يحرف مسارات الرياح والأعاصير بسبب دوران الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تأثير كوريوليس"
+      },
+      {
+        "id": "b",
+        "text": "تأثير المد والجزر"
+      },
+      {
+        "id": "c",
+        "text": "تأثير الدفيئة"
+      },
+      {
+        "id": "d",
+        "text": "تأثير الانعكاس الحراري"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "دوران الأرض يحرف الرياح يمينًا في نصفها الشمالي ويسارًا في الجنوبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "earth"
+    ]
+  },
+  {
+    "id": "science_0260",
+    "category_id": "science",
+    "subcategory_id": "earth",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي طبقة من الغلاف الجوي تتركز طبقة الأوزون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميزوسفير"
+      },
+      {
+        "id": "b",
+        "text": "الستراتوسفير"
+      },
+      {
+        "id": "c",
+        "text": "الثيرموسفير"
+      },
+      {
+        "id": "d",
+        "text": "التروبوسفير"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأوزون يتجمع في الستراتوسفير حيث يحمي الأرض من الأشعة فوق البنفسجية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "earth"
+    ]
+  },
+  {
+    "id": "science_0261",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم العملية التي يحوّل بها النيتروجين الجوي إلى مركبات يستفيد منها النبات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التنفس اللاهوائي"
+      },
+      {
+        "id": "b",
+        "text": "تثبيت النيتروجين"
+      },
+      {
+        "id": "c",
+        "text": "النتح"
+      },
+      {
+        "id": "d",
+        "text": "البناء الضوئي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تثبيت النيتروجين يقوم به بعض البكتيريا والبرق فيحوله إلى أمونيا ونترات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0262",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عضية تحتوي إنزيمات هاضمة للجزيئات الكبيرة وتُعد أكياس الهضم في الخلية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشبكة الإندوبلازمية"
+      },
+      {
+        "id": "b",
+        "text": "الميتوكوندريا"
+      },
+      {
+        "id": "c",
+        "text": "الليسوسوم"
+      },
+      {
+        "id": "d",
+        "text": "الريبوسوم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الليسوسوم يحوي إنزيمات تحلل الجزيئات والبقايا داخل الخلية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0263",
+    "category_id": "science",
+    "subcategory_id": "biology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الانقسام الذي ينتج أربع خلايا أحادية الكروموسومات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التبرعم"
+      },
+      {
+        "id": "b",
+        "text": "الانقسام الميوزي"
+      },
+      {
+        "id": "c",
+        "text": "الانشطار الثنائي"
+      },
+      {
+        "id": "d",
+        "text": "الانقسام الميتوزي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الميوزي ينتج أمشاجًا بأربع خلايا لكل منها نصف عدد الكروموسومات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biology"
+    ]
+  },
+  {
+    "id": "science_0264",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نوع من الخلايا المناعية ينتج الأجسام المضادة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخلايا التائية"
+      },
+      {
+        "id": "b",
+        "text": "الصفائح الدموية"
+      },
+      {
+        "id": "c",
+        "text": "كريات الدم الحمراء"
+      },
+      {
+        "id": "d",
+        "text": "الخلايا البائية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الخلايا البائية تفرز أجسامًا مضادة ترتبط بالميكروبات وتحيّدها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0265",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المادة التي تحفز جهاز المناعة في اللقاح ليكوّن مناعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجسم المضاد"
+      },
+      {
+        "id": "b",
+        "text": "الإنزيم"
+      },
+      {
+        "id": "c",
+        "text": "المستضد"
+      },
+      {
+        "id": "d",
+        "text": "الهرمون"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اللقاح يحمل مستضدًا ضعيفًا يحفز المناعة دون إمراض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0266",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي إنزيم تفرزه المعدة ويحلل البروتينات في وسط حمضي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأميليز"
+      },
+      {
+        "id": "b",
+        "text": "الليباز"
+      },
+      {
+        "id": "c",
+        "text": "التربسين"
+      },
+      {
+        "id": "d",
+        "text": "البيبسين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "البيبسين يبدأ تحليل البروتينات في المعدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0267",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي هرمون يفرزه البنكرياس لرفع مستوى السكر في الدم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الثيروكسين"
+      },
+      {
+        "id": "b",
+        "text": "الجلوكاجون"
+      },
+      {
+        "id": "c",
+        "text": "الأدرينالين"
+      },
+      {
+        "id": "d",
+        "text": "الأنسولين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الجلوكاجون يحفز تحرير الجلوكوز من الكبد لرفع سكر الدم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0268",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي جزء من الدماغ مسؤول عن التوازن وتنسيق الحركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المخيخ"
+      },
+      {
+        "id": "b",
+        "text": "الوطاء"
+      },
+      {
+        "id": "c",
+        "text": "النخاع المستطيل"
+      },
+      {
+        "id": "d",
+        "text": "المخ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المخيخ ينسق الحركة ويحفظ التوازن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "science_0269",
+    "category_id": "science",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي جزء من الجهاز العصبي يدير الأفعال اللاإرادية مثل نبض القلب وحركة الأمعاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجهاز العصبي الذاتي"
+      },
+      {
+        "id": "b",
+        "text": "الجهاز العصبي الجسدي"
+      },
+      {
+        "id": "c",
+        "text": "الجهاز العصبي المركزي"
+      },
+      {
+        "id": "d",
+        "text": "الجهاز العصبي الحسي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الجهاز العصبي الذاتي ينظم الأعضاء دون تدخل واعٍ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
   }
 ]
