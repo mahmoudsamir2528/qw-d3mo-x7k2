@@ -39598,5 +39598,605 @@
       "d": "Tuna"
     },
     "explanation": "Red caviar is salmon roe; black caviar comes from sturgeon."
+  },
+  {
+    "id": "nature_0219",
+    "language": "en",
+    "question": "Which plant part grows downward into the soil and anchors the plant?",
+    "options": {
+      "a": "Stem",
+      "b": "Root",
+      "c": "Leaf",
+      "d": "Flower"
+    },
+    "explanation": "The root grows down, anchors the plant and takes up water."
+  },
+  {
+    "id": "nature_0220",
+    "language": "en",
+    "question": "On how many wings does a housefly fly?",
+    "options": {
+      "a": "Six",
+      "b": "Two",
+      "c": "Four",
+      "d": "Eight"
+    },
+    "explanation": "Houseflies are true flies: they have two wings."
+  },
+  {
+    "id": "nature_0221",
+    "language": "en",
+    "question": "What is the home a bird builds from twigs and straw called?",
+    "options": {
+      "a": "Den",
+      "b": "Hive",
+      "c": "Burrow",
+      "d": "Nest"
+    },
+    "explanation": "A nest is built from twigs, straw and feathers."
+  },
+  {
+    "id": "nature_0222",
+    "language": "en",
+    "question": "What is the coloured arc that appears after rain?",
+    "options": {
+      "a": "Mirage",
+      "b": "Halo",
+      "c": "Aurora",
+      "d": "Rainbow"
+    },
+    "explanation": "A rainbow forms as sunlight bends inside raindrops."
+  },
+  {
+    "id": "nature_0223",
+    "language": "en",
+    "question": "Which red flower is given on Valentine's Day as a symbol of love?",
+    "options": {
+      "a": "Rose",
+      "b": "Chrysanthemum",
+      "c": "Tulip",
+      "d": "Violet"
+    },
+    "explanation": "The red rose is the usual symbol of love."
+  },
+  {
+    "id": "nature_0224",
+    "language": "en",
+    "question": "Which pet sees in the dark and is kept to catch mice?",
+    "options": {
+      "a": "Cat",
+      "b": "Rabbit",
+      "c": "Tortoise",
+      "d": "Sparrow"
+    },
+    "explanation": "Cats see in dim light and hunt mice."
+  },
+  {
+    "id": "nature_0225",
+    "language": "en",
+    "question": "Which white, long-necked water bird symbolizes beauty in stories?",
+    "options": {
+      "a": "Swan",
+      "b": "Seagull",
+      "c": "Duck",
+      "d": "Heron"
+    },
+    "explanation": "The swan is a white, long-necked water bird."
+  },
+  {
+    "id": "nature_0226",
+    "language": "en",
+    "question": "Which sea animal walks sideways on the beach with strong claws?",
+    "options": {
+      "a": "Octopus",
+      "b": "Starfish",
+      "c": "Jellyfish",
+      "d": "Crab"
+    },
+    "explanation": "Crabs walk sideways and carry strong claws."
+  },
+  {
+    "id": "nature_0227",
+    "language": "en",
+    "question": "What do we call an adult male of the cattle family?",
+    "options": {
+      "a": "Stallion",
+      "b": "Ram",
+      "c": "Bull",
+      "d": "Billy goat"
+    },
+    "explanation": "A male cow is a bull."
+  },
+  {
+    "id": "nature_0228",
+    "language": "en",
+    "question": "What is the storm that carries desert sand and hides the view?",
+    "options": {
+      "a": "Cyclone",
+      "b": "Sandstorm",
+      "c": "Snowfall",
+      "d": "Fog"
+    },
+    "explanation": "A sandstorm is strong wind carrying sand that cuts visibility."
+  },
+  {
+    "id": "nature_0229",
+    "language": "en",
+    "question": "What is the natural place where a species lives and finds food?",
+    "options": {
+      "a": "Farm",
+      "b": "Reserve",
+      "c": "Garden",
+      "d": "Habitat"
+    },
+    "explanation": "A habitat is where a species lives and finds food."
+  },
+  {
+    "id": "nature_0230",
+    "language": "en",
+    "question": "Which instrument measures air temperature?",
+    "options": {
+      "a": "Hygrometer",
+      "b": "Anemometer",
+      "c": "Thermometer",
+      "d": "Barometer"
+    },
+    "explanation": "A thermometer measures temperature; a barometer measures pressure."
+  },
+  {
+    "id": "nature_0231",
+    "language": "en",
+    "question": "Which insect lays eggs in water where its larvae live?",
+    "options": {
+      "a": "Locust",
+      "b": "Housefly",
+      "c": "Mosquito",
+      "d": "Ant"
+    },
+    "explanation": "Mosquito eggs hatch into water-living larvae."
+  },
+  {
+    "id": "nature_0232",
+    "language": "en",
+    "question": "Which animal can live both in water and on land?",
+    "options": {
+      "a": "Fish",
+      "b": "Lizard",
+      "c": "Frog",
+      "d": "Peacock"
+    },
+    "explanation": "A frog lives in water as a larva and on land as an adult."
+  },
+  {
+    "id": "nature_0233",
+    "language": "en",
+    "question": "What is a group of wolves living together called?",
+    "options": {
+      "a": "Flock",
+      "b": "Pack",
+      "c": "Hive",
+      "d": "Colony"
+    },
+    "explanation": "Wolves live in a pack led by a dominant pair."
+  },
+  {
+    "id": "nature_0234",
+    "language": "en",
+    "question": "What is the hard seed inside a peach called?",
+    "options": {
+      "a": "Flesh",
+      "b": "Blossom",
+      "c": "Rind",
+      "d": "Pit"
+    },
+    "explanation": "A peach has a hard pit around its seed."
+  },
+  {
+    "id": "nature_0235",
+    "language": "en",
+    "question": "Which small yellow cage bird is kept for its song?",
+    "options": {
+      "a": "Pigeon",
+      "b": "Crow",
+      "c": "Canary",
+      "d": "Parrot"
+    },
+    "explanation": "The canary is a small yellow songbird."
+  },
+  {
+    "id": "nature_0236",
+    "language": "en",
+    "question": "Which creature leaves a coiled shell on the sand for collectors?",
+    "options": {
+      "a": "Starfish",
+      "b": "Coral",
+      "c": "Crab",
+      "d": "Sea snail"
+    },
+    "explanation": "Sea snails carry spiral shells that wash up empty."
+  },
+  {
+    "id": "nature_0237",
+    "language": "en",
+    "question": "Which soft long creature lives in soil and enriches it as it passes through?",
+    "options": {
+      "a": "Snail",
+      "b": "Scorpion",
+      "c": "Beetle",
+      "d": "Earthworm"
+    },
+    "explanation": "Earthworms swallow soil and enrich it with organic matter."
+  },
+  {
+    "id": "nature_0238",
+    "language": "en",
+    "question": "Which kind of tree drops its leaves in autumn?",
+    "options": {
+      "a": "Palms",
+      "b": "Deciduous trees",
+      "c": "Evergreens",
+      "d": "Conifers"
+    },
+    "explanation": "Deciduous trees shed leaves in autumn."
+  },
+  {
+    "id": "nature_0239",
+    "language": "en",
+    "question": "Which flower part carries the pollen grains?",
+    "options": {
+      "a": "Sepal",
+      "b": "Stamen",
+      "c": "Petal",
+      "d": "Pistil"
+    },
+    "explanation": "The stamen is the male part that produces pollen."
+  },
+  {
+    "id": "nature_0240",
+    "language": "en",
+    "question": "What are the organisms that break down dead remains and return nutrients to soil?",
+    "options": {
+      "a": "Consumers",
+      "b": "Pollinators",
+      "c": "Decomposers",
+      "d": "Producers"
+    },
+    "explanation": "Decomposers such as bacteria and fungi recycle dead matter."
+  },
+  {
+    "id": "nature_0241",
+    "language": "en",
+    "question": "What is the yearly journey birds make from north to south for warmth?",
+    "options": {
+      "a": "Hibernation",
+      "b": "Mating",
+      "c": "Adaptation",
+      "d": "Migration"
+    },
+    "explanation": "Migration is the seasonal journey between breeding and wintering grounds."
+  },
+  {
+    "id": "nature_0242",
+    "language": "en",
+    "question": "Which instrument measures air pressure?",
+    "options": {
+      "a": "Barometer",
+      "b": "Hygrometer",
+      "c": "Balance",
+      "d": "Thermometer"
+    },
+    "explanation": "A barometer measures air pressure and helps forecast weather."
+  },
+  {
+    "id": "nature_0243",
+    "language": "en",
+    "question": "What is the amount of water vapour in the air called?",
+    "options": {
+      "a": "Dew",
+      "b": "Humidity",
+      "c": "Temperature",
+      "d": "Pressure"
+    },
+    "explanation": "Humidity is the water vapour content of the air."
+  },
+  {
+    "id": "nature_0244",
+    "language": "en",
+    "question": "Which green pigment captures sunlight inside a leaf?",
+    "options": {
+      "a": "Anthocyanin",
+      "b": "Chlorophyll",
+      "c": "Carotene",
+      "d": "Melanin"
+    },
+    "explanation": "Chlorophyll is the green pigment that captures light."
+  },
+  {
+    "id": "nature_0245",
+    "language": "en",
+    "question": "What is a trait that helps an organism survive in its environment called?",
+    "options": {
+      "a": "Competition",
+      "b": "Adaptation",
+      "c": "Migration",
+      "d": "Extinction"
+    },
+    "explanation": "An adaptation is a trait that improves survival."
+  },
+  {
+    "id": "nature_0246",
+    "language": "en",
+    "question": "What is the sequence in which food passes from one organism to another?",
+    "options": {
+      "a": "Food chain",
+      "b": "Food web",
+      "c": "Food pyramid",
+      "d": "Nutrient cycle"
+    },
+    "explanation": "A food chain traces energy from producers to consumers."
+  },
+  {
+    "id": "nature_0247",
+    "language": "en",
+    "question": "What chemical do ants leave so others can follow the trail?",
+    "options": {
+      "a": "Enzymes",
+      "b": "Pheromones",
+      "c": "Acids",
+      "d": "Hormones"
+    },
+    "explanation": "Ants lay pheromone trails that nestmates follow."
+  },
+  {
+    "id": "nature_0248",
+    "language": "en",
+    "question": "How does a bat locate prey in the dark?",
+    "options": {
+      "a": "By body heat",
+      "b": "By night vision",
+      "c": "By smell",
+      "d": "By echolocation"
+    },
+    "explanation": "Bats emit calls and read the returning echoes."
+  },
+  {
+    "id": "nature_0249",
+    "language": "en",
+    "question": "What is the dark top layer of soil rich in rotted organic matter called?",
+    "options": {
+      "a": "Gravel",
+      "b": "Humus",
+      "c": "Clay",
+      "d": "Sand"
+    },
+    "explanation": "Humus is dark decomposed organic matter that enriches soil."
+  },
+  {
+    "id": "nature_0250",
+    "language": "en",
+    "question": "What are the thin high white clouds that look like feathers called?",
+    "options": {
+      "a": "Stratus",
+      "b": "Nimbus",
+      "c": "Cirrus",
+      "d": "Cumulus"
+    },
+    "explanation": "Cirrus clouds are thin ice-crystal clouds that look like feathers."
+  },
+  {
+    "id": "nature_0251",
+    "language": "en",
+    "question": "Which small mammal gnaws to wear down teeth that never stop growing?",
+    "options": {
+      "a": "Horse",
+      "b": "Dog",
+      "c": "Cat",
+      "d": "Rabbit"
+    },
+    "explanation": "A rabbit's front teeth grow continuously and are worn by gnawing."
+  },
+  {
+    "id": "nature_0252",
+    "language": "en",
+    "question": "What is the transfer of pollen from one flower to another called?",
+    "options": {
+      "a": "Fertilization",
+      "b": "Germination",
+      "c": "Pollination",
+      "d": "Budding"
+    },
+    "explanation": "Pollination moves pollen to a stigma and comes before fertilization."
+  },
+  {
+    "id": "nature_0253",
+    "language": "en",
+    "question": "What relationship has one organism living at another's expense?",
+    "options": {
+      "a": "Parasitism",
+      "b": "Mutualism",
+      "c": "Predation",
+      "d": "Commensalism"
+    },
+    "explanation": "In parasitism the parasite gains and the host is harmed."
+  },
+  {
+    "id": "nature_0254",
+    "language": "en",
+    "question": "Which plant climbs supports by twining tendrils around them?",
+    "options": {
+      "a": "Cactus",
+      "b": "Moss",
+      "c": "Ivy",
+      "d": "Fern"
+    },
+    "explanation": "Ivy is a climber that grips supports with tendrils."
+  },
+  {
+    "id": "nature_0255",
+    "language": "en",
+    "question": "Which gaseous plant hormone speeds up fruit ripening?",
+    "options": {
+      "a": "Ethylene",
+      "b": "Gibberellin",
+      "c": "Auxin",
+      "d": "Cytokinin"
+    },
+    "explanation": "Ethylene is a gas that triggers ripening and leaf drop."
+  },
+  {
+    "id": "nature_0256",
+    "language": "en",
+    "question": "Which parasitic plant lives on other plants' roots?",
+    "options": {
+      "a": "Moss",
+      "b": "Broomrape",
+      "c": "Fern",
+      "d": "Cactus"
+    },
+    "explanation": "Broomrape lacks chlorophyll and draws food from host roots."
+  },
+  {
+    "id": "nature_0257",
+    "language": "en",
+    "question": "Which sea creature can regrow a lost arm completely?",
+    "options": {
+      "a": "Oyster",
+      "b": "Starfish",
+      "c": "Jellyfish",
+      "d": "Crab"
+    },
+    "explanation": "Starfish regenerate lost arms, and some regrow from an arm fragment."
+  },
+  {
+    "id": "nature_0258",
+    "language": "en",
+    "question": "Which seasonal winds bring heavy rain to South Asia?",
+    "options": {
+      "a": "Westerlies",
+      "b": "Sea breeze",
+      "c": "Trade winds",
+      "d": "Monsoon winds"
+    },
+    "explanation": "Monsoon winds carry ocean moisture inland in summer."
+  },
+  {
+    "id": "nature_0259",
+    "language": "en",
+    "question": "Which gas is the second most important greenhouse gas after carbon dioxide?",
+    "options": {
+      "a": "Methane",
+      "b": "Nitrogen",
+      "c": "Ozone",
+      "d": "Helium"
+    },
+    "explanation": "Methane ranks second to carbon dioxide among greenhouse gases."
+  },
+  {
+    "id": "nature_0260",
+    "language": "en",
+    "question": "Which warm current flows past the coasts of western Europe?",
+    "options": {
+      "a": "Humboldt Current",
+      "b": "California Current",
+      "c": "Kuroshio Current",
+      "d": "Gulf Stream"
+    },
+    "explanation": "The Gulf Stream crosses the Atlantic and warms western Europe."
+  },
+  {
+    "id": "nature_0261",
+    "language": "en",
+    "question": "What rocks form when lava or magma cools?",
+    "options": {
+      "a": "Metamorphic rocks",
+      "b": "Sedimentary rocks",
+      "c": "Igneous rocks",
+      "d": "Limestone"
+    },
+    "explanation": "Igneous rocks solidify from cooling magma or lava."
+  },
+  {
+    "id": "nature_0262",
+    "language": "en",
+    "question": "What system joins living things and their non-living surroundings in one place?",
+    "options": {
+      "a": "Habitat",
+      "b": "Reserve",
+      "c": "Community",
+      "d": "Ecosystem"
+    },
+    "explanation": "An ecosystem combines living things with their non-living environment."
+  },
+  {
+    "id": "nature_0263",
+    "language": "en",
+    "question": "Which insect helps forensic scientists estimate time of death?",
+    "options": {
+      "a": "Locusts",
+      "b": "Blowflies",
+      "c": "Dragonflies",
+      "d": "Ants"
+    },
+    "explanation": "Blowfly life stages on a body date the time of death."
+  },
+  {
+    "id": "nature_0264",
+    "language": "en",
+    "question": "Which bird swallows small stones to grind food in its gizzard?",
+    "options": {
+      "a": "Penguin",
+      "b": "Parrot",
+      "c": "Chicken",
+      "d": "Seagull"
+    },
+    "explanation": "Chickens swallow grit that grinds grain in the gizzard."
+  },
+  {
+    "id": "nature_0265",
+    "language": "en",
+    "question": "What is reproduction from a part of the parent plant rather than a seed?",
+    "options": {
+      "a": "Pollination",
+      "b": "Vegetative propagation",
+      "c": "Germination",
+      "d": "Fertilization"
+    },
+    "explanation": "Vegetative propagation grows new plants from stems, roots or leaves."
+  },
+  {
+    "id": "nature_0266",
+    "language": "en",
+    "question": "Which animal uses a long sticky tongue to catch ants?",
+    "options": {
+      "a": "Hedgehog",
+      "b": "Reindeer",
+      "c": "Mole",
+      "d": "Anteater"
+    },
+    "explanation": "An anteater flicks its sticky tongue into ant nests."
+  },
+  {
+    "id": "nature_0267",
+    "language": "en",
+    "question": "Which microbes turn milk into yogurt?",
+    "options": {
+      "a": "Algae",
+      "b": "Viruses",
+      "c": "Bacteria",
+      "d": "Protozoa"
+    },
+    "explanation": "Lactic acid bacteria ferment milk sugar into yogurt."
+  },
+  {
+    "id": "nature_0268",
+    "language": "en",
+    "question": "Which backbone-less creature reaches about 13 metres in the deep sea?",
+    "options": {
+      "a": "Octopus",
+      "b": "Giant squid",
+      "c": "Sponge",
+      "d": "Jellyfish"
+    },
+    "explanation": "The giant squid is the largest known invertebrate, up to about 13 metres."
   }
 ]

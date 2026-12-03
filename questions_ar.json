@@ -113041,5 +113041,1755 @@
     "tags": [
       "fish"
     ]
+  },
+  {
+    "id": "nature_0219",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي جزء من النبات ينمو إلى الأسفل داخل التربة ويثبّت النبات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الساق"
+      },
+      {
+        "id": "b",
+        "text": "الجذر"
+      },
+      {
+        "id": "c",
+        "text": "الورقة"
+      },
+      {
+        "id": "d",
+        "text": "الزهرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الجذر يمتد في التربة ويثبّت النبات ويمتص الماء والأملاح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0220",
+    "category_id": "nature",
+    "subcategory_id": "insects",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "على كم جناح تعتمد الذبابة في طيرانها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ستة"
+      },
+      {
+        "id": "b",
+        "text": "اثنان"
+      },
+      {
+        "id": "c",
+        "text": "أربعة"
+      },
+      {
+        "id": "d",
+        "text": "ثمانية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الذبابة المنزلية من رتبة ذوات الجناحين، فلديها جناحان فقط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "insects"
+    ]
+  },
+  {
+    "id": "nature_0221",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البيت الذي يبنيه الطائر من الأعواد والقش؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوجار"
+      },
+      {
+        "id": "b",
+        "text": "الخلية"
+      },
+      {
+        "id": "c",
+        "text": "الجحر"
+      },
+      {
+        "id": "d",
+        "text": "العش"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العش بيت الطائر، ويُبنى من أعواد وقش وريش.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0222",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم القوس الملون الذي يظهر في السماء بعد المطر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السراب"
+      },
+      {
+        "id": "b",
+        "text": "الهالة"
+      },
+      {
+        "id": "c",
+        "text": "الشفق"
+      },
+      {
+        "id": "d",
+        "text": "قوس قزح"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قوس قزح ينتج عن انكسار ضوء الشمس داخل قطرات الماء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0223",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي زهرة حمراء تُهدى في عيد الحب وترمز إلى الحب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الورد"
+      },
+      {
+        "id": "b",
+        "text": "الأقحوان"
+      },
+      {
+        "id": "c",
+        "text": "التوليب"
+      },
+      {
+        "id": "d",
+        "text": "البنفسج"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الوردة الحمراء رمز شائع للحب وتُهدى في عيد الحب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0224",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حيوان منزلي يرى في الظلام ويُستخدم لصيد الفئران؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القط"
+      },
+      {
+        "id": "b",
+        "text": "الأرنب"
+      },
+      {
+        "id": "c",
+        "text": "السلحفاة"
+      },
+      {
+        "id": "d",
+        "text": "العصفور"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القط يرى في الضوء الخافت ويصطاد الفئران بفضل مخالبه وسمعه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0225",
+    "category_id": "nature",
+    "subcategory_id": "birds",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي طائر مائي أبيض طويل العنق يرمز للجمال في القصص؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البجعة"
+      },
+      {
+        "id": "b",
+        "text": "النورس"
+      },
+      {
+        "id": "c",
+        "text": "البطة"
+      },
+      {
+        "id": "d",
+        "text": "البلشون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البجعة طائر مائي أبيض طويل العنق، ويُستخدم رمزًا للجمال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "birds"
+    ]
+  },
+  {
+    "id": "nature_0226",
+    "category_id": "nature",
+    "subcategory_id": "sea",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حيوان بحري يسير جانبيًا على الشاطئ وله مخالب قوية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإخطبوط"
+      },
+      {
+        "id": "b",
+        "text": "نجم البحر"
+      },
+      {
+        "id": "c",
+        "text": "قنديل البحر"
+      },
+      {
+        "id": "d",
+        "text": "السلطعون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "السلطعون يمشي جانبًا على الشاطئ وله مخالب قوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sea"
+    ]
+  },
+  {
+    "id": "nature_0227",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الذكر البالغ من الأبقار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحصان"
+      },
+      {
+        "id": "b",
+        "text": "الكبش"
+      },
+      {
+        "id": "c",
+        "text": "الثور"
+      },
+      {
+        "id": "d",
+        "text": "التيس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ذكر البقرة هو الثور، وأنثاه البقرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0228",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العاصفة التي تحمل الرمال من الصحراء وتحجب الرؤية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإعصار"
+      },
+      {
+        "id": "b",
+        "text": "العاصفة الرملية"
+      },
+      {
+        "id": "c",
+        "text": "الثلج"
+      },
+      {
+        "id": "d",
+        "text": "الضباب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "العاصفة الرملية رياح قوية تحمل الرمال وتقلل الرؤية بشدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0229",
+    "category_id": "nature",
+    "subcategory_id": "ecology",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المكان الطبيعي الذي يعيش فيه الكائن ويجد فيه غذاءه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المزرعة"
+      },
+      {
+        "id": "b",
+        "text": "المحمية"
+      },
+      {
+        "id": "c",
+        "text": "الحديقة"
+      },
+      {
+        "id": "d",
+        "text": "الموطن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الموطن هو البيئة التي يعيش فيها الكائن ويجد فيها غذاءه ومأواه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ecology"
+    ]
+  },
+  {
+    "id": "nature_0230",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي جهاز يُستخدم لقياس درجة حرارة الجو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهيجرومتر"
+      },
+      {
+        "id": "b",
+        "text": "الأنيمومتر"
+      },
+      {
+        "id": "c",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "d",
+        "text": "البارومتر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الترمومتر يقيس درجة الحرارة، والبارومتر يقيس الضغط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0231",
+    "category_id": "nature",
+    "subcategory_id": "insects",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حشرة تضع بيضها في الماء وتعيش يرقاتها فيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجراد"
+      },
+      {
+        "id": "b",
+        "text": "الذبابة"
+      },
+      {
+        "id": "c",
+        "text": "البعوض"
+      },
+      {
+        "id": "d",
+        "text": "النمل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أنثى البعوض تضع بيضها في الماء، وتعيش اليرقة فيه قبل أن تطير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "insects"
+    ]
+  },
+  {
+    "id": "nature_0232",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حيوان يستطيع العيش في الماء وعلى اليابسة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السمكة"
+      },
+      {
+        "id": "b",
+        "text": "السحلية"
+      },
+      {
+        "id": "c",
+        "text": "الضفدع"
+      },
+      {
+        "id": "d",
+        "text": "الطاووس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الضفدع برمائي: يعيش في الماء في طور اليرقة وعلى اليابسة بعد اكتمال نموه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0233",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المجموعة التي تعيش فيها الذئاب معًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السرب"
+      },
+      {
+        "id": "b",
+        "text": "القطيع"
+      },
+      {
+        "id": "c",
+        "text": "الخلية"
+      },
+      {
+        "id": "d",
+        "text": "المستعمرة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الذئاب تعيش في قطيع يقوده زوج مهيمن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0234",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البذرة الصلبة الموجودة داخل ثمرة الخوخ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللب"
+      },
+      {
+        "id": "b",
+        "text": "الزهرة"
+      },
+      {
+        "id": "c",
+        "text": "القشرة"
+      },
+      {
+        "id": "d",
+        "text": "النواة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "داخل الخوخ نواة صلبة تحمي البذرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0235",
+    "category_id": "nature",
+    "subcategory_id": "birds",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي طائر أصفر صغير يُربّى في قفص ويشتهر بغنائه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحمام"
+      },
+      {
+        "id": "b",
+        "text": "الغراب"
+      },
+      {
+        "id": "c",
+        "text": "الكناري"
+      },
+      {
+        "id": "d",
+        "text": "الببغاء"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الكناري طائر صغير أصفر يُربى لغنائه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "birds"
+    ]
+  },
+  {
+    "id": "nature_0236",
+    "category_id": "nature",
+    "subcategory_id": "sea",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الكائن الذي يُترك خلفه على الرمل هيكل ملتف يُجمع للزينة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النجم"
+      },
+      {
+        "id": "b",
+        "text": "المرجان"
+      },
+      {
+        "id": "c",
+        "text": "السلطعون"
+      },
+      {
+        "id": "d",
+        "text": "الحلزون البحري"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الحلزون البحري يحمل قوقعة حلزونية تُجمع فارغة على الشواطئ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sea"
+    ]
+  },
+  {
+    "id": "nature_0237",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي كائن طويل رخو يعيش في التربة ويُخصّبها بمروره فيها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحلزون"
+      },
+      {
+        "id": "b",
+        "text": "العقرب"
+      },
+      {
+        "id": "c",
+        "text": "الخنفساء"
+      },
+      {
+        "id": "d",
+        "text": "دودة الأرض"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "دودة الأرض تبتلع التراب وتخرجه مخلوطًا بالمواد العضوية فتحسّن خصوبته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0238",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الأشجار يفقد أوراقه في الخريف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النخيل"
+      },
+      {
+        "id": "b",
+        "text": "الأشجار المتساقطة"
+      },
+      {
+        "id": "c",
+        "text": "الأشجار دائمة الخضرة"
+      },
+      {
+        "id": "d",
+        "text": "الصنوبريات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأشجار المتساقطة تُسقط أوراقها في الخريف وتعود إليها في الربيع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0239",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي جزء من الزهرة يحمل حبوب اللقاح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السبلة"
+      },
+      {
+        "id": "b",
+        "text": "السداة"
+      },
+      {
+        "id": "c",
+        "text": "البتلة"
+      },
+      {
+        "id": "d",
+        "text": "المدقة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "السداة هي العضو الذكري في الزهرة، وتحمل المتك الذي ينتج حبوب اللقاح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0240",
+    "category_id": "nature",
+    "subcategory_id": "ecology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الكائنات التي تُحلّل بقايا الكائنات الميتة وتعيد العناصر إلى التربة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المستهلكات"
+      },
+      {
+        "id": "b",
+        "text": "الملقحات"
+      },
+      {
+        "id": "c",
+        "text": "المحللات"
+      },
+      {
+        "id": "d",
+        "text": "المنتجات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المحللات كالبكتيريا والفطريات تفكك البقايا الميتة وتعيد العناصر للتربة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ecology"
+    ]
+  },
+  {
+    "id": "nature_0241",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم رحلة الطيور السنوية من الشمال إلى الجنوب بحثًا عن الدفء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيات"
+      },
+      {
+        "id": "b",
+        "text": "التزاوج"
+      },
+      {
+        "id": "c",
+        "text": "التكيف"
+      },
+      {
+        "id": "d",
+        "text": "الهجرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الهجرة رحلة موسمية تقطعها الطيور بين مناطق التكاثر ومناطق الشتاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0242",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي أداة تقيس الضغط الجوي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البارومتر"
+      },
+      {
+        "id": "b",
+        "text": "الهيجرومتر"
+      },
+      {
+        "id": "c",
+        "text": "الميزان"
+      },
+      {
+        "id": "d",
+        "text": "الترمومتر"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البارومتر يقيس الضغط الجوي، وتغيّره يساعد في توقع الطقس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0243",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم كمية بخار الماء الموجودة في الهواء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الندى"
+      },
+      {
+        "id": "b",
+        "text": "الرطوبة"
+      },
+      {
+        "id": "c",
+        "text": "الحرارة"
+      },
+      {
+        "id": "d",
+        "text": "الضغط"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرطوبة هي نسبة بخار الماء في الهواء، وتُقاس بالهيجرومتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0244",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي صبغة خضراء تلتقط ضوء الشمس داخل الورقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأنثوسيانين"
+      },
+      {
+        "id": "b",
+        "text": "الكلوروفيل"
+      },
+      {
+        "id": "c",
+        "text": "الكاروتين"
+      },
+      {
+        "id": "d",
+        "text": "الميلانين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكلوروفيل الصبغة الخضراء التي تمتص ضوء الشمس لعملية البناء الضوئي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0245",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الصفة التي تساعد الكائن على البقاء في بيئته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التنافس"
+      },
+      {
+        "id": "b",
+        "text": "التكيف"
+      },
+      {
+        "id": "c",
+        "text": "الهجرة"
+      },
+      {
+        "id": "d",
+        "text": "الانقراض"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التكيف صفة وراثية أو سلوكية تزيد فرص الكائن في البقاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0246",
+    "category_id": "nature",
+    "subcategory_id": "ecology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التسلسل الذي ينتقل فيه الغذاء من كائن إلى آخر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السلسلة الغذائية"
+      },
+      {
+        "id": "b",
+        "text": "الشبكة الغذائية"
+      },
+      {
+        "id": "c",
+        "text": "الهرم الغذائي"
+      },
+      {
+        "id": "d",
+        "text": "الدورة الغذائية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السلسلة الغذائية تبيّن انتقال الطاقة من المنتج إلى المستهلكات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ecology"
+    ]
+  },
+  {
+    "id": "nature_0247",
+    "category_id": "nature",
+    "subcategory_id": "insects",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المادة الكيميائية التي يتركها النمل ليتبع بعضه بعضًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأنزيمات"
+      },
+      {
+        "id": "b",
+        "text": "الفيرومونات"
+      },
+      {
+        "id": "c",
+        "text": "الأحماض"
+      },
+      {
+        "id": "d",
+        "text": "الهرمونات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "النمل يترك فيرومونات على الطريق فتتبعه بقية أفراد المستعمرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "insects"
+    ]
+  },
+  {
+    "id": "nature_0248",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كيف يحدد الخفاش موضع فريسته في الظلام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بحرارة الجسم"
+      },
+      {
+        "id": "b",
+        "text": "بالرؤية الليلية"
+      },
+      {
+        "id": "c",
+        "text": "بحاسة الشم"
+      },
+      {
+        "id": "d",
+        "text": "بصدى الصوت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الخفاش يصدر أصواتًا فوق سمعية ويحدد المواقع من صدى ارتدادها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0249",
+    "category_id": "nature",
+    "subcategory_id": "soil",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطبقة الداكنة الغنية بالبقايا العضوية في أعلى التربة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحصى"
+      },
+      {
+        "id": "b",
+        "text": "الدبال"
+      },
+      {
+        "id": "c",
+        "text": "الطين"
+      },
+      {
+        "id": "d",
+        "text": "الرمل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الدبال مادة داكنة ناتجة عن تحلل البقايا النباتية وتزيد خصوبة التربة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "soil"
+    ]
+  },
+  {
+    "id": "nature_0250",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم السحب البيضاء الرفيعة العالية التي تشبه الريش؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطبقية"
+      },
+      {
+        "id": "b",
+        "text": "المزن"
+      },
+      {
+        "id": "c",
+        "text": "السمحاق"
+      },
+      {
+        "id": "d",
+        "text": "الركامية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سحب السمحاق رقيقة عالية من بلورات الجليد وتشبه الريش.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0251",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ثديي صغير يقضم الطعام لتبرد أسنانه التي لا تتوقف عن النمو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحصان"
+      },
+      {
+        "id": "b",
+        "text": "الكلب"
+      },
+      {
+        "id": "c",
+        "text": "القط"
+      },
+      {
+        "id": "d",
+        "text": "الأرنب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أسنان الأرنب الأمامية تنمو طوال حياته، فيحتاج إلى قضم الطعام لبردها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0252",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم انتقال حبوب اللقاح من زهرة إلى أخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإخصاب"
+      },
+      {
+        "id": "b",
+        "text": "الإنبات"
+      },
+      {
+        "id": "c",
+        "text": "التلقيح"
+      },
+      {
+        "id": "d",
+        "text": "التبرعم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التلقيح نقل حبوب اللقاح إلى الميسم، ويسبق الإخصاب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0253",
+    "category_id": "nature",
+    "subcategory_id": "ecology",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العلاقة التي يعيش فيها كائن على حساب كائن آخر ويضرّه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التطفل"
+      },
+      {
+        "id": "b",
+        "text": "التقايض"
+      },
+      {
+        "id": "c",
+        "text": "الافتراس"
+      },
+      {
+        "id": "d",
+        "text": "التعايش"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "في التطفل يستفيد الطفيل من العائل ويتضرر العائل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ecology"
+    ]
+  },
+  {
+    "id": "nature_0254",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نبات يستخدم محاليق ليلتف حول الدعامات ويصعد عليها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصبار"
+      },
+      {
+        "id": "b",
+        "text": "الطحلب"
+      },
+      {
+        "id": "c",
+        "text": "اللبلاب"
+      },
+      {
+        "id": "d",
+        "text": "السرخس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اللبلاب من المتسلقات، يلتف بمحاليقه حول الدعامات ويصعد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0255",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي هرمون نباتي غازي يُسرّع نضج الثمار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإيثيلين"
+      },
+      {
+        "id": "b",
+        "text": "الجبرلين"
+      },
+      {
+        "id": "c",
+        "text": "الأوكسين"
+      },
+      {
+        "id": "d",
+        "text": "السيتوكينين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الإيثيلين غاز يعمل هرمونًا ويحفّز نضج الثمار وسقوط الأوراق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0256",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي نبات طفيلي يعيش على جذور نباتات أخرى ويُعرف بالهالوك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطحلب"
+      },
+      {
+        "id": "b",
+        "text": "الهالوك"
+      },
+      {
+        "id": "c",
+        "text": "السرخس"
+      },
+      {
+        "id": "d",
+        "text": "الصبار"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الهالوك نبات طفيلي بلا كلوروفيل، يمتص غذاءه من جذور العائل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0257",
+    "category_id": "nature",
+    "subcategory_id": "sea",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي كائن بحري يستطيع إعادة نمو ذراعه المقطوعة كاملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحار"
+      },
+      {
+        "id": "b",
+        "text": "نجم البحر"
+      },
+      {
+        "id": "c",
+        "text": "القنديل"
+      },
+      {
+        "id": "d",
+        "text": "السلطعون"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نجم البحر يعيد نمو أذرعه المفقودة، وبعض أنواعه تنمو من جزء من الذراع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sea"
+    ]
+  },
+  {
+    "id": "nature_0258",
+    "category_id": "nature",
+    "subcategory_id": "weather",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الرياح الموسمية التي تجلب الأمطار الغزيرة لجنوب آسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرياح الغربية"
+      },
+      {
+        "id": "b",
+        "text": "النسيم البحري"
+      },
+      {
+        "id": "c",
+        "text": "الرياح التجارية"
+      },
+      {
+        "id": "d",
+        "text": "الرياح الموسمية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرياح الموسمية تهب من المحيط في الصيف فتحمل الرطوبة والأمطار الغزيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "weather"
+    ]
+  },
+  {
+    "id": "nature_0259",
+    "category_id": "nature",
+    "subcategory_id": "climate",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي غاز يُعد ثاني أهم غازات الاحتباس الحراري بعد ثاني أكسيد الكربون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميثان"
+      },
+      {
+        "id": "b",
+        "text": "النيتروجين"
+      },
+      {
+        "id": "c",
+        "text": "الأوزون"
+      },
+      {
+        "id": "d",
+        "text": "الهيليوم"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الميثان غاز دفيئة قوي، ويأتي في المرتبة الثانية بعد ثاني أكسيد الكربون في أثره.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "climate"
+    ]
+  },
+  {
+    "id": "nature_0260",
+    "category_id": "nature",
+    "subcategory_id": "oceans",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التيار الدافئ الذي يمر قبالة سواحل أوروبا الغربية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تيار همبولت"
+      },
+      {
+        "id": "b",
+        "text": "تيار كاليفورنيا"
+      },
+      {
+        "id": "c",
+        "text": "تيار كوروشيو"
+      },
+      {
+        "id": "d",
+        "text": "تيار الخليج"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تيار الخليج دافئ يعبر الأطلسي ويدفئ سواحل أوروبا الغربية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "nature_0261",
+    "category_id": "nature",
+    "subcategory_id": "geology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الصخور التي تتكون من تبريد الحمم البركانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصخور المتحولة"
+      },
+      {
+        "id": "b",
+        "text": "الصخور الرسوبية"
+      },
+      {
+        "id": "c",
+        "text": "الصخور النارية"
+      },
+      {
+        "id": "d",
+        "text": "الصخور الجيرية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الصخور النارية تتكون بتبريد الصهارة أو الحمم وتصلبها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geology"
+    ]
+  },
+  {
+    "id": "nature_0262",
+    "category_id": "nature",
+    "subcategory_id": "ecology",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم النظام الذي يضم الكائنات الحية وبيئتها غير الحية في مكان واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموطن"
+      },
+      {
+        "id": "b",
+        "text": "المحمية"
+      },
+      {
+        "id": "c",
+        "text": "المجتمع الحيوي"
+      },
+      {
+        "id": "d",
+        "text": "النظام البيئي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "النظام البيئي يجمع الكائنات الحية والعوامل غير الحية المتفاعلة في مكان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ecology"
+    ]
+  },
+  {
+    "id": "nature_0263",
+    "category_id": "nature",
+    "subcategory_id": "insects",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حشرة تُستخدم في الطب الشرعي لتقدير وقت الوفاة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجراد"
+      },
+      {
+        "id": "b",
+        "text": "الذباب"
+      },
+      {
+        "id": "c",
+        "text": "اليعسوب"
+      },
+      {
+        "id": "d",
+        "text": "النمل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مراحل نمو الذباب على الجثة تساعد في تقدير وقت الوفاة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "insects"
+    ]
+  },
+  {
+    "id": "nature_0264",
+    "category_id": "nature",
+    "subcategory_id": "birds",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي طائر يبتلع حصى صغيرًا ليطحن الطعام في معدته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البطريق"
+      },
+      {
+        "id": "b",
+        "text": "الببغاء"
+      },
+      {
+        "id": "c",
+        "text": "الدجاج"
+      },
+      {
+        "id": "d",
+        "text": "النورس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الدجاج والطيور التي تأكل الحبوب تبتلع حصى يساعد على طحن الغذاء في القانصة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "birds"
+    ]
+  },
+  {
+    "id": "nature_0265",
+    "category_id": "nature",
+    "subcategory_id": "plants",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التكاثر الذي لا يحتاج بذورًا ويستخدم جزءًا من النبات الأم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التلقيح"
+      },
+      {
+        "id": "b",
+        "text": "التكاثر الخضري"
+      },
+      {
+        "id": "c",
+        "text": "الإنبات"
+      },
+      {
+        "id": "d",
+        "text": "الإخصاب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التكاثر الخضري يُنتج نباتًا جديدًا من ساق أو جذر أو ورقة دون بذور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "plants"
+    ]
+  },
+  {
+    "id": "nature_0266",
+    "category_id": "nature",
+    "subcategory_id": "animals",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي حيوان يملك لسانًا طويلًا لاصقًا يستخدمه لاصطياد النمل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القنفذ"
+      },
+      {
+        "id": "b",
+        "text": "الرنة"
+      },
+      {
+        "id": "c",
+        "text": "الخلد"
+      },
+      {
+        "id": "d",
+        "text": "آكل النمل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "آكل النمل يمد لسانه الطويل اللاصق داخل جحور النمل ويسحبه محمّلًا بالحشرات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animals"
+    ]
+  },
+  {
+    "id": "nature_0267",
+    "category_id": "nature",
+    "subcategory_id": "microbes",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي كائنات دقيقة تُستخدم في تحويل الحليب إلى زبادي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطحالب"
+      },
+      {
+        "id": "b",
+        "text": "الفيروسات"
+      },
+      {
+        "id": "c",
+        "text": "البكتيريا"
+      },
+      {
+        "id": "d",
+        "text": "الأوليات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بكتيريا حمض اللاكتيك تخمّر سكر الحليب وتحوّله إلى زبادي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "microbes"
+    ]
+  },
+  {
+    "id": "nature_0268",
+    "category_id": "nature",
+    "subcategory_id": "sea",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي كائن بلا عمود فقري يبلغ طوله نحو 13 مترًا في الأعماق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأخطبوط"
+      },
+      {
+        "id": "b",
+        "text": "الحبار العملاق"
+      },
+      {
+        "id": "c",
+        "text": "الإسفنج"
+      },
+      {
+        "id": "d",
+        "text": "قنديل البحر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الحبار العملاق أكبر لافقاري معروف، ويصل طوله إلى نحو 13 مترًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sea"
+    ]
   }
 ]
