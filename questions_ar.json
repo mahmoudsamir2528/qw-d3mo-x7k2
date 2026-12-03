@@ -90291,5 +90291,1755 @@
     "tags": [
       "football"
     ]
+  },
+  {
+    "id": "business_0132",
+    "category_id": "business",
+    "subcategory_id": "currencies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي عملة يتعامل بها التونسيون في تعاملاتهم اليومية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدرهم"
+      },
+      {
+        "id": "b",
+        "text": "الجنيه"
+      },
+      {
+        "id": "c",
+        "text": "الريال"
+      },
+      {
+        "id": "d",
+        "text": "الدينار التونسي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الدينار التونسي هو العملة الرسمية لتونس ويُقسم إلى ألف مليم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "currencies"
+    ]
+  },
+  {
+    "id": "business_0133",
+    "category_id": "business",
+    "subcategory_id": "currencies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما العملة التي يتعامل بها الجزائريون يوميًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدرهم المغربي"
+      },
+      {
+        "id": "b",
+        "text": "اليورو"
+      },
+      {
+        "id": "c",
+        "text": "الليبي"
+      },
+      {
+        "id": "d",
+        "text": "الدينار الجزائري"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الدينار الجزائري هو العملة الرسمية للجزائر ويصدره بنك الجزائر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "currencies"
+    ]
+  },
+  {
+    "id": "business_0134",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهة التي تُصدر النقود وتضع سياسة الفائدة في أي دولة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بنك الاستثمار"
+      },
+      {
+        "id": "b",
+        "text": "البنك المركزي"
+      },
+      {
+        "id": "c",
+        "text": "البورصة"
+      },
+      {
+        "id": "d",
+        "text": "شركة التأمين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البنك المركزي يصدر النقود ويحدد أسعار الفائدة ويشرف على البنوك التجارية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0135",
+    "category_id": "business",
+    "subcategory_id": "hr",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي المبلغ المتبقي من الراتب بعد خصم الضرائب والتأمينات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكافأة"
+      },
+      {
+        "id": "b",
+        "text": "الراتب الإجمالي"
+      },
+      {
+        "id": "c",
+        "text": "صافي الراتب"
+      },
+      {
+        "id": "d",
+        "text": "العلاوة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "صافي الراتب هو ما يصل للموظف بعد كل الخصومات، أما الإجمالي فيشملها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hr"
+    ]
+  },
+  {
+    "id": "business_0136",
+    "category_id": "business",
+    "subcategory_id": "accounting",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي البضاعة الموجودة في المخزن ولم تُبع بعد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المصروف"
+      },
+      {
+        "id": "b",
+        "text": "الإيراد"
+      },
+      {
+        "id": "c",
+        "text": "الأصل الثابت"
+      },
+      {
+        "id": "d",
+        "text": "المخزون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المخزون هو البضاعة الجاهزة للبيع أو المواد الخام الموجودة في المستودع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "business_0137",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي بيع المنتجات إلى بلد آخر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المقايضة"
+      },
+      {
+        "id": "b",
+        "text": "الاستيراد"
+      },
+      {
+        "id": "c",
+        "text": "الترانزيت"
+      },
+      {
+        "id": "d",
+        "text": "التصدير"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التصدير هو بيع السلع والخدمات لدولة أخرى، وعكسه الاستيراد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0138",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشعار المسجل الذي يميز منتجات شركة عن منافسيها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفاتورة"
+      },
+      {
+        "id": "b",
+        "text": "السجل التجاري"
+      },
+      {
+        "id": "c",
+        "text": "العلامة التجارية"
+      },
+      {
+        "id": "d",
+        "text": "الشيك"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "العلامة التجارية اسم أو شعار مسجل يحمي هوية منتجات الشركة ويميزها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0139",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الحساب الذي يفتحه التاجر لاستلام مدفوعات عملائه عبر الإنترنت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حساب التاجر"
+      },
+      {
+        "id": "b",
+        "text": "حساب التوفير"
+      },
+      {
+        "id": "c",
+        "text": "حساب الوديعة"
+      },
+      {
+        "id": "d",
+        "text": "حساب جارٍ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "حساب التاجر يربط المتجر الإلكتروني ببوابة الدفع لاستلام المبالغ من العملاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0140",
+    "category_id": "business",
+    "subcategory_id": "accounting",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الفرق بين سعر الشراء وسعر البيع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الضريبة"
+      },
+      {
+        "id": "b",
+        "text": "هامش الربح"
+      },
+      {
+        "id": "c",
+        "text": "العمولة"
+      },
+      {
+        "id": "d",
+        "text": "الخصم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "هامش الربح هو الفرق بين تكلفة الشراء وسعر البيع قبل المصروفات الأخرى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "business_0141",
+    "category_id": "business",
+    "subcategory_id": "insurance",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي المبلغ الذي يدفعه الشخص سنويًا لشركة التأمين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرهن"
+      },
+      {
+        "id": "b",
+        "text": "التعويض"
+      },
+      {
+        "id": "c",
+        "text": "الغرامة"
+      },
+      {
+        "id": "d",
+        "text": "قسط التأمين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قسط التأمين مبلغ دوري يدفعه المؤمَّن له مقابل تغطية شركة التأمين للمخاطر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "business_0142",
+    "category_id": "business",
+    "subcategory_id": "government",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الخطة المالية التي تُعدها الدولة لإيراداتها ومصروفاتها لسنة قادمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاحتياطي"
+      },
+      {
+        "id": "b",
+        "text": "الميزانية العمومية"
+      },
+      {
+        "id": "c",
+        "text": "قائمة الدخل"
+      },
+      {
+        "id": "d",
+        "text": "الموازنة العامة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الموازنة العامة تحدد إيرادات الدولة ومصروفاتها المتوقعة لسنة مالية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "government"
+    ]
+  },
+  {
+    "id": "business_0143",
+    "category_id": "business",
+    "subcategory_id": "hr",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي عملية البحث عن موظفين جدد وتعيينهم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التقييم"
+      },
+      {
+        "id": "b",
+        "text": "التدريب"
+      },
+      {
+        "id": "c",
+        "text": "الفصل"
+      },
+      {
+        "id": "d",
+        "text": "التوظيف"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التوظيف يشمل الإعلان عن الوظيفة واختيار المرشحين وتعيينهم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hr"
+    ]
+  },
+  {
+    "id": "business_0144",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشركة التي تملك أسهمًا في شركات أخرى وتدير محفظتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشركة القابضة"
+      },
+      {
+        "id": "b",
+        "text": "المؤسسة الفردية"
+      },
+      {
+        "id": "c",
+        "text": "شركة التضامن"
+      },
+      {
+        "id": "d",
+        "text": "الشركة التابعة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الشركة القابضة تملك حصصًا في شركات أخرى دون أن تدير عملياتها اليومية بنفسها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0145",
+    "category_id": "business",
+    "subcategory_id": "egypt",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهة الحكومية المصرية المسؤولة عن تحصيل الضرائب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مصلحة الضرائب المصرية"
+      },
+      {
+        "id": "b",
+        "text": "الهيئة العامة للاستثمار"
+      },
+      {
+        "id": "c",
+        "text": "البنك المركزي"
+      },
+      {
+        "id": "d",
+        "text": "مصلحة الجمارك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مصلحة الضرائب المصرية تتبع وزارة المالية وتتولى ربط الضرائب وتحصيلها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "business_0146",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي المبلغ الذي يُدفع مقدمًا لتأكيد الحجز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العمولة"
+      },
+      {
+        "id": "b",
+        "text": "الضريبة"
+      },
+      {
+        "id": "c",
+        "text": "الفائدة"
+      },
+      {
+        "id": "d",
+        "text": "العربون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العربون مبلغ صغير يُدفع مقدمًا لتثبيت الحجز ويُخصم من السعر النهائي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0147",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الرسم الحكومي على السلع المستوردة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدمغة"
+      },
+      {
+        "id": "b",
+        "text": "ضريبة الدخل"
+      },
+      {
+        "id": "c",
+        "text": "ضريبة القيمة المضافة"
+      },
+      {
+        "id": "d",
+        "text": "الجمارك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الجمارك رسوم تُفرض على البضائع عند دخولها البلد لحماية الصناعة المحلية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0148",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشركة التي ابتكر لها الصيدلي جون بيمبرتون مشروبًا غازيًا عام 1886؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شركة بيبسيكو"
+      },
+      {
+        "id": "b",
+        "text": "شركة دانون"
+      },
+      {
+        "id": "c",
+        "text": "شركة نستله"
+      },
+      {
+        "id": "d",
+        "text": "شركة كوكاكولا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "شركة كوكاكولا الأمريكية هي المنتج للمشروب الذي ابتكره الصيدلي جون بيمبرتون عام 1886.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0149",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما المجموعة الألمانية التي يتبعها طرازا غولف وباسات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فولكس فاغن"
+      },
+      {
+        "id": "b",
+        "text": "أوبل"
+      },
+      {
+        "id": "c",
+        "text": "بي إم دبليو"
+      },
+      {
+        "id": "d",
+        "text": "مرسيدس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فولكس فاغن مجموعة ألمانية تنتج سيارات غولف وباسات، ومقرها فولفسبورغ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0150",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الخصم الذي يُمنح للعميل عند الشراء بكميات كبيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القسيمة"
+      },
+      {
+        "id": "b",
+        "text": "خصم الكمية"
+      },
+      {
+        "id": "c",
+        "text": "خصم الافتتاح"
+      },
+      {
+        "id": "d",
+        "text": "العمولة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "خصم الكمية يُمنح لتشجيع الشراء بالجملة، ويزيد كلما زادت الكمية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0151",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي القرض الذي يُستخدم لشراء منزل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قرض عقاري"
+      },
+      {
+        "id": "b",
+        "text": "قرض تجاري"
+      },
+      {
+        "id": "c",
+        "text": "قرض شخصي"
+      },
+      {
+        "id": "d",
+        "text": "سحب على المكشوف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القرض العقاري يُمنح لشراء عقار ويُسدد على سنوات طويلة بضمان العقار نفسه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0152",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ماذا نسمي الحالة التي يرتفع فيها سعر عملة بلد مقابل عملات أخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تعزيز العملة"
+      },
+      {
+        "id": "b",
+        "text": "التضخم"
+      },
+      {
+        "id": "c",
+        "text": "الانكماش"
+      },
+      {
+        "id": "d",
+        "text": "تخفيض العملة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تعزيز العملة يعني ارتفاع قيمتها مقابل العملات الأجنبية، فيصبح الاستيراد أرخص.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0153",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الشريك الذي أسس مع بول ألن شركة البرمجيات الأشهر في العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ستيف جوبز"
+      },
+      {
+        "id": "b",
+        "text": "بيل غيتس"
+      },
+      {
+        "id": "c",
+        "text": "مارك زوكربيرغ"
+      },
+      {
+        "id": "d",
+        "text": "جيف بيزوس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أسس بيل غيتس مايكروسوفت مع بول ألن عام 1975، وأصبحت أكبر شركة برمجيات في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0154",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من رجل الأعمال الذي أسس تسلا وسبيس إكس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريتشارد برانسون"
+      },
+      {
+        "id": "b",
+        "text": "إيلون ماسك"
+      },
+      {
+        "id": "c",
+        "text": "جيف بيزوس"
+      },
+      {
+        "id": "d",
+        "text": "لاري بيج"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إيلون ماسك يقود تسلا للسيارات الكهربائية وسبيس إكس للفضاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0155",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المنظمة الدولية التي تُنسق قواعد التجارة بين الدول ومقرها جنيف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "منظمة التعاون الاقتصادي"
+      },
+      {
+        "id": "b",
+        "text": "منظمة التجارة العالمية"
+      },
+      {
+        "id": "c",
+        "text": "صندوق النقد الدولي"
+      },
+      {
+        "id": "d",
+        "text": "البنك الدولي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "منظمة التجارة العالمية تأسست عام 1995 في جنيف لتنظيم التجارة الدولية وحل النزاعات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0156",
+    "category_id": "business",
+    "subcategory_id": "egypt",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مدينة مصرية تحتضن مقر البورصة المصرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجيزة"
+      },
+      {
+        "id": "b",
+        "text": "بورسعيد"
+      },
+      {
+        "id": "c",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "d",
+        "text": "القاهرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يقع مقر البورصة المصرية في القاهرة، وهي من أقدم البورصات في المنطقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "business_0157",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ماذا نسمي ارتفاع أسعار الأصول بشكل مفرط ثم انهيارها المفاجئ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تضخم مفرط"
+      },
+      {
+        "id": "b",
+        "text": "ركود تضخمي"
+      },
+      {
+        "id": "c",
+        "text": "انكماش"
+      },
+      {
+        "id": "d",
+        "text": "فقاعة اقتصادية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الفقاعة تحدث حين تتجاوز أسعار الأصول قيمتها الحقيقية بكثير ثم تنهار فجأة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0158",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الأداة التي تصدرها الحكومة للاقتراض لمدد قصيرة أقل من سنة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأسهم الممتازة"
+      },
+      {
+        "id": "b",
+        "text": "أذون الخزانة"
+      },
+      {
+        "id": "c",
+        "text": "شهادات الإيداع"
+      },
+      {
+        "id": "d",
+        "text": "السندات طويلة الأجل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أذون الخزانة أدوات دين قصيرة الأجل تصدرها الحكومة لتمويل عجز الموازنة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0159",
+    "category_id": "business",
+    "subcategory_id": "accounting",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم القائمة التي توضح الإيرادات والمصروفات وصافي الربح خلال فترة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قائمة التدفقات النقدية"
+      },
+      {
+        "id": "b",
+        "text": "الموازنة العامة"
+      },
+      {
+        "id": "c",
+        "text": "قائمة الدخل"
+      },
+      {
+        "id": "d",
+        "text": "الميزانية العمومية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "قائمة الدخل تعرض إيرادات الفترة ومصروفاتها للوصول إلى صافي الربح أو الخسارة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "accounting"
+    ]
+  },
+  {
+    "id": "business_0160",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العائد الذي يحصل عليه المودع من البنك على مدخراته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رسم الحساب"
+      },
+      {
+        "id": "b",
+        "text": "فائدة الإيداع"
+      },
+      {
+        "id": "c",
+        "text": "عمولة السحب"
+      },
+      {
+        "id": "d",
+        "text": "قسط التأمين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فائدة الإيداع مبلغ يضيفه البنك إلى رصيد المودع مقابل استخدام أمواله.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0161",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الاتفاقية التي تلغي الرسوم الجمركية بين دولتين أو أكثر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اتفاقية التجارة الحرة"
+      },
+      {
+        "id": "b",
+        "text": "اتفاقية الدفاع المشترك"
+      },
+      {
+        "id": "c",
+        "text": "اتفاقية الحدود"
+      },
+      {
+        "id": "d",
+        "text": "اتفاقية العمل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اتفاقية التجارة الحرة تُلغي أو تخفض الرسوم بين الدول الأعضاء لتسهيل التبادل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0162",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الصندوق الذي يستثمر أمواله متتبعًا مؤشرًا معينًا للأسهم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "صندوق التحوط"
+      },
+      {
+        "id": "b",
+        "text": "صندوق المؤشر"
+      },
+      {
+        "id": "c",
+        "text": "صندوق المعاشات"
+      },
+      {
+        "id": "d",
+        "text": "صندوق التأمين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "صندوق المؤشر يشتري أسهم المؤشر نفسه بنسب مماثلة ليطابق أداءه بتكلفة منخفضة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0163",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الأسلوب الذي تطرح به الشركة منتجًا جديدًا بسعر منخفض لجذب العملاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التسعير النفسي"
+      },
+      {
+        "id": "b",
+        "text": "التسعير المميز"
+      },
+      {
+        "id": "c",
+        "text": "تسعير الحصاد"
+      },
+      {
+        "id": "d",
+        "text": "التسعير الاختراقي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التسعير الاختراقي يبدأ بسعر منخفض لكسب حصة سوقية ثم يرتفع تدريجيًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0164",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العملية التي تحوّل الأصول إلى نقد سائل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرهن"
+      },
+      {
+        "id": "b",
+        "text": "التسييل"
+      },
+      {
+        "id": "c",
+        "text": "الإطفاء"
+      },
+      {
+        "id": "d",
+        "text": "الاستهلاك"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التسييل يعني بيع الأصول وتحويلها إلى نقد متاح للاستخدام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0165",
+    "category_id": "business",
+    "subcategory_id": "marketing",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم شريحة العملاء التي تستهدفها الشركة بمنتجها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السوق الحر"
+      },
+      {
+        "id": "b",
+        "text": "سوق الجملة"
+      },
+      {
+        "id": "c",
+        "text": "السوق المستهدف"
+      },
+      {
+        "id": "d",
+        "text": "السوق الموازية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السوق المستهدف مجموعة العملاء الذين توجّه الشركة إليهم منتجاتها وحملاتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "marketing"
+    ]
+  },
+  {
+    "id": "business_0166",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم نسبة السكان القادرين على العمل ولا يجدون وظيفة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معدل الفائدة"
+      },
+      {
+        "id": "b",
+        "text": "معدل التضخم"
+      },
+      {
+        "id": "c",
+        "text": "معدل النمو"
+      },
+      {
+        "id": "d",
+        "text": "معدل البطالة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "معدل البطالة يقيس نسبة العاطلين من قوة العمل، لا من مجموع السكان كله.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0167",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي شركة تقنية صينية تعرّضت لعقوبات أمريكية وشعارها زهرة حمراء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شاومي"
+      },
+      {
+        "id": "b",
+        "text": "لينوفو"
+      },
+      {
+        "id": "c",
+        "text": "هواوي"
+      },
+      {
+        "id": "d",
+        "text": "أوبو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "هواوي شركة صينية للاتصالات والهواتف، وشعارها يشبه زهرة مفتوحة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0168",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الفكرة التي وصف بها آدم سميث دور السوق في توجيه الاقتصاد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدورة الاقتصادية"
+      },
+      {
+        "id": "b",
+        "text": "القيمة المضافة"
+      },
+      {
+        "id": "c",
+        "text": "التوازن العام"
+      },
+      {
+        "id": "d",
+        "text": "اليد الخفية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "«اليد الخفية» تعبير سميث عن توجيه المصلحة الفردية للإنتاج دون تخطيط مركزي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0169",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم النظام الاقتصادي القائم على الملكية الخاصة والسوق الحر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشيوعية"
+      },
+      {
+        "id": "b",
+        "text": "الرأسمالية"
+      },
+      {
+        "id": "c",
+        "text": "الاشتراكية"
+      },
+      {
+        "id": "d",
+        "text": "الاقتصاد الموجه"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرأسمالية تعتمد على الملكية الخاصة لوسائل الإنتاج وحرية السوق في تحديد الأسعار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0170",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام فُكّ ارتباط الدولار بالذهب وأنهي نظام بريتون وودز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1971"
+      },
+      {
+        "id": "b",
+        "text": "1980"
+      },
+      {
+        "id": "c",
+        "text": "1965"
+      },
+      {
+        "id": "d",
+        "text": "1944"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أعلن الرئيس نيكسون في أغسطس 1971 إيقاف تحويل الدولار إلى ذهب، فانتهى نظام بريتون وودز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0171",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الأزمة التي بدأت في تايلاند عام 1997 وامتدت إلى شرق آسيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أزمة النفط"
+      },
+      {
+        "id": "b",
+        "text": "أزمة الديون اللاتينية"
+      },
+      {
+        "id": "c",
+        "text": "أزمة الائتمان العالمية"
+      },
+      {
+        "id": "d",
+        "text": "الأزمة المالية الآسيوية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بدأت الأزمة المالية الآسيوية بانهيار البات التايلاندي في يوليو 1997 ثم انتقلت لجيرانه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0172",
+    "category_id": "business",
+    "subcategory_id": "egypt",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مؤسسة دولية أقرت لمصر قرضًا بقيمة 12 مليار دولار عام 2016؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البنك الدولي"
+      },
+      {
+        "id": "b",
+        "text": "منظمة التجارة العالمية"
+      },
+      {
+        "id": "c",
+        "text": "صندوق النقد الدولي"
+      },
+      {
+        "id": "d",
+        "text": "البنك الإفريقي للتنمية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "أقر صندوق النقد الدولي قرضًا لمصر بقيمة 12 مليار دولار على ثلاث سنوات ضمن برنامج إصلاح اقتصادي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "business_0173",
+    "category_id": "business",
+    "subcategory_id": "banking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم نسبة الأموال التي يجب أن يحتفظ بها البنك ولا يُقرضها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفائدة المركبة"
+      },
+      {
+        "id": "b",
+        "text": "السيولة الفورية"
+      },
+      {
+        "id": "c",
+        "text": "الاحتياطي القانوني"
+      },
+      {
+        "id": "d",
+        "text": "رأس المال العامل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الاحتياطي القانوني نسبة من الودائع تُلزم البنوك بإيداعها لدى البنك المركزي لضمان السلامة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "banking"
+    ]
+  },
+  {
+    "id": "business_0174",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم النظرية التي تربط كمية النقود المعروضة بمستوى الأسعار؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نظرية كمية النقود"
+      },
+      {
+        "id": "b",
+        "text": "نظرية التوازن"
+      },
+      {
+        "id": "c",
+        "text": "نظرية القيمة الحدية"
+      },
+      {
+        "id": "d",
+        "text": "نظرية النمو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نظرية كمية النقود تقول إن زيادة عرض النقود دون زيادة الإنتاج ترفع الأسعار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0175",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي شركة اشترت تطبيق واتساب عام 2014؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تويتر"
+      },
+      {
+        "id": "b",
+        "text": "جوجل"
+      },
+      {
+        "id": "c",
+        "text": "مايكروسوفت"
+      },
+      {
+        "id": "d",
+        "text": "فيسبوك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "اشترت فيسبوك واتساب عام 2014 مقابل نحو 19 مليار دولار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0176",
+    "category_id": "business",
+    "subcategory_id": "companies",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي عام طرحت أرامكو السعودية جزءًا من أسهمها للاكتتاب العام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "2014"
+      },
+      {
+        "id": "b",
+        "text": "2021"
+      },
+      {
+        "id": "c",
+        "text": "2016"
+      },
+      {
+        "id": "d",
+        "text": "2019"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "طرحت أرامكو 1.5% من أسهمها في تداول السعودية ديسمبر 2019 في أكبر اكتتاب في التاريخ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "companies"
+    ]
+  },
+  {
+    "id": "business_0177",
+    "category_id": "business",
+    "subcategory_id": "trade",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أكبر اتفاقية تجارة حرة دخلت حيز التنفيذ عام 2022 بقيادة الصين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اتفاقية ميركوسور"
+      },
+      {
+        "id": "b",
+        "text": "اتفاقية أوساكا"
+      },
+      {
+        "id": "c",
+        "text": "اتفاقية نافتا"
+      },
+      {
+        "id": "d",
+        "text": "الشراكة الاقتصادية الشاملة الإقليمية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "دخلت الشراكة الاقتصادية الشاملة الإقليمية (RCEP) حيز التنفيذ مطلع 2022 وتضم 15 دولة آسيوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "business_0178",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ماذا نسمي بيع الأسهم عند توقع انخفاضها ثم شراءها لاحقًا بسعر أقل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المضاربة اليومية"
+      },
+      {
+        "id": "b",
+        "text": "التحوط"
+      },
+      {
+        "id": "c",
+        "text": "البيع على المكشوف"
+      },
+      {
+        "id": "d",
+        "text": "الشراء بالهامش"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البيع على المكشوف يقترض المستثمر الأسهم ويبيعها ثم يعيد شراءها لاحقًا بسعر أقل ليربح الفرق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
+  },
+  {
+    "id": "business_0179",
+    "category_id": "business",
+    "subcategory_id": "economics",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب كتاب «رأس المال» الذي حلل النظام الرأسمالي في القرن التاسع عشر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جون مينارد كينز"
+      },
+      {
+        "id": "b",
+        "text": "ديفيد ريكاردو"
+      },
+      {
+        "id": "c",
+        "text": "كارل ماركس"
+      },
+      {
+        "id": "d",
+        "text": "آدم سميث"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "نشر كارل ماركس «رأس المال» في ثلاثة أجزاء بين 1867 و1894 محللًا الرأسمالية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "economics"
+    ]
+  },
+  {
+    "id": "business_0180",
+    "category_id": "business",
+    "subcategory_id": "egypt",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الشركة العالمية التي كانت تدير قناة السويس قبل تأميمها عام 1956؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شركة قناة السويس العالمية"
+      },
+      {
+        "id": "b",
+        "text": "شركة الملاحة البريطانية"
+      },
+      {
+        "id": "c",
+        "text": "شركة السكك المصرية"
+      },
+      {
+        "id": "d",
+        "text": "شركة الهند الشرقية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أمّم الرئيس جمال عبد الناصر شركة قناة السويس العالمية في يوليو 1956 بعد جلاء القوات البريطانية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt"
+    ]
+  },
+  {
+    "id": "business_0181",
+    "category_id": "business",
+    "subcategory_id": "finance",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أين تُتداول أسهم الشركات الصغيرة التي لا تستوفي شروط القيد في البورصة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سوق المشتقات"
+      },
+      {
+        "id": "b",
+        "text": "سوق خارج المقصورة"
+      },
+      {
+        "id": "c",
+        "text": "السوق الأولية"
+      },
+      {
+        "id": "d",
+        "text": "سوق السندات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سوق خارج المقصورة يتيح تداول أسهم شركات أصغر لا تستوفي شروط القيد في السوق الرئيسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "finance"
+    ]
   }
 ]

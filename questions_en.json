@@ -31798,5 +31798,605 @@
       "d": "Germany"
     },
     "explanation": "The United States won the first Women's World Cup in 1991 in China."
+  },
+  {
+    "id": "business_0132",
+    "language": "en",
+    "question": "Which currency do Tunisians use in daily transactions?",
+    "options": {
+      "a": "Dirham",
+      "b": "Pound",
+      "c": "Riyal",
+      "d": "Tunisian dinar"
+    },
+    "explanation": "The Tunisian dinar is the official currency and is divided into 1000 millimes."
+  },
+  {
+    "id": "business_0133",
+    "language": "en",
+    "question": "Which currency do Algerians use day to day?",
+    "options": {
+      "a": "Moroccan dirham",
+      "b": "Euro",
+      "c": "Libyan dinar",
+      "d": "Algerian dinar"
+    },
+    "explanation": "The Algerian dinar is the official currency, issued by the Bank of Algeria."
+  },
+  {
+    "id": "business_0134",
+    "language": "en",
+    "question": "Which body issues money and sets interest rate policy in a country?",
+    "options": {
+      "a": "An investment bank",
+      "b": "The central bank",
+      "c": "The stock exchange",
+      "d": "An insurance company"
+    },
+    "explanation": "The central bank issues money, sets interest rates and supervises commercial banks."
+  },
+  {
+    "id": "business_0135",
+    "language": "en",
+    "question": "What is the amount left of a salary after tax and insurance deductions?",
+    "options": {
+      "a": "Bonus",
+      "b": "Gross salary",
+      "c": "Net salary",
+      "d": "Allowance"
+    },
+    "explanation": "Net salary is what reaches the employee after all deductions, while gross salary includes them."
+  },
+  {
+    "id": "business_0136",
+    "language": "en",
+    "question": "What do we call goods sitting in the warehouse that have not been sold?",
+    "options": {
+      "a": "Expense",
+      "b": "Revenue",
+      "c": "Fixed asset",
+      "d": "Inventory"
+    },
+    "explanation": "Inventory is goods ready for sale or raw materials held in the warehouse."
+  },
+  {
+    "id": "business_0137",
+    "language": "en",
+    "question": "What is selling goods to another country called?",
+    "options": {
+      "a": "Barter",
+      "b": "Import",
+      "c": "Transit",
+      "d": "Export"
+    },
+    "explanation": "Export means selling goods and services to another country; the opposite is import."
+  },
+  {
+    "id": "business_0138",
+    "language": "en",
+    "question": "What is a registered name or logo that sets a company's products apart?",
+    "options": {
+      "a": "Invoice",
+      "b": "Commercial register",
+      "c": "Trademark",
+      "d": "Cheque"
+    },
+    "explanation": "A trademark is a registered name or logo that protects a company's product identity and sets it apart."
+  },
+  {
+    "id": "business_0139",
+    "language": "en",
+    "question": "What account does a merchant open to receive online payments from customers?",
+    "options": {
+      "a": "Merchant account",
+      "b": "Savings account",
+      "c": "Deposit account",
+      "d": "Current account"
+    },
+    "explanation": "A merchant account links an online store to a payment gateway to collect customer payments."
+  },
+  {
+    "id": "business_0140",
+    "language": "en",
+    "question": "What is the gap between the buying price and the selling price called?",
+    "options": {
+      "a": "Tax",
+      "b": "Profit margin",
+      "c": "Commission",
+      "d": "Discount"
+    },
+    "explanation": "Profit margin is the gap between purchase cost and selling price before other expenses."
+  },
+  {
+    "id": "business_0141",
+    "language": "en",
+    "question": "What is the amount a person pays an insurer each year called?",
+    "options": {
+      "a": "Mortgage",
+      "b": "Compensation",
+      "c": "Fine",
+      "d": "Insurance premium"
+    },
+    "explanation": "An insurance premium is a periodic payment in return for the insurer covering risks."
+  },
+  {
+    "id": "business_0142",
+    "language": "en",
+    "question": "What is a state's financial plan for next year's revenue and spending called?",
+    "options": {
+      "a": "The reserve",
+      "b": "The balance sheet",
+      "c": "The income statement",
+      "d": "The public budget"
+    },
+    "explanation": "The public budget sets a state's expected revenue and spending for a fiscal year."
+  },
+  {
+    "id": "business_0143",
+    "language": "en",
+    "question": "What is the process of finding and hiring new employees called?",
+    "options": {
+      "a": "Appraisal",
+      "b": "Training",
+      "c": "Dismissal",
+      "d": "Recruitment"
+    },
+    "explanation": "Recruitment covers advertising the job, selecting candidates and hiring them."
+  },
+  {
+    "id": "business_0144",
+    "language": "en",
+    "question": "What is a company that owns shares in other companies and manages its portfolio called?",
+    "options": {
+      "a": "Holding company",
+      "b": "Sole proprietorship",
+      "c": "Partnership",
+      "d": "Subsidiary"
+    },
+    "explanation": "A holding company owns stakes in other companies without running their daily operations itself."
+  },
+  {
+    "id": "business_0145",
+    "language": "en",
+    "question": "Which Egyptian government body collects taxes?",
+    "options": {
+      "a": "The Egyptian Tax Authority",
+      "b": "The investment authority",
+      "c": "The Central Bank",
+      "d": "The customs authority"
+    },
+    "explanation": "The Egyptian Tax Authority reports to the finance ministry and assesses and collects taxes."
+  },
+  {
+    "id": "business_0146",
+    "language": "en",
+    "question": "What is a small sum paid up front to confirm a booking called?",
+    "options": {
+      "a": "Commission",
+      "b": "Tax",
+      "c": "Interest",
+      "d": "Deposit"
+    },
+    "explanation": "A deposit is a small sum paid up front to hold a booking and is deducted from the final price."
+  },
+  {
+    "id": "business_0147",
+    "language": "en",
+    "question": "What is the government charge on imported goods called?",
+    "options": {
+      "a": "Stamp duty",
+      "b": "Income tax",
+      "c": "VAT",
+      "d": "Customs duty"
+    },
+    "explanation": "Customs duty is charged on goods entering a country to protect local industry."
+  },
+  {
+    "id": "business_0148",
+    "language": "en",
+    "question": "Which company's fizzy drink did pharmacist John Pemberton create in 1886?",
+    "options": {
+      "a": "PepsiCo",
+      "b": "Danone",
+      "c": "Nestle",
+      "d": "The Coca-Cola Company"
+    },
+    "explanation": "The Coca-Cola Company produces the drink created by pharmacist John Pemberton in 1886."
+  },
+  {
+    "id": "business_0149",
+    "language": "en",
+    "question": "Which German group owns the Golf and Passat models?",
+    "options": {
+      "a": "Volkswagen",
+      "b": "Opel",
+      "c": "BMW",
+      "d": "Mercedes"
+    },
+    "explanation": "Volkswagen is a German group producing the Golf and Passat, based in Wolfsburg."
+  },
+  {
+    "id": "business_0150",
+    "language": "en",
+    "question": "What discount is given to a customer who buys in large quantities?",
+    "options": {
+      "a": "Coupon",
+      "b": "Volume discount",
+      "c": "Opening discount",
+      "d": "Commission"
+    },
+    "explanation": "A volume discount encourages bulk buying and grows as the quantity grows."
+  },
+  {
+    "id": "business_0151",
+    "language": "en",
+    "question": "What is a loan taken to buy a home called?",
+    "options": {
+      "a": "Mortgage",
+      "b": "Business loan",
+      "c": "Personal loan",
+      "d": "Overdraft"
+    },
+    "explanation": "A mortgage finances a property purchase and is repaid over many years, secured by the property."
+  },
+  {
+    "id": "business_0152",
+    "language": "en",
+    "question": "What is it called when a country's currency rises against other currencies?",
+    "options": {
+      "a": "Currency appreciation",
+      "b": "Inflation",
+      "c": "Deflation",
+      "d": "Devaluation"
+    },
+    "explanation": "Currency appreciation means its value rises against foreign currencies, making imports cheaper."
+  },
+  {
+    "id": "business_0153",
+    "language": "en",
+    "question": "Who partnered with Paul Allen to found the world's best-known software company?",
+    "options": {
+      "a": "Steve Jobs",
+      "b": "Bill Gates",
+      "c": "Mark Zuckerberg",
+      "d": "Jeff Bezos"
+    },
+    "explanation": "Bill Gates founded Microsoft with Paul Allen in 1975, and it grew into the world's largest software company."
+  },
+  {
+    "id": "business_0154",
+    "language": "en",
+    "question": "Which businessman founded Tesla and SpaceX?",
+    "options": {
+      "a": "Richard Branson",
+      "b": "Elon Musk",
+      "c": "Jeff Bezos",
+      "d": "Larry Page"
+    },
+    "explanation": "Elon Musk leads Tesla in electric cars and SpaceX in spaceflight."
+  },
+  {
+    "id": "business_0155",
+    "language": "en",
+    "question": "Which international body coordinates trade rules between countries and sits in Geneva?",
+    "options": {
+      "a": "OECD",
+      "b": "World Trade Organization",
+      "c": "International Monetary Fund",
+      "d": "World Bank"
+    },
+    "explanation": "The WTO was founded in 1995 in Geneva to govern international trade and settle disputes."
+  },
+  {
+    "id": "business_0156",
+    "language": "en",
+    "question": "Which Egyptian city hosts the Egyptian Exchange?",
+    "options": {
+      "a": "Giza",
+      "b": "Port Said",
+      "c": "Alexandria",
+      "d": "Cairo"
+    },
+    "explanation": "The Egyptian Exchange is headquartered in Cairo and is among the oldest in the region."
+  },
+  {
+    "id": "business_0157",
+    "language": "en",
+    "question": "What is an excessive rise in asset prices followed by a sudden collapse called?",
+    "options": {
+      "a": "Hyperinflation",
+      "b": "Stagflation",
+      "c": "Deflation",
+      "d": "An economic bubble"
+    },
+    "explanation": "A bubble happens when asset prices far exceed real value and then collapse suddenly."
+  },
+  {
+    "id": "business_0158",
+    "language": "en",
+    "question": "What instrument does a government issue to borrow for under a year?",
+    "options": {
+      "a": "Preference shares",
+      "b": "Treasury bills",
+      "c": "Certificates of deposit",
+      "d": "Long-term bonds"
+    },
+    "explanation": "Treasury bills are short-term debt instruments issued to finance the budget deficit."
+  },
+  {
+    "id": "business_0159",
+    "language": "en",
+    "question": "Which statement shows revenue, expenses and net profit for a period?",
+    "options": {
+      "a": "Cash flow statement",
+      "b": "Public budget",
+      "c": "Income statement",
+      "d": "Balance sheet"
+    },
+    "explanation": "The income statement presents a period's revenue and expenses to reach net profit or loss."
+  },
+  {
+    "id": "business_0160",
+    "language": "en",
+    "question": "What return does a depositor earn from the bank on savings?",
+    "options": {
+      "a": "Account fee",
+      "b": "Deposit interest",
+      "c": "Withdrawal fee",
+      "d": "Insurance premium"
+    },
+    "explanation": "Deposit interest is added by the bank to the depositor's balance for using the money."
+  },
+  {
+    "id": "business_0161",
+    "language": "en",
+    "question": "What agreement removes customs duties between two or more countries?",
+    "options": {
+      "a": "Free trade agreement",
+      "b": "Mutual defence pact",
+      "c": "Border treaty",
+      "d": "Labour agreement"
+    },
+    "explanation": "A free trade agreement removes or cuts duties between members to ease exchange."
+  },
+  {
+    "id": "business_0162",
+    "language": "en",
+    "question": "What fund invests by tracking a specific share index?",
+    "options": {
+      "a": "Hedge fund",
+      "b": "Index fund",
+      "c": "Pension fund",
+      "d": "Insurance fund"
+    },
+    "explanation": "An index fund buys the index constituents in matching weights to replicate its performance cheaply."
+  },
+  {
+    "id": "business_0163",
+    "language": "en",
+    "question": "What pricing approach launches a new product cheaply to win customers?",
+    "options": {
+      "a": "Psychological pricing",
+      "b": "Premium pricing",
+      "c": "Price skimming",
+      "d": "Penetration pricing"
+    },
+    "explanation": "Penetration pricing starts low to win market share and rises gradually."
+  },
+  {
+    "id": "business_0164",
+    "language": "en",
+    "question": "What is the process of turning assets into cash called?",
+    "options": {
+      "a": "Pledging",
+      "b": "Liquidation",
+      "c": "Amortisation",
+      "d": "Depreciation"
+    },
+    "explanation": "Liquidation means selling assets and turning them into usable cash."
+  },
+  {
+    "id": "business_0165",
+    "language": "en",
+    "question": "What is the group of customers a company aims its product at called?",
+    "options": {
+      "a": "Free market",
+      "b": "Wholesale market",
+      "c": "Target market",
+      "d": "Parallel market"
+    },
+    "explanation": "The target market is the customer group a company aims its products and campaigns at."
+  },
+  {
+    "id": "business_0166",
+    "language": "en",
+    "question": "What is the share of people able to work who cannot find a job called?",
+    "options": {
+      "a": "Interest rate",
+      "b": "Inflation rate",
+      "c": "Growth rate",
+      "d": "Unemployment rate"
+    },
+    "explanation": "The unemployment rate measures the jobless share of the labour force, not of the whole population."
+  },
+  {
+    "id": "business_0167",
+    "language": "en",
+    "question": "Which Chinese tech company hit by US sanctions has a red flower logo?",
+    "options": {
+      "a": "Xiaomi",
+      "b": "Lenovo",
+      "c": "Huawei",
+      "d": "Oppo"
+    },
+    "explanation": "Huawei is a Chinese telecoms and phone maker whose logo looks like an open flower."
+  },
+  {
+    "id": "business_0168",
+    "language": "en",
+    "question": "What did Adam Smith call the market's unseen hand guiding the economy?",
+    "options": {
+      "a": "The business cycle",
+      "b": "Value added",
+      "c": "General equilibrium",
+      "d": "The invisible hand"
+    },
+    "explanation": "The invisible hand is Smith's phrase for self-interest guiding production without central planning."
+  },
+  {
+    "id": "business_0169",
+    "language": "en",
+    "question": "What economic system rests on private ownership and free markets?",
+    "options": {
+      "a": "Communism",
+      "b": "Capitalism",
+      "c": "Socialism",
+      "d": "A command economy"
+    },
+    "explanation": "Capitalism rests on private ownership of production and market-set prices."
+  },
+  {
+    "id": "business_0170",
+    "language": "en",
+    "question": "In which year did the dollar's link to gold end, closing the Bretton Woods system?",
+    "options": {
+      "a": "1971",
+      "b": "1980",
+      "c": "1965",
+      "d": "1944"
+    },
+    "explanation": "In August 1971 President Nixon suspended dollar-gold convertibility, ending Bretton Woods."
+  },
+  {
+    "id": "business_0171",
+    "language": "en",
+    "question": "What crisis began in Thailand in 1997 and spread across East Asia?",
+    "options": {
+      "a": "The oil crisis",
+      "b": "The Latin American debt crisis",
+      "c": "The global credit crisis",
+      "d": "The Asian financial crisis"
+    },
+    "explanation": "The Asian financial crisis began with the baht's collapse in July 1997 and spread to neighbours."
+  },
+  {
+    "id": "business_0172",
+    "language": "en",
+    "question": "Which international body approved a $12 billion loan to Egypt in 2016?",
+    "options": {
+      "a": "The World Bank",
+      "b": "The WTO",
+      "c": "The IMF",
+      "d": "The African Development Bank"
+    },
+    "explanation": "The IMF approved a $12 billion three-year loan for Egypt as part of an economic reform programme."
+  },
+  {
+    "id": "business_0173",
+    "language": "en",
+    "question": "What is the share of funds a bank must keep rather than lend called?",
+    "options": {
+      "a": "Compound interest",
+      "b": "Instant liquidity",
+      "c": "The reserve requirement",
+      "d": "Working capital"
+    },
+    "explanation": "The reserve requirement is a share of deposits banks must hold at the central bank for safety."
+  },
+  {
+    "id": "business_0174",
+    "language": "en",
+    "question": "Which theory links the money supply to the price level?",
+    "options": {
+      "a": "The quantity theory of money",
+      "b": "Equilibrium theory",
+      "c": "Marginal value theory",
+      "d": "Growth theory"
+    },
+    "explanation": "The quantity theory holds that expanding money without more output pushes prices up."
+  },
+  {
+    "id": "business_0175",
+    "language": "en",
+    "question": "Which company bought WhatsApp in 2014?",
+    "options": {
+      "a": "Twitter",
+      "b": "Google",
+      "c": "Microsoft",
+      "d": "Facebook"
+    },
+    "explanation": "Facebook bought WhatsApp in 2014 for about $19 billion."
+  },
+  {
+    "id": "business_0176",
+    "language": "en",
+    "question": "In which year did Saudi Aramco list part of its shares publicly?",
+    "options": {
+      "a": "2014",
+      "b": "2021",
+      "c": "2016",
+      "d": "2019"
+    },
+    "explanation": "Aramco listed 1.5% of its shares on Tadawul in December 2019 in the largest IPO in history."
+  },
+  {
+    "id": "business_0177",
+    "language": "en",
+    "question": "What is the largest free trade pact, led by China, that took effect in 2022?",
+    "options": {
+      "a": "Mercosur",
+      "b": "The Osaka accord",
+      "c": "NAFTA",
+      "d": "The Regional Comprehensive Economic Partnership"
+    },
+    "explanation": "RCEP took effect in early 2022 and covers 15 Asian economies."
+  },
+  {
+    "id": "business_0178",
+    "language": "en",
+    "question": "What is selling shares you expect to fall, then buying them back cheaper, called?",
+    "options": {
+      "a": "Day trading",
+      "b": "Hedging",
+      "c": "Short selling",
+      "d": "Buying on margin"
+    },
+    "explanation": "Short selling borrows shares, sells them, then buys them back cheaper to profit from the fall."
+  },
+  {
+    "id": "business_0179",
+    "language": "en",
+    "question": "Who wrote Capital, the 19th-century analysis of capitalism?",
+    "options": {
+      "a": "John Maynard Keynes",
+      "b": "David Ricardo",
+      "c": "Karl Marx",
+      "d": "Adam Smith"
+    },
+    "explanation": "Karl Marx published Capital in three volumes between 1867 and 1894, analysing capitalism."
+  },
+  {
+    "id": "business_0180",
+    "language": "en",
+    "question": "Which company ran the Suez Canal before its 1956 nationalisation?",
+    "options": {
+      "a": "The Suez Canal Company",
+      "b": "The British Navigation Company",
+      "c": "The Egyptian Railway Company",
+      "d": "The East India Company"
+    },
+    "explanation": "President Nasser nationalised the Suez Canal Company in July 1956 after the British withdrawal."
+  },
+  {
+    "id": "business_0181",
+    "language": "en",
+    "question": "Where do shares of small companies that fail listing rules trade?",
+    "options": {
+      "a": "The derivatives market",
+      "b": "The over-the-counter market",
+      "c": "The primary market",
+      "d": "The bond market"
+    },
+    "explanation": "The OTC market trades shares of smaller companies that do not meet main-board listing rules."
   }
 ]
