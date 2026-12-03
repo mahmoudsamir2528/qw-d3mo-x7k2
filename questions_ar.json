@@ -118291,5 +118291,1755 @@
     "tags": [
       "basics"
     ]
+  },
+  {
+    "id": "movies_0170",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما نوع الأفلام التي تقوم على الغناء والرقص في مشاهدها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيلم الجريمة"
+      },
+      {
+        "id": "b",
+        "text": "الفيلم الموسيقي"
+      },
+      {
+        "id": "c",
+        "text": "الفيلم الوثائقي"
+      },
+      {
+        "id": "d",
+        "text": "فيلم الرعب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفيلم الموسيقي يبني أحداثه حول أغنيات ورقصات يؤديها الأبطال.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0171",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع سينمائي يتخيل تقنيات المستقبل والفضاء والحياة خارج الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرومانسي"
+      },
+      {
+        "id": "b",
+        "text": "الكوميدي"
+      },
+      {
+        "id": "c",
+        "text": "التاريخي"
+      },
+      {
+        "id": "d",
+        "text": "الخيال العلمي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الخيال العلمي يبني عوالم مستقبلية أو تقنيات متقدمة وحياة فضائية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0172",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الأفلام يستهدف إخافة المشاهد وإحداث توتر شديد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموسيقي"
+      },
+      {
+        "id": "b",
+        "text": "الرياضي"
+      },
+      {
+        "id": "c",
+        "text": "الأكشن"
+      },
+      {
+        "id": "d",
+        "text": "الرعب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أفلام الرعب تعتمد على الخوف والتوتر والكائنات المرعبة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0173",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم النوع الذي يحكي قصة حياة شخص حقيقي على الشاشة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيلم السيرة"
+      },
+      {
+        "id": "b",
+        "text": "فيلم الكارثة"
+      },
+      {
+        "id": "c",
+        "text": "الفيلم الوثائقي"
+      },
+      {
+        "id": "d",
+        "text": "فيلم الفانتازيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فيلم السيرة يروي حياة شخصية حقيقية بأحداثها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0174",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم النص المكتوب الذي يُبنى عليه الفيلم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القصة المصورة"
+      },
+      {
+        "id": "b",
+        "text": "التعليق"
+      },
+      {
+        "id": "c",
+        "text": "الملخص"
+      },
+      {
+        "id": "d",
+        "text": "السيناريو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "السيناريو نص يحدد المشاهد والحوار وحركة الشخصيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0175",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المسؤول عن التصوير والإضاءة وزوايا الكاميرا في الفيلم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدير التصوير"
+      },
+      {
+        "id": "b",
+        "text": "المنتج"
+      },
+      {
+        "id": "c",
+        "text": "المؤلف الموسيقي"
+      },
+      {
+        "id": "d",
+        "text": "المونتير"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مدير التصوير يقود فريق الكاميرا ويحدد الإضاءة والزوايا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0176",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم عملية قص المشاهد وترتيبها بعد انتهاء التصوير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدبلجة"
+      },
+      {
+        "id": "b",
+        "text": "التوزيع"
+      },
+      {
+        "id": "c",
+        "text": "المونتاج"
+      },
+      {
+        "id": "d",
+        "text": "الإخراج"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المونتاج يقص المشاهد ويرتبها ليصبح الفيلم قصة مترابطة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0177",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الموسيقى التي تُكتب خصيصًا لترافق أحداث الفيلم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموسيقى التصويرية"
+      },
+      {
+        "id": "b",
+        "text": "النشيد"
+      },
+      {
+        "id": "c",
+        "text": "المقدمة الإخبارية"
+      },
+      {
+        "id": "d",
+        "text": "الأغنية الشعبية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الموسيقى التصويرية تُؤلف للفيلم وتواكب مشاهده لتعميق الأثر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0178",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم مجموع ما يحققه الفيلم من بيع التذاكر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التكلفة"
+      },
+      {
+        "id": "b",
+        "text": "الأرباح الصافية"
+      },
+      {
+        "id": "c",
+        "text": "الميزانية"
+      },
+      {
+        "id": "d",
+        "text": "الإيرادات"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الإيرادات هي حصيلة بيع التذاكر في دور العرض.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0179",
+    "category_id": "movies",
+    "subcategory_id": "awards",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجوائز التي تمنحها أكاديمية بريطانية للفنون السينمائية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأوسكار"
+      },
+      {
+        "id": "b",
+        "text": "بافتا"
+      },
+      {
+        "id": "c",
+        "text": "الدب الذهبي"
+      },
+      {
+        "id": "d",
+        "text": "السعفة الذهبية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "جوائز بافتا تمنحها الأكاديمية البريطانية للفنون السينمائية والتلفزيونية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "awards"
+    ]
+  },
+  {
+    "id": "movies_0180",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حكاية رسوم عن صانع عجائز تصنع دمية تنبض بالحياة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بامبي"
+      },
+      {
+        "id": "b",
+        "text": "بينوكيو"
+      },
+      {
+        "id": "c",
+        "text": "دمبو"
+      },
+      {
+        "id": "d",
+        "text": "بيتر بان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "بينوكيو دمية خشبية تتحول إلى صبي في قصة كارلو كولودي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0181",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فيلم رسوم متحركة تتبع بطلته أرنبًا أبيض إلى عالم غريب مليء بالشخصيات العجيبة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جميلة والوحش"
+      },
+      {
+        "id": "b",
+        "text": "الأميرة والضفدع"
+      },
+      {
+        "id": "c",
+        "text": "سندريلا"
+      },
+      {
+        "id": "d",
+        "text": "أليس في بلاد العجائب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أليس في بلاد العجائب مأخوذ عن قصة لويس كارول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0182",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من أدى دور البطل المبرمج الذي يكتشف حقيقة عالمه في «ذا ماتريكس»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كيانو ريفز"
+      },
+      {
+        "id": "b",
+        "text": "توم كروز"
+      },
+      {
+        "id": "c",
+        "text": "مات ديمون"
+      },
+      {
+        "id": "d",
+        "text": "براد بيت"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "كيانو ريفز أدى دور نيو في سلسلة «ذا ماتريكس».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0183",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البطل الخارق الذي يتأرجح بين المباني بخيوط يطلقها من يده؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آيرون مان"
+      },
+      {
+        "id": "b",
+        "text": "باتمان"
+      },
+      {
+        "id": "c",
+        "text": "سبايدرمان"
+      },
+      {
+        "id": "d",
+        "text": "سوبرمان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سبايدرمان يطلق خيوطًا من معصميه ويتأرجح بين المباني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0184",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي شركة أنتجت سلسلة أفلام «المنتقمون»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دريم ووركس"
+      },
+      {
+        "id": "b",
+        "text": "مارفل"
+      },
+      {
+        "id": "c",
+        "text": "بيكسار"
+      },
+      {
+        "id": "d",
+        "text": "وارنر براذرز"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سلسلة «المنتقمون» من إنتاج استوديوهات مارفل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0185",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البطل الخارق الذي جاء من كوكب كريبتون ويرتدي عباءة حمراء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "باتمان"
+      },
+      {
+        "id": "b",
+        "text": "سوبرمان"
+      },
+      {
+        "id": "c",
+        "text": "فلاش"
+      },
+      {
+        "id": "d",
+        "text": "أكوا مان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سوبرمان من كوكب كريبتون ويرتدي زيًا أزرق وعباءة حمراء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0186",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشخص الذي يختار الممثلين المناسبين لكل دور؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدير التمثيل"
+      },
+      {
+        "id": "b",
+        "text": "السيناريست"
+      },
+      {
+        "id": "c",
+        "text": "مدير التصوير"
+      },
+      {
+        "id": "d",
+        "text": "المونتير"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مدير التمثيل (الكاستينغ) يبحث عن الممثلين ويختبرهم للأدوار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0187",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم النسخة الجديدة التي تُصنع من فيلم قديم بنفس القصة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعالجة"
+      },
+      {
+        "id": "b",
+        "text": "الاقتباس"
+      },
+      {
+        "id": "c",
+        "text": "إعادة الإنتاج"
+      },
+      {
+        "id": "d",
+        "text": "التكملة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "إعادة الإنتاج تعيد صناعة فيلم قديم بنفس القصة أو قريبة منها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0188",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي استوديو أنتج سلسلة أفلام «هاري بوتر»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "باراماونت"
+      },
+      {
+        "id": "b",
+        "text": "سوني"
+      },
+      {
+        "id": "c",
+        "text": "وارنر براذرز"
+      },
+      {
+        "id": "d",
+        "text": "يونيفرسال"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سلسلة «هاري بوتر» من إنتاج وارنر براذرز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0189",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فيلم يقوم على دب محشو يتحدث ويعيش حياة بشرية كاملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كونغ فو باندا"
+      },
+      {
+        "id": "b",
+        "text": "تيد"
+      },
+      {
+        "id": "c",
+        "text": "بادنغتون"
+      },
+      {
+        "id": "d",
+        "text": "زوتوبيا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فيلم «تيد» يقوم على دب محشو يتحدث ويعيش حياة بشرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0190",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المونتاج الذي يقطع بين خطين من الأحداث في الوقت نفسه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المونتاج الصامت"
+      },
+      {
+        "id": "b",
+        "text": "المونتاج المتوازي"
+      },
+      {
+        "id": "c",
+        "text": "المونتاج البطيء"
+      },
+      {
+        "id": "d",
+        "text": "المونتاج العكسي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المونتاج المتوازي يقطع بين خطين يجريان في وقت واحد لبناء التوتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0191",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم اللقطة التي تُرى من عين الشخصية نفسها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللقطة الجوية"
+      },
+      {
+        "id": "b",
+        "text": "اللقطة الذاتية"
+      },
+      {
+        "id": "c",
+        "text": "اللقطة الثابتة"
+      },
+      {
+        "id": "d",
+        "text": "اللقطة الواسعة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اللقطة الذاتية تضع الكاميرا مكان عين الشخصية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0192",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم اللقطة التي تُظهر المكان بكامله مع الشخصيات فيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللقطة العلوية"
+      },
+      {
+        "id": "b",
+        "text": "اللقطة الواسعة"
+      },
+      {
+        "id": "c",
+        "text": "اللقطة القريبة"
+      },
+      {
+        "id": "d",
+        "text": "اللقطة التفصيلية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اللقطة الواسعة تُظهر المكان كاملًا وتضع الشخصيات في سياقها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0193",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الصوت الذي يروي الأحداث دون أن ينطق به أحد في المشهد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التعليق الصوتي"
+      },
+      {
+        "id": "b",
+        "text": "المؤثرات"
+      },
+      {
+        "id": "c",
+        "text": "الحوار"
+      },
+      {
+        "id": "d",
+        "text": "الدبلجة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التعليق الصوتي يروي القصة بصوت من خارج المشهد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0194",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التقنية التي تُصوَّر بها المشاهد أمام خلفية تُستبدل لاحقًا بالحاسوب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التصوير البطيء"
+      },
+      {
+        "id": "b",
+        "text": "الشاشة الخضراء"
+      },
+      {
+        "id": "c",
+        "text": "التصوير الحراري"
+      },
+      {
+        "id": "d",
+        "text": "التصوير الليلي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الشاشة الخضراء تتيح استبدال الخلفية بمشهد رقمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0195",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المؤثرات التي تُضاف بالحاسوب بعد انتهاء التصوير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإضاءة"
+      },
+      {
+        "id": "b",
+        "text": "الديكور"
+      },
+      {
+        "id": "c",
+        "text": "المؤثرات البصرية"
+      },
+      {
+        "id": "d",
+        "text": "المؤثرات الصوتية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المؤثرات البصرية تُنشأ رقميًا بعد التصوير وتُدمج في المشاهد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0196",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الشخص المسؤول عن ميزانية الفيلم وجدول تصويره؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المونتير"
+      },
+      {
+        "id": "b",
+        "text": "المنتج"
+      },
+      {
+        "id": "c",
+        "text": "مدير التصوير"
+      },
+      {
+        "id": "d",
+        "text": "المخرج"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المنتج يدير المال والجدول ويجمع فريق العمل ويشرف على التنفيذ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0197",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع سينمائي يسخر من قضايا المجتمع بنكات قاتمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأكشن"
+      },
+      {
+        "id": "b",
+        "text": "الفانتازيا"
+      },
+      {
+        "id": "c",
+        "text": "الكوميديا الرومانسية"
+      },
+      {
+        "id": "d",
+        "text": "الكوميديا السوداء"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكوميديا السوداء تعالج موضوعات جدية أو مؤلمة بسخرية قاتمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0198",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع يبني التشويق حول جريمة وتحقيق يقود إلى كشف الفاعل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أفلام الجريمة والتحقيق"
+      },
+      {
+        "id": "b",
+        "text": "الأفلام الموسيقية"
+      },
+      {
+        "id": "c",
+        "text": "أفلام الرياضة"
+      },
+      {
+        "id": "d",
+        "text": "أفلام الكارثة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أفلام الجريمة والتحقيق تتبع الجريمة وخيوط التحقيق حتى كشف الجاني.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0199",
+    "category_id": "movies",
+    "subcategory_id": "festivals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المهرجان السينمائي الدولي الكبير الذي يُقام في المغرب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مهرجان دبي"
+      },
+      {
+        "id": "b",
+        "text": "مهرجان الجونة"
+      },
+      {
+        "id": "c",
+        "text": "مهرجان قرطاج"
+      },
+      {
+        "id": "d",
+        "text": "مهرجان مراكش"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مهرجان مراكش السينمائي الدولي من أكبر المهرجانات في المنطقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "festivals"
+    ]
+  },
+  {
+    "id": "movies_0200",
+    "category_id": "movies",
+    "subcategory_id": "festivals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مهرجان سينمائي كبير يُقام في كندا ويُعد بوابة لموسم الجوائز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مهرجان تورونتو"
+      },
+      {
+        "id": "b",
+        "text": "مهرجان أوتاوا"
+      },
+      {
+        "id": "c",
+        "text": "مهرجان فانكوفر"
+      },
+      {
+        "id": "d",
+        "text": "مهرجان مونتريال"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مهرجان تورونتو الدولي يُقام سنويًا ويُعد مؤشرًا قويًا لموسم الجوائز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "festivals"
+    ]
+  },
+  {
+    "id": "movies_0201",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المقياس الذي يستخدمه موقع روتن توميتوز لتقييم الأفلام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عدد المشاهدات"
+      },
+      {
+        "id": "b",
+        "text": "نسبة النقاد الإيجابية"
+      },
+      {
+        "id": "c",
+        "text": "مدة الفيلم"
+      },
+      {
+        "id": "d",
+        "text": "الإيرادات"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "روتن توميتوز يجمع تقييمات النقاد ويعرض نسبة المراجعات الإيجابية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0202",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أول عرض للفيلم أمام الجمهور قبل طرحه العام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الترويج"
+      },
+      {
+        "id": "b",
+        "text": "العرض الأول"
+      },
+      {
+        "id": "c",
+        "text": "التوزيع"
+      },
+      {
+        "id": "d",
+        "text": "المونتاج"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "العرض الأول يُقام قبل الطرح العام ويحضره فريق الفيلم والصحافة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0203",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الجهة التي تتولى إيصال الفيلم إلى دور العرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموزع"
+      },
+      {
+        "id": "b",
+        "text": "المخرج"
+      },
+      {
+        "id": "c",
+        "text": "المنتج"
+      },
+      {
+        "id": "d",
+        "text": "السيناريست"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الموزع يتعاقد مع دور العرض ويوصل الفيلم إلى الجمهور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0204",
+    "category_id": "movies",
+    "subcategory_id": "awards",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم فئة الأوسكار التي تُمنح لأفضل فيلم بلغة غير الإنجليزية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أفضل سيناريو"
+      },
+      {
+        "id": "b",
+        "text": "أفضل مونتاج"
+      },
+      {
+        "id": "c",
+        "text": "أفضل فيلم دولي"
+      },
+      {
+        "id": "d",
+        "text": "أفضل فيلم قصير"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فئة «أفضل فيلم دولي» كانت تُسمى سابقًا أفضل فيلم بلغة أجنبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "awards"
+    ]
+  },
+  {
+    "id": "movies_0205",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم اللقطة التي تتحرك فيها الكاميرا على قضبان لتتبع شخصية تسير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللقطة الثابتة"
+      },
+      {
+        "id": "b",
+        "text": "اللقطة العلوية"
+      },
+      {
+        "id": "c",
+        "text": "اللقطة المتتبعة"
+      },
+      {
+        "id": "d",
+        "text": "اللقطة الجامدة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "اللقطة المتتبعة تُصوَّر بكاميرا تتحرك على قضبان أو حاملة لتتبع الحركة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0206",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم تقنية العرض التي تجعل الصورة تبدو مجسمة داخل القاعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العرض ثلاثي الأبعاد"
+      },
+      {
+        "id": "b",
+        "text": "العرض الصامت"
+      },
+      {
+        "id": "c",
+        "text": "العرض البطيء"
+      },
+      {
+        "id": "d",
+        "text": "العرض الواسع"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "العرض ثلاثي الأبعاد يستخدم نظارة خاصة لإيهام العين بالعمق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0207",
+    "category_id": "movies",
+    "subcategory_id": "festivals",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أقدم مهرجان سينمائي في العالم الذي بدأ عام 1932 في إيطاليا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مهرجان لوكارنو"
+      },
+      {
+        "id": "b",
+        "text": "مهرجان كان"
+      },
+      {
+        "id": "c",
+        "text": "مهرجان البندقية"
+      },
+      {
+        "id": "d",
+        "text": "مهرجان برلين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مهرجان البندقية انطلق عام 1932 ويُعد أقدم مهرجان سينمائي في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "festivals"
+    ]
+  },
+  {
+    "id": "movies_0208",
+    "category_id": "movies",
+    "subcategory_id": "festivals",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي فيلم كوري نال السعفة الذهبية في مهرجان كان عام 2019؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطفيلي"
+      },
+      {
+        "id": "b",
+        "text": "الخادمة"
+      },
+      {
+        "id": "c",
+        "text": "قطار بوسان"
+      },
+      {
+        "id": "d",
+        "text": "أولد بوي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«الطفيلي» للمخرج بونغ جون هو فاز بالسعفة الذهبية عام 2019.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "festivals"
+    ]
+  },
+  {
+    "id": "movies_0209",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول فيلم ظهرت فيه شخصية جيمس بوند عام 1962؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "من روسيا مع حبي"
+      },
+      {
+        "id": "b",
+        "text": "الرعد الإعصاري"
+      },
+      {
+        "id": "c",
+        "text": "د. نو"
+      },
+      {
+        "id": "d",
+        "text": "غولد فينغر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«د. نو» عام 1962 كان أول أفلام جيمس بوند وبطله شون كونري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0210",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما عنوان الجزء الذي افتتح سلسلة «حرب النجوم» في السبعينيات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأمل الجديد"
+      },
+      {
+        "id": "b",
+        "text": "عودة الجيداي"
+      },
+      {
+        "id": "c",
+        "text": "الإمبراطورية تضرب"
+      },
+      {
+        "id": "d",
+        "text": "هجوم المستنسخين"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الفيلم الأول عام 1977 عُرض بعنوان «حرب النجوم» ثم صار «أمل جديد».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0211",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي تحفة رسوم يابانية نالت أوسكار الرسوم عام 2003؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قلعة هاول المتحركة"
+      },
+      {
+        "id": "b",
+        "text": "جارتي توتورو"
+      },
+      {
+        "id": "c",
+        "text": "أميرة مونونوكي"
+      },
+      {
+        "id": "d",
+        "text": "المخطوفة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "«المخطوفة» فاز بالأوسكار عام 2003.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0212",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم استوديو الرسوم الياباني الذي أسسه هاياو ميازاكي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مادهاوس"
+      },
+      {
+        "id": "b",
+        "text": "تويي"
+      },
+      {
+        "id": "c",
+        "text": "جيبلي"
+      },
+      {
+        "id": "d",
+        "text": "بيكسار"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "استوديو جيبلي أسسه ميازاكي مع إيساو تاكاهاتا عام 1985.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0213",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم فيلم فرانسيس فورد كوبولا عن حرب فيتنام الصادر عام 1979؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القيامة الآن"
+      },
+      {
+        "id": "b",
+        "text": "حديقة الحجارة"
+      },
+      {
+        "id": "c",
+        "text": "المتحدث باسم الحقيقة"
+      },
+      {
+        "id": "d",
+        "text": "العرّاب"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«القيامة الآن» صدر عام 1979 ومأخوذ عن رواية «قلب الظلام».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0214",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم فيلم كوينتن تارانتينو الصادر عام 2019 عن هوليوود الستينيات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كلاب المستودع"
+      },
+      {
+        "id": "b",
+        "text": "قتلة بلا مجد"
+      },
+      {
+        "id": "c",
+        "text": "بالب فيكشن"
+      },
+      {
+        "id": "d",
+        "text": "حدث ذات مرة في هوليوود"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "«حدث ذات مرة في هوليوود» صدر عام 2019 من كتابة وإخراج تارانتينو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0215",
+    "category_id": "movies",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الفيلم الألماني الصامت عن مصاص الدماء الذي أخرجه مورنو عام 1922؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحالم"
+      },
+      {
+        "id": "b",
+        "text": "ميتوبوليس"
+      },
+      {
+        "id": "c",
+        "text": "نوسفيراتو"
+      },
+      {
+        "id": "d",
+        "text": "الطائر الأزرق"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«نوسفيراتو» فيلم صامت ألماني أخرجه فريدريش مورنو عام 1922.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "movies_0216",
+    "category_id": "movies",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الفيلم الصامت الذي أخرجه فريتز لانغ عام 1927 عن مدينة مستقبلية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ميتوبوليس"
+      },
+      {
+        "id": "b",
+        "text": "المذيع"
+      },
+      {
+        "id": "c",
+        "text": "الرجل الذي يضحك"
+      },
+      {
+        "id": "d",
+        "text": "نوسفيراتو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«ميتوبوليس» فيلم ألماني صامت عن مدينة مستقبلية مقسمة إلى طبقات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "movies_0217",
+    "category_id": "movies",
+    "subcategory_id": "awards",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عمل مكسيكي بالأبيض والأسود نال أوسكار الفيلم الدولي عام 2019؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطيور الحرة"
+      },
+      {
+        "id": "b",
+        "text": "ضوء القمر"
+      },
+      {
+        "id": "c",
+        "text": "روما"
+      },
+      {
+        "id": "d",
+        "text": "حكايات مكسيكية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«روما» لألفونسو كوارون فاز بأوسكار أفضل فيلم بلغة أجنبية عام 2019.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "awards"
+    ]
+  },
+  {
+    "id": "movies_0218",
+    "category_id": "movies",
+    "subcategory_id": "awards",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مخرج إيراني كتب وأخرج «انفصال نادر عن الحقيقة»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أصغر فرهادي"
+      },
+      {
+        "id": "b",
+        "text": "عباس كيارستمي"
+      },
+      {
+        "id": "c",
+        "text": "جعفر بناهي"
+      },
+      {
+        "id": "d",
+        "text": "مجيد مجيدي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "أصغر فرهادي كتب وأخرج «انفصال نادر عن الحقيقة» الذي فاز بالأوسكار عام 2012.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "awards"
+    ]
+  },
+  {
+    "id": "movies_0219",
+    "category_id": "movies",
+    "subcategory_id": "festivals",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المهرجان الأمريكي المستقل الذي يُقام سنويًا في ولاية يوتا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مهرجان صندانس"
+      },
+      {
+        "id": "b",
+        "text": "مهرجان ساوث باي ساوث ويست"
+      },
+      {
+        "id": "c",
+        "text": "مهرجان تيلورايد"
+      },
+      {
+        "id": "d",
+        "text": "مهرجان نيويورك"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "مهرجان صندانس يُقام في يوتا ويكشف أفلامًا مستقلة كل عام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "festivals"
+    ]
   }
 ]

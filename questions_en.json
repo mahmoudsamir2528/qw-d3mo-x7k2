@@ -41398,5 +41398,605 @@
       "d": "Occultation"
     },
     "explanation": "A transit dims a star slightly and reveals exoplanets."
+  },
+  {
+    "id": "movies_0170",
+    "language": "en",
+    "question": "Which film type is built around songs and dance numbers?",
+    "options": {
+      "a": "Crime",
+      "b": "Musical",
+      "c": "Documentary",
+      "d": "Horror"
+    },
+    "explanation": "A musical is built around songs and dances."
+  },
+  {
+    "id": "movies_0171",
+    "language": "en",
+    "question": "Which genre imagines future technology, space and alien life?",
+    "options": {
+      "a": "Romance",
+      "b": "Comedy",
+      "c": "Historical",
+      "d": "Science fiction"
+    },
+    "explanation": "Science fiction imagines future tech and alien life."
+  },
+  {
+    "id": "movies_0172",
+    "language": "en",
+    "question": "Which genre aims to frighten viewers and build dread?",
+    "options": {
+      "a": "Musical",
+      "b": "Sports",
+      "c": "Action",
+      "d": "Horror"
+    },
+    "explanation": "Horror films aim to frighten and unnerve."
+  },
+  {
+    "id": "movies_0173",
+    "language": "en",
+    "question": "Which genre tells the life story of a real person on screen?",
+    "options": {
+      "a": "Biopic",
+      "b": "Disaster film",
+      "c": "Documentary",
+      "d": "Fantasy"
+    },
+    "explanation": "A biopic dramatizes a real person's life."
+  },
+  {
+    "id": "movies_0174",
+    "language": "en",
+    "question": "What is the written text a film is built on called?",
+    "options": {
+      "a": "Storyboard",
+      "b": "Voice-over",
+      "c": "Synopsis",
+      "d": "Screenplay"
+    },
+    "explanation": "A screenplay sets scenes, dialogue and action."
+  },
+  {
+    "id": "movies_0175",
+    "language": "en",
+    "question": "Who leads the camera crew and sets lighting and angles?",
+    "options": {
+      "a": "Cinematographer",
+      "b": "Producer",
+      "c": "Composer",
+      "d": "Editor"
+    },
+    "explanation": "The cinematographer handles camera, lighting and framing."
+  },
+  {
+    "id": "movies_0176",
+    "language": "en",
+    "question": "What is the process of cutting and ordering footage after shooting?",
+    "options": {
+      "a": "Dubbing",
+      "b": "Distribution",
+      "c": "Editing",
+      "d": "Directing"
+    },
+    "explanation": "Editing cuts and orders footage into the story."
+  },
+  {
+    "id": "movies_0177",
+    "language": "en",
+    "question": "What is music written specifically to accompany a film called?",
+    "options": {
+      "a": "Film score",
+      "b": "Anthem",
+      "c": "News jingle",
+      "d": "Folk song"
+    },
+    "explanation": "A film score is composed for the movie."
+  },
+  {
+    "id": "movies_0178",
+    "language": "en",
+    "question": "What is the money a film takes from ticket sales called?",
+    "options": {
+      "a": "Cost",
+      "b": "Net profit",
+      "c": "Budget",
+      "d": "Box office"
+    },
+    "explanation": "Box office is ticket-sale revenue."
+  },
+  {
+    "id": "movies_0179",
+    "language": "en",
+    "question": "Which major film award is given by the British Academy?",
+    "options": {
+      "a": "Oscar",
+      "b": "BAFTA",
+      "c": "Golden Bear",
+      "d": "Palme d'Or"
+    },
+    "explanation": "BAFTA is awarded by the British Academy."
+  },
+  {
+    "id": "movies_0180",
+    "language": "en",
+    "question": "Which animated tale follows a carved puppet that comes to life?",
+    "options": {
+      "a": "Bambi",
+      "b": "Pinocchio",
+      "c": "Dumbo",
+      "d": "Peter Pan"
+    },
+    "explanation": "Pinocchio is the puppet who becomes a boy."
+  },
+  {
+    "id": "movies_0181",
+    "language": "en",
+    "question": "Which animated film follows a girl chasing a white rabbit into a strange world?",
+    "options": {
+      "a": "Beauty and the Beast",
+      "b": "The Princess and the Frog",
+      "c": "Cinderella",
+      "d": "Alice in Wonderland"
+    },
+    "explanation": "Alice in Wonderland comes from Lewis Carroll's book."
+  },
+  {
+    "id": "movies_0182",
+    "language": "en",
+    "question": "Who played the hacker hero who learns the truth about his world?",
+    "options": {
+      "a": "Keanu Reeves",
+      "b": "Tom Cruise",
+      "c": "Matt Damon",
+      "d": "Brad Pitt"
+    },
+    "explanation": "Keanu Reeves played Neo."
+  },
+  {
+    "id": "movies_0183",
+    "language": "en",
+    "question": "Which hero swings between buildings on threads shot from his hand?",
+    "options": {
+      "a": "Iron Man",
+      "b": "Batman",
+      "c": "Spider-Man",
+      "d": "Superman"
+    },
+    "explanation": "Spider-Man swings on web lines."
+  },
+  {
+    "id": "movies_0184",
+    "language": "en",
+    "question": "Which studio produced The Avengers films?",
+    "options": {
+      "a": "DreamWorks",
+      "b": "Marvel",
+      "c": "Pixar",
+      "d": "Warner Bros"
+    },
+    "explanation": "Marvel Studios made The Avengers."
+  },
+  {
+    "id": "movies_0185",
+    "language": "en",
+    "question": "Which hero comes from Krypton and wears a red cape?",
+    "options": {
+      "a": "Batman",
+      "b": "Superman",
+      "c": "The Flash",
+      "d": "Aquaman"
+    },
+    "explanation": "Superman is the Kryptonian with the red cape."
+  },
+  {
+    "id": "movies_0186",
+    "language": "en",
+    "question": "Who chooses and auditions the actors for each role?",
+    "options": {
+      "a": "Casting director",
+      "b": "Screenwriter",
+      "c": "Cinematographer",
+      "d": "Editor"
+    },
+    "explanation": "The casting director picks actors for roles."
+  },
+  {
+    "id": "movies_0187",
+    "language": "en",
+    "question": "What is a new version of an old film with the same story called?",
+    "options": {
+      "a": "Spin-off",
+      "b": "Adaptation",
+      "c": "Remake",
+      "d": "Sequel"
+    },
+    "explanation": "A remake re-films an older story."
+  },
+  {
+    "id": "movies_0188",
+    "language": "en",
+    "question": "Which studio produced the Harry Potter films?",
+    "options": {
+      "a": "Paramount",
+      "b": "Sony",
+      "c": "Warner Bros",
+      "d": "Universal"
+    },
+    "explanation": "Warner Bros produced the Harry Potter series."
+  },
+  {
+    "id": "movies_0189",
+    "language": "en",
+    "question": "Which film centres on a talking teddy bear living a human life?",
+    "options": {
+      "a": "Kung Fu Panda",
+      "b": "Ted",
+      "c": "Paddington",
+      "d": "Zootopia"
+    },
+    "explanation": "Ted is a talking teddy bear."
+  },
+  {
+    "id": "movies_0190",
+    "language": "en",
+    "question": "What is cutting between two simultaneous storylines called?",
+    "options": {
+      "a": "Silent editing",
+      "b": "Parallel editing",
+      "c": "Slow editing",
+      "d": "Reverse editing"
+    },
+    "explanation": "Parallel editing cuts between simultaneous lines."
+  },
+  {
+    "id": "movies_0191",
+    "language": "en",
+    "question": "What is a shot seen through a character's own eyes called?",
+    "options": {
+      "a": "Aerial shot",
+      "b": "Point-of-view shot",
+      "c": "Static shot",
+      "d": "Wide shot"
+    },
+    "explanation": "A POV shot puts the camera at the character's eye."
+  },
+  {
+    "id": "movies_0192",
+    "language": "en",
+    "question": "Which shot shows the whole location with its characters?",
+    "options": {
+      "a": "Overhead shot",
+      "b": "Wide shot",
+      "c": "Close-up",
+      "d": "Detail shot"
+    },
+    "explanation": "A wide shot shows the full location."
+  },
+  {
+    "id": "movies_0193",
+    "language": "en",
+    "question": "What is narration heard over a scene by a voice outside it called?",
+    "options": {
+      "a": "Voice-over",
+      "b": "Sound effects",
+      "c": "Dialogue",
+      "d": "Dubbing"
+    },
+    "explanation": "Voice-over narrates from outside the scene."
+  },
+  {
+    "id": "movies_0194",
+    "language": "en",
+    "question": "Which technique shoots actors against a backdrop later replaced digitally?",
+    "options": {
+      "a": "Slow motion",
+      "b": "Green screen",
+      "c": "Thermal filming",
+      "d": "Night filming"
+    },
+    "explanation": "Green screen lets a digital backdrop replace the set."
+  },
+  {
+    "id": "movies_0195",
+    "language": "en",
+    "question": "What are effects added by computer after filming called?",
+    "options": {
+      "a": "Lighting",
+      "b": "Set design",
+      "c": "Visual effects",
+      "d": "Sound effects"
+    },
+    "explanation": "Visual effects are created digitally after shooting."
+  },
+  {
+    "id": "movies_0196",
+    "language": "en",
+    "question": "Who manages a film's budget and shooting schedule?",
+    "options": {
+      "a": "Editor",
+      "b": "Producer",
+      "c": "Cinematographer",
+      "d": "Director"
+    },
+    "explanation": "The producer handles money and schedule."
+  },
+  {
+    "id": "movies_0197",
+    "language": "en",
+    "question": "Which genre mocks social issues through bleak humour?",
+    "options": {
+      "a": "Action",
+      "b": "Fantasy",
+      "c": "Romantic comedy",
+      "d": "Black comedy"
+    },
+    "explanation": "Black comedy treats grim subjects with dark humour."
+  },
+  {
+    "id": "movies_0198",
+    "language": "en",
+    "question": "Which genre builds suspense around a crime and its investigation?",
+    "options": {
+      "a": "Crime and mystery",
+      "b": "Musical",
+      "c": "Sports",
+      "d": "Disaster"
+    },
+    "explanation": "Crime films follow a case to its solution."
+  },
+  {
+    "id": "movies_0199",
+    "language": "en",
+    "question": "Which major international film festival is held in Morocco?",
+    "options": {
+      "a": "Dubai",
+      "b": "El Gouna",
+      "c": "Carthage",
+      "d": "Marrakech"
+    },
+    "explanation": "The Marrakech festival is Morocco's major event."
+  },
+  {
+    "id": "movies_0200",
+    "language": "en",
+    "question": "Which big Canadian festival is seen as an awards-season gateway?",
+    "options": {
+      "a": "Toronto",
+      "b": "Ottawa",
+      "c": "Vancouver",
+      "d": "Montreal"
+    },
+    "explanation": "Toronto's festival signals the awards race."
+  },
+  {
+    "id": "movies_0201",
+    "language": "en",
+    "question": "What measure does Rotten Tomatoes use for a film?",
+    "options": {
+      "a": "View count",
+      "b": "Share of positive critic reviews",
+      "c": "Runtime",
+      "d": "Box office"
+    },
+    "explanation": "Rotten Tomatoes shows the share of positive reviews."
+  },
+  {
+    "id": "movies_0202",
+    "language": "en",
+    "question": "What is the first public showing of a film before its general release?",
+    "options": {
+      "a": "Promotion",
+      "b": "Premiere",
+      "c": "Distribution",
+      "d": "Editing"
+    },
+    "explanation": "A premiere precedes general release."
+  },
+  {
+    "id": "movies_0203",
+    "language": "en",
+    "question": "Who gets a finished film into cinemas?",
+    "options": {
+      "a": "Distributor",
+      "b": "Director",
+      "c": "Producer",
+      "d": "Screenwriter"
+    },
+    "explanation": "The distributor places films in cinemas."
+  },
+  {
+    "id": "movies_0204",
+    "language": "en",
+    "question": "Which Oscar category honours the best non-English-language film?",
+    "options": {
+      "a": "Best screenplay",
+      "b": "Best editing",
+      "c": "Best international feature",
+      "d": "Best short film"
+    },
+    "explanation": "Best international feature replaced best foreign language film."
+  },
+  {
+    "id": "movies_0205",
+    "language": "en",
+    "question": "Which shot uses a camera gliding on tracks to follow someone walking?",
+    "options": {
+      "a": "Static shot",
+      "b": "Overhead shot",
+      "c": "Tracking shot",
+      "d": "Locked shot"
+    },
+    "explanation": "A tracking shot follows movement on rails."
+  },
+  {
+    "id": "movies_0206",
+    "language": "en",
+    "question": "Which projection makes images look three-dimensional in the cinema?",
+    "options": {
+      "a": "3D projection",
+      "b": "Silent projection",
+      "c": "Slow motion",
+      "d": "Widescreen"
+    },
+    "explanation": "3D projection fakes depth for the viewer."
+  },
+  {
+    "id": "movies_0207",
+    "language": "en",
+    "question": "Which is the world's oldest film festival, begun in Italy in 1932?",
+    "options": {
+      "a": "Locarno",
+      "b": "Cannes",
+      "c": "Venice",
+      "d": "Berlin"
+    },
+    "explanation": "Venice began in 1932 as the oldest festival."
+  },
+  {
+    "id": "movies_0208",
+    "language": "en",
+    "question": "Which Korean film took the Palme d'Or at Cannes in 2019?",
+    "options": {
+      "a": "Parasite",
+      "b": "The Handmaiden",
+      "c": "Train to Busan",
+      "d": "Oldboy"
+    },
+    "explanation": "Parasite won the 2019 Palme d'Or."
+  },
+  {
+    "id": "movies_0209",
+    "language": "en",
+    "question": "Which film first brought James Bond to the screen in 1962?",
+    "options": {
+      "a": "From Russia with Love",
+      "b": "Thunderball",
+      "c": "Dr. No",
+      "d": "Goldfinger"
+    },
+    "explanation": "Dr. No launched Bond in 1962 with Sean Connery."
+  },
+  {
+    "id": "movies_0210",
+    "language": "en",
+    "question": "Which instalment opened the Star Wars saga in the seventies?",
+    "options": {
+      "a": "A New Hope",
+      "b": "Return of the Jedi",
+      "c": "The Empire Strikes Back",
+      "d": "Attack of the Clones"
+    },
+    "explanation": "The 1977 film is now titled A New Hope."
+  },
+  {
+    "id": "movies_0211",
+    "language": "en",
+    "question": "Which Japanese animated feature took the animation Oscar in 2003?",
+    "options": {
+      "a": "Howl's Moving Castle",
+      "b": "My Neighbour Totoro",
+      "c": "Princess Mononoke",
+      "d": "Spirited Away"
+    },
+    "explanation": "Spirited Away won in 2003."
+  },
+  {
+    "id": "movies_0212",
+    "language": "en",
+    "question": "Which Japanese animation studio did Hayao Miyazaki found?",
+    "options": {
+      "a": "Madhouse",
+      "b": "Toei",
+      "c": "Studio Ghibli",
+      "d": "Pixar"
+    },
+    "explanation": "Miyazaki co-founded Studio Ghibli in 1985."
+  },
+  {
+    "id": "movies_0213",
+    "language": "en",
+    "question": "Which Coppola film about the Vietnam War came out in 1979?",
+    "options": {
+      "a": "Apocalypse Now",
+      "b": "Gardens of Stone",
+      "c": "The Conversation",
+      "d": "The Godfather"
+    },
+    "explanation": "Apocalypse Now came out in 1979."
+  },
+  {
+    "id": "movies_0214",
+    "language": "en",
+    "question": "Which Tarantino film from 2019 is set in 1960s Hollywood?",
+    "options": {
+      "a": "Reservoir Dogs",
+      "b": "Inglourious Basterds",
+      "c": "Pulp Fiction",
+      "d": "Once Upon a Time in Hollywood"
+    },
+    "explanation": "Once Upon a Time in Hollywood came out in 2019."
+  },
+  {
+    "id": "movies_0215",
+    "language": "en",
+    "question": "Which silent German vampire film did Murnau direct in 1922?",
+    "options": {
+      "a": "The Dreamer",
+      "b": "Metropolis",
+      "c": "Nosferatu",
+      "d": "The Blue Angel"
+    },
+    "explanation": "Murnau's Nosferatu appeared in 1922."
+  },
+  {
+    "id": "movies_0216",
+    "language": "en",
+    "question": "Which silent film did Fritz Lang make in 1927 about a future city?",
+    "options": {
+      "a": "Metropolis",
+      "b": "The Last Laugh",
+      "c": "The Man Who Laughs",
+      "d": "Nosferatu"
+    },
+    "explanation": "Lang's Metropolis depicts a stratified future city."
+  },
+  {
+    "id": "movies_0217",
+    "language": "en",
+    "question": "Which black-and-white Mexican film took the 2019 international Oscar?",
+    "options": {
+      "a": "Birders",
+      "b": "Moonlight",
+      "c": "Roma",
+      "d": "Mexican Tales"
+    },
+    "explanation": "Roma won the foreign-language Oscar in 2019."
+  },
+  {
+    "id": "movies_0218",
+    "language": "en",
+    "question": "Which Iranian director wrote and shot A Separation?",
+    "options": {
+      "a": "Asghar Farhadi",
+      "b": "Abbas Kiarostami",
+      "c": "Jafar Panahi",
+      "d": "Majid Majidi"
+    },
+    "explanation": "Asghar Farhadi wrote and directed A Separation."
+  },
+  {
+    "id": "movies_0219",
+    "language": "en",
+    "question": "Which independent American festival is held each year in Utah?",
+    "options": {
+      "a": "Sundance",
+      "b": "South by Southwest",
+      "c": "Telluride",
+      "d": "New York"
+    },
+    "explanation": "Sundance takes place in Utah."
   }
 ]
