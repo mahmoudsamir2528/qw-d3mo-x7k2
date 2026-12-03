@@ -104291,5 +104291,1755 @@
     "tags": [
       "borders"
     ]
+  },
+  {
+    "id": "technology_0179",
+    "category_id": "technology",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي عملية نقل ملف من الإنترنت إلى جهازك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النسخ الاحتياطي"
+      },
+      {
+        "id": "b",
+        "text": "التنزيل"
+      },
+      {
+        "id": "c",
+        "text": "الرفع"
+      },
+      {
+        "id": "d",
+        "text": "المزامنة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التنزيل (Download) هو نقل الملف من خادم بعيد إلى جهازك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "technology_0180",
+    "category_id": "technology",
+    "subcategory_id": "email",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الملف الذي يُرسل مع رسالة بريد إلكتروني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مسودة"
+      },
+      {
+        "id": "b",
+        "text": "مرفق"
+      },
+      {
+        "id": "c",
+        "text": "توقيع"
+      },
+      {
+        "id": "d",
+        "text": "حقل الموضوع"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المرفق ملف يُرسل مع الرسالة، مثل صورة أو مستند PDF.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "email"
+    ]
+  },
+  {
+    "id": "technology_0181",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما المصطلح الذي يصف رسالة مزيفة تحاول سرقة كلمة المرور منك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التشفير"
+      },
+      {
+        "id": "b",
+        "text": "المزامنة"
+      },
+      {
+        "id": "c",
+        "text": "التصيّد"
+      },
+      {
+        "id": "d",
+        "text": "الضغط"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التصيّد (Phishing) رسالة تدّعي أنها من جهة موثوقة لسرقة بياناتك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0182",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم البرنامج الذي يحمي الجهاز من الفيروسات ويراقب الملفات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدير الملفات"
+      },
+      {
+        "id": "b",
+        "text": "محرر النصوص"
+      },
+      {
+        "id": "c",
+        "text": "الرابط التشعبي"
+      },
+      {
+        "id": "d",
+        "text": "مضاد الفيروسات"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مضاد الفيروسات يفحص الملفات والبرامج ويكتشف البرمجيات الخبيثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0183",
+    "category_id": "technology",
+    "subcategory_id": "basics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي نسخة من ملفاتك محفوظة في مكان آخر لاستعادتها عند الحاجة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مسودة"
+      },
+      {
+        "id": "b",
+        "text": "نسخة احتياطية"
+      },
+      {
+        "id": "c",
+        "text": "مجلد مؤقت"
+      },
+      {
+        "id": "d",
+        "text": "أرشيف مضغوط"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "النسخة الاحتياطية تحفظ بياناتك خارج الجهاز الأصلي لتستعيدها بعد عطل أو فقد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "technology_0184",
+    "category_id": "technology",
+    "subcategory_id": "devices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشاشة التي تستجيب للمس إصبعك في الهاتف؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شاشة البلازما"
+      },
+      {
+        "id": "b",
+        "text": "شاشة اللمس"
+      },
+      {
+        "id": "c",
+        "text": "لوحة المفاتيح"
+      },
+      {
+        "id": "d",
+        "text": "شاشة العرض الخلفي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شاشة اللمس تعمل بالاستشعار الكهربائي لمس الإصبع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devices"
+    ]
+  },
+  {
+    "id": "technology_0185",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما البرنامج الذي يستخدمه الهاتف لفتح صفحات المواقع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدير الملفات"
+      },
+      {
+        "id": "b",
+        "text": "الحاسبة"
+      },
+      {
+        "id": "c",
+        "text": "متصفح الويب"
+      },
+      {
+        "id": "d",
+        "text": "مشغل الوسائط"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "متصفح الويب يطلب صفحات المواقع ويعرضها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0186",
+    "category_id": "technology",
+    "subcategory_id": "cloud",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي حفظ الملفات على خوادم الإنترنت بدل قرص جهازك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التخزين الخارجي"
+      },
+      {
+        "id": "b",
+        "text": "التخزين المؤقت"
+      },
+      {
+        "id": "c",
+        "text": "التخزين السحابي"
+      },
+      {
+        "id": "d",
+        "text": "التخزين المحلي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التخزين السحابي يحفظ الملفات على خوادم بعيدة ويفتحها من أي جهاز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "cloud"
+    ]
+  },
+  {
+    "id": "technology_0187",
+    "category_id": "technology",
+    "subcategory_id": "devices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز القابل للارتداء الذي يعدّ خطواتك ويعرض الإشعارات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سماعة لاسلكية"
+      },
+      {
+        "id": "b",
+        "text": "نظارة شمسية"
+      },
+      {
+        "id": "c",
+        "text": "ساعة ذكية"
+      },
+      {
+        "id": "d",
+        "text": "حلقة مفاتيح"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الساعة الذكية تقيس النشاط والخطوات وتعرض إشعارات الهاتف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devices"
+    ]
+  },
+  {
+    "id": "technology_0188",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الصورة أو الرمز الذي يمثل المستخدم في التطبيقات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصورة الرمزية"
+      },
+      {
+        "id": "b",
+        "text": "البصمة"
+      },
+      {
+        "id": "c",
+        "text": "الاسم المستعار"
+      },
+      {
+        "id": "d",
+        "text": "كلمة المرور"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الصورة الرمزية (Avatar) تمثل حساب المستخدم بصورة أو رمز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0189",
+    "category_id": "technology",
+    "subcategory_id": "devices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم مكبر الصوت الذكي الذي يستقبل الأوامر الصوتية في المنزل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قارئ بطاقات"
+      },
+      {
+        "id": "b",
+        "text": "جهاز توجيه"
+      },
+      {
+        "id": "c",
+        "text": "شاحن لاسلكي"
+      },
+      {
+        "id": "d",
+        "text": "مكبر صوت ذكي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مكبر الصوت الذكي مثل أمازون إيكو يستقبل الأوامر ويشغّل الموسيقى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devices"
+    ]
+  },
+  {
+    "id": "technology_0190",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما نوع الملف الذي يحتوي نصًا ويُفتح في برنامج معالج نصوص؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ملف مضغوط"
+      },
+      {
+        "id": "b",
+        "text": "ملف تنفيذي"
+      },
+      {
+        "id": "c",
+        "text": "مستند"
+      },
+      {
+        "id": "d",
+        "text": "صورة نقطية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المستند ملف نصي مثل DOCX أو TXT يفتحه معالج النصوص.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0191",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشبكة التي تربط أجهزة داخل مبنى واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الشبكة الخلوية"
+      },
+      {
+        "id": "b",
+        "text": "الشبكة الواسعة"
+      },
+      {
+        "id": "c",
+        "text": "الإنترنت"
+      },
+      {
+        "id": "d",
+        "text": "الشبكة المحلية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الشبكة المحلية (LAN) تربط أجهزة مكان واحد مثل المنزل أو المكتب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0192",
+    "category_id": "technology",
+    "subcategory_id": "devices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المكوّن الذي يخزن الطاقة ويشغّل الهاتف دون شاحن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهوائي"
+      },
+      {
+        "id": "b",
+        "text": "البطارية"
+      },
+      {
+        "id": "c",
+        "text": "المعالج"
+      },
+      {
+        "id": "d",
+        "text": "الشاشة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "البطارية تخزن الطاقة كيميائيًا وتغذي الهاتف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devices"
+    ]
+  },
+  {
+    "id": "technology_0193",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الخطوة الإضافية التي تطلب رمزًا بعد كلمة المرور لحماية الحساب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حذف الكوكيز"
+      },
+      {
+        "id": "b",
+        "text": "تسجيل الخروج"
+      },
+      {
+        "id": "c",
+        "text": "تغيير الاسم"
+      },
+      {
+        "id": "d",
+        "text": "التحقق بخطوتين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التحقق بخطوتين يطلب رمزًا أو بصمة إضافة إلى كلمة المرور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0194",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرقم السري القصير الذي يُطلب عند السحب ببطاقة بنكية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رقم الحساب"
+      },
+      {
+        "id": "b",
+        "text": "رمز التحقق"
+      },
+      {
+        "id": "c",
+        "text": "الرقم التسلسلي"
+      },
+      {
+        "id": "d",
+        "text": "الرقم السري PIN"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرقم السري PIN من أربعة أرقام عادة ويُدخل عند الصراف أو الدفع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0195",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يعرض عرضًا تقديميًا على حائط أو شاشة كبيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطابعة"
+      },
+      {
+        "id": "b",
+        "text": "جهاز العرض"
+      },
+      {
+        "id": "c",
+        "text": "الموجه"
+      },
+      {
+        "id": "d",
+        "text": "الماسح الضوئي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "جهاز العرض (Projector) يكبّر صورة الحاسوب على سطح كبير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0196",
+    "category_id": "technology",
+    "subcategory_id": "internet",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي النص الملون الذي ينقلك إلى صفحة أخرى عند الضغط عليه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التبويب"
+      },
+      {
+        "id": "b",
+        "text": "المؤشر"
+      },
+      {
+        "id": "c",
+        "text": "الاختصار"
+      },
+      {
+        "id": "d",
+        "text": "الرابط التشعبي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرابط التشعبي (Hyperlink) ينقل الزائر إلى صفحة أو ملف آخر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "internet"
+    ]
+  },
+  {
+    "id": "technology_0197",
+    "category_id": "technology",
+    "subcategory_id": "data",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الوحدة الأكبر من الميجابايت والمستخدمة لقياس سعة الملفات الكبيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكيلوبايت"
+      },
+      {
+        "id": "b",
+        "text": "البت"
+      },
+      {
+        "id": "c",
+        "text": "البايت"
+      },
+      {
+        "id": "d",
+        "text": "الجيجابايت"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الجيجابايت يساوي 1024 ميجابايت في النظام الثنائي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "data"
+    ]
+  },
+  {
+    "id": "technology_0198",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من الذاكرة يفقد ما فيه عند إيقاف تشغيل الجهاز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القرص الصلب"
+      },
+      {
+        "id": "b",
+        "text": "ذاكرة الوصول العشوائي"
+      },
+      {
+        "id": "c",
+        "text": "ذاكرة القراءة فقط"
+      },
+      {
+        "id": "d",
+        "text": "ذاكرة الفلاش"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ذاكرة الوصول العشوائي (RAM) مؤقتة وتُفرّغ عند انقطاع الكهرباء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0199",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البرنامج الذي يحوّل الكود المكتوب بلغة عالية إلى لغة الآلة دفعة واحدة قبل التشغيل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفسّر"
+      },
+      {
+        "id": "b",
+        "text": "المترجم"
+      },
+      {
+        "id": "c",
+        "text": "المنقّح"
+      },
+      {
+        "id": "d",
+        "text": "المحرر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المترجم (Compiler) يترجم البرنامج كاملًا إلى ملف تنفيذي قبل التشغيل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0200",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البرنامج الذي ينفّذ الكود سطرًا بسطر أثناء التشغيل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفسّر"
+      },
+      {
+        "id": "b",
+        "text": "المصرف"
+      },
+      {
+        "id": "c",
+        "text": "المترجم"
+      },
+      {
+        "id": "d",
+        "text": "الرابط"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المفسّر (Interpreter) ينفذ التعليمات سطرًا بسطر مثل بايثون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0201",
+    "category_id": "technology",
+    "subcategory_id": "databases",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم قاعدة البيانات التي تخزن بياناتها في جداول من صفوف وأعمدة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قاعدة البيانات العلائقية"
+      },
+      {
+        "id": "b",
+        "text": "قاعدة البيانات العمودية"
+      },
+      {
+        "id": "c",
+        "text": "قاعدة البيانات الرسومية"
+      },
+      {
+        "id": "d",
+        "text": "قاعدة البيانات الوثائقية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "القاعدة العلائقية تنظم البيانات في جداول مرتبطة بمفاتيح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "databases"
+    ]
+  },
+  {
+    "id": "technology_0202",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العنوان الفريد المثبت على كرت الشبكة داخل الجهاز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عنوان URL"
+      },
+      {
+        "id": "b",
+        "text": "رقم المنفذ"
+      },
+      {
+        "id": "c",
+        "text": "عنوان IP"
+      },
+      {
+        "id": "d",
+        "text": "عنوان MAC"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عنوان MAC معرف فريد يُثبت على كرت الشبكة من المصنع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0203",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الخدمة التي تمنح جهازك عنوان IP تلقائيًا عند الاتصال بالشبكة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "DNS"
+      },
+      {
+        "id": "b",
+        "text": "DHCP"
+      },
+      {
+        "id": "c",
+        "text": "FTP"
+      },
+      {
+        "id": "d",
+        "text": "SMTP"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "DHCP يوزع عناوين IP تلقائيًا على الأجهزة في الشبكة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0204",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم البروتوكول المخصص لنقل الملفات بين حاسوبين عبر الشبكة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "SNMP"
+      },
+      {
+        "id": "b",
+        "text": "NTP"
+      },
+      {
+        "id": "c",
+        "text": "FTP"
+      },
+      {
+        "id": "d",
+        "text": "SMTP"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "FTP بروتوكول نقل الملفات بين عميل وخادم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0205",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النموذج المرجعي الذي يقسم الاتصال الشبكي إلى سبع طبقات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نموذج OSI"
+      },
+      {
+        "id": "b",
+        "text": "نموذج DNS"
+      },
+      {
+        "id": "c",
+        "text": "نموذج TCP"
+      },
+      {
+        "id": "d",
+        "text": "نموذج HTTP"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نموذج OSI يقسم الاتصال إلى سبع طبقات من الفيزيائية إلى التطبيقية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0206",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الاتصال المشفر بين المتصفح والموقع الذي يظهر بقفل في شريط العنوان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "FTP"
+      },
+      {
+        "id": "b",
+        "text": "HTTP"
+      },
+      {
+        "id": "c",
+        "text": "HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "SMTP"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "HTTPS يشفر البيانات بين المتصفح والخادم ويظهر بقفل صغير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0207",
+    "category_id": "technology",
+    "subcategory_id": "virtualization",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التقنية التي تتيح تشغيل نظام تشغيل كامل داخل نافذة على جهازك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحاكي"
+      },
+      {
+        "id": "b",
+        "text": "المترجم"
+      },
+      {
+        "id": "c",
+        "text": "الحاوية"
+      },
+      {
+        "id": "d",
+        "text": "الآلة الافتراضية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الآلة الافتراضية تحاكي حاسوبًا كاملًا داخل برنامج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "virtualization"
+    ]
+  },
+  {
+    "id": "technology_0208",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الحزمة الخفيفة التي تجمع تطبيقًا مع مكتباته ليعمل في أي بيئة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النسخة الاحتياطية"
+      },
+      {
+        "id": "b",
+        "text": "الآلة الافتراضية"
+      },
+      {
+        "id": "c",
+        "text": "البرنامج النصي"
+      },
+      {
+        "id": "d",
+        "text": "الحاوية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الحاوية مثل دوكر تحزم التطبيق ومكتباته وتشارك نواة النظام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0209",
+    "category_id": "technology",
+    "subcategory_id": "devops",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الممارسة التي تشغّل الاختبارات والبناء تلقائيًا بعد كل تعديل في الكود؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النسخ الاحتياطي"
+      },
+      {
+        "id": "b",
+        "text": "التكامل المستمر"
+      },
+      {
+        "id": "c",
+        "text": "التشفير"
+      },
+      {
+        "id": "d",
+        "text": "الضغط"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التكامل المستمر (CI) يبني الكود ويختبره تلقائيًا مع كل تغيير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devops"
+    ]
+  },
+  {
+    "id": "technology_0210",
+    "category_id": "technology",
+    "subcategory_id": "devops",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الأداة التي تتيح حفظ نسخ من الكود وفروعه وتتبّع التعديلات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جدار الحماية"
+      },
+      {
+        "id": "b",
+        "text": "نظام التحكم بالإصدارات"
+      },
+      {
+        "id": "c",
+        "text": "مدير الملفات"
+      },
+      {
+        "id": "d",
+        "text": "محرر النصوص"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نظام التحكم بالإصدارات مثل جيت يحفظ تاريخ التعديلات والفروع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "devops"
+    ]
+  },
+  {
+    "id": "technology_0211",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم جدار الحماية الذي يفحص حركة الشبكة ويحجب الاتصالات غير المسموحة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفتاح"
+      },
+      {
+        "id": "b",
+        "text": "مضاد الفيروسات"
+      },
+      {
+        "id": "c",
+        "text": "الموجه"
+      },
+      {
+        "id": "d",
+        "text": "الجدار الناري"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الجدار الناري يرشّح الحزم الداخلة والخارجة وفق قواعد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0212",
+    "category_id": "technology",
+    "subcategory_id": "web",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم ملف تعريف الارتباط الصغير الذي تحفظه المواقع في متصفحك لتتذكرك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكوكي"
+      },
+      {
+        "id": "b",
+        "text": "السجل"
+      },
+      {
+        "id": "c",
+        "text": "الملحق"
+      },
+      {
+        "id": "d",
+        "text": "الكاش"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكوكي ملف صغير يحفظ حالة الجلسة أو تفضيلاتك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "id": "technology_0213",
+    "category_id": "technology",
+    "subcategory_id": "web",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم النسخة المحفوظة من صفحات الويب في المتصفح لتسريع فتحها مرة أخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفضلة"
+      },
+      {
+        "id": "b",
+        "text": "الإشارة المرجعية"
+      },
+      {
+        "id": "c",
+        "text": "الذاكرة المؤقتة"
+      },
+      {
+        "id": "d",
+        "text": "الكوكي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الذاكرة المؤقتة (Cache) تحفظ نسخًا من الملفات لتسريع التحميل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "id": "technology_0214",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الهجوم الذي يزرع شيفرة في صفحة ويب لتنفيذها في متصفح الزائر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "DDoS"
+      },
+      {
+        "id": "b",
+        "text": "XSS"
+      },
+      {
+        "id": "c",
+        "text": "SQL Injection"
+      },
+      {
+        "id": "d",
+        "text": "التصيّد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "هجوم XSS يحقن شيفرة جافاسكريبت في صفحة تُعرض لمستخدمين آخرين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0215",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الهجوم الذي يستغل مدخلات المستخدم لتنفيذ أوامر في قاعدة البيانات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القوة الغاشمة"
+      },
+      {
+        "id": "b",
+        "text": "XSS"
+      },
+      {
+        "id": "c",
+        "text": "التصيّد"
+      },
+      {
+        "id": "d",
+        "text": "حقن SQL"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "حقن SQL يدس أوامر قاعدة بيانات في حقل إدخال غير محمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0216",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم البصمة الرقمية التي تُحسب من محتوى الملف للتأكد أنه لم يتغير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفتاح العام"
+      },
+      {
+        "id": "b",
+        "text": "التوقيع الرقمي"
+      },
+      {
+        "id": "c",
+        "text": "قيمة التجزئة"
+      },
+      {
+        "id": "d",
+        "text": "الشهادة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "قيمة التجزئة (Hash) بصمة ثابتة الطول تتغير كليًا لو تغير بايت واحد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0217",
+    "category_id": "technology",
+    "subcategory_id": "security",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي خوارزمية تجزئة تنتج بصمة بطول 256 بت وتُستخدم للتحقق من الملفات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "DES"
+      },
+      {
+        "id": "b",
+        "text": "AES"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256"
+      },
+      {
+        "id": "d",
+        "text": "MD5"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "SHA-256 تنتج بصمة 256 بت وتُستخدم في التحقق والتوقيع الرقمي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "technology_0218",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم القياس الذي يعبر عن زمن ذهاب الحزمة إلى الخادم وعودتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "زمن الاستجابة"
+      },
+      {
+        "id": "b",
+        "text": "الكمون"
+      },
+      {
+        "id": "c",
+        "text": "معدل الفقد"
+      },
+      {
+        "id": "d",
+        "text": "عرض النطاق"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "زمن الاستجابة يقاس بالمللي ثانية ويرتفع مع بعد الخادم أو ازدحام الشبكة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0219",
+    "category_id": "technology",
+    "subcategory_id": "networks",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ماذا نسمي نسبة الحزم التي تصل متأخرة جدًا أو لا تصل أصلًا في الشبكة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عرض النطاق"
+      },
+      {
+        "id": "b",
+        "text": "فقدان الحزم"
+      },
+      {
+        "id": "c",
+        "text": "الكمون"
+      },
+      {
+        "id": "d",
+        "text": "التصادم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "فقدان الحزم يسبب تقطيع الصوت والفيديو في المكالمات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "networks"
+    ]
+  },
+  {
+    "id": "technology_0220",
+    "category_id": "technology",
+    "subcategory_id": "systems",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الأسلوب الذي يقسم برنامجًا إلى خيوط تنفذ مهامها بالتوازي داخل المعالج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التجميع"
+      },
+      {
+        "id": "b",
+        "text": "تعدد الخيوط"
+      },
+      {
+        "id": "c",
+        "text": "الضغط"
+      },
+      {
+        "id": "d",
+        "text": "التشفير"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تعدد الخيوط يتيح تنفيذ عدة مسارات داخل العملية نفسها للاستفادة من أنوية المعالج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "systems"
+    ]
+  },
+  {
+    "id": "technology_0221",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم مدير الحزم الذي يُستخدم لتنزيل مكتبات بايثون وتثبيتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "npm"
+      },
+      {
+        "id": "b",
+        "text": "pip"
+      },
+      {
+        "id": "c",
+        "text": "apt"
+      },
+      {
+        "id": "d",
+        "text": "gem"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "pip هو مدير حزم بايثون القياسي ويُنزّل من مستودع PyPI.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0222",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم بيئة تشغيل جافاسكريبت خارج المتصفح الشائعة في الخوادم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "روبي"
+      },
+      {
+        "id": "b",
+        "text": "دوت نت"
+      },
+      {
+        "id": "c",
+        "text": "Node.js"
+      },
+      {
+        "id": "d",
+        "text": "جافا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "Node.js يشغّل جافاسكريبت على الخادم بمحرك V8 نفسه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0223",
+    "category_id": "technology",
+    "subcategory_id": "hardware",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم القانون الذي لاحظ أن عدد الترانزستورات في الشريحة يتضاعف كل عامين تقريبًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "قانون بويل"
+      },
+      {
+        "id": "b",
+        "text": "قانون أمدال"
+      },
+      {
+        "id": "c",
+        "text": "قانون متكالف"
+      },
+      {
+        "id": "d",
+        "text": "قانون مور"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قانون مور وصف تضاعف كثافة الترانزستورات كل عامين تقريبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "id": "technology_0224",
+    "category_id": "technology",
+    "subcategory_id": "web",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الأسلوب الذي يحمّل جزءًا من الصفحة فقط دون إعادة تحميلها كاملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تحويل 301"
+      },
+      {
+        "id": "b",
+        "text": "طلبات AJAX"
+      },
+      {
+        "id": "c",
+        "text": "تخزين الكوكيز"
+      },
+      {
+        "id": "d",
+        "text": "التصيير على الخادم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "AJAX يجلب البيانات في الخلفية ويحدّث جزءًا من الصفحة دون إعادة تحميل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "id": "technology_0225",
+    "category_id": "technology",
+    "subcategory_id": "databases",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الخاصية التي تضمن تنفيذ كل خطوة في المعاملة أو إلغاءها كلها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفهرسة"
+      },
+      {
+        "id": "b",
+        "text": "التطبيع"
+      },
+      {
+        "id": "c",
+        "text": "التقسيم"
+      },
+      {
+        "id": "d",
+        "text": "الذرّية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الذرّية (Atomicity) في خصائص ACID تعني أن المعاملة تُنفذ كاملة أو تُلغى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "databases"
+    ]
+  },
+  {
+    "id": "technology_0226",
+    "category_id": "technology",
+    "subcategory_id": "databases",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم البنية التي تُسرّع البحث في عمود داخل جدول قاعدة بيانات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المفتاح الأجنبي"
+      },
+      {
+        "id": "b",
+        "text": "الفهرس"
+      },
+      {
+        "id": "c",
+        "text": "المشغّل"
+      },
+      {
+        "id": "d",
+        "text": "العرض"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفهرس بنية إضافية تسرّع البحث لكنها تبطئ الكتابة قليلًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "databases"
+    ]
+  },
+  {
+    "id": "technology_0227",
+    "category_id": "technology",
+    "subcategory_id": "software",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي البرنامج الذي يعرض ملفاتك ومجلداتك ويسمح بنقلها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحاسبة"
+      },
+      {
+        "id": "b",
+        "text": "المتصفح"
+      },
+      {
+        "id": "c",
+        "text": "مدير الملفات"
+      },
+      {
+        "id": "d",
+        "text": "مشغل الفيديو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مدير الملفات أداة لعرض الملفات والمجلدات ونسخها ونقلها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "software"
+    ]
+  },
+  {
+    "id": "technology_0228",
+    "category_id": "technology",
+    "subcategory_id": "systems",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المنطقة من القرص التي تُستخدم لتمديد الذاكرة العشوائية عند امتلائها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القطاع التمهيدي"
+      },
+      {
+        "id": "b",
+        "text": "سجل النظام"
+      },
+      {
+        "id": "c",
+        "text": "ملف المبادلة"
+      },
+      {
+        "id": "d",
+        "text": "مجلد الجذر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ملف المبادلة (Swap) على القرص يعمل كذاكرة إضافية عند نفاد RAM.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "systems"
+    ]
   }
 ]

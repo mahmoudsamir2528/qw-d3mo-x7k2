@@ -36598,5 +36598,605 @@
       "d": "Chile and Argentina"
     },
     "explanation": "The Canada-US border runs about 8,900 km, the world's longest."
+  },
+  {
+    "id": "technology_0179",
+    "language": "en",
+    "question": "What is transferring a file from the internet to your device called?",
+    "options": {
+      "a": "Backing up",
+      "b": "Downloading",
+      "c": "Uploading",
+      "d": "Syncing"
+    },
+    "explanation": "Downloading moves a file from a remote server to your device."
+  },
+  {
+    "id": "technology_0180",
+    "language": "en",
+    "question": "What is a file sent along with an email message called?",
+    "options": {
+      "a": "A draft",
+      "b": "An attachment",
+      "c": "A signature",
+      "d": "The subject line"
+    },
+    "explanation": "An attachment travels with the message, such as a photo or PDF."
+  },
+  {
+    "id": "technology_0181",
+    "language": "en",
+    "question": "What term describes a fake message trying to steal your password?",
+    "options": {
+      "a": "Encryption",
+      "b": "Syncing",
+      "c": "Phishing",
+      "d": "Compression"
+    },
+    "explanation": "Phishing imitates a trusted sender to steal your data."
+  },
+  {
+    "id": "technology_0182",
+    "language": "en",
+    "question": "Which program guards a computer against viruses and watches files?",
+    "options": {
+      "a": "A file manager",
+      "b": "A text editor",
+      "c": "A hyperlink",
+      "d": "Antivirus software"
+    },
+    "explanation": "Antivirus software scans files and detects malicious code."
+  },
+  {
+    "id": "technology_0183",
+    "language": "en",
+    "question": "What is a copy of your files kept elsewhere for recovery called?",
+    "options": {
+      "a": "A draft",
+      "b": "A backup",
+      "c": "A temp folder",
+      "d": "A compressed archive"
+    },
+    "explanation": "A backup keeps your data elsewhere so you can restore it after loss."
+  },
+  {
+    "id": "technology_0184",
+    "language": "en",
+    "question": "What is the phone screen that reacts to your finger called?",
+    "options": {
+      "a": "A plasma screen",
+      "b": "A touchscreen",
+      "c": "A keyboard",
+      "d": "A rear display"
+    },
+    "explanation": "A touchscreen senses finger contact electrically."
+  },
+  {
+    "id": "technology_0185",
+    "language": "en",
+    "question": "Which app does a phone use to open website pages?",
+    "options": {
+      "a": "A file manager",
+      "b": "A calculator",
+      "c": "A web browser",
+      "d": "A media player"
+    },
+    "explanation": "A browser requests and renders website pages."
+  },
+  {
+    "id": "technology_0186",
+    "language": "en",
+    "question": "What is storing files on internet servers instead of your disk called?",
+    "options": {
+      "a": "External storage",
+      "b": "Cache storage",
+      "c": "Cloud storage",
+      "d": "Local storage"
+    },
+    "explanation": "Cloud storage keeps files on remote servers reachable from any device."
+  },
+  {
+    "id": "technology_0187",
+    "language": "en",
+    "question": "Which wearable counts your steps and shows notifications?",
+    "options": {
+      "a": "A wireless earbud",
+      "b": "Sunglasses",
+      "c": "A smartwatch",
+      "d": "A key fob"
+    },
+    "explanation": "A smartwatch tracks activity and shows phone notifications."
+  },
+  {
+    "id": "technology_0188",
+    "language": "en",
+    "question": "What is the picture or icon representing a user in apps called?",
+    "options": {
+      "a": "An avatar",
+      "b": "A fingerprint",
+      "c": "A nickname",
+      "d": "A password"
+    },
+    "explanation": "An avatar stands for a user account with a picture or icon."
+  },
+  {
+    "id": "technology_0189",
+    "language": "en",
+    "question": "What is the home speaker that takes voice commands called?",
+    "options": {
+      "a": "A card reader",
+      "b": "A router",
+      "c": "A wireless charger",
+      "d": "A smart speaker"
+    },
+    "explanation": "A smart speaker such as the Amazon Echo takes commands and plays music."
+  },
+  {
+    "id": "technology_0190",
+    "language": "en",
+    "question": "Which file type holds text and opens in a word processor?",
+    "options": {
+      "a": "A compressed file",
+      "b": "An executable",
+      "c": "A document",
+      "d": "A bitmap image"
+    },
+    "explanation": "A document such as DOCX or TXT opens in a word processor."
+  },
+  {
+    "id": "technology_0191",
+    "language": "en",
+    "question": "What network links devices inside a single building called?",
+    "options": {
+      "a": "A cellular network",
+      "b": "A wide area network",
+      "c": "The internet",
+      "d": "A local area network"
+    },
+    "explanation": "A LAN links devices in one place, like a home or office."
+  },
+  {
+    "id": "technology_0192",
+    "language": "en",
+    "question": "Which component stores energy and powers a phone without a charger?",
+    "options": {
+      "a": "The antenna",
+      "b": "The battery",
+      "c": "The processor",
+      "d": "The screen"
+    },
+    "explanation": "The battery stores chemical energy and powers the phone."
+  },
+  {
+    "id": "technology_0193",
+    "language": "en",
+    "question": "What is the extra step asking for a code after the password called?",
+    "options": {
+      "a": "Clearing cookies",
+      "b": "Signing out",
+      "c": "Renaming",
+      "d": "Two-step verification"
+    },
+    "explanation": "Two-step verification asks for a code or fingerprint on top of the password."
+  },
+  {
+    "id": "technology_0194",
+    "language": "en",
+    "question": "What is the short secret number used with a bank card?",
+    "options": {
+      "a": "The account number",
+      "b": "The verification code",
+      "c": "The serial number",
+      "d": "The PIN"
+    },
+    "explanation": "A PIN, usually four digits, is entered at an ATM or card terminal."
+  },
+  {
+    "id": "technology_0195",
+    "language": "en",
+    "question": "Which device throws a presentation onto a wall or big screen?",
+    "options": {
+      "a": "A printer",
+      "b": "A projector",
+      "c": "A router",
+      "d": "A scanner"
+    },
+    "explanation": "A projector enlarges the computer image onto a large surface."
+  },
+  {
+    "id": "technology_0196",
+    "language": "en",
+    "question": "What is coloured text that takes you to another page when clicked?",
+    "options": {
+      "a": "A tab",
+      "b": "A cursor",
+      "c": "A shortcut",
+      "d": "A hyperlink"
+    },
+    "explanation": "A hyperlink opens another page or file."
+  },
+  {
+    "id": "technology_0197",
+    "language": "en",
+    "question": "Which unit is larger than a megabyte and used for big files?",
+    "options": {
+      "a": "The kilobyte",
+      "b": "The bit",
+      "c": "The byte",
+      "d": "The gigabyte"
+    },
+    "explanation": "A gigabyte is 1024 megabytes in binary terms."
+  },
+  {
+    "id": "technology_0198",
+    "language": "en",
+    "question": "Which memory loses its contents when the machine is switched off?",
+    "options": {
+      "a": "The hard disk",
+      "b": "RAM",
+      "c": "ROM",
+      "d": "Flash memory"
+    },
+    "explanation": "RAM is volatile and empties when power is cut."
+  },
+  {
+    "id": "technology_0199",
+    "language": "en",
+    "question": "What translates high-level code into machine code in one pass before running?",
+    "options": {
+      "a": "An interpreter",
+      "b": "A compiler",
+      "c": "A debugger",
+      "d": "An editor"
+    },
+    "explanation": "A compiler translates the whole program before execution."
+  },
+  {
+    "id": "technology_0200",
+    "language": "en",
+    "question": "What runs code line by line while the program is running?",
+    "options": {
+      "a": "An interpreter",
+      "b": "A banker",
+      "c": "A compiler",
+      "d": "A linker"
+    },
+    "explanation": "An interpreter executes statements one at a time, as Python does."
+  },
+  {
+    "id": "technology_0201",
+    "language": "en",
+    "question": "Which database stores data in tables of rows and columns?",
+    "options": {
+      "a": "A relational database",
+      "b": "A columnar database",
+      "c": "A graph database",
+      "d": "A document database"
+    },
+    "explanation": "A relational database arranges data in keyed tables."
+  },
+  {
+    "id": "technology_0202",
+    "language": "en",
+    "question": "What is the unique address fixed on a device's network card?",
+    "options": {
+      "a": "The URL",
+      "b": "The port number",
+      "c": "The IP address",
+      "d": "The MAC address"
+    },
+    "explanation": "A MAC address is burned into the network card at the factory."
+  },
+  {
+    "id": "technology_0203",
+    "language": "en",
+    "question": "Which service hands your device an IP address automatically on joining a network?",
+    "options": {
+      "a": "DNS",
+      "b": "DHCP",
+      "c": "FTP",
+      "d": "SMTP"
+    },
+    "explanation": "DHCP assigns IP addresses automatically across a network."
+  },
+  {
+    "id": "technology_0204",
+    "language": "en",
+    "question": "Which protocol is made for moving files between two computers?",
+    "options": {
+      "a": "SNMP",
+      "b": "NTP",
+      "c": "FTP",
+      "d": "SMTP"
+    },
+    "explanation": "FTP transfers files between a client and a server."
+  },
+  {
+    "id": "technology_0205",
+    "language": "en",
+    "question": "Which reference model splits networking into seven layers?",
+    "options": {
+      "a": "The OSI model",
+      "b": "The DNS model",
+      "c": "The TCP model",
+      "d": "The HTTP model"
+    },
+    "explanation": "OSI splits communication into seven layers, physical up to application."
+  },
+  {
+    "id": "technology_0206",
+    "language": "en",
+    "question": "What is the encrypted browser-to-site connection shown by a padlock?",
+    "options": {
+      "a": "FTP",
+      "b": "HTTP",
+      "c": "HTTPS",
+      "d": "SMTP"
+    },
+    "explanation": "HTTPS encrypts traffic between browser and server, marked by a padlock."
+  },
+  {
+    "id": "technology_0207",
+    "language": "en",
+    "question": "Which technology runs a whole operating system in a window on your machine?",
+    "options": {
+      "a": "An emulator",
+      "b": "A compiler",
+      "c": "A container",
+      "d": "A virtual machine"
+    },
+    "explanation": "A virtual machine simulates a full computer in software."
+  },
+  {
+    "id": "technology_0208",
+    "language": "en",
+    "question": "What bundles an app with its libraries so it runs anywhere?",
+    "options": {
+      "a": "A backup",
+      "b": "A virtual machine",
+      "c": "A script",
+      "d": "A container"
+    },
+    "explanation": "A container such as Docker packs an app with its libraries on a shared kernel."
+  },
+  {
+    "id": "technology_0209",
+    "language": "en",
+    "question": "What practice builds and tests code automatically after every change?",
+    "options": {
+      "a": "Backups",
+      "b": "Continuous integration",
+      "c": "Encryption",
+      "d": "Compression"
+    },
+    "explanation": "Continuous integration builds and tests on every change."
+  },
+  {
+    "id": "technology_0210",
+    "language": "en",
+    "question": "What tool keeps versions and branches of code and tracks changes?",
+    "options": {
+      "a": "A firewall",
+      "b": "A version control system",
+      "c": "A file manager",
+      "d": "A text editor"
+    },
+    "explanation": "Version control such as Git records history and branches."
+  },
+  {
+    "id": "technology_0211",
+    "language": "en",
+    "question": "What filters network traffic and blocks disallowed connections?",
+    "options": {
+      "a": "A switch",
+      "b": "Antivirus",
+      "c": "A router",
+      "d": "A firewall"
+    },
+    "explanation": "A firewall filters packets by rules."
+  },
+  {
+    "id": "technology_0212",
+    "language": "en",
+    "question": "What small file does a site store in your browser to remember you?",
+    "options": {
+      "a": "A cookie",
+      "b": "History",
+      "c": "An extension",
+      "d": "The cache"
+    },
+    "explanation": "A cookie stores session state or preferences."
+  },
+  {
+    "id": "technology_0213",
+    "language": "en",
+    "question": "What saved copy of web pages speeds up loading them again?",
+    "options": {
+      "a": "Favourites",
+      "b": "A bookmark",
+      "c": "The cache",
+      "d": "A cookie"
+    },
+    "explanation": "The cache stores file copies to load faster."
+  },
+  {
+    "id": "technology_0214",
+    "language": "en",
+    "question": "What attack injects script into a page so it runs in a visitor's browser?",
+    "options": {
+      "a": "DDoS",
+      "b": "XSS",
+      "c": "SQL injection",
+      "d": "Phishing"
+    },
+    "explanation": "XSS injects JavaScript into a page served to other users."
+  },
+  {
+    "id": "technology_0215",
+    "language": "en",
+    "question": "What attack abuses user input to run database commands?",
+    "options": {
+      "a": "Brute force",
+      "b": "XSS",
+      "c": "Phishing",
+      "d": "SQL injection"
+    },
+    "explanation": "SQL injection slips database commands into an unguarded input field."
+  },
+  {
+    "id": "technology_0216",
+    "language": "en",
+    "question": "What is the digital fingerprint computed from a file's contents to prove it is unchanged?",
+    "options": {
+      "a": "A public key",
+      "b": "A digital signature",
+      "c": "A hash value",
+      "d": "A certificate"
+    },
+    "explanation": "A hash is a fixed-length fingerprint that changes completely with one altered byte."
+  },
+  {
+    "id": "technology_0217",
+    "language": "en",
+    "question": "Which hash algorithm produces a 256-bit fingerprint used to verify files?",
+    "options": {
+      "a": "DES",
+      "b": "AES",
+      "c": "SHA-256",
+      "d": "MD5"
+    },
+    "explanation": "SHA-256 outputs 256 bits and is used for verification and signatures."
+  },
+  {
+    "id": "technology_0218",
+    "language": "en",
+    "question": "What measure is the time for a packet to reach a server and return?",
+    "options": {
+      "a": "Round-trip time",
+      "b": "Throughput",
+      "c": "Packet loss",
+      "d": "Bandwidth"
+    },
+    "explanation": "Round-trip time in milliseconds rises with distance or congestion."
+  },
+  {
+    "id": "technology_0219",
+    "language": "en",
+    "question": "What is the share of packets that never arrive or arrive too late called?",
+    "options": {
+      "a": "Bandwidth",
+      "b": "Packet loss",
+      "c": "Latency",
+      "d": "Collision"
+    },
+    "explanation": "Packet loss causes choppy calls and video."
+  },
+  {
+    "id": "technology_0220",
+    "language": "en",
+    "question": "What splits a program into threads running in parallel on the CPU?",
+    "options": {
+      "a": "Compiling",
+      "b": "Multithreading",
+      "c": "Compression",
+      "d": "Encryption"
+    },
+    "explanation": "Multithreading runs several paths inside one process across CPU cores."
+  },
+  {
+    "id": "technology_0221",
+    "language": "en",
+    "question": "Which package manager installs Python libraries?",
+    "options": {
+      "a": "npm",
+      "b": "pip",
+      "c": "apt",
+      "d": "gem"
+    },
+    "explanation": "pip is Python's standard package manager, pulling from PyPI."
+  },
+  {
+    "id": "technology_0222",
+    "language": "en",
+    "question": "Which JavaScript runtime is common on servers outside the browser?",
+    "options": {
+      "a": "Ruby",
+      "b": ".NET",
+      "c": "Node.js",
+      "d": "Java"
+    },
+    "explanation": "Node.js runs JavaScript on servers using the V8 engine."
+  },
+  {
+    "id": "technology_0223",
+    "language": "en",
+    "question": "Which law observed transistor counts doubling roughly every two years?",
+    "options": {
+      "a": "Boyle's law",
+      "b": "Amdahl's law",
+      "c": "Metcalfe's law",
+      "d": "Moore's law"
+    },
+    "explanation": "Moore's law described transistor density doubling about every two years."
+  },
+  {
+    "id": "technology_0224",
+    "language": "en",
+    "question": "What fetches only part of a page without a full reload?",
+    "options": {
+      "a": "A 301 redirect",
+      "b": "AJAX requests",
+      "c": "Cookie storage",
+      "d": "Server rendering"
+    },
+    "explanation": "AJAX fetches data in the background and updates part of the page."
+  },
+  {
+    "id": "technology_0225",
+    "language": "en",
+    "question": "Which property makes a transaction either fully complete or fully roll back?",
+    "options": {
+      "a": "Indexing",
+      "b": "Normalisation",
+      "c": "Sharding",
+      "d": "Atomicity"
+    },
+    "explanation": "Atomicity in ACID means a transaction completes entirely or not at all."
+  },
+  {
+    "id": "technology_0226",
+    "language": "en",
+    "question": "Which structure speeds up searching a column in a database table?",
+    "options": {
+      "a": "A foreign key",
+      "b": "An index",
+      "c": "A trigger",
+      "d": "A view"
+    },
+    "explanation": "An index speeds reads but slows writes slightly."
+  },
+  {
+    "id": "technology_0227",
+    "language": "en",
+    "question": "What is the program that shows your files and folders and lets you move them?",
+    "options": {
+      "a": "A calculator",
+      "b": "A browser",
+      "c": "A file manager",
+      "d": "A video player"
+    },
+    "explanation": "A file manager displays, copies and moves files and folders."
+  },
+  {
+    "id": "technology_0228",
+    "language": "en",
+    "question": "Which disk area extends RAM when it runs out?",
+    "options": {
+      "a": "The boot sector",
+      "b": "The system log",
+      "c": "The swap file",
+      "d": "The root folder"
+    },
+    "explanation": "The swap file on disk acts as extra memory when RAM is exhausted."
   }
 ]
