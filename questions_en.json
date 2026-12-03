@@ -44398,5 +44398,605 @@
       "d": "Sensory nervous system"
     },
     "explanation": "The autonomic system runs organs without conscious control."
+  },
+  {
+    "id": "movies_0220",
+    "language": "en",
+    "question": "Which silent comedy star wore a bowler hat, big shoes and carried a cane?",
+    "options": {
+      "a": "Mark Twain",
+      "b": "Buster Keaton",
+      "c": "Charlie Chaplin",
+      "d": "Laurel and Hardy"
+    },
+    "explanation": "Chaplin built the Tramp from a bowler hat, cane and big shoes."
+  },
+  {
+    "id": "movies_0221",
+    "language": "en",
+    "question": "Which American star was famous for blonde hair and the song Diamonds Are a Girl's Best Friend?",
+    "options": {
+      "a": "Audrey Hepburn",
+      "b": "Grace Kelly",
+      "c": "Marilyn Monroe",
+      "d": "Elizabeth Taylor"
+    },
+    "explanation": "Monroe performed it in Gentlemen Prefer Blondes in 1953."
+  },
+  {
+    "id": "movies_0222",
+    "language": "en",
+    "question": "Which film genre is set in the American West with cowboys?",
+    "options": {
+      "a": "Western",
+      "b": "Melodrama",
+      "c": "Noir",
+      "d": "Fantasy"
+    },
+    "explanation": "The Western grew from frontier and cowboy life."
+  },
+  {
+    "id": "movies_0223",
+    "language": "en",
+    "question": "Which film type shows imagined worlds with magic and dragons?",
+    "options": {
+      "a": "Historical film",
+      "b": "Documentary",
+      "c": "Fantasy",
+      "d": "Sports film"
+    },
+    "explanation": "Fantasy builds worlds with their own magic rules."
+  },
+  {
+    "id": "movies_0224",
+    "language": "en",
+    "question": "What is a film that shows events before the original called?",
+    "options": {
+      "a": "Prequel",
+      "b": "Sequel",
+      "c": "Remake",
+      "d": "Spin-off"
+    },
+    "explanation": "A prequel tells what happened before the original."
+  },
+  {
+    "id": "movies_0225",
+    "language": "en",
+    "question": "What is a linked series of films set in one world called?",
+    "options": {
+      "a": "Documentary",
+      "b": "Epic",
+      "c": "Remake",
+      "d": "Franchise"
+    },
+    "explanation": "A franchise is a linked film series in one world."
+  },
+  {
+    "id": "movies_0226",
+    "language": "en",
+    "question": "What is a huge hit film that tops the box office called?",
+    "options": {
+      "a": "Blockbuster",
+      "b": "Silent film",
+      "c": "Short film",
+      "d": "Indie film"
+    },
+    "explanation": "A blockbuster is a big production with huge ticket sales."
+  },
+  {
+    "id": "movies_0227",
+    "language": "en",
+    "question": "What is a brief appearance by a famous actor in one scene called?",
+    "options": {
+      "a": "Cameo",
+      "b": "Extra",
+      "c": "Stand-in",
+      "d": "Stunt double"
+    },
+    "explanation": "A cameo is a short appearance by a known face."
+  },
+  {
+    "id": "movies_0228",
+    "language": "en",
+    "question": "Who performs dangerous stunts in place of the actor?",
+    "options": {
+      "a": "Cinematographer",
+      "b": "Editor",
+      "c": "Producer",
+      "d": "Stunt double"
+    },
+    "explanation": "A stunt double handles the dangerous action."
+  },
+  {
+    "id": "movies_0229",
+    "language": "en",
+    "question": "What are errors where costumes or objects change between shots called?",
+    "options": {
+      "a": "Music errors",
+      "b": "Lighting errors",
+      "c": "Continuity errors",
+      "d": "Subtitle errors"
+    },
+    "explanation": "Continuity errors break the logic between shots."
+  },
+  {
+    "id": "movies_0230",
+    "language": "en",
+    "question": "What is the extra scene shown after a film ends in the cinema called?",
+    "options": {
+      "a": "Opening scene",
+      "b": "Post-credits scene",
+      "c": "Rehearsal",
+      "d": "Trailer"
+    },
+    "explanation": "A post-credits scene hints at a sequel or rewards viewers."
+  },
+  {
+    "id": "movies_0231",
+    "language": "en",
+    "question": "What is the list of crew names shown at the end of a film called?",
+    "options": {
+      "a": "Poster",
+      "b": "Brochure",
+      "c": "Screenplay",
+      "d": "End credits"
+    },
+    "explanation": "End credits list everyone who worked on the film."
+  },
+  {
+    "id": "movies_0232",
+    "language": "en",
+    "question": "Which American studio did Walt Disney found and make famous for animation?",
+    "options": {
+      "a": "Warner Bros",
+      "b": "Universal",
+      "c": "Disney",
+      "d": "Paramount"
+    },
+    "explanation": "Walt Disney founded the studio in 1923."
+  },
+  {
+    "id": "movies_0233",
+    "language": "en",
+    "question": "Which American animation studio made the Shrek films?",
+    "options": {
+      "a": "Studio Ghibli",
+      "b": "Laika",
+      "c": "DreamWorks",
+      "d": "Pixar"
+    },
+    "explanation": "DreamWorks released Shrek in 2001."
+  },
+  {
+    "id": "movies_0234",
+    "language": "en",
+    "question": "What large curved screen format gives an immersive cinema feel?",
+    "options": {
+      "a": "Virtual reality",
+      "b": "CinemaScope",
+      "c": "IMAX",
+      "d": "3D"
+    },
+    "explanation": "IMAX uses huge screens and powerful sound."
+  },
+  {
+    "id": "movies_0235",
+    "language": "en",
+    "question": "Which device throws the picture onto the cinema screen?",
+    "options": {
+      "a": "Speaker",
+      "b": "Computer",
+      "c": "Projector",
+      "d": "Camera"
+    },
+    "explanation": "A projector throws the film image onto the screen."
+  },
+  {
+    "id": "movies_0236",
+    "language": "en",
+    "question": "Where does the audience buy cinema tickets?",
+    "options": {
+      "a": "Studio",
+      "b": "Box office",
+      "c": "Projection room",
+      "d": "Editing room"
+    },
+    "explanation": "The box office sells tickets and seats."
+  },
+  {
+    "id": "movies_0237",
+    "language": "en",
+    "question": "What is replacing a film's original dialogue with voices in another language called?",
+    "options": {
+      "a": "Colourisation",
+      "b": "Subtitling",
+      "c": "Editing",
+      "d": "Dubbing"
+    },
+    "explanation": "Dubbing swaps the original dialogue for another language."
+  },
+  {
+    "id": "movies_0238",
+    "language": "en",
+    "question": "What is the text at the bottom of the screen translating dialogue called?",
+    "options": {
+      "a": "Credits",
+      "b": "Subtitles",
+      "c": "Voice-over",
+      "d": "Dubbing"
+    },
+    "explanation": "Subtitles carry the dialogue as text on screen."
+  },
+  {
+    "id": "movies_0239",
+    "language": "en",
+    "question": "Which genre mixes romance with comedy?",
+    "options": {
+      "a": "Horror",
+      "b": "Documentary",
+      "c": "Romantic comedy",
+      "d": "Action"
+    },
+    "explanation": "A romantic comedy builds laughs around a love story."
+  },
+  {
+    "id": "movies_0240",
+    "language": "en",
+    "question": "What long pole holds the microphone above the actors during a shoot?",
+    "options": {
+      "a": "Stand",
+      "b": "Tripod",
+      "c": "Boom pole",
+      "d": "Clapperboard"
+    },
+    "explanation": "A boom pole keeps the mic out of frame."
+  },
+  {
+    "id": "movies_0241",
+    "language": "en",
+    "question": "Who designs and sets the lighting on a film set?",
+    "options": {
+      "a": "Editor",
+      "b": "Gaffer",
+      "c": "Screenwriter",
+      "d": "Composer"
+    },
+    "explanation": "The gaffer designs and rigs the lighting."
+  },
+  {
+    "id": "movies_0242",
+    "language": "en",
+    "question": "Who creates added sounds such as footsteps and wind in the studio?",
+    "options": {
+      "a": "Producer",
+      "b": "Foley artist",
+      "c": "Voice actor",
+      "d": "Camera operator"
+    },
+    "explanation": "A Foley artist recreates small synced sounds."
+  },
+  {
+    "id": "movies_0243",
+    "language": "en",
+    "question": "What is the drawn plan of shots made before filming to show framing and camera moves?",
+    "options": {
+      "a": "Storyboard",
+      "b": "Screenplay",
+      "c": "Budget",
+      "d": "Poster"
+    },
+    "explanation": "A storyboard sketches each shot before filming."
+  },
+  {
+    "id": "movies_0244",
+    "language": "en",
+    "question": "Which annual award is given by the Hollywood Foreign Press Association?",
+    "options": {
+      "a": "Golden Globe",
+      "b": "BAFTA",
+      "c": "Palme d'Or",
+      "d": "Oscar"
+    },
+    "explanation": "The Golden Globes come from the Hollywood Foreign Press Association."
+  },
+  {
+    "id": "movies_0245",
+    "language": "en",
+    "question": "Which US age rating bars under-17s from a film without an adult?",
+    "options": {
+      "a": "PG",
+      "b": "G",
+      "c": "R",
+      "d": "NC-17"
+    },
+    "explanation": "An R rating requires an adult for under-17s."
+  },
+  {
+    "id": "movies_0246",
+    "language": "en",
+    "question": "What is a film's first weekend of release, used to judge its success, called?",
+    "options": {
+      "a": "Opening weekend",
+      "b": "Editing phase",
+      "c": "Preview",
+      "d": "Awards season"
+    },
+    "explanation": "Opening weekend takings signal a film's commercial fate."
+  },
+  {
+    "id": "movies_0247",
+    "language": "en",
+    "question": "Which American actor played the mafia patriarch in The Godfather?",
+    "options": {
+      "a": "Al Pacino",
+      "b": "Marlon Brando",
+      "c": "James Caan",
+      "d": "Robert De Niro"
+    },
+    "explanation": "Brando played Don Vito Corleone and won an Oscar."
+  },
+  {
+    "id": "movies_0248",
+    "language": "en",
+    "question": "Which actor played Tony Montana in Scarface and Michael Corleone in the trilogy?",
+    "options": {
+      "a": "Dustin Hoffman",
+      "b": "Al Pacino",
+      "c": "Jack Nicholson",
+      "d": "Robert De Niro"
+    },
+    "explanation": "Pacino played both roles in the 1970s and 1980s."
+  },
+  {
+    "id": "movies_0249",
+    "language": "en",
+    "question": "Which American actor starred as the boxer in Raging Bull?",
+    "options": {
+      "a": "Morgan Freeman",
+      "b": "Kevin Costner",
+      "c": "Sylvester Stallone",
+      "d": "Robert De Niro"
+    },
+    "explanation": "De Niro played Jake LaMotta and won Best Actor."
+  },
+  {
+    "id": "movies_0250",
+    "language": "en",
+    "question": "Which American actor played Nelson Mandela in Invictus in 2009?",
+    "options": {
+      "a": "Morgan Freeman",
+      "b": "Denzel Washington",
+      "c": "Samuel L Jackson",
+      "d": "Will Smith"
+    },
+    "explanation": "Freeman played Mandela in Clint Eastwood's film."
+  },
+  {
+    "id": "movies_0251",
+    "language": "en",
+    "question": "Which American actor starred in Philadelphia and Forrest Gump?",
+    "options": {
+      "a": "Brad Pitt",
+      "b": "Tom Cruise",
+      "c": "Leonardo DiCaprio",
+      "d": "Tom Hanks"
+    },
+    "explanation": "Hanks won back-to-back Oscars for both roles."
+  },
+  {
+    "id": "movies_0252",
+    "language": "en",
+    "question": "Which American director made Schindler's List and Saving Private Ryan?",
+    "options": {
+      "a": "Clint Eastwood",
+      "b": "Martin Scorsese",
+      "c": "Oliver Stone",
+      "d": "Steven Spielberg"
+    },
+    "explanation": "Spielberg made both in the 1990s and won for the first."
+  },
+  {
+    "id": "movies_0253",
+    "language": "en",
+    "question": "Which American director made 2001: A Space Odyssey and A Clockwork Orange?",
+    "options": {
+      "a": "Francis Ford Coppola",
+      "b": "Stanley Kubrick",
+      "c": "Sidney Lumet",
+      "d": "Roman Polanski"
+    },
+    "explanation": "Kubrick made both in the 1960s and 1970s."
+  },
+  {
+    "id": "movies_0254",
+    "language": "en",
+    "question": "Which English director was called the master of suspense and made Rear Window?",
+    "options": {
+      "a": "Richard Attenborough",
+      "b": "Alfred Hitchcock",
+      "c": "Charlie Chaplin",
+      "d": "David Lean"
+    },
+    "explanation": "Hitchcock built suspense cinema on psychological fear."
+  },
+  {
+    "id": "movies_0255",
+    "language": "en",
+    "question": "Which actress played Holly Golightly in Breakfast at Tiffany's?",
+    "options": {
+      "a": "Doris Day",
+      "b": "Grace Kelly",
+      "c": "Katharine Hepburn",
+      "d": "Audrey Hepburn"
+    },
+    "explanation": "Hepburn played the role in 1961 and became a style icon."
+  },
+  {
+    "id": "movies_0256",
+    "language": "en",
+    "question": "Which Egyptian actor was called the dean of Arab theatre and founded the Ramses troupe?",
+    "options": {
+      "a": "George Abyad",
+      "b": "Naguib el-Rihani",
+      "c": "Zaki Tulaimat",
+      "d": "Youssef Wahbi"
+    },
+    "explanation": "Wahbi founded the Ramses troupe in 1923."
+  },
+  {
+    "id": "movies_0257",
+    "language": "en",
+    "question": "Which pioneer of Egyptian comedy starred in Ghazal al-Banat shortly before his death?",
+    "options": {
+      "a": "Abdel Moneim Madbouly",
+      "b": "Fouad el-Mohandes",
+      "c": "Naguib el-Rihani",
+      "d": "Ismail Yassin"
+    },
+    "explanation": "Ghazal al-Banat (1949) was el-Rihani's last role."
+  },
+  {
+    "id": "movies_0258",
+    "language": "en",
+    "question": "Which Egyptian actor appeared in Lawrence of Arabia and Doctor Zhivago?",
+    "options": {
+      "a": "Omar Sharif",
+      "b": "Ahmed Mazhar",
+      "c": "Rushdy Abaza",
+      "d": "Salah Zulfikar"
+    },
+    "explanation": "Omar Sharif found world fame in both 1960s films."
+  },
+  {
+    "id": "movies_0259",
+    "language": "en",
+    "question": "Which Egyptian director made Shabab Imraa and led Egyptian screen realism?",
+    "options": {
+      "a": "Youssef Chahine",
+      "b": "Hussein Fawzi",
+      "c": "Tawfik Saleh",
+      "d": "Salah Abu Seif"
+    },
+    "explanation": "Salah Abu Seif pioneered Egyptian neorealism."
+  },
+  {
+    "id": "movies_0260",
+    "language": "en",
+    "question": "Which Egyptian director made Bus Driver and El-Hareef?",
+    "options": {
+      "a": "Yousry Nasrallah",
+      "b": "Mohamed Khan",
+      "c": "Khairy Beshara",
+      "d": "Atef El-Tayeb"
+    },
+    "explanation": "Atef El-Tayeb made both in the 1980s."
+  },
+  {
+    "id": "movies_0261",
+    "language": "en",
+    "question": "Which Egyptian director made The Search for Sayed Marzouk and Land of Fear?",
+    "options": {
+      "a": "Shadi Abdel Salam",
+      "b": "Ashraf Fahmy",
+      "c": "Daoud Abdel Sayed",
+      "d": "Ali Badrakhan"
+    },
+    "explanation": "Daoud Abdel Sayed is known for his reflective style."
+  },
+  {
+    "id": "movies_0262",
+    "language": "en",
+    "question": "Which Egyptian studio was founded in 1935 and drove the growth of Egyptian cinema?",
+    "options": {
+      "a": "Galal Studio",
+      "b": "Al-Ahram Studio",
+      "c": "Studio Misr",
+      "d": "Nile Studio"
+    },
+    "explanation": "Studio Misr was founded with Bank Misr backing in 1935."
+  },
+  {
+    "id": "movies_0263",
+    "language": "en",
+    "question": "Which widescreen system uses anamorphic lenses for a 2.39:1 image?",
+    "options": {
+      "a": "IMAX",
+      "b": "3D",
+      "c": "CinemaScope",
+      "d": "VistaVision"
+    },
+    "explanation": "CinemaScope (1953) used lenses that squeezed the image."
+  },
+  {
+    "id": "movies_0264",
+    "language": "en",
+    "question": "Which technique captures a real actor's movement to drive a digital character, as in Avatar?",
+    "options": {
+      "a": "Motion capture",
+      "b": "Optical compositing",
+      "c": "Hand-drawn animation",
+      "d": "Stop motion"
+    },
+    "explanation": "Motion capture records an actor's movement for a digital character."
+  },
+  {
+    "id": "movies_0265",
+    "language": "en",
+    "question": "What is the Japanese animation style made famous worldwide by Miyazaki's films?",
+    "options": {
+      "a": "Stop motion",
+      "b": "Anime",
+      "c": "Caricature",
+      "d": "Manga"
+    },
+    "explanation": "Anime is the Japanese animation style that spread worldwide."
+  },
+  {
+    "id": "movies_0266",
+    "language": "en",
+    "question": "Which Italian film movement rejected studio stories for everyday life after the war?",
+    "options": {
+      "a": "Neorealism",
+      "b": "Pure cinema",
+      "c": "New Wave",
+      "d": "Expressionism"
+    },
+    "explanation": "Italian neorealism filmed everyday poverty after 1945."
+  },
+  {
+    "id": "movies_0267",
+    "language": "en",
+    "question": "Which French film wave of the 1950s came from Cahiers du Cinema critics?",
+    "options": {
+      "a": "New Wave",
+      "b": "Poetic realism",
+      "c": "Impressionism",
+      "d": "Avant-garde"
+    },
+    "explanation": "The New Wave came from Cahiers critics like Truffaut and Godard."
+  },
+  {
+    "id": "movies_0268",
+    "language": "en",
+    "question": "Which Swedish director made The Seventh Seal and Persona?",
+    "options": {
+      "a": "Lukas Moodysson",
+      "b": "Ruben Ostlund",
+      "c": "Ingmar Bergman",
+      "d": "Victor Sjostrom"
+    },
+    "explanation": "Bergman made both in the late 1950s and 1960s."
+  },
+  {
+    "id": "movies_0269",
+    "language": "en",
+    "question": "Which Russian director made Battleship Potemkin in 1925?",
+    "options": {
+      "a": "Vsevolod Pudovkin",
+      "b": "Dziga Vertov",
+      "c": "Sergei Eisenstein",
+      "d": "Andrei Tarkovsky"
+    },
+    "explanation": "Eisenstein built the film on montage of contrast."
   }
 ]

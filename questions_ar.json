@@ -127041,5 +127041,1755 @@
     "tags": [
       "body"
     ]
+  },
+  {
+    "id": "movies_0220",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الممثل الكوميدي الصامت صاحب القبعة المستديرة والحذاء الكبير والعصا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مارك توين"
+      },
+      {
+        "id": "b",
+        "text": "باستر كيتون"
+      },
+      {
+        "id": "c",
+        "text": "تشارلي شابلن"
+      },
+      {
+        "id": "d",
+        "text": "لوريل وهاردي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "شابلن بنى شخصية «المتسكع» بالقبعة والعصا والحذاء الكبير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0221",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نجمة أمريكية اشتهرت بشعرها الأشقر وأغنية «الرجال يفضلون الشقراوات»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أودري هيبورن"
+      },
+      {
+        "id": "b",
+        "text": "غريس كيلي"
+      },
+      {
+        "id": "c",
+        "text": "مارلين مونرو"
+      },
+      {
+        "id": "d",
+        "text": "إليزابيث تايلور"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "مارلين مونرو أدت الأغنية في فيلم «رجال يفضلون الشقراوات» عام 1953.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0222",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم النوع السينمائي الذي تدور أحداثه في الغرب الأمريكي مع رعاة البقر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الويسترن"
+      },
+      {
+        "id": "b",
+        "text": "الميلودراما"
+      },
+      {
+        "id": "c",
+        "text": "نوار"
+      },
+      {
+        "id": "d",
+        "text": "الفانتازيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الويسترن نوع أمريكي نشأ من حياة الحدود ورعاة البقر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0223",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الأفلام يصوّر أحداثًا خيالية في عالم من السحر والتنانين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التاريخي"
+      },
+      {
+        "id": "b",
+        "text": "الوثائقي"
+      },
+      {
+        "id": "c",
+        "text": "الفانتازيا"
+      },
+      {
+        "id": "d",
+        "text": "الرياضي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الفانتازيا تبني عوالم خارقة بقوانينها الخاصة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0224",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجزء الذي يسبق أحداث الفيلم الأصلي في الزمن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البريكول"
+      },
+      {
+        "id": "b",
+        "text": "السيكول"
+      },
+      {
+        "id": "c",
+        "text": "الريميك"
+      },
+      {
+        "id": "d",
+        "text": "السبين أوف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البريكول يحكي ما حدث قبل الفيلم الأول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0225",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم السلسلة المترابطة من الأفلام التي تدور في عالم واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوثائقي"
+      },
+      {
+        "id": "b",
+        "text": "الملحمة"
+      },
+      {
+        "id": "c",
+        "text": "الريميك"
+      },
+      {
+        "id": "d",
+        "text": "الفرنشايز"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الفرنشايز سلسلة أفلام وشخصيات تبنيها شركة واحدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0226",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الفيلم الذي يحقق إيرادات ضخمة ويتصدر شباك التذاكر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البلوكتاستر"
+      },
+      {
+        "id": "b",
+        "text": "الفيلم الصامت"
+      },
+      {
+        "id": "c",
+        "text": "الفيلم القصير"
+      },
+      {
+        "id": "d",
+        "text": "الفيلم المستقل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البلوكتاستر إنتاج ضخم يحقق نجاحًا تجاريًا واسعًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0227",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الظهور القصير لممثل مشهور في مشهد واحد دون أن يكون من الأبطال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكاميو"
+      },
+      {
+        "id": "b",
+        "text": "الكومبارس"
+      },
+      {
+        "id": "c",
+        "text": "البديل"
+      },
+      {
+        "id": "d",
+        "text": "الدوبلير"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكاميو ظهور خاطف لوجه معروف يضيف متعة للجمهور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0228",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشخص الذي يؤدي المشاهد الخطرة بدلًا من الممثل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مدير التصوير"
+      },
+      {
+        "id": "b",
+        "text": "المونتير"
+      },
+      {
+        "id": "c",
+        "text": "المنتج"
+      },
+      {
+        "id": "d",
+        "text": "دوبلير الأكشن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "دوبلير الأكشن مدرّب على القفزات والمطاردات الخطرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0229",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الأخطاء التي تظهر بين اللقطات مثل تغيّر الملابس أو موضع الأشياء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أخطاء الموسيقى"
+      },
+      {
+        "id": "b",
+        "text": "أخطاء الإضاءة"
+      },
+      {
+        "id": "c",
+        "text": "أخطاء الاستمرارية"
+      },
+      {
+        "id": "d",
+        "text": "أخطاء الترجمة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "خطأ الاستمرارية يكسر منطق المشهد بين لقطة وأخرى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0230",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المشهد الإضافي الذي يُعرض بعد نهاية الفيلم في القاعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الافتتاحية"
+      },
+      {
+        "id": "b",
+        "text": "مشهد ما بعد النهاية"
+      },
+      {
+        "id": "c",
+        "text": "البروفة"
+      },
+      {
+        "id": "d",
+        "text": "الإعلان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مشاهد ما بعد النهاية تُلمّح لجزء قادم أو تكافئ الجمهور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0231",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم قائمة أسماء العاملين في الفيلم التي تُعرض في نهايته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الملصق"
+      },
+      {
+        "id": "b",
+        "text": "البروشور"
+      },
+      {
+        "id": "c",
+        "text": "السيناريو"
+      },
+      {
+        "id": "d",
+        "text": "تيترات النهاية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "تيترات النهاية تسرد أسماء فريق العمل والجهات المشاركة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0232",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي شركة إنتاج أمريكية أسسها والت ديزني واشتهرت بأفلام الرسوم المتحركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "وارنر براذرز"
+      },
+      {
+        "id": "b",
+        "text": "يونيفرسال"
+      },
+      {
+        "id": "c",
+        "text": "ديزني"
+      },
+      {
+        "id": "d",
+        "text": "باراماونت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "شركة والت ديزني تأسست عام 1923 وأصبحت رمزًا للرسوم المتحركة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0233",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من أنتج فيلم «شريك» عن الغول الأخضر عام 2001؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "استوديو جيبلي"
+      },
+      {
+        "id": "b",
+        "text": "لايكا"
+      },
+      {
+        "id": "c",
+        "text": "دريم ووركس"
+      },
+      {
+        "id": "d",
+        "text": "بيكسار"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "دريم ووركس أنتجت «شريك» عام 2001.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0234",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم نظام الشاشة العملاقة المنحنية الذي يمنح إحساسًا بالغمر في بعض دور السينما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الواقع الافتراضي"
+      },
+      {
+        "id": "b",
+        "text": "السينما سكوب"
+      },
+      {
+        "id": "c",
+        "text": "آيماكس"
+      },
+      {
+        "id": "d",
+        "text": "ثلاثي الأبعاد"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "آيماكس شاشات ضخمة وصوت أعلى تعطي إحساسًا بالغمر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0235",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يقذف الصورة على الشاشة في قاعة السينما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مكبر الصوت"
+      },
+      {
+        "id": "b",
+        "text": "الحاسوب"
+      },
+      {
+        "id": "c",
+        "text": "جهاز العرض"
+      },
+      {
+        "id": "d",
+        "text": "الكاميرا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "جهاز العرض السينمائي يبث الفيلم على الشاشة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0236",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المكان الذي يشتري منه الجمهور تذاكر السينما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاستوديو"
+      },
+      {
+        "id": "b",
+        "text": "شباك التذاكر"
+      },
+      {
+        "id": "c",
+        "text": "غرفة العرض"
+      },
+      {
+        "id": "d",
+        "text": "غرفة المونتاج"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "شباك التذاكر يبيع الدخول ويحدد المقاعد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0237",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم إحلال أصوات ممثلين بلغة أخرى مكان الحوار الأصلي في الفيلم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التلوين"
+      },
+      {
+        "id": "b",
+        "text": "الترجمة النصية"
+      },
+      {
+        "id": "c",
+        "text": "المونتاج"
+      },
+      {
+        "id": "d",
+        "text": "الدبلجة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الدبلجة تستبدل الحوار الأصلي بأداء صوتي بلغة أخرى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0238",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم النص المكتوب أسفل الشاشة لترجمة الحوار الأجنبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التيترات"
+      },
+      {
+        "id": "b",
+        "text": "الترجمة النصية"
+      },
+      {
+        "id": "c",
+        "text": "التعليق الصوتي"
+      },
+      {
+        "id": "d",
+        "text": "الدبلجة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الترجمة النصية تنقل الحوار مكتوبًا أسفل الصورة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0239",
+    "category_id": "movies",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع سينمائي يجمع بين الرومانسية والكوميديا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرعب"
+      },
+      {
+        "id": "b",
+        "text": "الوثائقي"
+      },
+      {
+        "id": "c",
+        "text": "الكوميديا الرومانسية"
+      },
+      {
+        "id": "d",
+        "text": "الأكشن"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الكوميديا الرومانسية تبني الضحك حول قصة حب.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "movies_0240",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الأداة الطويلة التي تُعلَّق عليها الميكروفون فوق رؤوس الممثلين أثناء التصوير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الستاند"
+      },
+      {
+        "id": "b",
+        "text": "الحامل الثلاثي"
+      },
+      {
+        "id": "c",
+        "text": "ذراع الصوت (البوم)"
+      },
+      {
+        "id": "d",
+        "text": "الكلاكيت"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "البوم ذراع تلسكوبية تضع الميكروفون خارج الكادر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0241",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المسؤول عن تصميم الإضاءة وتركيبها في موقع التصوير؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المونتير"
+      },
+      {
+        "id": "b",
+        "text": "مهندس الإضاءة"
+      },
+      {
+        "id": "c",
+        "text": "كاتب السيناريو"
+      },
+      {
+        "id": "d",
+        "text": "الملحن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مهندس الإضاءة يحدد مصادر الضوء وظلال المشهد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0242",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الفنان الذي يصنع الأصوات المضافة كالخطوات والرياح في الاستوديو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المنتج"
+      },
+      {
+        "id": "b",
+        "text": "فنان الفولي"
+      },
+      {
+        "id": "c",
+        "text": "المدبلج"
+      },
+      {
+        "id": "d",
+        "text": "المصور"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفولي يعيد إنتاج أصوات صغيرة متزامنة مع الصورة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0243",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المخطط المرسوم للمشاهد قبل التصوير لشرح الكادرات وحركة الكاميرا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الستوري بورد"
+      },
+      {
+        "id": "b",
+        "text": "السيناريو"
+      },
+      {
+        "id": "c",
+        "text": "الميزانية"
+      },
+      {
+        "id": "d",
+        "text": "الملصق"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الستوري بورد رسوم متتابعة تحدد شكل كل لقطة قبل التنفيذ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0244",
+    "category_id": "movies",
+    "subcategory_id": "awards",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي جائزة سنوية تمنحها رابطة الصحافة الأجنبية في هوليوود للأفلام والمسلسلات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغولدن غلوب"
+      },
+      {
+        "id": "b",
+        "text": "البافتا"
+      },
+      {
+        "id": "c",
+        "text": "السعفة الذهبية"
+      },
+      {
+        "id": "d",
+        "text": "الأوسكار"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الغولدن غلوب تمنحها رابطة الصحافة الأجنبية في هوليوود.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "awards"
+    ]
+  },
+  {
+    "id": "movies_0245",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التصنيف العمري الأمريكي الذي يمنع من هم دون 17 عامًا من دخول الفيلم بلا مرافق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تصنيف PG"
+      },
+      {
+        "id": "b",
+        "text": "تصنيف G"
+      },
+      {
+        "id": "c",
+        "text": "تصنيف R"
+      },
+      {
+        "id": "d",
+        "text": "تصنيف NC-17"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تصنيف R يتطلب مرافقًا بالغًا لمن هم دون السابعة عشرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0246",
+    "category_id": "movies",
+    "subcategory_id": "industry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الأسبوع الأول من عرض الفيلم الذي يُقاس به نجاحه التجاري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عطلة الافتتاح"
+      },
+      {
+        "id": "b",
+        "text": "مرحلة المونتاج"
+      },
+      {
+        "id": "c",
+        "text": "العرض الخاص"
+      },
+      {
+        "id": "d",
+        "text": "موسم الجوائز"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "إيرادات عطلة الافتتاح تحدد انطباع السوق عن الفيلم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "movies_0247",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ممثل أمريكي قدّم شخصية زعيم المافيا في ملحمة «الأب الروحي»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آل باتشينو"
+      },
+      {
+        "id": "b",
+        "text": "مارلون براندو"
+      },
+      {
+        "id": "c",
+        "text": "جيمس كان"
+      },
+      {
+        "id": "d",
+        "text": "روبرت دي نيرو"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "براندو أدى دور دون فيتو كورليوني وفاز بالأوسكار عنه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0248",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ممثل أمريكي لعب دور توني مونتانا في «سكارفيس» ومايكل كورليوني في الثلاثية الشهيرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "داستن هوفمان"
+      },
+      {
+        "id": "b",
+        "text": "آل باتشينو"
+      },
+      {
+        "id": "c",
+        "text": "جاك نيكلسون"
+      },
+      {
+        "id": "d",
+        "text": "روبرت دي نيرو"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "باتشينو أدى الدورين في السبعينيات والثمانينيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0249",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الممثل الأمريكي صاحب دور الملاكم في «الثور الهائج»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مورغان فريمان"
+      },
+      {
+        "id": "b",
+        "text": "كيفن كوستنر"
+      },
+      {
+        "id": "c",
+        "text": "سيلفستر ستالون"
+      },
+      {
+        "id": "d",
+        "text": "روبرت دي نيرو"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "دي نيرو جسّد الملاكم جيك لاموتا وفاز بأوسكار أفضل ممثل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0250",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ممثل أمريكي جسّد نيلسون مانديلا في فيلم «إنفيكتوس» عام 2009؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مورغان فريمان"
+      },
+      {
+        "id": "b",
+        "text": "دينزل واشنطن"
+      },
+      {
+        "id": "c",
+        "text": "صامويل جاكسون"
+      },
+      {
+        "id": "d",
+        "text": "ويل سميث"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فريمان أدى دور مانديلا في فيلم كلينت إيستوود.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0251",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ممثل أمريكي لعب البطولة في «فيلادلفيا» و«فورست غامب»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "براد بيت"
+      },
+      {
+        "id": "b",
+        "text": "توم كروز"
+      },
+      {
+        "id": "c",
+        "text": "ليوناردو دي كابريو"
+      },
+      {
+        "id": "d",
+        "text": "توم هانكس"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "توم هانكس فاز بأوسكارين متتاليين عن الدورين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0252",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مخرج أمريكي أبدع «قائمة شندلر» و«إنقاذ الجندي رايان»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كلينت إيستوود"
+      },
+      {
+        "id": "b",
+        "text": "مارتن سكورسيزي"
+      },
+      {
+        "id": "c",
+        "text": "أوليفر ستون"
+      },
+      {
+        "id": "d",
+        "text": "ستيفن سبيلبرغ"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سبيلبرغ قدّم الفيلمين في التسعينيات ونال أوسكار الإخراج عن الأول.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0253",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مخرج أمريكي عُرف بأفلام مثل «2001: أوديسة الفضاء» و«البرتقالة الآلية»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرانسيس فورد كوبولا"
+      },
+      {
+        "id": "b",
+        "text": "ستانلي كوبريك"
+      },
+      {
+        "id": "c",
+        "text": "سيدني لوميت"
+      },
+      {
+        "id": "d",
+        "text": "رومان بولانسكي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "كوبريك كتب وأخرج هذين العملين في الستينيات والسبعينيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0254",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مخرج إنجليزي لُقّب بسيد التشويق وأخرج «النافذة الخلفية»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريتشارد أتينبورو"
+      },
+      {
+        "id": "b",
+        "text": "ألفريد هيتشكوك"
+      },
+      {
+        "id": "c",
+        "text": "تشارلي شابلن"
+      },
+      {
+        "id": "d",
+        "text": "ديفيد لين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "هيتشكوك بنى سينما التشويق حول الخوف والتوتر النفسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0255",
+    "category_id": "movies",
+    "subcategory_id": "hollywood",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي ممثلة أمريكية اشتهرت بدور هولي غولايتبي في «الإفطار عند تيفاني»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "دوريس داي"
+      },
+      {
+        "id": "b",
+        "text": "غريس كيلي"
+      },
+      {
+        "id": "c",
+        "text": "كاثرين هيبورن"
+      },
+      {
+        "id": "d",
+        "text": "أودري هيبورن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أودري هيبورن أدت الدور عام 1961 وأصبح أيقونة أناقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "hollywood"
+    ]
+  },
+  {
+    "id": "movies_0256",
+    "category_id": "movies",
+    "subcategory_id": "egyptian-stars",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الممثل المصري الملقب بعميد المسرح العربي والذي أسس فرقة رمسيس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جورج أبيض"
+      },
+      {
+        "id": "b",
+        "text": "نجيب الريحاني"
+      },
+      {
+        "id": "c",
+        "text": "زكي طليمات"
+      },
+      {
+        "id": "d",
+        "text": "يوسف وهبي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "يوسف وهبي أسس فرقة رمسيس عام 1923 وقاد المسرح المصري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian-stars"
+    ]
+  },
+  {
+    "id": "movies_0257",
+    "category_id": "movies",
+    "subcategory_id": "egyptian-stars",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من رائد الكوميديا المصرية الذي أُسند إليه دور البطولة في «غزل البنات» قبيل وفاته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عبد المنعم مدبولي"
+      },
+      {
+        "id": "b",
+        "text": "فؤاد المهندس"
+      },
+      {
+        "id": "c",
+        "text": "نجيب الريحاني"
+      },
+      {
+        "id": "d",
+        "text": "إسماعيل ياسين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«غزل البنات» عُرض عام 1949 بعد وفاة الريحاني، وكان آخر أدواره.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian-stars"
+    ]
+  },
+  {
+    "id": "movies_0258",
+    "category_id": "movies",
+    "subcategory_id": "egyptian-stars",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي ممثل مصري عالمي شارك في «لورانس العرب» و«دكتور جيفاغو»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عمر الشريف"
+      },
+      {
+        "id": "b",
+        "text": "أحمد مظهر"
+      },
+      {
+        "id": "c",
+        "text": "رشدي أباظة"
+      },
+      {
+        "id": "d",
+        "text": "صلاح ذو الفقار"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "عمر الشريف حقق شهرة عالمية بهذين الفيلمين في الستينيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian-stars"
+    ]
+  },
+  {
+    "id": "movies_0259",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من المخرج المصري الذي أخرج «شباب امرأة» واشتهر بمدرسة الواقعية في السينما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يوسف شاهين"
+      },
+      {
+        "id": "b",
+        "text": "حسين فوزي"
+      },
+      {
+        "id": "c",
+        "text": "توفيق صالح"
+      },
+      {
+        "id": "d",
+        "text": "صلاح أبو سيف"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "صلاح أبو سيف يُعد رائد الواقعية الجديدة في السينما المصرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0260",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من المخرج المصري الذي أخرج «سواق الأتوبيس» و«الحريف»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يسري نصر الله"
+      },
+      {
+        "id": "b",
+        "text": "محمد خان"
+      },
+      {
+        "id": "c",
+        "text": "خيري بشارة"
+      },
+      {
+        "id": "d",
+        "text": "عاطف الطيب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عاطف الطيب قدّم هذين العملين في الثمانينيات بأسلوب واقعي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0261",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مخرج مصري أبدع «البحث عن سيد مرزوق» و«أرض الخوف»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شادي عبد السلام"
+      },
+      {
+        "id": "b",
+        "text": "أشرف فهمي"
+      },
+      {
+        "id": "c",
+        "text": "داوود عبد السيد"
+      },
+      {
+        "id": "d",
+        "text": "علي بدرخان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "داوود عبد السيد عُرف بأسلوبه الفكري في السينما المصرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0262",
+    "category_id": "movies",
+    "subcategory_id": "egyptian",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الاستوديو المصري الذي تأسس عام 1935 وأسهم في نهضة السينما المصرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "استوديو جلال"
+      },
+      {
+        "id": "b",
+        "text": "استوديو الأهرام"
+      },
+      {
+        "id": "c",
+        "text": "استوديو مصر"
+      },
+      {
+        "id": "d",
+        "text": "استوديو النيل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "استوديو مصر تأسس بمساهمة بنك مصر وأصبح قاعدة الإنتاج الكبرى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egyptian"
+    ]
+  },
+  {
+    "id": "movies_0263",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم نظام الشاشة العريضة الذي يعتمد على عدسات أنامورفية وينتج صورة بنسبة 2.39:1؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آيماكس"
+      },
+      {
+        "id": "b",
+        "text": "ثري دي"
+      },
+      {
+        "id": "c",
+        "text": "سينما سكوب"
+      },
+      {
+        "id": "d",
+        "text": "فيستافيجن"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "سينما سكوب ظهر عام 1953 واستخدم عدسات تضغط الصورة أفقيًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0264",
+    "category_id": "movies",
+    "subcategory_id": "craft",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التقنية التي تلتقط حركة ممثل حقيقي لتحويلها إلى شخصية رقمية كما في «أفاتار»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التقاط الحركة"
+      },
+      {
+        "id": "b",
+        "text": "الدمج الضوئي"
+      },
+      {
+        "id": "c",
+        "text": "الرسوم اليدوية"
+      },
+      {
+        "id": "d",
+        "text": "التصوير بالتوقف"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التقاط الحركة يسجل حركة الممثل ونقاط جسمه ثم يحولها لشخصية رقمية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "craft"
+    ]
+  },
+  {
+    "id": "movies_0265",
+    "category_id": "movies",
+    "subcategory_id": "animation",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "بأي اسم يُعرف أسلوب الرسوم المتحركة الياباني المنتشر عالميًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الستوب موشن"
+      },
+      {
+        "id": "b",
+        "text": "الأنمي"
+      },
+      {
+        "id": "c",
+        "text": "الكاريكاتير"
+      },
+      {
+        "id": "d",
+        "text": "المانغا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأنمي أسلوب ياباني في الرسوم المتحركة انتشر عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "animation"
+    ]
+  },
+  {
+    "id": "movies_0266",
+    "category_id": "movies",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المدرسة السينمائية الإيطالية التي رفضت القصص التقليدية ورصدت الحياة اليومية بعد الحرب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الواقعية الجديدة"
+      },
+      {
+        "id": "b",
+        "text": "السينما الخالصة"
+      },
+      {
+        "id": "c",
+        "text": "الموجة الجديدة"
+      },
+      {
+        "id": "d",
+        "text": "التعبيرية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الواقعية الجديدة صورت الفقر والحياة اليومية في شوارع إيطاليا بعد 1945.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "movies_0267",
+    "category_id": "movies",
+    "subcategory_id": "movements",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الموجة السينمائية الفرنسية في الخمسينيات التي أطلقها نقاد مجلة «دفاتر السينما»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموجة الجديدة"
+      },
+      {
+        "id": "b",
+        "text": "الواقعية الشعرية"
+      },
+      {
+        "id": "c",
+        "text": "الانطباعية"
+      },
+      {
+        "id": "d",
+        "text": "الطليعة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الموجة الجديدة قدّمها مخرجون نقاد مثل تروفو وغودار.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "movements"
+    ]
+  },
+  {
+    "id": "movies_0268",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مخرج سويدي أخرج «الختم السابع» و«بيرسونا»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لوكاس موديسون"
+      },
+      {
+        "id": "b",
+        "text": "روبن أوستلوند"
+      },
+      {
+        "id": "c",
+        "text": "إنغمار بيرغمان"
+      },
+      {
+        "id": "d",
+        "text": "فيكتور شوستروم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بيرغمان قدّم هذين الفيلمين في نهاية الخمسينيات والستينيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
+  },
+  {
+    "id": "movies_0269",
+    "category_id": "movies",
+    "subcategory_id": "directors",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مخرج روسي أخرج «المدرعة بوتمكين» عام 1925؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فسيفولود بودوفكين"
+      },
+      {
+        "id": "b",
+        "text": "دزيفا فيرتوف"
+      },
+      {
+        "id": "c",
+        "text": "سيرجي آيزنشتاين"
+      },
+      {
+        "id": "d",
+        "text": "أندريه تاركوفسكي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "آيزنشتاين بنى الفيلم على تقنية المونتاج المتضاد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "directors"
+    ]
   }
 ]
