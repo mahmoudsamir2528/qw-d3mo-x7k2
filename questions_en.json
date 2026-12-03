@@ -33598,5 +33598,605 @@
       "d": "1971"
     },
     "explanation": "The 1961 reform law added medicine, engineering and commerce faculties alongside religious studies."
+  },
+  {
+    "id": "art_0169",
+    "language": "en",
+    "question": "Which colour results from mixing red with yellow on the colour wheel?",
+    "options": {
+      "a": "Grey",
+      "b": "Orange",
+      "c": "Purple",
+      "d": "Green"
+    },
+    "explanation": "Red and yellow are primary colours and mixing them gives orange."
+  },
+  {
+    "id": "art_0170",
+    "language": "en",
+    "question": "Which liquid thins watercolours before they go on paper?",
+    "options": {
+      "a": "Water",
+      "b": "Alcohol",
+      "c": "Oil",
+      "d": "Vinegar"
+    },
+    "explanation": "Watercolours are dissolved in water; more water means a lighter, more transparent colour."
+  },
+  {
+    "id": "art_0171",
+    "language": "en",
+    "question": "Which brush covers a large area of a canvas quickly?",
+    "options": {
+      "a": "A detail brush",
+      "b": "A fine liner brush",
+      "c": "A stippling brush",
+      "d": "A wide flat brush"
+    },
+    "explanation": "A wide flat brush holds more paint and covers large areas in few strokes."
+  },
+  {
+    "id": "art_0172",
+    "language": "en",
+    "question": "Which Egyptian craft prints Islamic-patterned fabrics for tents and reception rooms?",
+    "options": {
+      "a": "Kilim",
+      "b": "Khayamiya",
+      "c": "Tally",
+      "d": "Batik"
+    },
+    "explanation": "Khayamiya is the craft of appliqued Islamic-patterned fabric used for tent pavilions and reception rooms."
+  },
+  {
+    "id": "art_0173",
+    "language": "en",
+    "question": "Which Egyptian craft shapes decorated copper in Cairo's coppersmiths' district?",
+    "options": {
+      "a": "Hammered copper",
+      "b": "Glazed ceramics",
+      "c": "Stained glass",
+      "d": "Folk pottery"
+    },
+    "explanation": "Hammered copper is an old Cairo craft, with the coppersmiths' district among its best-known centres."
+  },
+  {
+    "id": "art_0174",
+    "language": "en",
+    "question": "Which Italian city is famous for the glass made on the island of Murano?",
+    "options": {
+      "a": "Naples",
+      "b": "Turin",
+      "c": "Milan",
+      "d": "Venice"
+    },
+    "explanation": "Murano, near Venice, has been a world centre of hand-blown glass since the Middle Ages."
+  },
+  {
+    "id": "art_0175",
+    "language": "en",
+    "question": "Which Arabic script is used for large titles and wall panels because of its size?",
+    "options": {
+      "a": "Ruq'ah",
+      "b": "Kufic",
+      "c": "Diwani",
+      "d": "Thuluth"
+    },
+    "explanation": "Thuluth is the largest and hardest Arabic script, used for headings and wall panels."
+  },
+  {
+    "id": "art_0176",
+    "language": "en",
+    "question": "Which colour results from mixing blue with red?",
+    "options": {
+      "a": "Green",
+      "b": "Yellow",
+      "c": "Orange",
+      "d": "Purple"
+    },
+    "explanation": "Blue plus red gives purple, the secondary colour between them on the wheel."
+  },
+  {
+    "id": "art_0177",
+    "language": "en",
+    "question": "Where was the white marble Taj Mahal built?",
+    "options": {
+      "a": "Turkey",
+      "b": "India",
+      "c": "Iran",
+      "d": "Pakistan"
+    },
+    "explanation": "The Taj Mahal stands in Agra, India, built by Emperor Shah Jahan as a tomb for his wife."
+  },
+  {
+    "id": "art_0178",
+    "language": "en",
+    "question": "Which country's traditional dress is the kimono?",
+    "options": {
+      "a": "Vietnam",
+      "b": "Korea",
+      "c": "Japan",
+      "d": "China"
+    },
+    "explanation": "The kimono is Japanese traditional dress worn on formal occasions and tied with an obi sash."
+  },
+  {
+    "id": "art_0179",
+    "language": "en",
+    "question": "Which Moroccan city is known for blue zellige tilework and pottery?",
+    "options": {
+      "a": "Casablanca",
+      "b": "Tangier",
+      "c": "Fez",
+      "d": "Agadir"
+    },
+    "explanation": "Fez is the historic centre of Moroccan zellige tilework and blue pottery."
+  },
+  {
+    "id": "art_0180",
+    "language": "en",
+    "question": "Which adhesive holds collage pieces together?",
+    "options": {
+      "a": "Clay",
+      "b": "Wax",
+      "c": "Plaster",
+      "d": "Glue"
+    },
+    "explanation": "Collage is stuck down with glue or white adhesive onto a cardboard surface."
+  },
+  {
+    "id": "art_0181",
+    "language": "en",
+    "question": "Which material is carved for modern hand-print blocks?",
+    "options": {
+      "a": "Glass",
+      "b": "Linoleum",
+      "c": "Fabric",
+      "d": "Marble"
+    },
+    "explanation": "Linoleum is a soft material carved with a knife for relief printing, known as linocut."
+  },
+  {
+    "id": "art_0182",
+    "language": "en",
+    "question": "Where is the museum holding Islamic pieces from many eras, the largest in the region?",
+    "options": {
+      "a": "Tunis",
+      "b": "Dubai",
+      "c": "Istanbul",
+      "d": "Cairo"
+    },
+    "explanation": "Cairo's Museum of Islamic Art is among the largest, holding pieces from many eras."
+  },
+  {
+    "id": "art_0183",
+    "language": "en",
+    "question": "What is painting children's faces at festivals called?",
+    "options": {
+      "a": "Fabric printing",
+      "b": "Face painting",
+      "c": "Tattooing",
+      "d": "Henna"
+    },
+    "explanation": "Face painting uses skin-safe colours at festivals and parties."
+  },
+  {
+    "id": "art_0184",
+    "language": "en",
+    "question": "Which folk craft decorates fabric with tiny coloured glass beads?",
+    "options": {
+      "a": "Wool embroidery",
+      "b": "Batik",
+      "c": "Bead embroidery",
+      "d": "Block printing"
+    },
+    "explanation": "Bead embroidery sews tiny glass beads onto fabric to form shiny patterns."
+  },
+  {
+    "id": "art_0185",
+    "language": "en",
+    "question": "What is clay coated with a glaze and fired called?",
+    "options": {
+      "a": "Ceramic",
+      "b": "Raw pottery",
+      "c": "Gypsum",
+      "d": "Stained glass"
+    },
+    "explanation": "Ceramic is clay shaped, glazed and fired at high temperature."
+  },
+  {
+    "id": "art_0186",
+    "language": "en",
+    "question": "Which interlaced Islamic ornament is known in the West by this name?",
+    "options": {
+      "a": "Arabesque",
+      "b": "Mashrabiya",
+      "c": "Zellige",
+      "d": "Muqarnas"
+    },
+    "explanation": "Arabesque is the interlaced vegetal and geometric ornament of Islamic art, named so in the West."
+  },
+  {
+    "id": "art_0187",
+    "language": "en",
+    "question": "Which Sydney building is shaped like sailing sails?",
+    "options": {
+      "a": "Museum of Australia",
+      "b": "Harbour Bridge",
+      "c": "Sydney Opera House",
+      "d": "Sydney Tower"
+    },
+    "explanation": "The Sydney Opera House, designed by Jorn Utzon, opened in 1973 with sail-like roofs."
+  },
+  {
+    "id": "art_0188",
+    "language": "en",
+    "question": "Which tool holds paper on a drawing board?",
+    "options": {
+      "a": "A ruler",
+      "b": "A compass",
+      "c": "An eraser",
+      "d": "A clip"
+    },
+    "explanation": "A clip or tape holds the paper to the board so it does not shift while drawing."
+  },
+  {
+    "id": "art_0189",
+    "language": "en",
+    "question": "Which Egyptian engineer designed the Cairo Tower?",
+    "options": {
+      "a": "Ahmed Othman",
+      "b": "Naoum Shebib",
+      "c": "Hassan Fathy",
+      "d": "Mahmoud Mokhtar"
+    },
+    "explanation": "Engineer Naoum Shebib designed the Cairo Tower, completed in 1961 in the shape of a lotus."
+  },
+  {
+    "id": "art_0190",
+    "language": "en",
+    "question": "Who designed the Sydney Opera House?",
+    "options": {
+      "a": "Frank Lloyd Wright",
+      "b": "Zaha Hadid",
+      "c": "Jorn Utzon",
+      "d": "Le Corbusier"
+    },
+    "explanation": "Denmark's Jorn Utzon won the 1957 competition with his design for the Sydney Opera House."
+  },
+  {
+    "id": "art_0191",
+    "language": "en",
+    "question": "Which Flemish artist painted the Tower of Babel in 1563?",
+    "options": {
+      "a": "Hieronymus Bosch",
+      "b": "Pieter Bruegel the Elder",
+      "c": "Rembrandt",
+      "d": "Vermeer"
+    },
+    "explanation": "Pieter Bruegel the Elder painted the Great Tower of Babel in 1563."
+  },
+  {
+    "id": "art_0192",
+    "language": "en",
+    "question": "Which English painter made The Hay Wain and English countryside scenes?",
+    "options": {
+      "a": "William Turner",
+      "b": "Joshua Reynolds",
+      "c": "John Constable",
+      "d": "William Blake"
+    },
+    "explanation": "John Constable painted The Hay Wain in 1821 and was known for English rural scenes and changing skies."
+  },
+  {
+    "id": "art_0193",
+    "language": "en",
+    "question": "Which museum in the Spanish capital holds Velazquez's best-known work?",
+    "options": {
+      "a": "The Met",
+      "b": "The Louvre",
+      "c": "The Prado",
+      "d": "The Hermitage"
+    },
+    "explanation": "Las Meninas hangs in the Prado in Madrid."
+  },
+  {
+    "id": "art_0194",
+    "language": "en",
+    "question": "Which Alexandria-born artist pioneered the Egyptian impressionist school?",
+    "options": {
+      "a": "Mahmoud Said",
+      "b": "Abdel Hadi El-Gazzar",
+      "c": "Ragheb Ayad",
+      "d": "Youssef Kamel"
+    },
+    "explanation": "Mahmoud Said is seen as the pioneer of Egyptian impressionism and painted many Alexandria scenes."
+  },
+  {
+    "id": "art_0195",
+    "language": "en",
+    "question": "Which Russian designer created costumes and sets for Diaghilev's Ballets Russes?",
+    "options": {
+      "a": "Vasily Kandinsky",
+      "b": "Leon Bakst",
+      "c": "Kazimir Malevich",
+      "d": "Marc Chagall"
+    },
+    "explanation": "Leon Bakst designed costumes and sets for Diaghilev's Ballets Russes."
+  },
+  {
+    "id": "art_0196",
+    "language": "en",
+    "question": "Which Egyptian artist blended folk fantasy with symbolism in 1950s painting?",
+    "options": {
+      "a": "Mahmoud Said",
+      "b": "Salah Taher",
+      "c": "Hamed Nada",
+      "d": "Abdel Hadi El-Gazzar"
+    },
+    "explanation": "Abdel Hadi El-Gazzar was a leading Egyptian modernist who mixed folk heritage with symbolism."
+  },
+  {
+    "id": "art_0197",
+    "language": "en",
+    "question": "Where in the Netherlands can Rembrandt's Night Watch be seen?",
+    "options": {
+      "a": "The Stedelijk",
+      "b": "The Rijksmuseum",
+      "c": "The Mauritshuis",
+      "d": "The Van Gogh Museum"
+    },
+    "explanation": "Rembrandt's Night Watch belongs to the Rijksmuseum in Amsterdam."
+  },
+  {
+    "id": "art_0198",
+    "language": "en",
+    "question": "Which Italian architect designed the dome of Florence Cathedral?",
+    "options": {
+      "a": "Filippo Brunelleschi",
+      "b": "Gian Lorenzo Bernini",
+      "c": "Andrea Palladio",
+      "d": "Michelangelo"
+    },
+    "explanation": "Brunelleschi designed Florence Cathedral's dome in the fifteenth century without wooden scaffolding."
+  },
+  {
+    "id": "art_0199",
+    "language": "en",
+    "question": "Who made the bronze Gates of Paradise in Florence?",
+    "options": {
+      "a": "Lorenzo Ghiberti",
+      "b": "Michelangelo",
+      "c": "Andrea della Robbia",
+      "d": "Donatello"
+    },
+    "explanation": "Lorenzo Ghiberti made the bronze doors of Florence's baptistery, which Michelangelo called the Gates of Paradise."
+  },
+  {
+    "id": "art_0200",
+    "language": "en",
+    "question": "Who carved the Moses statue in a Rome church?",
+    "options": {
+      "a": "Rodin",
+      "b": "Michelangelo",
+      "c": "Donatello",
+      "d": "Bernini"
+    },
+    "explanation": "Michelangelo carved Moses between 1513 and 1515 for San Pietro in Vincoli in Rome."
+  },
+  {
+    "id": "art_0201",
+    "language": "en",
+    "question": "Which Austrian artist gilded The Kiss in 1908?",
+    "options": {
+      "a": "Gustav Klimt",
+      "b": "Henri Matisse",
+      "c": "Egon Schiele",
+      "d": "Oskar Kokoschka"
+    },
+    "explanation": "Gustav Klimt painted The Kiss in 1907-08; it hangs in the Belvedere in Vienna."
+  },
+  {
+    "id": "art_0202",
+    "language": "en",
+    "question": "Who sculpted the Statue of Liberty in New York harbour?",
+    "options": {
+      "a": "Antonio Canova",
+      "b": "Gustave Eiffel",
+      "c": "Auguste Rodin",
+      "d": "Frederic Bartholdi"
+    },
+    "explanation": "France's Frederic Auguste Bartholdi designed the statue, gifted to the United States in 1886."
+  },
+  {
+    "id": "art_0203",
+    "language": "en",
+    "question": "Which Paris museum holds impressionist paintings in a former railway station?",
+    "options": {
+      "a": "Centre Pompidou",
+      "b": "Musee d'Orsay",
+      "c": "The Louvre",
+      "d": "Musee Rodin"
+    },
+    "explanation": "The Musee d'Orsay opened in 1986 in the old Orsay station and holds the largest impressionist collection."
+  },
+  {
+    "id": "art_0204",
+    "language": "en",
+    "question": "What is the famous ancient Egyptian statue of a seated scribe holding a papyrus?",
+    "options": {
+      "a": "The Seated Scribe",
+      "b": "The Priest Statue",
+      "c": "The Thinker",
+      "d": "The Modern Egyptian Writer"
+    },
+    "explanation": "The Seated Scribe from the Old Kingdom shows a scribe cross-legged with a papyrus on his knees."
+  },
+  {
+    "id": "art_0205",
+    "language": "en",
+    "question": "Who designed the internal metal frame of the Statue of Liberty?",
+    "options": {
+      "a": "Auguste Rodin",
+      "b": "Le Corbusier",
+      "c": "Gustave Eiffel",
+      "d": "Frederic Bartholdi"
+    },
+    "explanation": "Gustave Eiffel designed the statue's iron internal frame before building his famous tower."
+  },
+  {
+    "id": "art_0206",
+    "language": "en",
+    "question": "Which Umayyad caliph ordered the Dome of the Rock in Jerusalem?",
+    "options": {
+      "a": "Hisham",
+      "b": "Al-Walid I",
+      "c": "Muawiya",
+      "d": "Abd al-Malik ibn Marwan"
+    },
+    "explanation": "Abd al-Malik ordered the Dome of the Rock, completed around 691 AD."
+  },
+  {
+    "id": "art_0207",
+    "language": "en",
+    "question": "Who designed the spiral Guggenheim Museum in New York?",
+    "options": {
+      "a": "Frank Lloyd Wright",
+      "b": "Mies van der Rohe",
+      "c": "Philippe Starck",
+      "d": "Renzo Piano"
+    },
+    "explanation": "Frank Lloyd Wright designed the spiral Guggenheim, which opened in 1959 after his death."
+  },
+  {
+    "id": "art_0208",
+    "language": "en",
+    "question": "Which architect designed the Burj Khalifa in Dubai?",
+    "options": {
+      "a": "Adrian Smith",
+      "b": "Norman Foster",
+      "c": "Santiago Calatrava",
+      "d": "Zaha Hadid"
+    },
+    "explanation": "Adrian Smith of Skidmore, Owings & Merrill designed the Burj Khalifa, opened in 2010."
+  },
+  {
+    "id": "art_0209",
+    "language": "en",
+    "question": "Who designed the glass pyramid in the Louvre courtyard in Paris?",
+    "options": {
+      "a": "I. M. Pei",
+      "b": "Jean Nouvel",
+      "c": "Richard Rogers",
+      "d": "Ieoh Ming Pei"
+    },
+    "explanation": "Chinese-American architect I. M. Pei designed the glass pyramid, opened in 1989."
+  },
+  {
+    "id": "art_0210",
+    "language": "en",
+    "question": "Which calligrapher is credited with fixing the rules of Thuluth script in the fourth Hijri century?",
+    "options": {
+      "a": "Ibn al-Bawwab",
+      "b": "Yaqut al-Musta'simi",
+      "c": "Ibn Muqla",
+      "d": "Hamdullah Amasi"
+    },
+    "explanation": "The vizier and calligrapher Ibn Muqla is credited with fixing Thuluth's rules in the fourth Hijri century."
+  },
+  {
+    "id": "art_0211",
+    "language": "en",
+    "question": "Where is Picasso's huge Guernica shown in Spain?",
+    "options": {
+      "a": "The Reina Sofia",
+      "b": "The Prado",
+      "c": "The Museum of Fine Arts",
+      "d": "The Thyssen"
+    },
+    "explanation": "Guernica has hung in Madrid's Reina Sofia modern art museum since 1992."
+  },
+  {
+    "id": "art_0212",
+    "language": "en",
+    "question": "Who designed the German Pavilion at the 1929 Barcelona exhibition?",
+    "options": {
+      "a": "Alvar Aalto",
+      "b": "Mies van der Rohe",
+      "c": "Walter Gropius",
+      "d": "Le Corbusier"
+    },
+    "explanation": "Mies van der Rohe designed the 1929 Barcelona pavilion, an icon of modern architecture."
+  },
+  {
+    "id": "art_0213",
+    "language": "en",
+    "question": "Which Swiss architect built the Villa Savoye near Paris?",
+    "options": {
+      "a": "Richard Meier",
+      "b": "Peter Zumthor",
+      "c": "Le Corbusier",
+      "d": "Auguste Perret"
+    },
+    "explanation": "Le Corbusier designed the Villa Savoye in 1931 at Poissy, a landmark of modernism."
+  },
+  {
+    "id": "art_0214",
+    "language": "en",
+    "question": "Where is the Nefertiti bust found in 1912 displayed?",
+    "options": {
+      "a": "The Louvre",
+      "b": "The Egyptian Museum in Cairo",
+      "c": "The British Museum",
+      "d": "The Neues Museum, Berlin"
+    },
+    "explanation": "The Nefertiti bust is in Berlin's Neues Museum, moved there in 2009."
+  },
+  {
+    "id": "art_0215",
+    "language": "en",
+    "question": "Which art flourished in Christian Egypt, blending Egyptian and Greek ornament?",
+    "options": {
+      "a": "Mamluk art",
+      "b": "Coptic art",
+      "c": "Amarna art",
+      "d": "Fatimid art"
+    },
+    "explanation": "Coptic art emerged in Christian Egypt, blending ancient Egyptian, Greek and Roman elements."
+  },
+  {
+    "id": "art_0216",
+    "language": "en",
+    "question": "Which Islamic era in Egypt was famous for lustreware ceramics?",
+    "options": {
+      "a": "The Muhammad Ali era",
+      "b": "The Fatimid era",
+      "c": "The Ayyubid era",
+      "d": "The Ottoman era"
+    },
+    "explanation": "Fatimid Egypt was famous for lustre-painted ceramics with vegetal ornament."
+  },
+  {
+    "id": "art_0217",
+    "language": "en",
+    "question": "In which century did woodblock printing spread in Europe before movable type?",
+    "options": {
+      "a": "The seventeenth",
+      "b": "The twelfth",
+      "c": "The nineteenth",
+      "d": "The fifteenth"
+    },
+    "explanation": "Woodblock printing spread in Europe in the fifteenth century, before Gutenberg's movable type."
+  },
+  {
+    "id": "art_0218",
+    "language": "en",
+    "question": "What did the ancient Egyptians use to colour tomb walls?",
+    "options": {
+      "a": "Natural mineral oxides",
+      "b": "Modern chemical dyes",
+      "c": "Printing inks",
+      "d": "Synthetic oil paints"
+    },
+    "explanation": "Ancient Egyptians used ochre and natural mineral oxides mixed with binders to paint tomb walls."
   }
 ]

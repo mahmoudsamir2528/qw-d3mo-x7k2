@@ -95541,5 +95541,1755 @@
     "tags": [
       "institutions"
     ]
+  },
+  {
+    "id": "art_0169",
+    "category_id": "art",
+    "subcategory_id": "colors",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اللون الناتج عن مزج الأحمر بالأصفر في عجلة الألوان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرمادي"
+      },
+      {
+        "id": "b",
+        "text": "البرتقالي"
+      },
+      {
+        "id": "c",
+        "text": "البنفسجي"
+      },
+      {
+        "id": "d",
+        "text": "الأخضر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الأحمر والأصفر لونان أساسيان ينتج عن مزجهما البرتقالي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
+  },
+  {
+    "id": "art_0170",
+    "category_id": "art",
+    "subcategory_id": "technique",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "بأي سائل تُخفَّف الألوان المائية قبل وضعها على الورق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الماء"
+      },
+      {
+        "id": "b",
+        "text": "الكحول"
+      },
+      {
+        "id": "c",
+        "text": "الزيت"
+      },
+      {
+        "id": "d",
+        "text": "الخل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الألوان المائية تُذاب بالماء، وكلما زاد الماء خفّ اللون وشفّ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "technique"
+    ]
+  },
+  {
+    "id": "art_0171",
+    "category_id": "art",
+    "subcategory_id": "technique",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي فرشاة تصلح لتغطية مساحة كبيرة من اللوحة بسرعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرشاة التحديد"
+      },
+      {
+        "id": "b",
+        "text": "فرشاة الخط الرفيع"
+      },
+      {
+        "id": "c",
+        "text": "فرشاة التقبيب"
+      },
+      {
+        "id": "d",
+        "text": "الفرشاة العريضة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الفرشاة العريضة تحمل كمية أكبر من اللون وتغطي مساحات واسعة بضربات قليلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "technique"
+    ]
+  },
+  {
+    "id": "art_0172",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الحرفة المصرية التي تطبع أقمشة بزخارف إسلامية للمجالس والخيام؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكليم"
+      },
+      {
+        "id": "b",
+        "text": "الخيامية"
+      },
+      {
+        "id": "c",
+        "text": "التلي"
+      },
+      {
+        "id": "d",
+        "text": "الباتيك"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الخيامية حرفة تطريز ولصق أقمشة ملونة بزخارف إسلامية، وكانت تُستخدم في سرادقات الخيام والمجالس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0173",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حرفة مصرية تشكّل النحاس المزخرف في حي النحاسين بالقاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النحاس المطروق"
+      },
+      {
+        "id": "b",
+        "text": "الخزف المزجج"
+      },
+      {
+        "id": "c",
+        "text": "الزجاج المعشق"
+      },
+      {
+        "id": "d",
+        "text": "الفخار الشعبي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "النحاس المطروق حرفة قاهرية قديمة، وحي النحاسين من أشهر مراكزها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0174",
+    "category_id": "art",
+    "subcategory_id": "glass",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة إيطالية تشتهر بزجاجها الملون في جزيرة مورانو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "نابولي"
+      },
+      {
+        "id": "b",
+        "text": "تورينو"
+      },
+      {
+        "id": "c",
+        "text": "ميلانو"
+      },
+      {
+        "id": "d",
+        "text": "البندقية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "جزيرة مورانو قرب البندقية مركز عالمي لصناعة الزجاج اليدوي منذ القرون الوسطى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "glass"
+    ]
+  },
+  {
+    "id": "art_0175",
+    "category_id": "art",
+    "subcategory_id": "calligraphy",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي خط عربي يُستخدم لكتابة عناوين السور واللوحات الكبيرة لضخامته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرقعة"
+      },
+      {
+        "id": "b",
+        "text": "الكوفي"
+      },
+      {
+        "id": "c",
+        "text": "الديواني"
+      },
+      {
+        "id": "d",
+        "text": "الثلث"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "خط الثلث أكبر الخطوط وأصعبها، ويُستخدم في العناوين واللوحات الجدارية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "calligraphy"
+    ]
+  },
+  {
+    "id": "art_0176",
+    "category_id": "art",
+    "subcategory_id": "colors",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اللون الناتج عن مزج الأزرق بالأحمر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأخضر"
+      },
+      {
+        "id": "b",
+        "text": "الأصفر"
+      },
+      {
+        "id": "c",
+        "text": "البرتقالي"
+      },
+      {
+        "id": "d",
+        "text": "البنفسجي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مزج الأزرق بالأحمر يعطي البنفسجي، وهو لون ثانوي بينهما في عجلة الألوان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "colors"
+    ]
+  },
+  {
+    "id": "art_0177",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أين بُني ضريح تاج محل من الرخام الأبيض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تركيا"
+      },
+      {
+        "id": "b",
+        "text": "الهند"
+      },
+      {
+        "id": "c",
+        "text": "إيران"
+      },
+      {
+        "id": "d",
+        "text": "باكستان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "يقع تاج محل في أغرا بالهند، وبناه الإمبراطور شاه جهان قبرًا لزوجته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0178",
+    "category_id": "art",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بلد يُعد الكيمونو زيه التقليدي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيتنام"
+      },
+      {
+        "id": "b",
+        "text": "كوريا"
+      },
+      {
+        "id": "c",
+        "text": "اليابان"
+      },
+      {
+        "id": "d",
+        "text": "الصين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الكيمونو رداء ياباني تقليدي يُلبس في المناسبات ويُربط بحزام الأوبي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "art_0179",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مدينة مغربية مشهورة بزليجها الأزرق وخزفها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدار البيضاء"
+      },
+      {
+        "id": "b",
+        "text": "طنجة"
+      },
+      {
+        "id": "c",
+        "text": "فاس"
+      },
+      {
+        "id": "d",
+        "text": "أكادير"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "فاس مركز تاريخي لصناعة الزليج والخزف الأزرق المغربي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0180",
+    "category_id": "art",
+    "subcategory_id": "technique",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما المادة اللاصقة التي تربط قصاصات الكولاج ببعضها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطين"
+      },
+      {
+        "id": "b",
+        "text": "الشمع"
+      },
+      {
+        "id": "c",
+        "text": "الجص"
+      },
+      {
+        "id": "d",
+        "text": "الصمغ"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكولاج يُلصق بالصمغ أو الغراء الأبيض على سطح من الورق المقوى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "technique"
+    ]
+  },
+  {
+    "id": "art_0181",
+    "category_id": "art",
+    "subcategory_id": "printmaking",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مادة تُحفر عليها قوالب الطباعة اليدوية الحديثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الزجاج"
+      },
+      {
+        "id": "b",
+        "text": "اللينوليوم"
+      },
+      {
+        "id": "c",
+        "text": "القماش"
+      },
+      {
+        "id": "d",
+        "text": "الرخام"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اللينوليوم مادة مرنة تُحفر بالسكين لصنع قوالب الطباعة البارزة، وتُعرف الطباعة اللينولية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "printmaking"
+    ]
+  },
+  {
+    "id": "art_0182",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أين يقع المتحف الذي يجمع تحفًا إسلامية من عصور متعددة ويُعد الأكبر في المنطقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تونس"
+      },
+      {
+        "id": "b",
+        "text": "دبي"
+      },
+      {
+        "id": "c",
+        "text": "إسطنبول"
+      },
+      {
+        "id": "d",
+        "text": "القاهرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "متحف الفن الإسلامي في القاهرة من أكبر متاحف الفن الإسلامي، ويضم تحفًا من عدة عصور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0183",
+    "category_id": "art",
+    "subcategory_id": "technique",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الفن الذي يُرسم به على وجوه الأطفال في المهرجانات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الطباعة على القماش"
+      },
+      {
+        "id": "b",
+        "text": "الرسم على الوجه"
+      },
+      {
+        "id": "c",
+        "text": "الوشم"
+      },
+      {
+        "id": "d",
+        "text": "النقش بالحناء"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرسم على الوجه يستخدم ألوانًا آمنة على الجلد في المهرجانات والحفلات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "technique"
+    ]
+  },
+  {
+    "id": "art_0184",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي حرفة شعبية تزيّن الأقمشة بحبيبات زجاجية صغيرة ملونة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التطريز بالصوف"
+      },
+      {
+        "id": "b",
+        "text": "الباتيك"
+      },
+      {
+        "id": "c",
+        "text": "التطريز بالخرز"
+      },
+      {
+        "id": "d",
+        "text": "الطباعة بالقوالب"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "التطريز بالخرز يثبّت حبيبات زجاجية صغيرة على القماش لتكوين زخارف لامعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0185",
+    "category_id": "art",
+    "subcategory_id": "crafts",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المادة الناتجة عن طلاء الطين بطبقة زجاجية وحرقه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السيراميك"
+      },
+      {
+        "id": "b",
+        "text": "الفخار الخام"
+      },
+      {
+        "id": "c",
+        "text": "الجبس"
+      },
+      {
+        "id": "d",
+        "text": "الزجاج المعشق"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السيراميك طين يُشكَّل ثم يُطلى بطلاء زجاجي ويُحرق في فرن عالي الحرارة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "crafts"
+    ]
+  },
+  {
+    "id": "art_0186",
+    "category_id": "art",
+    "subcategory_id": "ornament",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الزخرفة الإسلامية المتشابكة التي عرفها الغرب بهذا الاسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأرابيسك"
+      },
+      {
+        "id": "b",
+        "text": "المشربية"
+      },
+      {
+        "id": "c",
+        "text": "الزليج"
+      },
+      {
+        "id": "d",
+        "text": "المقرنص"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الأرابيسك زخرفة نباتية هندسية متشابكة انتشرت في الفن الإسلامي، وسُميت في الغرب بهذا الاسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "ornament"
+    ]
+  },
+  {
+    "id": "art_0187",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مبنى في سيدني صُمم على شكل أشرعة بحرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف أستراليا"
+      },
+      {
+        "id": "b",
+        "text": "جسر الميناء"
+      },
+      {
+        "id": "c",
+        "text": "دار أوبرا سيدني"
+      },
+      {
+        "id": "d",
+        "text": "برج سيدني"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "دار أوبرا سيدني صممها يورن أوتزون على شكل أشرعة، وافتُتحت عام 1973.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0188",
+    "category_id": "art",
+    "subcategory_id": "technique",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي أداة تُستخدم لتثبيت الورقة على لوح الرسم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسطرة"
+      },
+      {
+        "id": "b",
+        "text": "الفرجار"
+      },
+      {
+        "id": "c",
+        "text": "الممحاة"
+      },
+      {
+        "id": "d",
+        "text": "المشبك"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المشبك أو الشريط اللاصق يثبّت الورقة على اللوح حتى لا تتحرك أثناء الرسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "technique"
+    ]
+  },
+  {
+    "id": "art_0189",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من المهندس المصري الذي صمم برج القاهرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أحمد عثمان"
+      },
+      {
+        "id": "b",
+        "text": "نعوم شبيب"
+      },
+      {
+        "id": "c",
+        "text": "حسن فتحي"
+      },
+      {
+        "id": "d",
+        "text": "محمود مختار"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "صمم المهندس نعوم شبيب برج القاهرة، واكتمل بناؤه عام 1961 على شكل زهرة اللوتس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0190",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من صمم دار أوبرا سيدني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرانك لويد رايت"
+      },
+      {
+        "id": "b",
+        "text": "زها حديد"
+      },
+      {
+        "id": "c",
+        "text": "يورن أوتزون"
+      },
+      {
+        "id": "d",
+        "text": "لو كوربوزييه"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الدنماركي يورن أوتزون صمم دار أوبرا سيدني، وفاز بتصميمه في مسابقة عام 1957.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0191",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الفنان الفلمنكي الذي صوّر برج بابل في لوحة عام 1563؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هيرونيموس بوس"
+      },
+      {
+        "id": "b",
+        "text": "بيتر بروغل الأكبر"
+      },
+      {
+        "id": "c",
+        "text": "رامبرانت"
+      },
+      {
+        "id": "d",
+        "text": "فيرمير"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "رسم بيتر بروغل الأكبر «برج بابل» عام 1563، وهي من أشهر لوحاته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0192",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الرسام الإنجليزي صاحب «عربة القش» ومناظر الريف الإنجليزي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ويليام تيرنر"
+      },
+      {
+        "id": "b",
+        "text": "جوشوا راينولدز"
+      },
+      {
+        "id": "c",
+        "text": "جون كونستابل"
+      },
+      {
+        "id": "d",
+        "text": "ويليام بليك"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "جون كونستابل رسم «عربة القش» عام 1821، واشتهر بمناظر الريف الإنجليزي والسماء المتغيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0193",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي متحف في العاصمة الإسبانية يحتضن أشهر أعمال فيلاسكيز؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف المتروبوليتان"
+      },
+      {
+        "id": "b",
+        "text": "متحف اللوفر"
+      },
+      {
+        "id": "c",
+        "text": "متحف برادو"
+      },
+      {
+        "id": "d",
+        "text": "متحف الأرميتاج"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "لوحة «الوصيفات» (لاس مينيناس) معروضة في متحف برادو بمدريد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0194",
+    "category_id": "art",
+    "subcategory_id": "arab-art",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الفنان الإسكندري الرائد في المدرسة التأثيرية المصرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "محمود سعيد"
+      },
+      {
+        "id": "b",
+        "text": "عبد الهادي الجزار"
+      },
+      {
+        "id": "c",
+        "text": "راغب عياد"
+      },
+      {
+        "id": "d",
+        "text": "يوسف كامل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "يُعد محمود سعيد رائد المدرسة التأثيرية في الفن المصري الحديث، ورسم كثيرًا من مشاهد الإسكندرية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-art"
+    ]
+  },
+  {
+    "id": "art_0195",
+    "category_id": "art",
+    "subcategory_id": "design",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي مصمم روسي رافق باليهات ديارغيليف وأبدع أزياءها ومناظرها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فاسيلي كاندينسكي"
+      },
+      {
+        "id": "b",
+        "text": "ليون باكست"
+      },
+      {
+        "id": "c",
+        "text": "كازيمير ماليفيتش"
+      },
+      {
+        "id": "d",
+        "text": "مارك شاغال"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ليون باكست مصمم روسي عمل مع فرقة الباليه الروسية لديارغيليف وأبدع أزياءها ومسرحها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "design"
+    ]
+  },
+  {
+    "id": "art_0196",
+    "category_id": "art",
+    "subcategory_id": "arab-art",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الفنان المصري الذي مزج الفانتازيا الشعبية بالرمز في لوحات الخمسينيات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "محمود سعيد"
+      },
+      {
+        "id": "b",
+        "text": "صلاح طاهر"
+      },
+      {
+        "id": "c",
+        "text": "حامد ندا"
+      },
+      {
+        "id": "d",
+        "text": "عبد الهادي الجزار"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عبد الهادي الجزار من أبرز فناني الحداثة المصرية، ومزج في أعماله الموروث الشعبي بالرمز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-art"
+    ]
+  },
+  {
+    "id": "art_0197",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أين يمكن مشاهدة «الحراسة الليلية» لرامبرانت في هولندا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف ستيديليك"
+      },
+      {
+        "id": "b",
+        "text": "متحف رايكس"
+      },
+      {
+        "id": "c",
+        "text": "متحف ماوريتسهاوس"
+      },
+      {
+        "id": "d",
+        "text": "متحف فان غوغ"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«الحراسة الليلية» لرامبرانت من مقتنيات متحف رايكس في أمستردام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0198",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من المعماري الإيطالي الذي صمم قبة كاتدرائية فلورنسا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيليبو برونليسكي"
+      },
+      {
+        "id": "b",
+        "text": "جيان لورينزو برنيني"
+      },
+      {
+        "id": "c",
+        "text": "أندريا بالاديو"
+      },
+      {
+        "id": "d",
+        "text": "ميكيلانجيلو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صمم برونليسكي قبة كاتدرائية سانتا ماريا ديل فيوري في فلورنسا في القرن الخامس عشر دون سقالات خشبية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0199",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من نحت «أبواب الجنة» النحاسية في فلورنسا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "لورينزو غيبيرتي"
+      },
+      {
+        "id": "b",
+        "text": "ميكيلانجيلو"
+      },
+      {
+        "id": "c",
+        "text": "أندريا ديلا روبيا"
+      },
+      {
+        "id": "d",
+        "text": "دوناتيلو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "نحت لورينزو غيبيرتي أبواب معمودية فلورنسا النحاسية، وسماها ميكيلانجيلو «أبواب الجنة».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0200",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من نحت تمثال «موسى» في كنيسة بمدينة روما؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "رودان"
+      },
+      {
+        "id": "b",
+        "text": "ميكيلانجيلو"
+      },
+      {
+        "id": "c",
+        "text": "دوناتيلو"
+      },
+      {
+        "id": "d",
+        "text": "برنيني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "نحت ميكيلانجيلو تمثال «موسى» بين 1513 و1515، وهو في كنيسة سان بييترو في فينكولي بروما.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0201",
+    "category_id": "art",
+    "subcategory_id": "painters",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الفنان النمساوي الذي ذهّب لوحة «القبلة» عام 1908؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غوستاف كليمت"
+      },
+      {
+        "id": "b",
+        "text": "هنري ماتيس"
+      },
+      {
+        "id": "c",
+        "text": "إيغون شيليه"
+      },
+      {
+        "id": "d",
+        "text": "أوسكار كوكوشكا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "رسم غوستاف كليمت «القبلة» بين 1907 و1908، وتُعرض في متحف بلفيدير بفيينا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "painters"
+    ]
+  },
+  {
+    "id": "art_0202",
+    "category_id": "art",
+    "subcategory_id": "sculpture",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من نحت تمثال الحرية في ميناء نيويورك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أنطونيو كانوفا"
+      },
+      {
+        "id": "b",
+        "text": "غوستاف إيفل"
+      },
+      {
+        "id": "c",
+        "text": "أوغست رودان"
+      },
+      {
+        "id": "d",
+        "text": "فريديريك بارتولدي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "صمم الفرنسي فريديريك أوغست بارتولدي التمثال، وأُهدي إلى الولايات المتحدة عام 1886.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "sculpture"
+    ]
+  },
+  {
+    "id": "art_0203",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي متحف باريسي يضم لوحات الانطباعيين في مبنى محطة قطار سابقة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مركز بومبيدو"
+      },
+      {
+        "id": "b",
+        "text": "متحف أورسيه"
+      },
+      {
+        "id": "c",
+        "text": "متحف اللوفر"
+      },
+      {
+        "id": "d",
+        "text": "متحف رودان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "متحف أورسيه افتُتح عام 1986 في محطة أورسيه القديمة، ويضم أكبر مجموعة انطباعية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0204",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم التمثال المصري القديم الشهير لكاتب جالس يمسك بردية على ركبتيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكاتب الجالس"
+      },
+      {
+        "id": "b",
+        "text": "تمثال الكاهن"
+      },
+      {
+        "id": "c",
+        "text": "المفكر"
+      },
+      {
+        "id": "d",
+        "text": "الكاتب المصري الحديث"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تمثال «الكاتب الجالس» من الدولة القديمة، يُصور كاتبًا يجلس متربعًا وبردية على ركبتيه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
+  },
+  {
+    "id": "art_0205",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صمم الهيكل المعدني الداخلي لتمثال الحرية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوغست رودان"
+      },
+      {
+        "id": "b",
+        "text": "لو كوربوزييه"
+      },
+      {
+        "id": "c",
+        "text": "غوستاف إيفل"
+      },
+      {
+        "id": "d",
+        "text": "فريديريك بارتولدي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "صمم غوستاف إيفل الهيكل الحديدي الداخلي للتمثال قبل أن يبني برجه الشهير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0206",
+    "category_id": "art",
+    "subcategory_id": "islamic-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي خليفة أموي أمر ببناء قبة الصخرة في القدس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هشام بن عبد الملك"
+      },
+      {
+        "id": "b",
+        "text": "الوليد بن عبد الملك"
+      },
+      {
+        "id": "c",
+        "text": "معاوية بن أبي سفيان"
+      },
+      {
+        "id": "d",
+        "text": "عبد الملك بن مروان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "أمر عبد الملك بن مروان ببناء قبة الصخرة، واكتمل بناؤها نحو عام 691م.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic-art"
+    ]
+  },
+  {
+    "id": "art_0207",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صمم متحف غوغنهايم الحلزوني في نيويورك؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فرانك لويد رايت"
+      },
+      {
+        "id": "b",
+        "text": "ميس فان دير روه"
+      },
+      {
+        "id": "c",
+        "text": "فيليب ستارك"
+      },
+      {
+        "id": "d",
+        "text": "رينزو بيانو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صمم فرانك لويد رايت متحف غوغنهايم على شكل حلزون، وافتُتح عام 1959 بعد وفاته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0208",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من المعماري الذي صمم برج خليفة في دبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أدريان سميث"
+      },
+      {
+        "id": "b",
+        "text": "نورمان فوستر"
+      },
+      {
+        "id": "c",
+        "text": "سانتياغو كالاترافا"
+      },
+      {
+        "id": "d",
+        "text": "زها حديد"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صمم أدريان سميث من شركة سكيدمور أوينغز وميريل برج خليفة، وافتُتح عام 2010.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0209",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صمم الهرم الزجاجي في ساحة متحف اللوفر بباريس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آي إم باي"
+      },
+      {
+        "id": "b",
+        "text": "جان نوفيل"
+      },
+      {
+        "id": "c",
+        "text": "ريتشارد روجرز"
+      },
+      {
+        "id": "d",
+        "text": "بيو مينغ"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "صمم المعماري الأمريكي الصيني آي إم باي الهرم الزجاجي، وافتُتح عام 1989.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0210",
+    "category_id": "art",
+    "subcategory_id": "calligraphy",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الخطاط الذي تُنسب إليه قواعد خط الثلث في القرن الرابع الهجري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ابن البواب"
+      },
+      {
+        "id": "b",
+        "text": "ياقوت المستعصمي"
+      },
+      {
+        "id": "c",
+        "text": "ابن مقلة"
+      },
+      {
+        "id": "d",
+        "text": "حمد الله الأماسي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "يُنسب إلى الوزير الخطاط ابن مقلة تثبيت قواعد خط الثلث في القرن الرابع الهجري.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "calligraphy"
+    ]
+  },
+  {
+    "id": "art_0211",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أين تُعرض «غارنيكا» الضخمة لبيكاسو في إسبانيا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف رينا صوفيا"
+      },
+      {
+        "id": "b",
+        "text": "متحف برادو"
+      },
+      {
+        "id": "c",
+        "text": "متحف الفنون الجميلة"
+      },
+      {
+        "id": "d",
+        "text": "متحف ثيسن"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«غارنيكا» معروضة في متحف رينا صوفيا للفن الحديث بمدريد منذ 1992.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0212",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صمم الجناح الألماني في معرض برشلونة عام 1929؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ألوار آلتو"
+      },
+      {
+        "id": "b",
+        "text": "ميس فان دير روه"
+      },
+      {
+        "id": "c",
+        "text": "فالتر غروبيوس"
+      },
+      {
+        "id": "d",
+        "text": "لو كوربوزييه"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "صمم ميس فان دير روه الجناح الألماني لمعرض برشلونة 1929، وأصبح أيقونة العمارة الحديثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0213",
+    "category_id": "art",
+    "subcategory_id": "architecture",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من المعماري السويسري صاحب فيلا سافوي قرب باريس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ريتشارد ماير"
+      },
+      {
+        "id": "b",
+        "text": "بيتر زومثور"
+      },
+      {
+        "id": "c",
+        "text": "لو كوربوزييه"
+      },
+      {
+        "id": "d",
+        "text": "أوغست بيريه"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "صمم لو كوربوزييه فيلا سافوي عام 1931 في بواتييه، وهي من أشهر مباني الحداثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "art_0214",
+    "category_id": "art",
+    "subcategory_id": "museums",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أين تُعرض رأس نفرتيتي المكتشفة عام 1912؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "متحف اللوفر"
+      },
+      {
+        "id": "b",
+        "text": "المتحف المصري بالقاهرة"
+      },
+      {
+        "id": "c",
+        "text": "المتحف البريطاني"
+      },
+      {
+        "id": "d",
+        "text": "متحف برلين الجديد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "رأس نفرتيتي معروضة في متحف برلين الجديد، ونُقلت إليها عام 2009.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "museums"
+    ]
+  },
+  {
+    "id": "art_0215",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الفن الذي ازدهر في مصر بعد انتشار المسيحية ومزج الزخارف المصرية باليونانية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفن المملوكي"
+      },
+      {
+        "id": "b",
+        "text": "الفن القبطي"
+      },
+      {
+        "id": "c",
+        "text": "الفن العمارني"
+      },
+      {
+        "id": "d",
+        "text": "الفن الفاطمي"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفن القبطي ظهر في مصر المسيحية، ومزج عناصر مصرية قديمة ويونانية ورومانية في النسيج والعمارة والرسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
+  },
+  {
+    "id": "art_0216",
+    "category_id": "art",
+    "subcategory_id": "islamic-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عصر إسلامي في مصر اشتهر بالخزف ذي البريق المعدني؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عصر محمد علي"
+      },
+      {
+        "id": "b",
+        "text": "العصر الفاطمي"
+      },
+      {
+        "id": "c",
+        "text": "العصر الأيوبي"
+      },
+      {
+        "id": "d",
+        "text": "العصر العثماني"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "اشتهر العصر الفاطمي في مصر بصناعة الخزف ذي البريق المعدني والزخارف النباتية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "islamic-art"
+    ]
+  },
+  {
+    "id": "art_0217",
+    "category_id": "art",
+    "subcategory_id": "printmaking",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "في أي قرن انتشرت الطباعة بالقوالب الخشبية في أوروبا قبل اختراع الحرف المتحركة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السابع عشر"
+      },
+      {
+        "id": "b",
+        "text": "الثاني عشر"
+      },
+      {
+        "id": "c",
+        "text": "التاسع عشر"
+      },
+      {
+        "id": "d",
+        "text": "الخامس عشر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "انتشرت الطباعة بالقوالب الخشبية في أوروبا في القرن الخامس عشر، قبل طباعة غوتنبرغ بالحروف المتحركة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "printmaking"
+    ]
+  },
+  {
+    "id": "art_0218",
+    "category_id": "art",
+    "subcategory_id": "egypt-art",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "بأي مواد لوّن المصريون القدماء جدران مقابرهم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أكاسيد معدنية طبيعية"
+      },
+      {
+        "id": "b",
+        "text": "أصباغ كيميائية حديثة"
+      },
+      {
+        "id": "c",
+        "text": "أحبار مطبوعات"
+      },
+      {
+        "id": "d",
+        "text": "ألوان زيتية صناعية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "استخدم المصريون القدماء المغرة والأكاسيد المعدنية الطبيعية المخلوطة بمواد رابطة لتلوين جدران المقابر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "egypt-art"
+    ]
   }
 ]
