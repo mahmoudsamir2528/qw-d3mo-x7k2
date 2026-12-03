@@ -123541,5 +123541,1755 @@
     "tags": [
       "banking"
     ]
+  },
+  {
+    "id": "general_0182",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الوحدة التي نقيس بها طول المسافات الطويلة بين المدن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المليمتر"
+      },
+      {
+        "id": "b",
+        "text": "المتر"
+      },
+      {
+        "id": "c",
+        "text": "الكيلومتر"
+      },
+      {
+        "id": "d",
+        "text": "السنتيمتر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المسافات بين المدن تُقاس بالكيلومترات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0183",
+    "category_id": "general",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم مليلترًا في اللتر الواحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1000"
+      },
+      {
+        "id": "b",
+        "text": "100"
+      },
+      {
+        "id": "c",
+        "text": "10"
+      },
+      {
+        "id": "d",
+        "text": "500"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "اللتر يساوي ألف مليلتر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "general_0184",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الورقة الصغيرة التي تُلصق على الظرف لدفع أجرة البريد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الاستمارة"
+      },
+      {
+        "id": "b",
+        "text": "الطابع البريدي"
+      },
+      {
+        "id": "c",
+        "text": "الإيصال"
+      },
+      {
+        "id": "d",
+        "text": "الفاتورة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الطابع البريدي يثبت سداد أجرة إرسال الرسالة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0185",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الوحدة التي تُقاس بها درجة الحرارة في معظم دول العالم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدرجة المطلقة"
+      },
+      {
+        "id": "b",
+        "text": "الكلفن"
+      },
+      {
+        "id": "c",
+        "text": "الدرجة المئوية"
+      },
+      {
+        "id": "d",
+        "text": "الدرجة الفهرنهايتية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "معظم الدول تستخدم الدرجة المئوية في النشرات الجوية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0186",
+    "category_id": "general",
+    "subcategory_id": "calendar",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم دقيقة يحتاجها عقرب الساعة ليكمل دورة كاملة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "24"
+      },
+      {
+        "id": "b",
+        "text": "30"
+      },
+      {
+        "id": "c",
+        "text": "60"
+      },
+      {
+        "id": "d",
+        "text": "12"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "عقرب الدقائق يكمل دورة كاملة كل ساعة، أي 60 دقيقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "calendar"
+    ]
+  },
+  {
+    "id": "general_0187",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المبنى الذي تُحفظ فيه الكتب للقراءة والاستعارة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المتحف"
+      },
+      {
+        "id": "b",
+        "text": "المسرح"
+      },
+      {
+        "id": "c",
+        "text": "المعرض"
+      },
+      {
+        "id": "d",
+        "text": "المكتبة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المكتبة تحفظ الكتب وتتيح قراءتها واستعارتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0188",
+    "category_id": "general",
+    "subcategory_id": "tools",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الأقلام يحتوي على حبر سائل ويُستخدم في الكتابة اليومية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الريشة"
+      },
+      {
+        "id": "b",
+        "text": "الفحم"
+      },
+      {
+        "id": "c",
+        "text": "القلم الجاف"
+      },
+      {
+        "id": "d",
+        "text": "قلم الرصاص"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "القلم الجاف يكتب بحبر سائل يجف بسرعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tools"
+    ]
+  },
+  {
+    "id": "general_0189",
+    "category_id": "general",
+    "subcategory_id": "tools",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الأداة التي تُستخدم لقص الورق في المكتب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المقص"
+      },
+      {
+        "id": "b",
+        "text": "المسطرة"
+      },
+      {
+        "id": "c",
+        "text": "الدباسة"
+      },
+      {
+        "id": "d",
+        "text": "الممحاة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المقص يقص الورق بشفرتين متقاطعتين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tools"
+    ]
+  },
+  {
+    "id": "general_0190",
+    "category_id": "general",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم زاوية داخلية في الشكل الخماسي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "4"
+      },
+      {
+        "id": "b",
+        "text": "6"
+      },
+      {
+        "id": "c",
+        "text": "5"
+      },
+      {
+        "id": "d",
+        "text": "8"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الشكل الخماسي له خمس زوايا داخلية مجموعها 540 درجة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "general_0191",
+    "category_id": "general",
+    "subcategory_id": "numbers",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشكل الذي له أربعة أضلاع متساوية وزوايا قائمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المثلث"
+      },
+      {
+        "id": "b",
+        "text": "المعين"
+      },
+      {
+        "id": "c",
+        "text": "المربع"
+      },
+      {
+        "id": "d",
+        "text": "المستطيل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المربع أضلاعه الأربعة متساوية وزواياه قائمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "general_0192",
+    "category_id": "general",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الوجبة التي تُؤكل في الصباح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغداء"
+      },
+      {
+        "id": "b",
+        "text": "الفطور"
+      },
+      {
+        "id": "c",
+        "text": "العشاء"
+      },
+      {
+        "id": "d",
+        "text": "السحور"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الفطور أول وجبة في اليوم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "general_0193",
+    "category_id": "general",
+    "subcategory_id": "food",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي مشروب ساخن يُصنع من حبوب البن المحمصة والمطحونة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اليانسون"
+      },
+      {
+        "id": "b",
+        "text": "الشاي"
+      },
+      {
+        "id": "c",
+        "text": "القهوة"
+      },
+      {
+        "id": "d",
+        "text": "الكاكاو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "القهوة تُحضّر من حبوب البن المحمصة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "general_0194",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يُستخدم لتنظيف الأرضيات بالشفط؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المكنسة الكهربائية"
+      },
+      {
+        "id": "b",
+        "text": "السخان"
+      },
+      {
+        "id": "c",
+        "text": "الغسالة"
+      },
+      {
+        "id": "d",
+        "text": "المروحة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المكنسة الكهربائية تشفط الغبار والأوساخ.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0195",
+    "category_id": "general",
+    "subcategory_id": "tools",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي أداة نستخدمها لقياس وزن المكونات في المطبخ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسطرة"
+      },
+      {
+        "id": "b",
+        "text": "الميزان"
+      },
+      {
+        "id": "c",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "d",
+        "text": "الكوب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ميزان المطبخ يقيس وزن المكونات بالغرام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tools"
+    ]
+  },
+  {
+    "id": "general_0196",
+    "category_id": "general",
+    "subcategory_id": "nature",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الجزء من النبات الذي يحمل الأوراق والفروع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الزهرة"
+      },
+      {
+        "id": "b",
+        "text": "الجذر"
+      },
+      {
+        "id": "c",
+        "text": "الساق"
+      },
+      {
+        "id": "d",
+        "text": "الورقة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الساق تحمل الأوراق وتنقل الماء من الجذر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "nature"
+    ]
+  },
+  {
+    "id": "general_0197",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الغاز الذي تحتاجه النباتات والحيوانات للتنفس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثاني أكسيد الكربون"
+      },
+      {
+        "id": "b",
+        "text": "النيتروجين"
+      },
+      {
+        "id": "c",
+        "text": "الهيدروجين"
+      },
+      {
+        "id": "d",
+        "text": "الأكسجين"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكائنات الحية تأخذ الأكسجين لتحرير الطاقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0198",
+    "category_id": "general",
+    "subcategory_id": "body",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العضو الذي يفرز الصفراء للمساعدة في هضم الدهون؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البنكرياس"
+      },
+      {
+        "id": "b",
+        "text": "الكبد"
+      },
+      {
+        "id": "c",
+        "text": "الطحال"
+      },
+      {
+        "id": "d",
+        "text": "الكلية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الكبد يفرز الصفراء التي تساعد في هضم الدهون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "general_0199",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المكان الذي يتعلم فيه الأطفال القراءة والكتابة أول مرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعهد"
+      },
+      {
+        "id": "b",
+        "text": "الروضة"
+      },
+      {
+        "id": "c",
+        "text": "الجامعة"
+      },
+      {
+        "id": "d",
+        "text": "المدرسة الابتدائية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المدرسة الابتدائية تبدأ فيها مهارات القراءة والكتابة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0200",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الوثيقة التي تثبت هوية الشخص وبياناته الرسمية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوصفة"
+      },
+      {
+        "id": "b",
+        "text": "التذكرة"
+      },
+      {
+        "id": "c",
+        "text": "الفاتورة"
+      },
+      {
+        "id": "d",
+        "text": "بطاقة الهوية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "بطاقة الهوية تحمل الاسم وتاريخ الميلاد والرقم القومي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0201",
+    "category_id": "general",
+    "subcategory_id": "calendar",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اليوم الذي يلي الثلاثاء في الأسبوع؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأربعاء"
+      },
+      {
+        "id": "b",
+        "text": "الجمعة"
+      },
+      {
+        "id": "c",
+        "text": "الاثنين"
+      },
+      {
+        "id": "d",
+        "text": "الخميس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "ترتيب الأسبوع: الاثنين ثم الثلاثاء ثم الأربعاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "calendar"
+    ]
+  },
+  {
+    "id": "general_0202",
+    "category_id": "general",
+    "subcategory_id": "language",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الخط الذي يستخدمه المكفوفون للقراءة باللمس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خط الرقعة"
+      },
+      {
+        "id": "b",
+        "text": "الخط اللاتيني"
+      },
+      {
+        "id": "c",
+        "text": "الخط الكوفي"
+      },
+      {
+        "id": "d",
+        "text": "خط برايل"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "برايل نظام نقاط بارزة تُقرأ بأطراف الأصابع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "general_0203",
+    "category_id": "general",
+    "subcategory_id": "language",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي وسيلة يتواصل الصم عادة بأيديهم وحركات وجوههم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكتابة الصوتية"
+      },
+      {
+        "id": "b",
+        "text": "لغة الإشارة"
+      },
+      {
+        "id": "c",
+        "text": "النقش البارز"
+      },
+      {
+        "id": "d",
+        "text": "الرموز الرياضية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "لغة الإشارة تعتمد على حركات اليد والوجه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "general_0204",
+    "category_id": "general",
+    "subcategory_id": "numbers",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم نظام الترقيم الذي يستخدم الحروف اللاتينية I وV وX؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأرقام العربية"
+      },
+      {
+        "id": "b",
+        "text": "الأرقام الهندية"
+      },
+      {
+        "id": "c",
+        "text": "النظام الثنائي"
+      },
+      {
+        "id": "d",
+        "text": "الأرقام الرومانية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الرومان كتبوا الأعداد بحروف مثل I وV وX.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "numbers"
+    ]
+  },
+  {
+    "id": "general_0205",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي وحدة يقيس البحّارة سرعة سفنهم؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "القدم"
+      },
+      {
+        "id": "b",
+        "text": "العقدة"
+      },
+      {
+        "id": "c",
+        "text": "الميل البحري"
+      },
+      {
+        "id": "d",
+        "text": "الفارسخ"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "سرعة السفينة تُقاس بالعقدة، والعقدة ميل بحري في الساعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0206",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي أداة تُقاس نسبة بخار الماء في الجو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الترمومتر"
+      },
+      {
+        "id": "b",
+        "text": "البارومتر"
+      },
+      {
+        "id": "c",
+        "text": "الهيغرومتر"
+      },
+      {
+        "id": "d",
+        "text": "الأنيمومتر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الهيغرومتر يقيس نسبة بخار الماء في الهواء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0207",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "بأي مقياس تُصنَّف قوة الزلازل تقليديًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مقياس بوفورت"
+      },
+      {
+        "id": "b",
+        "text": "مقياس ديسيبل"
+      },
+      {
+        "id": "c",
+        "text": "مقياس سيلسيوس"
+      },
+      {
+        "id": "d",
+        "text": "مقياس ريختر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "مقياس ريختر يقدر قوة الزلزال من سعته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0208",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي قمة تبلغ 8849 مترًا وتُعد الأعلى على سطح الأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كي 2"
+      },
+      {
+        "id": "b",
+        "text": "كليمنجارو"
+      },
+      {
+        "id": "c",
+        "text": "مونت بلانك"
+      },
+      {
+        "id": "d",
+        "text": "إيفرست"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "قمة إيفرست في الهيمالايا هي الأعلى عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0209",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المحيط الذي يقع بين إفريقيا وأستراليا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المحيط الهندي"
+      },
+      {
+        "id": "b",
+        "text": "المحيط المتجمد الشمالي"
+      },
+      {
+        "id": "c",
+        "text": "المحيط الهادي"
+      },
+      {
+        "id": "d",
+        "text": "المحيط الأطلسي"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المحيط الهندي يقع بين إفريقيا وآسيا وأستراليا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0210",
+    "category_id": "general",
+    "subcategory_id": "capitals",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المدينة التي تُعد عاصمة اليابان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أوساكا"
+      },
+      {
+        "id": "b",
+        "text": "طوكيو"
+      },
+      {
+        "id": "c",
+        "text": "كيوتو"
+      },
+      {
+        "id": "d",
+        "text": "ناغويا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "طوكيو عاصمة اليابان وأكبر مدنها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "capitals"
+    ]
+  },
+  {
+    "id": "general_0211",
+    "category_id": "general",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أين يعيش أكبر عدد من المسلمين في دولة واحدة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مصر"
+      },
+      {
+        "id": "b",
+        "text": "تركيا"
+      },
+      {
+        "id": "c",
+        "text": "باكستان"
+      },
+      {
+        "id": "d",
+        "text": "إندونيسيا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "إندونيسيا تضم أكبر عدد من المسلمين في العالم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "general_0212",
+    "category_id": "general",
+    "subcategory_id": "language",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من الكتب يجمع الكلمات ويشرح معانيها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الديوان"
+      },
+      {
+        "id": "b",
+        "text": "المعجم"
+      },
+      {
+        "id": "c",
+        "text": "الرواية"
+      },
+      {
+        "id": "d",
+        "text": "الأطلس"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المعجم يرتب الكلمات ويشرح معانيها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "general_0213",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم العلم الذي يدرس النجوم والكواكب والفضاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "علم النفس"
+      },
+      {
+        "id": "b",
+        "text": "علم الفلك"
+      },
+      {
+        "id": "c",
+        "text": "علم الأحياء"
+      },
+      {
+        "id": "d",
+        "text": "علم الآثار"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "علم الفلك يدرس الأجرام السماوية والفضاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0214",
+    "category_id": "general",
+    "subcategory_id": "everyday",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الجهاز الذي يستقبل موجات البث الصوتي في المنازل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهاتف الأرضي"
+      },
+      {
+        "id": "b",
+        "text": "التلفاز"
+      },
+      {
+        "id": "c",
+        "text": "المكبر"
+      },
+      {
+        "id": "d",
+        "text": "المذياع"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المذياع يستقبل موجات الراديو ويحولها إلى صوت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "everyday"
+    ]
+  },
+  {
+    "id": "general_0215",
+    "category_id": "general",
+    "subcategory_id": "tech",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي وحدة لسعة الذاكرة الرقمية تعادل 1024 ميغابايت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكيلوبايت"
+      },
+      {
+        "id": "b",
+        "text": "الغيغابايت"
+      },
+      {
+        "id": "c",
+        "text": "التيرابايت"
+      },
+      {
+        "id": "d",
+        "text": "البايت"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الغيغابايت يساوي 1024 ميغابايت.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "general_0216",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "على ضفاف أي نهر تقع العاصمة العراقية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفرات"
+      },
+      {
+        "id": "b",
+        "text": "الأردن"
+      },
+      {
+        "id": "c",
+        "text": "دجلة"
+      },
+      {
+        "id": "d",
+        "text": "النيل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "بغداد تقع على ضفاف نهر دجلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0217",
+    "category_id": "general",
+    "subcategory_id": "geography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم المضيق الذي يقسم مدينة إسطنبول بين قارتين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مضيق هرمز"
+      },
+      {
+        "id": "b",
+        "text": "قناة السويس"
+      },
+      {
+        "id": "c",
+        "text": "مضيق جبل طارق"
+      },
+      {
+        "id": "d",
+        "text": "مضيق البوسفور"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "البوسفور يفصل الجزء الأوروبي من إسطنبول عن الآسيوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "geography"
+    ]
+  },
+  {
+    "id": "general_0218",
+    "category_id": "general",
+    "subcategory_id": "space",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول قمر صناعي أطلقته البشرية عام 1957؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أبولو 1"
+      },
+      {
+        "id": "b",
+        "text": "إكسبلورر 1"
+      },
+      {
+        "id": "c",
+        "text": "فوييجر 1"
+      },
+      {
+        "id": "d",
+        "text": "سبوتنيك 1"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سبوتنيك 1 أطلقته موسكو عام 1957 وبدأ عصر الفضاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "general_0219",
+    "category_id": "general",
+    "subcategory_id": "space",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول امرأة صعدت إلى الفضاء؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ماي جيمسون"
+      },
+      {
+        "id": "b",
+        "text": "فالنتينا تيريشكوفا"
+      },
+      {
+        "id": "c",
+        "text": "كريستا ماكوليف"
+      },
+      {
+        "id": "d",
+        "text": "سالي رايد"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "تيريشكوفا حلقت عام 1963 على متن فوستوك 6.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "space"
+    ]
+  },
+  {
+    "id": "general_0220",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الوحدة الأساسية لقياس شدة التيار الكهربائي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفولت"
+      },
+      {
+        "id": "b",
+        "text": "الواط"
+      },
+      {
+        "id": "c",
+        "text": "الأمبير"
+      },
+      {
+        "id": "d",
+        "text": "الأوم"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الأمبير وحدة شدة التيار، والفولت للجهد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0221",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم العالم الذي صاغ قوانين الحركة الثلاثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غاليليو غاليلي"
+      },
+      {
+        "id": "b",
+        "text": "ألبرت أينشتاين"
+      },
+      {
+        "id": "c",
+        "text": "كبلر"
+      },
+      {
+        "id": "d",
+        "text": "إسحاق نيوتن"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نيوتن صاغ قوانين الحركة في كتابه المبادئ عام 1687.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0222",
+    "category_id": "general",
+    "subcategory_id": "records",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أول امرأة حصلت على جائزة نوبل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أدا لوفلايس"
+      },
+      {
+        "id": "b",
+        "text": "دوروثي هودجكين"
+      },
+      {
+        "id": "c",
+        "text": "ماري كوري"
+      },
+      {
+        "id": "d",
+        "text": "روزاليند فرانكلين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "ماري كوري نالت نوبل في الفيزياء عام 1903 ثم في الكيمياء 1911.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "records"
+    ]
+  },
+  {
+    "id": "general_0223",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "بأي عام بدأت منظمة الصحة العالمية عملها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "1948"
+      },
+      {
+        "id": "b",
+        "text": "1960"
+      },
+      {
+        "id": "c",
+        "text": "1950"
+      },
+      {
+        "id": "d",
+        "text": "1945"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "تأسست منظمة الصحة العالمية عام 1948 ومقرها جنيف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0224",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الجدار الذي قسم مدينة برلين بين عامي 1961 و1989؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جدار برلين"
+      },
+      {
+        "id": "b",
+        "text": "سور الصين"
+      },
+      {
+        "id": "c",
+        "text": "الستار الحديدي"
+      },
+      {
+        "id": "d",
+        "text": "خط ماجينو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "جدار برلين بني عام 1961 وسقط عام 1989.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0225",
+    "category_id": "general",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم المعاهدة التي أنهت الحرب العالمية الأولى عام 1919؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "معاهدة أوترخت"
+      },
+      {
+        "id": "b",
+        "text": "معاهدة فرساي"
+      },
+      {
+        "id": "c",
+        "text": "اتفاقية جنيف"
+      },
+      {
+        "id": "d",
+        "text": "معاهدة فيينا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "معاهدة فرساي وُقعت في 1919 وأنهت الحرب مع ألمانيا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "general_0226",
+    "category_id": "general",
+    "subcategory_id": "language",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي أبجدية تُستخدم في روسيا وبلغاريا ومنغوليا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السيريلية"
+      },
+      {
+        "id": "b",
+        "text": "اللاتينية"
+      },
+      {
+        "id": "c",
+        "text": "اليونانية"
+      },
+      {
+        "id": "d",
+        "text": "الأرمنية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السيريلية طورت في بلغاريا وتُستخدم في روسيا وغيرها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "language"
+    ]
+  },
+  {
+    "id": "general_0227",
+    "category_id": "general",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم أطول عظمة في جسم الإنسان البالغ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عظم العضد"
+      },
+      {
+        "id": "b",
+        "text": "عظم الساق"
+      },
+      {
+        "id": "c",
+        "text": "الفقرة القطنية"
+      },
+      {
+        "id": "d",
+        "text": "عظم الفخذ"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "عظم الفخذ أطول وأقوى عظام الجسم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "general_0228",
+    "category_id": "general",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي عظمة دقيقة تنقل الاهتزاز داخل الأذن الوسطى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الركاب"
+      },
+      {
+        "id": "b",
+        "text": "العضد"
+      },
+      {
+        "id": "c",
+        "text": "المطرقة"
+      },
+      {
+        "id": "d",
+        "text": "السندان"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الركاب أصغر عظمة في الجسم وتنقل الاهتزاز في الأذن الوسطى.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "general_0229",
+    "category_id": "general",
+    "subcategory_id": "body",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "كم عدد الأسنان اللبنية عند الطفل قبل سقوطها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "28"
+      },
+      {
+        "id": "b",
+        "text": "16"
+      },
+      {
+        "id": "c",
+        "text": "32"
+      },
+      {
+        "id": "d",
+        "text": "20"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الأسنان اللبنية عشرون سنًا، ثم يحل محلها 32 سنًا دائمًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "body"
+    ]
+  },
+  {
+    "id": "general_0230",
+    "category_id": "general",
+    "subcategory_id": "science",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النيتروجين"
+      },
+      {
+        "id": "b",
+        "text": "الأكسجين"
+      },
+      {
+        "id": "c",
+        "text": "الأرغون"
+      },
+      {
+        "id": "d",
+        "text": "ثاني أكسيد الكربون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "النيتروجين يشكل نحو 78 بالمئة من الغلاف الجوي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "general_0231",
+    "category_id": "general",
+    "subcategory_id": "records",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي مدينة استضافت أول دورة ألعاب أولمبية حديثة عام 1896؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "باريس"
+      },
+      {
+        "id": "b",
+        "text": "أثينا"
+      },
+      {
+        "id": "c",
+        "text": "روما"
+      },
+      {
+        "id": "d",
+        "text": "لندن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "أول أولمبياد حديث أقيم في أثينا عام 1896.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "records"
+    ]
   }
 ]

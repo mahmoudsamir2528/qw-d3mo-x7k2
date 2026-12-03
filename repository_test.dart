@@ -8,7 +8,8 @@ void main() {
 
   test('bundled Arabic questions load through the real asset path', () async {
     final repo = await QuestionRepository.loadFromAssets();
-    expect(repo.total, 3600);
+    expect(repo.total, 3650);
+    expect(repo.countFor('general'), 230);
     expect(repo.countFor('business'), 228);
     expect(repo.countFor('literature'), 225);
     expect(repo.countFor('history'), 225);

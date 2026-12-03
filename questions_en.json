@@ -43198,5 +43198,605 @@
       "d": "Euroclear"
     },
     "explanation": "SWIFT is a bank messaging network based in Brussels."
+  },
+  {
+    "id": "general_0182",
+    "language": "en",
+    "question": "Which unit measures long distances between cities?",
+    "options": {
+      "a": "Millimetre",
+      "b": "Metre",
+      "c": "Kilometre",
+      "d": "Centimetre"
+    },
+    "explanation": "Distances between cities are measured in kilometres."
+  },
+  {
+    "id": "general_0183",
+    "language": "en",
+    "question": "How many millilitres are in one litre?",
+    "options": {
+      "a": "1000",
+      "b": "100",
+      "c": "10",
+      "d": "500"
+    },
+    "explanation": "One litre is a thousand millilitres."
+  },
+  {
+    "id": "general_0184",
+    "language": "en",
+    "question": "What is the small stamp stuck on an envelope to pay for postage?",
+    "options": {
+      "a": "Form",
+      "b": "Postage stamp",
+      "c": "Receipt",
+      "d": "Invoice"
+    },
+    "explanation": "A postage stamp proves postage was paid."
+  },
+  {
+    "id": "general_0185",
+    "language": "en",
+    "question": "Which unit measures temperature in most countries?",
+    "options": {
+      "a": "Absolute degree",
+      "b": "Kelvin",
+      "c": "Celsius",
+      "d": "Fahrenheit"
+    },
+    "explanation": "Most countries report temperature in Celsius."
+  },
+  {
+    "id": "general_0186",
+    "language": "en",
+    "question": "How many minutes does the minute hand need for one full turn?",
+    "options": {
+      "a": "24",
+      "b": "30",
+      "c": "60",
+      "d": "12"
+    },
+    "explanation": "The minute hand completes a full turn every 60 minutes."
+  },
+  {
+    "id": "general_0187",
+    "language": "en",
+    "question": "What is the building where books are kept for reading and borrowing?",
+    "options": {
+      "a": "Museum",
+      "b": "Theatre",
+      "c": "Gallery",
+      "d": "Library"
+    },
+    "explanation": "A library keeps books for reading and lending."
+  },
+  {
+    "id": "general_0188",
+    "language": "en",
+    "question": "Which pen holds liquid ink and is used for everyday writing?",
+    "options": {
+      "a": "Quill",
+      "b": "Charcoal",
+      "c": "Ballpoint pen",
+      "d": "Pencil"
+    },
+    "explanation": "A ballpoint pen writes with quick-drying liquid ink."
+  },
+  {
+    "id": "general_0189",
+    "language": "en",
+    "question": "What tool is used to cut paper in an office?",
+    "options": {
+      "a": "Scissors",
+      "b": "Ruler",
+      "c": "Stapler",
+      "d": "Eraser"
+    },
+    "explanation": "Scissors cut paper with two crossing blades."
+  },
+  {
+    "id": "general_0190",
+    "language": "en",
+    "question": "How many interior angles does a pentagon have?",
+    "options": {
+      "a": "4",
+      "b": "6",
+      "c": "5",
+      "d": "8"
+    },
+    "explanation": "A pentagon has five interior angles totalling 540 degrees."
+  },
+  {
+    "id": "general_0191",
+    "language": "en",
+    "question": "What shape has four equal sides and right angles?",
+    "options": {
+      "a": "Triangle",
+      "b": "Rhombus",
+      "c": "Square",
+      "d": "Rectangle"
+    },
+    "explanation": "A square has four equal sides and right angles."
+  },
+  {
+    "id": "general_0192",
+    "language": "en",
+    "question": "What is the meal eaten in the morning called?",
+    "options": {
+      "a": "Lunch",
+      "b": "Breakfast",
+      "c": "Dinner",
+      "d": "Suhoor"
+    },
+    "explanation": "Breakfast is the first meal of the day."
+  },
+  {
+    "id": "general_0193",
+    "language": "en",
+    "question": "Which hot drink is made from roasted ground coffee beans?",
+    "options": {
+      "a": "Anise",
+      "b": "Tea",
+      "c": "Coffee",
+      "d": "Cocoa"
+    },
+    "explanation": "Coffee is brewed from roasted coffee beans."
+  },
+  {
+    "id": "general_0194",
+    "language": "en",
+    "question": "Which appliance cleans floors by suction?",
+    "options": {
+      "a": "Vacuum cleaner",
+      "b": "Water heater",
+      "c": "Washing machine",
+      "d": "Fan"
+    },
+    "explanation": "A vacuum cleaner removes dust by suction."
+  },
+  {
+    "id": "general_0195",
+    "language": "en",
+    "question": "Which tool measures the weight of kitchen ingredients?",
+    "options": {
+      "a": "Ruler",
+      "b": "Scale",
+      "c": "Thermometer",
+      "d": "Cup"
+    },
+    "explanation": "A kitchen scale weighs ingredients in grams."
+  },
+  {
+    "id": "general_0196",
+    "language": "en",
+    "question": "Which part of a plant carries the leaves and branches?",
+    "options": {
+      "a": "Flower",
+      "b": "Root",
+      "c": "Stem",
+      "d": "Leaf"
+    },
+    "explanation": "The stem supports leaves and carries water."
+  },
+  {
+    "id": "general_0197",
+    "language": "en",
+    "question": "Which gas do plants and animals need to breathe?",
+    "options": {
+      "a": "Carbon dioxide",
+      "b": "Nitrogen",
+      "c": "Hydrogen",
+      "d": "Oxygen"
+    },
+    "explanation": "Living things take in oxygen to release energy."
+  },
+  {
+    "id": "general_0198",
+    "language": "en",
+    "question": "Which organ produces bile to help digest fats?",
+    "options": {
+      "a": "Pancreas",
+      "b": "Liver",
+      "c": "Spleen",
+      "d": "Kidney"
+    },
+    "explanation": "The liver produces bile, which helps digest fats."
+  },
+  {
+    "id": "general_0199",
+    "language": "en",
+    "question": "Where do children first learn to read and write?",
+    "options": {
+      "a": "Institute",
+      "b": "Nursery",
+      "c": "University",
+      "d": "Primary school"
+    },
+    "explanation": "Primary school is where reading and writing start."
+  },
+  {
+    "id": "general_0200",
+    "language": "en",
+    "question": "What document proves a person's identity and official details?",
+    "options": {
+      "a": "Prescription",
+      "b": "Ticket",
+      "c": "Invoice",
+      "d": "Identity card"
+    },
+    "explanation": "An identity card carries a person's official details."
+  },
+  {
+    "id": "general_0201",
+    "language": "en",
+    "question": "Which day of the week comes right after Tuesday?",
+    "options": {
+      "a": "Wednesday",
+      "b": "Friday",
+      "c": "Monday",
+      "d": "Thursday"
+    },
+    "explanation": "The week runs Monday, Tuesday, Wednesday."
+  },
+  {
+    "id": "general_0202",
+    "language": "en",
+    "question": "Which script do blind readers read by touch?",
+    "options": {
+      "a": "Ruqah",
+      "b": "Latin",
+      "c": "Kufic",
+      "d": "Braille"
+    },
+    "explanation": "Braille uses raised dots read by fingertip."
+  },
+  {
+    "id": "general_0203",
+    "language": "en",
+    "question": "How do deaf people usually communicate with hands and facial expression?",
+    "options": {
+      "a": "Phonetic writing",
+      "b": "Sign language",
+      "c": "Carving",
+      "d": "Mathematical symbols"
+    },
+    "explanation": "Sign language uses hand and face movements."
+  },
+  {
+    "id": "general_0204",
+    "language": "en",
+    "question": "Which numbering system uses the Latin letters I, V and X?",
+    "options": {
+      "a": "Arabic numerals",
+      "b": "Hindi numerals",
+      "c": "Binary",
+      "d": "Roman numerals"
+    },
+    "explanation": "Roman numerals are written with letters such as I, V and X."
+  },
+  {
+    "id": "general_0205",
+    "language": "en",
+    "question": "Which unit measures the speed of ships at sea?",
+    "options": {
+      "a": "Foot",
+      "b": "Knot",
+      "c": "Nautical mile",
+      "d": "League"
+    },
+    "explanation": "A knot is one nautical mile per hour."
+  },
+  {
+    "id": "general_0206",
+    "language": "en",
+    "question": "Which instrument measures humidity in the air?",
+    "options": {
+      "a": "Thermometer",
+      "b": "Barometer",
+      "c": "Hygrometer",
+      "d": "Anemometer"
+    },
+    "explanation": "A hygrometer measures water vapour in the air."
+  },
+  {
+    "id": "general_0207",
+    "language": "en",
+    "question": "By which scale is earthquake strength traditionally rated?",
+    "options": {
+      "a": "Beaufort scale",
+      "b": "Decibel scale",
+      "c": "Celsius scale",
+      "d": "Richter scale"
+    },
+    "explanation": "The Richter scale rates earthquake magnitude."
+  },
+  {
+    "id": "general_0208",
+    "language": "en",
+    "question": "Which peak at 8849 metres is the highest on Earth?",
+    "options": {
+      "a": "K2",
+      "b": "Kilimanjaro",
+      "c": "Mont Blanc",
+      "d": "Everest"
+    },
+    "explanation": "Everest in the Himalayas is the world's highest peak."
+  },
+  {
+    "id": "general_0209",
+    "language": "en",
+    "question": "Which ocean lies between Africa and Australia?",
+    "options": {
+      "a": "Indian Ocean",
+      "b": "Arctic Ocean",
+      "c": "Pacific Ocean",
+      "d": "Atlantic Ocean"
+    },
+    "explanation": "The Indian Ocean lies between Africa and Australia."
+  },
+  {
+    "id": "general_0210",
+    "language": "en",
+    "question": "Which city is the capital of Japan?",
+    "options": {
+      "a": "Osaka",
+      "b": "Tokyo",
+      "c": "Kyoto",
+      "d": "Nagoya"
+    },
+    "explanation": "Tokyo is Japan's capital and largest city."
+  },
+  {
+    "id": "general_0211",
+    "language": "en",
+    "question": "Which country has the largest Muslim population?",
+    "options": {
+      "a": "Egypt",
+      "b": "Turkey",
+      "c": "Pakistan",
+      "d": "Indonesia"
+    },
+    "explanation": "Indonesia has the world's largest Muslim population."
+  },
+  {
+    "id": "general_0212",
+    "language": "en",
+    "question": "Which kind of book lists words and explains their meanings?",
+    "options": {
+      "a": "Poetry collection",
+      "b": "Dictionary",
+      "c": "Novel",
+      "d": "Atlas"
+    },
+    "explanation": "A dictionary lists words with their meanings."
+  },
+  {
+    "id": "general_0213",
+    "language": "en",
+    "question": "Which science studies stars, planets and space?",
+    "options": {
+      "a": "Psychology",
+      "b": "Astronomy",
+      "c": "Biology",
+      "d": "Archaeology"
+    },
+    "explanation": "Astronomy studies celestial bodies and space."
+  },
+  {
+    "id": "general_0214",
+    "language": "en",
+    "question": "Which device receives broadcast radio waves as sound at home?",
+    "options": {
+      "a": "Landline phone",
+      "b": "Television",
+      "c": "Loudspeaker",
+      "d": "Radio"
+    },
+    "explanation": "A radio turns broadcast waves into sound."
+  },
+  {
+    "id": "general_0215",
+    "language": "en",
+    "question": "Which digital storage unit equals 1024 megabytes?",
+    "options": {
+      "a": "Kilobyte",
+      "b": "Gigabyte",
+      "c": "Terabyte",
+      "d": "Byte"
+    },
+    "explanation": "One gigabyte is 1024 megabytes."
+  },
+  {
+    "id": "general_0216",
+    "language": "en",
+    "question": "Which river runs through the city of Baghdad?",
+    "options": {
+      "a": "Euphrates",
+      "b": "Jordan",
+      "c": "Tigris",
+      "d": "Nile"
+    },
+    "explanation": "Baghdad sits on the Tigris."
+  },
+  {
+    "id": "general_0217",
+    "language": "en",
+    "question": "Which strait divides Istanbul between two continents?",
+    "options": {
+      "a": "Strait of Hormuz",
+      "b": "Suez Canal",
+      "c": "Strait of Gibraltar",
+      "d": "Bosphorus"
+    },
+    "explanation": "The Bosphorus separates the European and Asian sides of Istanbul."
+  },
+  {
+    "id": "general_0218",
+    "language": "en",
+    "question": "What was the first artificial satellite, launched in 1957?",
+    "options": {
+      "a": "Apollo 1",
+      "b": "Explorer 1",
+      "c": "Voyager 1",
+      "d": "Sputnik 1"
+    },
+    "explanation": "Sputnik 1 was launched in 1957 and began the space age."
+  },
+  {
+    "id": "general_0219",
+    "language": "en",
+    "question": "Who was the first woman in space?",
+    "options": {
+      "a": "Mae Jemison",
+      "b": "Valentina Tereshkova",
+      "c": "Christa McAuliffe",
+      "d": "Sally Ride"
+    },
+    "explanation": "Tereshkova flew in 1963 aboard Vostok 6."
+  },
+  {
+    "id": "general_0220",
+    "language": "en",
+    "question": "What is the base unit of electric current?",
+    "options": {
+      "a": "Volt",
+      "b": "Watt",
+      "c": "Ampere",
+      "d": "Ohm"
+    },
+    "explanation": "The ampere measures current; the volt measures potential."
+  },
+  {
+    "id": "general_0221",
+    "language": "en",
+    "question": "Who formulated the three laws of motion?",
+    "options": {
+      "a": "Galileo Galilei",
+      "b": "Albert Einstein",
+      "c": "Kepler",
+      "d": "Isaac Newton"
+    },
+    "explanation": "Newton set out the laws of motion in 1687."
+  },
+  {
+    "id": "general_0222",
+    "language": "en",
+    "question": "Who was the first woman to win a Nobel Prize?",
+    "options": {
+      "a": "Ada Lovelace",
+      "b": "Dorothy Hodgkin",
+      "c": "Marie Curie",
+      "d": "Rosalind Franklin"
+    },
+    "explanation": "Marie Curie won the physics prize in 1903 and chemistry in 1911."
+  },
+  {
+    "id": "general_0223",
+    "language": "en",
+    "question": "In which year was the World Health Organization founded?",
+    "options": {
+      "a": "1948",
+      "b": "1960",
+      "c": "1950",
+      "d": "1945"
+    },
+    "explanation": "The WHO was founded in 1948 and is based in Geneva."
+  },
+  {
+    "id": "general_0224",
+    "language": "en",
+    "question": "What wall divided Berlin between 1961 and 1989?",
+    "options": {
+      "a": "Berlin Wall",
+      "b": "Great Wall of China",
+      "c": "Iron Curtain",
+      "d": "Maginot Line"
+    },
+    "explanation": "The Berlin Wall stood from 1961 until 1989."
+  },
+  {
+    "id": "general_0225",
+    "language": "en",
+    "question": "Which treaty ended the First World War in 1919?",
+    "options": {
+      "a": "Treaty of Utrecht",
+      "b": "Treaty of Versailles",
+      "c": "Geneva Convention",
+      "d": "Treaty of Vienna"
+    },
+    "explanation": "The Treaty of Versailles ended the war with Germany in 1919."
+  },
+  {
+    "id": "general_0226",
+    "language": "en",
+    "question": "Which alphabet is used in Russia, Bulgaria and Mongolia?",
+    "options": {
+      "a": "Cyrillic",
+      "b": "Latin",
+      "c": "Greek",
+      "d": "Armenian"
+    },
+    "explanation": "Cyrillic developed in Bulgaria and is used across Russia."
+  },
+  {
+    "id": "general_0227",
+    "language": "en",
+    "question": "What is the longest bone in the adult human body?",
+    "options": {
+      "a": "Humerus",
+      "b": "Tibia",
+      "c": "Lumbar vertebra",
+      "d": "Femur"
+    },
+    "explanation": "The femur is the longest and strongest bone."
+  },
+  {
+    "id": "general_0228",
+    "language": "en",
+    "question": "What is the smallest bone in the human body, found in the ear?",
+    "options": {
+      "a": "Stapes",
+      "b": "Humerus",
+      "c": "Malleus",
+      "d": "Incus"
+    },
+    "explanation": "The stapes is the smallest bone, in the middle ear."
+  },
+  {
+    "id": "general_0229",
+    "language": "en",
+    "question": "How many milk teeth does a child have before they fall out?",
+    "options": {
+      "a": "28",
+      "b": "16",
+      "c": "32",
+      "d": "20"
+    },
+    "explanation": "A child has 20 milk teeth, later replaced by 32 permanent teeth."
+  },
+  {
+    "id": "general_0230",
+    "language": "en",
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "options": {
+      "a": "Nitrogen",
+      "b": "Oxygen",
+      "c": "Argon",
+      "d": "Carbon dioxide"
+    },
+    "explanation": "Nitrogen makes up about 78 per cent of the atmosphere."
+  },
+  {
+    "id": "general_0231",
+    "language": "en",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "options": {
+      "a": "Paris",
+      "b": "Athens",
+      "c": "Rome",
+      "d": "London"
+    },
+    "explanation": "The first modern Olympics were held in Athens in 1896."
   }
 ]
