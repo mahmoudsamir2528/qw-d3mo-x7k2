@@ -69291,5 +69291,1755 @@
   "tags": [
    "crafts"
   ]
+ },
+ {
+  "id": "nature_0119",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما الحيوان الذي يُسمى «سفينة الصحراء» لقدرته على تحمل العطش أيامًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحمار الوحشي"
+   },
+   {
+    "id": "b",
+    "text": "الحصان العربي"
+   },
+   {
+    "id": "c",
+    "text": "الجمل"
+   },
+   {
+    "id": "d",
+    "text": "الأيل"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يُلقَّب الجمل بسفينة الصحراء لقدرته على قطع مسافات طويلة دون ماء.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0120",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "كيف يُسمى مولود القطة الصغير؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الجرو"
+   },
+   {
+    "id": "b",
+    "text": "المهر"
+   },
+   {
+    "id": "c",
+    "text": "الشبل"
+   },
+   {
+    "id": "d",
+    "text": "الهريرة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "يُسمى صغير القطة هريرة (وتُقال أيضًا القُطيطة).",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0121",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما عدد الأجنحة المغطاة بالحراشف الملونة التي تملكها الفراشة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "اثنان"
+   },
+   {
+    "id": "b",
+    "text": "ثمانية"
+   },
+   {
+    "id": "c",
+    "text": "ستة"
+   },
+   {
+    "id": "d",
+    "text": "أربعة"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "للفراشة أربعة أجنحة مغطاة بحراشف ملونة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0122",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حيوان يُعرف نداؤه الشهير باسم «الصهيل»؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الذئب"
+   },
+   {
+    "id": "b",
+    "text": "الأسد"
+   },
+   {
+    "id": "c",
+    "text": "الحصان"
+   },
+   {
+    "id": "d",
+    "text": "الفيل"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "صوت الحصان يُسمى الصهيل، أما صوت الأسد فهو الزئير.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0123",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي طائر يُضرب المثل بتغريده العذب الجميل ويُلقَّب بالعندليب؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البومة"
+   },
+   {
+    "id": "b",
+    "text": "الصقر"
+   },
+   {
+    "id": "c",
+    "text": "الغراب"
+   },
+   {
+    "id": "d",
+    "text": "البلبل"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "البلبل (العندليب) مشهور في الأدب العربي بعذوبة تغريده.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0124",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم صغير البقرة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغزالة"
+   },
+   {
+    "id": "b",
+    "text": "الناقة"
+   },
+   {
+    "id": "c",
+    "text": "البقرة"
+   },
+   {
+    "id": "d",
+    "text": "الماعز"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "صغير البقرة يُسمى العجل.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0125",
+  "category_id": "nature",
+  "subcategory_id": "insects",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حشرة طائرة صفراء وسوداء تستطيع لسعك مرات عديدة دون أن تموت؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "اليعسوب"
+   },
+   {
+    "id": "b",
+    "text": "الفراشة"
+   },
+   {
+    "id": "c",
+    "text": "النحلة"
+   },
+   {
+    "id": "d",
+    "text": "الدبور"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "الدبور يستطيع اللسع مرات عديدة لأن إبرته ملساء لا تعلق في الجلد.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "insects"
+  ]
+ },
+ {
+  "id": "nature_0126",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي كائن بحري يُنتج اللؤلؤ داخل صدفته؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "قنديل البحر"
+   },
+   {
+    "id": "b",
+    "text": "سرطان البحر"
+   },
+   {
+    "id": "c",
+    "text": "المحار"
+   },
+   {
+    "id": "d",
+    "text": "نجم البحر"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يتكون اللؤلؤ داخل محار البحر نتيجة تراكم مادة الصدف حول جسم غريب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0127",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي طائر يشتهر بفتح ذيله الملون على شكل مروحة زاهية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الدجاجة"
+   },
+   {
+    "id": "b",
+    "text": "الديك الرومي"
+   },
+   {
+    "id": "c",
+    "text": "الطاووس"
+   },
+   {
+    "id": "d",
+    "text": "الحمامة"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "ذكر الطاووس يفرد ذيله الملون لجذب الأنثى في موسم التزاوج.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0128",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي قارض صحراوي يقفز على قائمتيه الخلفيتين ويُعرف بأذنيه الطويلتين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفأر"
+   },
+   {
+    "id": "b",
+    "text": "السلحفاة"
+   },
+   {
+    "id": "c",
+    "text": "القنفذ"
+   },
+   {
+    "id": "d",
+    "text": "اليربوع"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "اليربوع قارض صحراوي يقفز بقوائمه الخلفية القوية كالكنغر الصغير.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0129",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم صوت الأسد الشهير؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "النباح"
+   },
+   {
+    "id": "b",
+    "text": "العواء"
+   },
+   {
+    "id": "c",
+    "text": "الخرخرة"
+   },
+   {
+    "id": "d",
+    "text": "الزئير"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "صوت الأسد يُسمى الزئير ويُسمع من مسافة كيلومترات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0130",
+  "category_id": "nature",
+  "subcategory_id": "fish",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي سمكة كبيرة مفترسة تشتهر بأسنانها الحادة المتجددة باستمرار؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "السلمون"
+   },
+   {
+    "id": "b",
+    "text": "القرش"
+   },
+   {
+    "id": "c",
+    "text": "البلطي"
+   },
+   {
+    "id": "d",
+    "text": "التونة"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تسقط أسنان القرش وتنمو بدائلها طوال حياته باستمرار.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "id": "nature_0131",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حيوان يغطي جسمه الأشواك ويتكوَّر كرةً عند شعوره بالخطر؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الخلد"
+   },
+   {
+    "id": "b",
+    "text": "السنجاب"
+   },
+   {
+    "id": "c",
+    "text": "القنفذ"
+   },
+   {
+    "id": "d",
+    "text": "الأرنب"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يتكوَّر القنفذ ليصبح كرة من الأشواك تحميه من المفترسين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0132",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حيوان يملك أنيابًا طويلة من العاج ويعيش على جليد القطب الشمالي؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الدب القطبي"
+   },
+   {
+    "id": "b",
+    "text": "الفقمة"
+   },
+   {
+    "id": "c",
+    "text": "ثعلب القطب"
+   },
+   {
+    "id": "d",
+    "text": "الفظ"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "الفظ (الفيل البحري) حيوان قطبي ضخم يملك نابين طويلين من العاج.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0133",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي طائر صغير يبني أعشاشه من الطين على جدران البيوت ويهاجر في الشتاء؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغراب"
+   },
+   {
+    "id": "b",
+    "text": "الهدهد"
+   },
+   {
+    "id": "c",
+    "text": "السنونو"
+   },
+   {
+    "id": "d",
+    "text": "العصفور الدوري"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "السنونو يبني عشه من الطين تحت الأسقف ويهاجر آلاف الكيلومترات شتاءً.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0134",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "ما اسم صغير الذئب؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الجرو"
+   },
+   {
+    "id": "b",
+    "text": "الهريرة"
+   },
+   {
+    "id": "c",
+    "text": "الخروف"
+   },
+   {
+    "id": "d",
+    "text": "الديسم"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "صغير الذئب يُسمى الجرو مثل صغير الكلب.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0135",
+  "category_id": "nature",
+  "subcategory_id": "reptiles",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي زاحف ضخم يعيش في الأنهار ويُعرف بجلده المتصلب وفكيه القويين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الوزغ"
+   },
+   {
+    "id": "b",
+    "text": "الثعبان"
+   },
+   {
+    "id": "c",
+    "text": "التمساح"
+   },
+   {
+    "id": "d",
+    "text": "السلحفاة"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "التمساح من أقدم الزواحف الحية ويعيش في الأنهار والمستنقعات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "reptiles"
+  ]
+ },
+ {
+  "id": "nature_0136",
+  "category_id": "nature",
+  "subcategory_id": "insects",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حشرة ليلية تنجذب إلى أضواء المصابيح وتشبه الفراشة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الخنفساء"
+   },
+   {
+    "id": "b",
+    "text": "النملة"
+   },
+   {
+    "id": "c",
+    "text": "العثة"
+   },
+   {
+    "id": "d",
+    "text": "الصرصور"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "العثة حشرة ليلية قريبة من الفراشات تنجذب إلى مصادر الضوء.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "insects"
+  ]
+ },
+ {
+  "id": "nature_0137",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي حيوان أفريقي ضخم يحمل قرنًا واحدًا أو قرنين على أنفه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "فرس النهر"
+   },
+   {
+    "id": "b",
+    "text": "الفيل"
+   },
+   {
+    "id": "c",
+    "text": "وحيد القرن"
+   },
+   {
+    "id": "d",
+    "text": "الجاموس"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يُعرف وحيد القرن بقرنه الأنفي المميز المصنوع من الكيراتين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0138",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "easy",
+  "language": "ar",
+  "question": "أي طائر ينقر جذوع الأشجار بمنقاره بحثًا عن الحشرات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "النسر"
+   },
+   {
+    "id": "b",
+    "text": "الطائر الطنان"
+   },
+   {
+    "id": "c",
+    "text": "الببغاء"
+   },
+   {
+    "id": "d",
+    "text": "نقار الخشب"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "نقار الخشب ينقر الجذوع بسرعة مذهلة ويملك جمجمة تمتص الصدمات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0139",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حيوان أليف يخزن الطعام في جيوب داخل خديه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القط"
+   },
+   {
+    "id": "b",
+    "text": "الهامستر"
+   },
+   {
+    "id": "c",
+    "text": "الكلب"
+   },
+   {
+    "id": "d",
+    "text": "الأرنب"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "يملك الهامستر جيوبًا خدية يخزن فيها الطعام لينقله إلى جحره.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0140",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حيوان يملك بصمات أصابع تشبه بصمات البشر لدرجة يصعب تمييزها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الراكون"
+   },
+   {
+    "id": "b",
+    "text": "الباندا"
+   },
+   {
+    "id": "c",
+    "text": "القرد الشمبانزي"
+   },
+   {
+    "id": "d",
+    "text": "الكوالا"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "بصمات الكوالا قريبة جدًا من بصمات الإنسان حتى تحت المجهر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0141",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي طائر يشتهر بقدرته على محاكاة كلمات البشر وترديدها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغراب النوحي"
+   },
+   {
+    "id": "b",
+    "text": "البلبل"
+   },
+   {
+    "id": "c",
+    "text": "الببغاء"
+   },
+   {
+    "id": "d",
+    "text": "العقعق"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تستطيع الببغاوات تقليد أصوات البشر بواسطة عضو صوتي خاص يُسمى الرُّتاج.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0142",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حيوان بحري يطلق سحابة حبر داكنة للهروب من أعدائه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفقمة"
+   },
+   {
+    "id": "b",
+    "text": "قرش الحوت"
+   },
+   {
+    "id": "c",
+    "text": "الحبار"
+   },
+   {
+    "id": "d",
+    "text": "الحوت"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يطلق الحبار والأخطبوط سحابة حبر تعمي المفترس لحظة هروبه.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0143",
+  "category_id": "nature",
+  "subcategory_id": "plants",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي شجرة تُستخرج من عصارتها شراب سكري شهير وتظهر ورقتها على علم كندا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البلوط"
+   },
+   {
+    "id": "b",
+    "text": "القيقب"
+   },
+   {
+    "id": "c",
+    "text": "الزان"
+   },
+   {
+    "id": "d",
+    "text": "الصنوبر"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "شراب القيقب يُستخرج من عصارة شجرة القيقب السكري في كندا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "plants"
+  ]
+ },
+ {
+  "id": "nature_0144",
+  "category_id": "nature",
+  "subcategory_id": "plants",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي نبات تُصنع من أليافه السيقان الملابس القطنية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القنب"
+   },
+   {
+    "id": "b",
+    "text": "نبات القطن"
+   },
+   {
+    "id": "c",
+    "text": "الكتان"
+   },
+   {
+    "id": "d",
+    "text": "الجوت"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تُغزل ألياف نبات القطن الناعمة لتصنيع معظم الملابس القطنية في العالم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "plants"
+  ]
+ },
+ {
+  "id": "nature_0145",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حيوان إفريقي يشارك بملايينه في «الهجرة الكبرى» عبر نهر مارا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحمار الوحشي البري"
+   },
+   {
+    "id": "b",
+    "text": "الجاموس"
+   },
+   {
+    "id": "c",
+    "text": "النو"
+   },
+   {
+    "id": "d",
+    "text": "الغزال"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يهاجر أكثر من مليون رأس من النو سنويًا بين السيرينغيتي والماساي مارا بحثًا عن الكلأ.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0146",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي طائر بحري ضخم يقطع ملايين الكيلومترات فوق المحيط ولا يهبط على اليابسة إلا للتكاثر؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البجعة البحرية"
+   },
+   {
+    "id": "b",
+    "text": "النوء الجوي"
+   },
+   {
+    "id": "c",
+    "text": "القطرس"
+   },
+   {
+    "id": "d",
+    "text": "الغاق"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يقضي القطرس سنوات من حياته محلقًا فوق المحيطات الجنوبية دون أن تلمس قدماه اليابسة تقريبًا.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0147",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي قارض يبني سدودًا على الأنهار بأسنانه القوية وجذوع الأشجار؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القندس"
+   },
+   {
+    "id": "b",
+    "text": "المرموط"
+   },
+   {
+    "id": "c",
+    "text": "الدغل"
+   },
+   {
+    "id": "d",
+    "text": "الهامستر البري"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يبني القندس سدودًا وبيوتًا مائية تُغيّر شكل مجاري الأنهار بالكامل.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0148",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي حيوان ينام بنصف دماغه فقط بينما يبقى النصف الآخر مستيقظًا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفقمة الراهبة"
+   },
+   {
+    "id": "b",
+    "text": "الدولفين"
+   },
+   {
+    "id": "c",
+    "text": "أسد البحر"
+   },
+   {
+    "id": "d",
+    "text": "ثعلب الماء"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "ينام الدولفين بنصف دماغي واحد ليظل قادرًا على الصعود للتنفس ومراقبة الخطر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0149",
+  "category_id": "nature",
+  "subcategory_id": "plants",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي نبات استخدمه المصريون القدماء لصنع أول أوراق للكتابة في التاريخ؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحلفا"
+   },
+   {
+    "id": "b",
+    "text": "النخيل"
+   },
+   {
+    "id": "c",
+    "text": "الأثل"
+   },
+   {
+    "id": "d",
+    "text": "البردي"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "صنع المصريون من سيقان نبات البردي ورقًا للكتابة قبل آلاف السنين.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "plants"
+  ]
+ },
+ {
+  "id": "nature_0150",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي ثعلب صحراوي صغير يشتهر بأذنيه الكبيرتين ويعيش في الصحراء الكبرى؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الفنك"
+   },
+   {
+    "id": "b",
+    "text": "الثعلب الأحمر"
+   },
+   {
+    "id": "c",
+    "text": "الذئب الرمادي"
+   },
+   {
+    "id": "d",
+    "text": "ابن آوى"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "الفنك أصغر الثعالب في العالم وأذناه الكبيرتان تساعدانه على خفض حرارة جسمه.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0151",
+  "category_id": "nature",
+  "subcategory_id": "reptiles",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي ثعبان يُعد أطول ثعابين العالم على الإطلاق؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الأصلة الشبكية"
+   },
+   {
+    "id": "b",
+    "text": "الكوبرا الملكية"
+   },
+   {
+    "id": "c",
+    "text": "الأناكوندا الخضراء"
+   },
+   {
+    "id": "d",
+    "text": "المامبا السوداء"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تتجاوز الأصلة الشبكية سبعة أمتار أحيانًا فتكون أطول الثعابين، بينما الأناكوندا أثقلها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "reptiles"
+  ]
+ },
+ {
+  "id": "nature_0152",
+  "category_id": "nature",
+  "subcategory_id": "fish",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي سمكة برتقالية صغيرة تعيش محتمية بين مجسات شقائق النعمان البحرية السامة؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سمكة المهرج"
+   },
+   {
+    "id": "b",
+    "text": "سمكة التونة الصغيرة"
+   },
+   {
+    "id": "c",
+    "text": "سمكة الفراشة"
+   },
+   {
+    "id": "d",
+    "text": "سمكة الخياط"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "تعيش سمكة المهرج في علاقة تكافل مع شقائق النعمان دون أن تتأذى من لسعاتها.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "id": "nature_0153",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "أي صياد إفريقي يعمل في مجموعات منظمة ويُعرف بآذانه المستديرة وفرائه المرقط؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الأسد"
+   },
+   {
+    "id": "b",
+    "text": "الضبع المنقط"
+   },
+   {
+    "id": "c",
+    "text": "الكلب البري الإفريقي"
+   },
+   {
+    "id": "d",
+    "text": "الفهد الصياد"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "الكلاب البرية الإفريقية من أنجح الصيادين في إفريقيا بفضل تعاونها الجماعي.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0154",
+  "category_id": "nature",
+  "subcategory_id": "insects",
+  "difficulty": "medium",
+  "language": "ar",
+  "question": "ما اسم الغلاف الصلب الخارجي الذي يحمي أجسام الحشرات والمفصليات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الدرع العظمي"
+   },
+   {
+    "id": "b",
+    "text": "الهيكل الخارجي"
+   },
+   {
+    "id": "c",
+    "text": "الصفائح القرنية"
+   },
+   {
+    "id": "d",
+    "text": "الجلد المتصلب"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تملك الحشرات هيكلًا خارجيًا من مادة الكيتين يحميها ويمنح جسمها شكله.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "insects"
+  ]
+ },
+ {
+  "id": "nature_0155",
+  "category_id": "nature",
+  "subcategory_id": "records",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما الطائر الذي سجّل أطول رحلة طيران متواصلة بلا توقف، من ألاسكا إلى نيوزيلندا؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القطرس الجوال"
+   },
+   {
+    "id": "b",
+    "text": "الطائر الطنان"
+   },
+   {
+    "id": "c",
+    "text": "القطقاط مخطط الذيل"
+   },
+   {
+    "id": "d",
+    "text": "الخرشنة القطبية"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "حلّق القطقاط مخطط الذيل أكثر من 11 ألف كيلومتر دون توقف في أطول رحلة جوية متواصلة مسجلة.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "records"
+  ]
+ },
+ {
+  "id": "nature_0156",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي ثديي ضخم لا يستطيع القفز أبدًا رغم قوة قوائمه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "وحيد القرن"
+   },
+   {
+    "id": "b",
+    "text": "الفيل"
+   },
+   {
+    "id": "c",
+    "text": "الزرافة"
+   },
+   {
+    "id": "d",
+    "text": "فرس النهر"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "الفيل الثديي الوحيد تقريبًا الذي لا ترفع قوائمه الأربع عن الأرض معًا فلا يستطيع القفز.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0157",
+  "category_id": "nature",
+  "subcategory_id": "insects",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "إلى أي دولة تهاجر ملايين فراشات الملك من كندا والولايات المتحدة كل خريف؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "كوبا"
+   },
+   {
+    "id": "b",
+    "text": "المكسيك"
+   },
+   {
+    "id": "c",
+    "text": "الأرجنتين"
+   },
+   {
+    "id": "d",
+    "text": "البرازيل"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "تقطع فراشات الملك آلاف الكيلومترات لتقضي الشتاء في غابات وسط المكسيك.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "insects"
+  ]
+ },
+ {
+  "id": "nature_0158",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي حيوان يقع قلبه داخل رأسه؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الجمبري"
+   },
+   {
+    "id": "b",
+    "text": "فرس البحر"
+   },
+   {
+    "id": "c",
+    "text": "سمك الراي"
+   },
+   {
+    "id": "d",
+    "text": "نجم البحر"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يقع قلب الجمبري (الروبيان) في رأسه ضمن تجويف يضم أعضاءه الحيوية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0159",
+  "category_id": "nature",
+  "subcategory_id": "plants",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي شجرة يتجاوز عمر بعض أفرادها 4800 عام وتُعد من أقدم الكائنات الحية المنفردة على الأرض؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "البلوط الأوروبي"
+   },
+   {
+    "id": "b",
+    "text": "شجرة التنوب"
+   },
+   {
+    "id": "c",
+    "text": "صنوبر بريستلكون"
+   },
+   {
+    "id": "d",
+    "text": "السيكويا العملاقة"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "تعيش أشجار صنوبر بريستلكون في جبال كاليفورنيا منذ ما قبل بناء الأهرامات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "plants"
+  ]
+ },
+ {
+  "id": "nature_0160",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي حيوان يملك أكبر عينين في المملكة الحيوانية كلها؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الحوت القاتل"
+   },
+   {
+    "id": "b",
+    "text": "الحوت الأزرق"
+   },
+   {
+    "id": "c",
+    "text": "الحبار العملاق"
+   },
+   {
+    "id": "d",
+    "text": "القرش الأبيض"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "قطر عين الحبار العملاق يقارب 27 سنتيمترًا وهي الأكبر بين جميع الحيوانات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0161",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما قنديل البحر الذي يستطيع العودة إلى طوره اليرقي فيتحايل على الشيخوخة ويُلقَّب بالخالد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "قنديل عرف الأسد"
+   },
+   {
+    "id": "b",
+    "text": "قنديل البحر القاتل"
+   },
+   {
+    "id": "c",
+    "text": "قنديل توريتوبسيس"
+   },
+   {
+    "id": "d",
+    "text": "قنديل القمر"
+   }
+  ],
+  "correct_option_id": "c",
+  "explanation": "يستطيع قنديل توريتوبسيس عكس دورة حياته والعودة إلى طور البوليب نظريًا بلا نهاية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0162",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي طائر جارح يتعقب الفئران برؤية آثار بولها المتوهجة بالأشعة فوق البنفسجية؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الصقر الشاهين"
+   },
+   {
+    "id": "b",
+    "text": "النسر الذهبي"
+   },
+   {
+    "id": "c",
+    "text": "البومة النسارية"
+   },
+   {
+    "id": "d",
+    "text": "العوسق"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "يرى العوسق الأشعة فوق البنفسجية فيتبع مسارات بول القوارض المضيئة له إلى فريسه.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
+ },
+ {
+  "id": "nature_0163",
+  "category_id": "nature",
+  "subcategory_id": "oceans",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما اسم أعمق خندق محيطي على وجه الأرض؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "خندق ماريانا"
+   },
+   {
+    "id": "b",
+    "text": "خندق بورتوريكو"
+   },
+   {
+    "id": "c",
+    "text": "خندق تونغا"
+   },
+   {
+    "id": "d",
+    "text": "خندق جافا"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يصل عمق خندق ماريانا في المحيط الهادئ إلى نحو 11 كيلومترًا تحت سطح البحر.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "oceans"
+  ]
+ },
+ {
+  "id": "nature_0164",
+  "category_id": "nature",
+  "subcategory_id": "animals",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي حيوان يستخدم أعواد الشجر أدواتٍ لاستخراج النمل الأبيض من جحوره؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "الغوريلا"
+   },
+   {
+    "id": "b",
+    "text": "القرد البابون"
+   },
+   {
+    "id": "c",
+    "text": "إنسان الغاب"
+   },
+   {
+    "id": "d",
+    "text": "الشمبانزي"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "يُعد الشمبانزي من أبرز الحيوانات استخدامًا للأدوات؛ يُعدّل الأعواد لصيد النمل الأبيض.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "nature_0165",
+  "category_id": "nature",
+  "subcategory_id": "plants",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي نبات يحمل أكبر زهرة منفردة في العالم ورائحتها كرائحة اللحم الفاسد؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "زنبق التيتان"
+   },
+   {
+    "id": "b",
+    "text": "زهرة الأوركيد الكبرى"
+   },
+   {
+    "id": "c",
+    "text": "نبات الخس العملاق"
+   },
+   {
+    "id": "d",
+    "text": "الرافليسيا"
+   }
+  ],
+  "correct_option_id": "d",
+  "explanation": "قد يتجاوز قطر زهرة الرافليسيا المتر، ورائحتها العفنة تجذب الذباب الملقح.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "plants"
+  ]
+ },
+ {
+  "id": "nature_0166",
+  "category_id": "nature",
+  "subcategory_id": "sealife",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي حيوان يجري في عروقه دم أزرق غني بالنحاس وتُستخدم خلايا دمه في اختبار سلامة اللقاحات؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "سمك القرش"
+   },
+   {
+    "id": "b",
+    "text": "سلطعون حدوة الحصان"
+   },
+   {
+    "id": "c",
+    "text": "فرس البحر"
+   },
+   {
+    "id": "d",
+    "text": "الأخطبوط الأزرق"
+   }
+  ],
+  "correct_option_id": "b",
+  "explanation": "دم سلطعون حدوة الحصان أزرق بسبب النحاس، وخلاياه تُستخدم لكشف السموم في الأدوية واللقاحات.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "sealife"
+  ]
+ },
+ {
+  "id": "nature_0167",
+  "category_id": "nature",
+  "subcategory_id": "amphibians",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "ما أكبر البرمائيات الحية على وجه الأرض، ويعيش في أنهار اليابان والصين؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "السمندل العملاق"
+   },
+   {
+    "id": "b",
+    "text": "سمندل الكهوف"
+   },
+   {
+    "id": "c",
+    "text": "ضفدع غولياث"
+   },
+   {
+    "id": "d",
+    "text": "سلحفاة المستنقعات"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "قد يتجاوز طول السمندل العملاق الياباني مترًا ونصف المتر وهو أكبر برمائيات العالم.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "amphibians"
+  ]
+ },
+ {
+  "id": "nature_0168",
+  "category_id": "nature",
+  "subcategory_id": "birds",
+  "difficulty": "hard",
+  "language": "ar",
+  "question": "أي طائر حي يملك أوسع باع جناحين على الإطلاق؟",
+  "options": [
+   {
+    "id": "a",
+    "text": "القطرس الجوال"
+   },
+   {
+    "id": "b",
+    "text": "النسر الأصلع"
+   },
+   {
+    "id": "c",
+    "text": "الكوندور الأنديزي"
+   },
+   {
+    "id": "d",
+    "text": "البجعة الداكنة"
+   }
+  ],
+  "correct_option_id": "a",
+  "explanation": "يتجاوز باع جناحي القطرس الجوال ثلاثة أمتار ونصف المتر وهو الأكبر بين الطيور الحية.",
+  "source": "موسوعة بريتانيكا",
+  "verification_status": "reviewed",
+  "created_at": "2026-12-03",
+  "last_reviewed_at": "2026-12-03",
+  "tags": [
+   "birds"
+  ]
  }
 ]

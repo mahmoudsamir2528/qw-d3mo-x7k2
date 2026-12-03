@@ -24598,5 +24598,605 @@
    "d": "Ikebana"
   },
   "explanation": "Ukiyo-e flourished in Japan from the 17th to 19th centuries and inspired the Impressionists."
+ },
+ {
+  "id": "nature_0119",
+  "language": "en",
+  "question": "Which animal is called the 'ship of the desert' for going days without water?",
+  "options": {
+   "a": "The zebra",
+   "b": "The Arabian horse",
+   "c": "The camel",
+   "d": "The deer"
+  },
+  "explanation": "The camel earned the nickname for crossing long distances without water."
+ },
+ {
+  "id": "nature_0120",
+  "language": "en",
+  "question": "What is a newborn baby cat called?",
+  "options": {
+   "a": "A puppy",
+   "b": "A foal",
+   "c": "A cub",
+   "d": "A kitten"
+  },
+  "explanation": "A baby cat is called a kitten."
+ },
+ {
+  "id": "nature_0121",
+  "language": "en",
+  "question": "How many scale-covered wings does a butterfly have?",
+  "options": {
+   "a": "Two",
+   "b": "Eight",
+   "c": "Six",
+   "d": "Four"
+  },
+  "explanation": "A butterfly has four wings covered in colored scales."
+ },
+ {
+  "id": "nature_0122",
+  "language": "en",
+  "question": "Which animal's famous call is called neighing?",
+  "options": {
+   "a": "The wolf",
+   "b": "The lion",
+   "c": "The horse",
+   "d": "The elephant"
+  },
+  "explanation": "A neigh is the sound a horse makes."
+ },
+ {
+  "id": "nature_0123",
+  "language": "en",
+  "question": "Which bird is famed for its sweet song and known as the nightingale?",
+  "options": {
+   "a": "The owl",
+   "b": "The falcon",
+   "c": "The crow",
+   "d": "The nightingale"
+  },
+  "explanation": "The nightingale is celebrated in Arabic literature for its beautiful song."
+ },
+ {
+  "id": "nature_0124",
+  "language": "en",
+  "question": "What is a baby cow called?",
+  "options": {
+   "a": "The gazelle",
+   "b": "The camel",
+   "c": "The cow",
+   "d": "The goat"
+  },
+  "explanation": "A baby cow is called a calf."
+ },
+ {
+  "id": "nature_0125",
+  "language": "en",
+  "question": "Which yellow-and-black flying insect can sting you many times without dying?",
+  "options": {
+   "a": "The dragonfly",
+   "b": "The butterfly",
+   "c": "The honeybee",
+   "d": "The wasp"
+  },
+  "explanation": "Wasps sting repeatedly because their smooth stinger does not stick in skin."
+ },
+ {
+  "id": "nature_0126",
+  "language": "en",
+  "question": "Which sea creature produces pearls inside its shell?",
+  "options": {
+   "a": "The jellyfish",
+   "b": "The crab",
+   "c": "The oyster",
+   "d": "The starfish"
+  },
+  "explanation": "Pearls form inside oysters around an irritant."
+ },
+ {
+  "id": "nature_0127",
+  "language": "en",
+  "question": "Which bird is famous for fanning out its colorful tail?",
+  "options": {
+   "a": "The chicken",
+   "b": "The turkey",
+   "c": "The peacock",
+   "d": "The pigeon"
+  },
+  "explanation": "The male peacock fans its tail to attract a mate."
+ },
+ {
+  "id": "nature_0128",
+  "language": "en",
+  "question": "Which desert rodent hops on its hind legs and has long ears?",
+  "options": {
+   "a": "The mouse",
+   "b": "The tortoise",
+   "c": "The hedgehog",
+   "d": "The jerboa"
+  },
+  "explanation": "The jerboa hops across deserts like a tiny kangaroo."
+ },
+ {
+  "id": "nature_0129",
+  "language": "en",
+  "question": "What is a lion's famous sound called?",
+  "options": {
+   "a": "A bark",
+   "b": "A howl",
+   "c": "A purr",
+   "d": "A roar"
+  },
+  "explanation": "A lion's roar can be heard from kilometers away."
+ },
+ {
+  "id": "nature_0130",
+  "language": "en",
+  "question": "Which large predatory fish is known for sharp teeth that regrow all its life?",
+  "options": {
+   "a": "The salmon",
+   "b": "The shark",
+   "c": "The tilapia",
+   "d": "The tuna"
+  },
+  "explanation": "Sharks shed and regrow teeth throughout their lives."
+ },
+ {
+  "id": "nature_0131",
+  "language": "en",
+  "question": "Which spiny animal curls into a ball when threatened?",
+  "options": {
+   "a": "The mole",
+   "b": "The squirrel",
+   "c": "The hedgehog",
+   "d": "The rabbit"
+  },
+  "explanation": "A hedgehog rolls into a spiky ball for defense."
+ },
+ {
+  "id": "nature_0132",
+  "language": "en",
+  "question": "Which Arctic animal has long ivory tusks?",
+  "options": {
+   "a": "The polar bear",
+   "b": "The seal",
+   "c": "The arctic fox",
+   "d": "The walrus"
+  },
+  "explanation": "The walrus uses its long tusks to haul out onto ice."
+ },
+ {
+  "id": "nature_0133",
+  "language": "en",
+  "question": "Which small bird builds mud nests on buildings and migrates in winter?",
+  "options": {
+   "a": "The crow",
+   "b": "The hoopoe",
+   "c": "The swallow",
+   "d": "The sparrow"
+  },
+  "explanation": "Swallows build mud nests and migrate thousands of kilometers."
+ },
+ {
+  "id": "nature_0134",
+  "language": "en",
+  "question": "What is a baby wolf called?",
+  "options": {
+   "a": "A pup",
+   "b": "A kitten",
+   "c": "A lamb",
+   "d": "A fawn"
+  },
+  "explanation": "A baby wolf is called a pup."
+ },
+ {
+  "id": "nature_0135",
+  "language": "en",
+  "question": "Which huge reptile lives in rivers with armored skin and powerful jaws?",
+  "options": {
+   "a": "The gecko",
+   "b": "The snake",
+   "c": "The crocodile",
+   "d": "The tortoise"
+  },
+  "explanation": "Crocodiles are ancient armored reptiles of rivers and swamps."
+ },
+ {
+  "id": "nature_0136",
+  "language": "en",
+  "question": "Which night insect is drawn to lamps and looks like a butterfly?",
+  "options": {
+   "a": "The beetle",
+   "b": "The ant",
+   "c": "The moth",
+   "d": "The cockroach"
+  },
+  "explanation": "Moths are nocturnal relatives of butterflies attracted to light."
+ },
+ {
+  "id": "nature_0137",
+  "language": "en",
+  "question": "Which large African animal carries one or two horns on its nose?",
+  "options": {
+   "a": "The hippopotamus",
+   "b": "The elephant",
+   "c": "The rhinoceros",
+   "d": "The buffalo"
+  },
+  "explanation": "The rhino is known for the keratin horn on its snout."
+ },
+ {
+  "id": "nature_0138",
+  "language": "en",
+  "question": "Which bird pecks tree trunks with its beak hunting for insects?",
+  "options": {
+   "a": "The eagle",
+   "b": "The hummingbird",
+   "c": "The parrot",
+   "d": "The woodpecker"
+  },
+  "explanation": "Woodpeckers have shock-absorbing skulls for rapid pecking."
+ },
+ {
+  "id": "nature_0139",
+  "language": "en",
+  "question": "Which pet stores food in pouches inside its cheeks?",
+  "options": {
+   "a": "The cat",
+   "b": "The hamster",
+   "c": "The dog",
+   "d": "The rabbit"
+  },
+  "explanation": "Hamsters carry food back to their burrows in cheek pouches."
+ },
+ {
+  "id": "nature_0140",
+  "language": "en",
+  "question": "Which animal has fingerprints almost indistinguishable from human ones?",
+  "options": {
+   "a": "The raccoon",
+   "b": "The panda",
+   "c": "The chimpanzee",
+   "d": "The koala"
+  },
+  "explanation": "Koala fingerprints are strikingly similar to human fingerprints."
+ },
+ {
+  "id": "nature_0141",
+  "language": "en",
+  "question": "Which bird is famous for mimicking human speech?",
+  "options": {
+   "a": "The raven",
+   "b": "The nightingale",
+   "c": "The parrot",
+   "d": "The magpie"
+  },
+  "explanation": "Parrots mimic speech using a special vocal organ called the syrinx."
+ },
+ {
+  "id": "nature_0142",
+  "language": "en",
+  "question": "Which sea animal releases a dark ink cloud to escape predators?",
+  "options": {
+   "a": "The seal",
+   "b": "The whale shark",
+   "c": "The squid",
+   "d": "The whale"
+  },
+  "explanation": "Squids release ink to blind attackers while they flee."
+ },
+ {
+  "id": "nature_0143",
+  "language": "en",
+  "question": "Which tree gives a famous sweet syrup and its leaf is on Canada's flag?",
+  "options": {
+   "a": "The oak",
+   "b": "The maple",
+   "c": "The beech",
+   "d": "The pine"
+  },
+  "explanation": "Maple syrup comes from the sap of the sugar maple."
+ },
+ {
+  "id": "nature_0144",
+  "language": "en",
+  "question": "Which plant's soft fibers are spun into most of the world's cotton clothes?",
+  "options": {
+   "a": "Hemp",
+   "b": "The cotton plant",
+   "c": "Flax",
+   "d": "Jute"
+  },
+  "explanation": "Cotton fibers are spun into most cotton fabrics worldwide."
+ },
+ {
+  "id": "nature_0145",
+  "language": "en",
+  "question": "Which African animal joins the 'Great Migration' by the millions across the Mara River?",
+  "options": {
+   "a": "The wild zebra",
+   "b": "The buffalo",
+   "c": "The wildebeest",
+   "d": "The gazelle"
+  },
+  "explanation": "Over a million wildebeest migrate yearly between the Serengeti and the Maasai Mara."
+ },
+ {
+  "id": "nature_0146",
+  "language": "en",
+  "question": "Which huge seabird covers millions of kilometers over the ocean, landing only to breed?",
+  "options": {
+   "a": "The swan",
+   "b": "The storm petrel",
+   "c": "The albatross",
+   "d": "The cormorant"
+  },
+  "explanation": "Albatrosses spend years gliding over the southern oceans."
+ },
+ {
+  "id": "nature_0147",
+  "language": "en",
+  "question": "Which rodent builds river dams with strong teeth and tree trunks?",
+  "options": {
+   "a": "The beaver",
+   "b": "The marmot",
+   "c": "The mink",
+   "d": "The wild hamster"
+  },
+  "explanation": "Beaver dams can reshape entire waterways."
+ },
+ {
+  "id": "nature_0148",
+  "language": "en",
+  "question": "Which animal sleeps with only half its brain while the other half stays awake?",
+  "options": {
+   "a": "The monk seal",
+   "b": "The dolphin",
+   "c": "The sea lion",
+   "d": "The otter"
+  },
+  "explanation": "Dolphins sleep with one brain hemisphere so they can surface to breathe."
+ },
+ {
+  "id": "nature_0149",
+  "language": "en",
+  "question": "Which plant did ancient Egyptians use to make the first writing sheets?",
+  "options": {
+   "a": "Esparto grass",
+   "b": "The palm",
+   "c": "The tamarisk",
+   "d": "Papyrus"
+  },
+  "explanation": "Ancient Egyptians pressed papyrus stalks into writing sheets."
+ },
+ {
+  "id": "nature_0150",
+  "language": "en",
+  "question": "Which tiny desert fox with huge ears lives in the Sahara?",
+  "options": {
+   "a": "The fennec",
+   "b": "The red fox",
+   "c": "The grey wolf",
+   "d": "The jackal"
+  },
+  "explanation": "The fennec's large ears help it shed heat in the desert."
+ },
+ {
+  "id": "nature_0151",
+  "language": "en",
+  "question": "Which snake is the longest in the world?",
+  "options": {
+   "a": "The reticulated python",
+   "b": "The king cobra",
+   "c": "The green anaconda",
+   "d": "The black mamba"
+  },
+  "explanation": "Reticulated pythons can exceed seven meters, making them the longest snakes."
+ },
+ {
+  "id": "nature_0152",
+  "language": "en",
+  "question": "Which small orange fish lives safely among the stinging tentacles of sea anemones?",
+  "options": {
+   "a": "The clownfish",
+   "b": "The young tuna",
+   "c": "The butterflyfish",
+   "d": "The needlefish"
+  },
+  "explanation": "Clownfish are immune to their host anemone's stings."
+ },
+ {
+  "id": "nature_0153",
+  "language": "en",
+  "question": "Which African pack hunter is known for rounded ears and blotchy fur?",
+  "options": {
+   "a": "The lion",
+   "b": "The spotted hyena",
+   "c": "The African wild dog",
+   "d": "The cheetah"
+  },
+  "explanation": "African wild dogs are among Africa's most successful pack hunters."
+ },
+ {
+  "id": "nature_0154",
+  "language": "en",
+  "question": "What is the hard outer casing that protects insects and arthropods called?",
+  "options": {
+   "a": "A bony shield",
+   "b": "The exoskeleton",
+   "c": "Horn plates",
+   "d": "Tough skin"
+  },
+  "explanation": "Insects have a chitin exoskeleton that supports and protects them."
+ },
+ {
+  "id": "nature_0155",
+  "language": "en",
+  "question": "Which bird holds the record for the longest nonstop flight, from Alaska to New Zealand?",
+  "options": {
+   "a": "The wandering albatross",
+   "b": "The hummingbird",
+   "c": "The bar-tailed godwit",
+   "d": "The arctic tern"
+  },
+  "explanation": "A bar-tailed godwit flew over 11,000 km without landing."
+ },
+ {
+  "id": "nature_0156",
+  "language": "en",
+  "question": "Which huge mammal can never jump despite its powerful legs?",
+  "options": {
+   "a": "The rhinoceros",
+   "b": "The elephant",
+   "c": "The giraffe",
+   "d": "The hippopotamus"
+  },
+  "explanation": "Elephants are the only mammals that cannot jump."
+ },
+ {
+  "id": "nature_0157",
+  "language": "en",
+  "question": "To which country do millions of monarch butterflies migrate from Canada and the US each autumn?",
+  "options": {
+   "a": "Cuba",
+   "b": "Mexico",
+   "c": "Argentina",
+   "d": "Brazil"
+  },
+  "explanation": "Monarchs fly thousands of kilometers to overwinter in central Mexico."
+ },
+ {
+  "id": "nature_0158",
+  "language": "en",
+  "question": "Which animal has its heart inside its head?",
+  "options": {
+   "a": "The shrimp",
+   "b": "The seahorse",
+   "c": "The ray",
+   "d": "The starfish"
+  },
+  "explanation": "A shrimp's heart sits in its head along with its other vital organs."
+ },
+ {
+  "id": "nature_0159",
+  "language": "en",
+  "question": "Which tree has individuals over 4,800 years old, among Earth's oldest living things?",
+  "options": {
+   "a": "The European oak",
+   "b": "The fir",
+   "c": "The bristlecone pine",
+   "d": "The giant sequoia"
+  },
+  "explanation": "Bristlecone pines in California predate the pyramids."
+ },
+ {
+  "id": "nature_0160",
+  "language": "en",
+  "question": "Which animal has the largest eyes in the entire animal kingdom?",
+  "options": {
+   "a": "The orca",
+   "b": "The blue whale",
+   "c": "The colossal squid",
+   "d": "The great white shark"
+  },
+  "explanation": "A colossal squid's eye measures about 27 cm across."
+ },
+ {
+  "id": "nature_0161",
+  "language": "en",
+  "question": "Which jellyfish can revert to its juvenile stage, earning the name 'immortal jellyfish'?",
+  "options": {
+   "a": "The lion's mane jellyfish",
+   "b": "The box jellyfish",
+   "c": "Turritopsis",
+   "d": "The moon jellyfish"
+  },
+  "explanation": "Turritopsis can reverse its life cycle back to the polyp stage."
+ },
+ {
+  "id": "nature_0162",
+  "language": "en",
+  "question": "Which raptor tracks voles by seeing their urine trails glowing in ultraviolet light?",
+  "options": {
+   "a": "The peregrine falcon",
+   "b": "The golden eagle",
+   "c": "The eagle owl",
+   "d": "The kestrel"
+  },
+  "explanation": "Kestrels see ultraviolet light and follow glowing rodent urine trails."
+ },
+ {
+  "id": "nature_0163",
+  "language": "en",
+  "question": "What is the name of the deepest ocean trench on Earth?",
+  "options": {
+   "a": "The Mariana Trench",
+   "b": "The Puerto Rico Trench",
+   "c": "The Tonga Trench",
+   "d": "The Java Trench"
+  },
+  "explanation": "The Mariana Trench reaches about 11 km below the surface."
+ },
+ {
+  "id": "nature_0164",
+  "language": "en",
+  "question": "Which animal uses prepared sticks as tools to fish termites out of their mounds?",
+  "options": {
+   "a": "The gorilla",
+   "b": "The baboon",
+   "c": "The orangutan",
+   "d": "The chimpanzee"
+  },
+  "explanation": "Chimpanzees modify sticks to extract termites from mounds."
+ },
+ {
+  "id": "nature_0165",
+  "language": "en",
+  "question": "Which plant bears the world's largest single flower, smelling like rotting meat?",
+  "options": {
+   "a": "The titan arum",
+   "b": "The grand orchid",
+   "c": "The giant water lily",
+   "d": "Rafflesia"
+  },
+  "explanation": "Rafflesia flowers can span a meter and attract flies with a carrion smell."
+ },
+ {
+  "id": "nature_0166",
+  "language": "en",
+  "question": "Which animal has copper-based blue blood used to test vaccine safety?",
+  "options": {
+   "a": "The shark",
+   "b": "The horseshoe crab",
+   "c": "The seahorse",
+   "d": "The blue-ringed octopus"
+  },
+  "explanation": "Horseshoe crab blood detects toxins in medicines and vaccines."
+ },
+ {
+  "id": "nature_0167",
+  "language": "en",
+  "question": "What is the largest living amphibian on Earth, found in the rivers of Japan and China?",
+  "options": {
+   "a": "The giant salamander",
+   "b": "The cave salamander",
+   "c": "The goliath frog",
+   "d": "The swamp turtle"
+  },
+  "explanation": "The Japanese giant salamander can exceed 1.5 meters."
+ },
+ {
+  "id": "nature_0168",
+  "language": "en",
+  "question": "Which living bird has the largest wingspan?",
+  "options": {
+   "a": "The wandering albatross",
+   "b": "The bald eagle",
+   "c": "The Andean condor",
+   "d": "The black swan"
+  },
+  "explanation": "The wandering albatross's wingspan exceeds 3.5 meters."
  }
 ]
