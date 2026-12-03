@@ -40198,5 +40198,605 @@
       "d": "Jellyfish"
     },
     "explanation": "The giant squid is the largest known invertebrate, up to about 13 metres."
+  },
+  {
+    "id": "music_0169",
+    "language": "en",
+    "question": "How many lines make up the musical staff?",
+    "options": {
+      "a": "Six",
+      "b": "Seven",
+      "c": "Four",
+      "d": "Five"
+    },
+    "explanation": "A staff has five lines."
+  },
+  {
+    "id": "music_0170",
+    "language": "en",
+    "question": "What symbol sits at the start of the staff and fixes the notes' positions?",
+    "options": {
+      "a": "Rhythm",
+      "b": "Accidental",
+      "c": "Time signature",
+      "d": "Clef"
+    },
+    "explanation": "A clef at the start of the staff fixes the note positions."
+  },
+  {
+    "id": "music_0171",
+    "language": "en",
+    "question": "Which huge percussion instrument is struck with a stick for a deep sound?",
+    "options": {
+      "a": "Triangle",
+      "b": "Cymbal",
+      "c": "Bass drum",
+      "d": "Flute"
+    },
+    "explanation": "The bass drum gives a deep sound when struck with a beater."
+  },
+  {
+    "id": "music_0172",
+    "language": "en",
+    "question": "Which instrument is played by striking arranged wooden bars with mallets?",
+    "options": {
+      "a": "Xylophone",
+      "b": "Clarinet",
+      "c": "Accordion",
+      "d": "Cello"
+    },
+    "explanation": "A xylophone has wooden bars struck with mallets."
+  },
+  {
+    "id": "music_0173",
+    "language": "en",
+    "question": "Tango was born in Buenos Aires; in which country is that city?",
+    "options": {
+      "a": "Spain",
+      "b": "Argentina",
+      "c": "Mexico",
+      "d": "Brazil"
+    },
+    "explanation": "Tango began in Buenos Aires, Argentina."
+  },
+  {
+    "id": "music_0174",
+    "language": "en",
+    "question": "Which country is famous for opera and the La Scala theatre?",
+    "options": {
+      "a": "Austria",
+      "b": "Germany",
+      "c": "Italy",
+      "d": "France"
+    },
+    "explanation": "Italy is opera's homeland; La Scala is in Milan."
+  },
+  {
+    "id": "music_0175",
+    "language": "en",
+    "question": "Which country is home to the sitar?",
+    "options": {
+      "a": "India",
+      "b": "Iran",
+      "c": "China",
+      "d": "Turkey"
+    },
+    "explanation": "The sitar is an Indian long-necked string instrument."
+  },
+  {
+    "id": "music_0176",
+    "language": "en",
+    "question": "Which country is reggae music associated with?",
+    "options": {
+      "a": "Jamaica",
+      "b": "Cuba",
+      "c": "Nigeria",
+      "d": "Brazil"
+    },
+    "explanation": "Reggae developed in Jamaica in the 1960s."
+  },
+  {
+    "id": "music_0177",
+    "language": "en",
+    "question": "Which Latin percussion instrument is a dried gourd shaken by hand?",
+    "options": {
+      "a": "Tambourine",
+      "b": "Drum",
+      "c": "Maracas",
+      "d": "Tabla"
+    },
+    "explanation": "Maracas are dried gourds shaken to make rhythm."
+  },
+  {
+    "id": "music_0178",
+    "language": "en",
+    "question": "Which term sets how fast a piece is played?",
+    "options": {
+      "a": "Timbre",
+      "b": "Tempo",
+      "c": "Maqam",
+      "d": "Scale"
+    },
+    "explanation": "Tempo is the speed of performance."
+  },
+  {
+    "id": "music_0179",
+    "language": "en",
+    "question": "Which male voice type is the highest?",
+    "options": {
+      "a": "Tenor",
+      "b": "Alto",
+      "c": "Baritone",
+      "d": "Bass"
+    },
+    "explanation": "Tenor is the highest male voice."
+  },
+  {
+    "id": "music_0180",
+    "language": "en",
+    "question": "Which female voice type is the highest?",
+    "options": {
+      "a": "Mezzo",
+      "b": "Alto",
+      "c": "Soprano",
+      "d": "Contralto"
+    },
+    "explanation": "Soprano is the highest female voice."
+  },
+  {
+    "id": "music_0181",
+    "language": "en",
+    "question": "Which metal wind instrument with a single reed is common in jazz?",
+    "options": {
+      "a": "Viola",
+      "b": "Saxophone",
+      "c": "Trumpet",
+      "d": "Tuba"
+    },
+    "explanation": "The saxophone uses a single reed and is a jazz staple."
+  },
+  {
+    "id": "music_0182",
+    "language": "en",
+    "question": "Aboriginal people made the didgeridoo on which continent?",
+    "options": {
+      "a": "Asia",
+      "b": "Australia",
+      "c": "Africa",
+      "d": "Europe"
+    },
+    "explanation": "The didgeridoo comes from Aboriginal Australia."
+  },
+  {
+    "id": "music_0183",
+    "language": "en",
+    "question": "Which percussion instrument is a pair of metal discs struck together?",
+    "options": {
+      "a": "Cymbals",
+      "b": "Tambourine",
+      "c": "Drum",
+      "d": "Triangle"
+    },
+    "explanation": "Cymbals are metal discs struck together."
+  },
+  {
+    "id": "music_0184",
+    "language": "en",
+    "question": "What is sounding several different notes at once called?",
+    "options": {
+      "a": "Melody",
+      "b": "Timbre",
+      "c": "Harmony",
+      "d": "Rhythm"
+    },
+    "explanation": "Harmony is notes sounded together."
+  },
+  {
+    "id": "music_0185",
+    "language": "en",
+    "question": "What is the large jazz ensemble with a full brass section called?",
+    "options": {
+      "a": "Big band",
+      "b": "Folk orchestra",
+      "c": "Choir",
+      "d": "Quartet"
+    },
+    "explanation": "A big band is a large jazz ensemble with brass and rhythm sections."
+  },
+  {
+    "id": "music_0186",
+    "language": "en",
+    "question": "What is the short piece played at the start of a musical work?",
+    "options": {
+      "a": "Coda",
+      "b": "Introduction",
+      "c": "Verse",
+      "d": "Bridge"
+    },
+    "explanation": "An introduction opens a piece and sets it up."
+  },
+  {
+    "id": "music_0187",
+    "language": "en",
+    "question": "Which music is performed by instruments with no singing?",
+    "options": {
+      "a": "Muwashshah",
+      "b": "Folk song",
+      "c": "Anthem",
+      "d": "Instrumental music"
+    },
+    "explanation": "Instrumental music uses instruments alone."
+  },
+  {
+    "id": "music_0188",
+    "language": "en",
+    "question": "What is group singing by a body of voices called?",
+    "options": {
+      "a": "Choir",
+      "b": "Solo",
+      "c": "Duet",
+      "d": "Trio"
+    },
+    "explanation": "A choir is a group of singers performing together."
+  },
+  {
+    "id": "music_0189",
+    "language": "en",
+    "question": "On how many notes is the pentatonic scale built?",
+    "options": {
+      "a": "Five",
+      "b": "Seven",
+      "c": "Six",
+      "d": "Four"
+    },
+    "explanation": "A pentatonic scale has five notes."
+  },
+  {
+    "id": "music_0190",
+    "language": "en",
+    "question": "Which era came after the Baroque and before the Romantic period?",
+    "options": {
+      "a": "Medieval",
+      "b": "Modern",
+      "c": "Classical",
+      "d": "Renaissance"
+    },
+    "explanation": "The Classical era followed the Baroque and preceded the Romantic."
+  },
+  {
+    "id": "music_0191",
+    "language": "en",
+    "question": "In which century was Johann Sebastian Bach born?",
+    "options": {
+      "a": "Sixteenth",
+      "b": "Nineteenth",
+      "c": "Eighteenth",
+      "d": "Seventeenth"
+    },
+    "explanation": "Bach was born in 1685, in the seventeenth century."
+  },
+  {
+    "id": "music_0192",
+    "language": "en",
+    "question": "Who composed the oratorio Messiah?",
+    "options": {
+      "a": "Mozart",
+      "b": "Handel",
+      "c": "Haydn",
+      "d": "Bach"
+    },
+    "explanation": "Handel composed Messiah in 1741."
+  },
+  {
+    "id": "music_0193",
+    "language": "en",
+    "question": "Who wrote the symphony whose players leave the stage one by one?",
+    "options": {
+      "a": "Mozart",
+      "b": "Haydn",
+      "c": "Chopin",
+      "d": "Beethoven"
+    },
+    "explanation": "Haydn wrote the Farewell Symphony, whose players leave one by one."
+  },
+  {
+    "id": "music_0194",
+    "language": "en",
+    "question": "How many strings does a cello have?",
+    "options": {
+      "a": "Six",
+      "b": "Five",
+      "c": "Three",
+      "d": "Four"
+    },
+    "explanation": "A cello has four strings, tuned lower than a violin."
+  },
+  {
+    "id": "music_0195",
+    "language": "en",
+    "question": "Which orchestral percussion instrument has metal bars struck with mallets?",
+    "options": {
+      "a": "Glockenspiel",
+      "b": "Vibraphone",
+      "c": "Timpani",
+      "d": "Xylophone"
+    },
+    "explanation": "The glockenspiel has metal bars struck with mallets."
+  },
+  {
+    "id": "music_0196",
+    "language": "en",
+    "question": "Which female voice lies between soprano and alto?",
+    "options": {
+      "a": "Contralto",
+      "b": "Baritone",
+      "c": "Mezzo-soprano",
+      "d": "Tenor"
+    },
+    "explanation": "Mezzo-soprano sits between soprano and alto."
+  },
+  {
+    "id": "music_0197",
+    "language": "en",
+    "question": "What is the lowest male voice type called?",
+    "options": {
+      "a": "Bass",
+      "b": "Alto",
+      "c": "Baritone",
+      "d": "Tenor"
+    },
+    "explanation": "Bass is the lowest male voice."
+  },
+  {
+    "id": "music_0198",
+    "language": "en",
+    "question": "Which maqam is built on the hijaz interval and is common in adhan?",
+    "options": {
+      "a": "Ajam",
+      "b": "Hijaz",
+      "c": "Bayati",
+      "d": "Nahawand"
+    },
+    "explanation": "Maqam Hijaz has the distinctive hijaz interval and is common in adhan."
+  },
+  {
+    "id": "music_0199",
+    "language": "en",
+    "question": "Which small Italian instrument has paired strings plucked with a pick?",
+    "options": {
+      "a": "Mandolin",
+      "b": "Banjo",
+      "c": "Oud",
+      "d": "Qanun"
+    },
+    "explanation": "The mandolin has double courses plucked with a pick."
+  },
+  {
+    "id": "music_0200",
+    "language": "en",
+    "question": "Which country is home to the traditional koto?",
+    "options": {
+      "a": "China",
+      "b": "Thailand",
+      "c": "Japan",
+      "d": "Korea"
+    },
+    "explanation": "The koto is a traditional Japanese zither."
+  },
+  {
+    "id": "music_0201",
+    "language": "en",
+    "question": "Which African region produced the kora?",
+    "options": {
+      "a": "West Africa",
+      "b": "East Africa",
+      "c": "Southern Africa",
+      "d": "North Africa"
+    },
+    "explanation": "The kora comes from West Africa."
+  },
+  {
+    "id": "music_0202",
+    "language": "en",
+    "question": "What is the short melodic idea repeated and developed in a piece?",
+    "options": {
+      "a": "Phrase",
+      "b": "Verse",
+      "c": "Chorus",
+      "d": "Motif"
+    },
+    "explanation": "A motif is a short idea developed through a piece."
+  },
+  {
+    "id": "music_0203",
+    "language": "en",
+    "question": "Which Italian city saw opera born in the late sixteenth century?",
+    "options": {
+      "a": "Florence",
+      "b": "Rome",
+      "c": "Milan",
+      "d": "Venice"
+    },
+    "explanation": "Opera began in Florence in the late 1500s."
+  },
+  {
+    "id": "music_0204",
+    "language": "en",
+    "question": "Which religious choral style grew in African-American churches?",
+    "options": {
+      "a": "Gospel",
+      "b": "Jazz",
+      "c": "Soul",
+      "d": "Blues"
+    },
+    "explanation": "Gospel singing developed in African-American churches."
+  },
+  {
+    "id": "music_0205",
+    "language": "en",
+    "question": "Who wrote Tristan und Isolde, premiered in 1865?",
+    "options": {
+      "a": "Verdi",
+      "b": "Bizet",
+      "c": "Wagner",
+      "d": "Puccini"
+    },
+    "explanation": "Wagner composed Tristan und Isolde, premiered in 1865."
+  },
+  {
+    "id": "music_0206",
+    "language": "en",
+    "question": "Who composed the ballet The Rite of Spring?",
+    "options": {
+      "a": "Tchaikovsky",
+      "b": "Ravel",
+      "c": "Stravinsky",
+      "d": "Debussy"
+    },
+    "explanation": "Stravinsky's Rite of Spring caused a stir at its 1913 premiere."
+  },
+  {
+    "id": "music_0207",
+    "language": "en",
+    "question": "Who composed Pictures at an Exhibition?",
+    "options": {
+      "a": "Liszt",
+      "b": "Chopin",
+      "c": "Mussorgsky",
+      "d": "Tchaikovsky"
+    },
+    "explanation": "Mussorgsky wrote Pictures at an Exhibition for piano."
+  },
+  {
+    "id": "music_0208",
+    "language": "en",
+    "question": "Which composing system did Arnold Schoenberg invent?",
+    "options": {
+      "a": "Maqam system",
+      "b": "Pentatonic",
+      "c": "Twelve-tone",
+      "d": "Polyphony"
+    },
+    "explanation": "Schoenberg devised twelve-tone composition with no tonal centre."
+  },
+  {
+    "id": "music_0209",
+    "language": "en",
+    "question": "What is the home note a maqam resolves to called?",
+    "options": {
+      "a": "Ghamma",
+      "b": "Qarar",
+      "c": "Arda",
+      "d": "Jawab"
+    },
+    "explanation": "Qarar is the tonic note the maqam settles on."
+  },
+  {
+    "id": "music_0210",
+    "language": "en",
+    "question": "Into how many quarter-tone steps is the Arabic scale divided?",
+    "options": {
+      "a": "24",
+      "b": "12",
+      "c": "36",
+      "d": "16"
+    },
+    "explanation": "The Arabic scale divides the octave into 24 quarter tones."
+  },
+  {
+    "id": "music_0211",
+    "language": "en",
+    "question": "Which khedive ordered the building of Egypt's old opera house?",
+    "options": {
+      "a": "Said",
+      "b": "Tewfik",
+      "c": "Ismail",
+      "d": "Abbas Hilmi"
+    },
+    "explanation": "Khedive Ismail ordered the old opera house."
+  },
+  {
+    "id": "music_0212",
+    "language": "en",
+    "question": "Who released the 1973 album The Dark Side of the Moon?",
+    "options": {
+      "a": "The Beatles",
+      "b": "Pink Floyd",
+      "c": "Led Zeppelin",
+      "d": "Queen"
+    },
+    "explanation": "Pink Floyd released it in 1973."
+  },
+  {
+    "id": "music_0213",
+    "language": "en",
+    "question": "Who put out Nevermind in 1991 and sparked grunge?",
+    "options": {
+      "a": "The Eagles",
+      "b": "Red Hot Chili Peppers",
+      "c": "Metallica",
+      "d": "Nirvana"
+    },
+    "explanation": "Nirvana released Nevermind in 1991."
+  },
+  {
+    "id": "music_0214",
+    "language": "en",
+    "question": "Who composed the music for The Lord of the Rings films?",
+    "options": {
+      "a": "Danny Elfman",
+      "b": "Hans Zimmer",
+      "c": "John Williams",
+      "d": "Howard Shore"
+    },
+    "explanation": "Howard Shore scored The Lord of the Rings trilogy."
+  },
+  {
+    "id": "music_0215",
+    "language": "en",
+    "question": "Who composed the score for the film Interstellar?",
+    "options": {
+      "a": "John Williams",
+      "b": "Howard Shore",
+      "c": "Hans Zimmer",
+      "d": "Alexandre Desplat"
+    },
+    "explanation": "Hans Zimmer scored Interstellar in 2014."
+  },
+  {
+    "id": "music_0216",
+    "language": "en",
+    "question": "Which 1950s American star was called the King of Rock and Roll?",
+    "options": {
+      "a": "Chuck Berry",
+      "b": "Elvis Presley",
+      "c": "Johnny Cash",
+      "d": "Bob Dylan"
+    },
+    "explanation": "Elvis Presley is known as the King of Rock and Roll."
+  },
+  {
+    "id": "music_0217",
+    "language": "en",
+    "question": "Which Latin percussion instrument is a pair of wooden sticks struck together?",
+    "options": {
+      "a": "Claves",
+      "b": "Maracas",
+      "c": "Guiro",
+      "d": "Conga"
+    },
+    "explanation": "Claves are two wooden sticks struck together to hold the rhythm."
+  },
+  {
+    "id": "music_0218",
+    "language": "en",
+    "question": "What is plucking a bowed instrument's strings with the fingers called?",
+    "options": {
+      "a": "Pizzicato",
+      "b": "Glissando",
+      "c": "Arpeggio",
+      "d": "Tremolo"
+    },
+    "explanation": "Pizzicato plucks the strings instead of bowing them."
   }
 ]

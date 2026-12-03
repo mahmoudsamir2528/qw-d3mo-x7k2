@@ -114791,5 +114791,1755 @@
     "tags": [
       "sea"
     ]
+  },
+  {
+    "id": "music_0169",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "كم عدد الخطوط في المدرج الموسيقي (الستاف)؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ستة"
+      },
+      {
+        "id": "b",
+        "text": "سبعة"
+      },
+      {
+        "id": "c",
+        "text": "أربعة"
+      },
+      {
+        "id": "d",
+        "text": "خمسة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المدرج الموسيقي خمسة خطوط تُكتب عليها النغمات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0170",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الرمز الذي يُوضع في بداية المدرج ليحدد موضع النغمات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإيقاع"
+      },
+      {
+        "id": "b",
+        "text": "العلامة"
+      },
+      {
+        "id": "c",
+        "text": "الميزان"
+      },
+      {
+        "id": "d",
+        "text": "المفتاح الموسيقي"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المفتاح الموسيقي يُكتب في أول المدرج ويحدد موضع النغمات عليه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0171",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الآلة التي تُقرع بعصا في مؤخرة الأوركسترا وتُصدر دويًّا عميقًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المثلث"
+      },
+      {
+        "id": "b",
+        "text": "الصنج"
+      },
+      {
+        "id": "c",
+        "text": "الطبل الكبير"
+      },
+      {
+        "id": "d",
+        "text": "الناي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الطبل الكبير آلة إيقاعية ضخمة تُقرع بعصا وتُعطي صوتًا عميقًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0172",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي آلة تُعزف بضرب ألواح خشبية مرتبة بالمطارق؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الزايلوفون"
+      },
+      {
+        "id": "b",
+        "text": "الكلارينت"
+      },
+      {
+        "id": "c",
+        "text": "الأكورديون"
+      },
+      {
+        "id": "d",
+        "text": "التشيلو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الزايلوفون ألواح خشبية مرتبة تُقرع بالمطارق وتُصدر نغمات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0173",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "التانغو رقصة نشأت في بوينس آيرس؛ في أي بلد تقع هذه المدينة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "إسبانيا"
+      },
+      {
+        "id": "b",
+        "text": "الأرجنتين"
+      },
+      {
+        "id": "c",
+        "text": "المكسيك"
+      },
+      {
+        "id": "d",
+        "text": "البرازيل"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التانغو نشأ في بوينس آيرس بالأرجنتين ثم انتشر عالميًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0174",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بلد يشتهر بفن الأوبرا ومسرح لا سكالا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "النمسا"
+      },
+      {
+        "id": "b",
+        "text": "ألمانيا"
+      },
+      {
+        "id": "c",
+        "text": "إيطاليا"
+      },
+      {
+        "id": "d",
+        "text": "فرنسا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "إيطاليا موطن الأوبرا، ومسرح لا سكالا في ميلانو أشهر دورها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0175",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من أي بلد جاءت آلة السيتار الوترية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهند"
+      },
+      {
+        "id": "b",
+        "text": "إيران"
+      },
+      {
+        "id": "c",
+        "text": "الصين"
+      },
+      {
+        "id": "d",
+        "text": "تركيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السيتار آلة وترية هندية ذات عنق طويل وأوتار تُعزف بالريشة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0176",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي بلد تُنسب إليه موسيقى الريغي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جامايكا"
+      },
+      {
+        "id": "b",
+        "text": "كوبا"
+      },
+      {
+        "id": "c",
+        "text": "نيجيريا"
+      },
+      {
+        "id": "d",
+        "text": "البرازيل"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الريغي نشأ في جامايكا في الستينيات وارتبط بثقافة محلية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0177",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الآلة اللاتينية التي تُصنع من قرع مجفف مملوء بالحبوب وتُهز لإصدار الصوت؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الدف"
+      },
+      {
+        "id": "b",
+        "text": "الطبل"
+      },
+      {
+        "id": "c",
+        "text": "الماراكاس"
+      },
+      {
+        "id": "d",
+        "text": "الطبلة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الماراكاس قرع مجفف مملوء بالحبوب، يُهز لإصدار صوت إيقاعي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0178",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما المصطلح الذي يحدد سرعة أداء المقطوعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التلوين"
+      },
+      {
+        "id": "b",
+        "text": "التيمبو"
+      },
+      {
+        "id": "c",
+        "text": "المقام"
+      },
+      {
+        "id": "d",
+        "text": "السلم"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "التيمبو هو سرعة الأداء، ويُكتب في أعلى المقطوعة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0179",
+    "category_id": "music",
+    "subcategory_id": "voices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي طبقة صوتية رجالية هي الأعلى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التينور"
+      },
+      {
+        "id": "b",
+        "text": "الألتو"
+      },
+      {
+        "id": "c",
+        "text": "الباريتون"
+      },
+      {
+        "id": "d",
+        "text": "الباس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "التينور أعلى الطبقات الرجالية، يليه الباريتون ثم الباس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "voices"
+    ]
+  },
+  {
+    "id": "music_0180",
+    "category_id": "music",
+    "subcategory_id": "voices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي طبقة صوتية نسائية هي الأعلى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الميزو"
+      },
+      {
+        "id": "b",
+        "text": "الألتو"
+      },
+      {
+        "id": "c",
+        "text": "السوبرانو"
+      },
+      {
+        "id": "d",
+        "text": "الكونترالتو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السوبرانو أعلى طبقة نسائية، وتليها الميزو ثم الألتو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "voices"
+    ]
+  },
+  {
+    "id": "music_0181",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي آلة نفخ معدنية تُستخدم كثيرًا في الجاز وتُعزف بلسان مفرد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفيولا"
+      },
+      {
+        "id": "b",
+        "text": "الساكسفون"
+      },
+      {
+        "id": "c",
+        "text": "الترومبيت"
+      },
+      {
+        "id": "d",
+        "text": "التوبا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الساكسفون آلة نفخ من النحاس الأصفر بلسان مفرد، واشتهر في الجاز.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0182",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "الديدجيريدو آلة نفخ صنعها السكان الأصليون في أي قارة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "آسيا"
+      },
+      {
+        "id": "b",
+        "text": "أستراليا"
+      },
+      {
+        "id": "c",
+        "text": "إفريقيا"
+      },
+      {
+        "id": "d",
+        "text": "أوروبا"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الديدجيريدو آلة نفخ خشبية من أستراليا، صنعها السكان الأصليون.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0183",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما الآلة التي يُصدر قرصاها المعدنيان رنينًا طويلًا عند ضربهما ببعض؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصنج"
+      },
+      {
+        "id": "b",
+        "text": "الدف"
+      },
+      {
+        "id": "c",
+        "text": "الطبل"
+      },
+      {
+        "id": "d",
+        "text": "المثلث"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الصنج قرصان معدنيان يُضربان معًا لإصدار رنين طويل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0184",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي أداء عدة نغمات في الوقت نفسه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "اللحن"
+      },
+      {
+        "id": "b",
+        "text": "التلوين"
+      },
+      {
+        "id": "c",
+        "text": "الهارموني"
+      },
+      {
+        "id": "d",
+        "text": "الإيقاع"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الهارموني اجتماع نغمات مختلفة تُعزف معًا في وقت واحد.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0185",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الفرقة الكبيرة التي تعزف الجاز وتضم قسمًا كاملًا من النحاسيات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيغ باند"
+      },
+      {
+        "id": "b",
+        "text": "الأوركسترا الشعبية"
+      },
+      {
+        "id": "c",
+        "text": "الكورال"
+      },
+      {
+        "id": "d",
+        "text": "الرباعية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البيغ باند فرقة جاز كبيرة تضم ساكسفونات وأبواقًا وإيقاعًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0186",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم المقطوعة القصيرة التي تُعزف في بداية العمل الموسيقي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الخاتمة"
+      },
+      {
+        "id": "b",
+        "text": "المقدمة"
+      },
+      {
+        "id": "c",
+        "text": "الكوبليه"
+      },
+      {
+        "id": "d",
+        "text": "الجسر"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "المقدمة (الإنترو) تُعزف في البداية وتهيئ المستمع للعمل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0187",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "أي نوع من الموسيقى يُؤدى بالآلات دون كلمات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموشح"
+      },
+      {
+        "id": "b",
+        "text": "الأغنية الشعبية"
+      },
+      {
+        "id": "c",
+        "text": "النشيد"
+      },
+      {
+        "id": "d",
+        "text": "الموسيقى الآلاتية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الموسيقى الآلاتية تعتمد على الآلات فقط دون غناء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0188",
+    "category_id": "music",
+    "subcategory_id": "voices",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الغناء الجماعي الذي تؤديه مجموعة أصوات معًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكورال"
+      },
+      {
+        "id": "b",
+        "text": "المنفرد"
+      },
+      {
+        "id": "c",
+        "text": "الدويتو"
+      },
+      {
+        "id": "d",
+        "text": "التريو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكورال مجموعة مغنين تؤدي عملًا واحدًا بأصوات متعددة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "voices"
+    ]
+  },
+  {
+    "id": "music_0189",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "السلم الخماسي يُبنى على كم نغمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "خمس"
+      },
+      {
+        "id": "b",
+        "text": "سبع"
+      },
+      {
+        "id": "c",
+        "text": "ست"
+      },
+      {
+        "id": "d",
+        "text": "أربع"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السلم الخماسي (بنتاتونيك) يتكون من خمس نغمات ويُستخدم في موسيقى شعبية كثيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0190",
+    "category_id": "music",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي عصر موسيقي جاء بعد عصر الباروك وقبل العصر الرومانسي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العصر الوسيط"
+      },
+      {
+        "id": "b",
+        "text": "العصر الحديث"
+      },
+      {
+        "id": "c",
+        "text": "العصر الكلاسيكي"
+      },
+      {
+        "id": "d",
+        "text": "عصر النهضة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "العصر الكلاسيكي (نحو 1750-1820) جاء بعد الباروك وقبل الرومانسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "music_0191",
+    "category_id": "music",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي قرن وُلد يوهان سباستيان باخ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السادس عشر"
+      },
+      {
+        "id": "b",
+        "text": "التاسع عشر"
+      },
+      {
+        "id": "c",
+        "text": "الثامن عشر"
+      },
+      {
+        "id": "d",
+        "text": "السابع عشر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "وُلد باخ عام 1685، أي في القرن السابع عشر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "music_0192",
+    "category_id": "music",
+    "subcategory_id": "composers",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من مؤلف العمل الكورالي «المسيح» (Messiah)؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "موتسارت"
+      },
+      {
+        "id": "b",
+        "text": "هاندل"
+      },
+      {
+        "id": "c",
+        "text": "هايدن"
+      },
+      {
+        "id": "d",
+        "text": "باخ"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«المسيح» من تأليف جورج فريدريك هاندل عام 1741.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "composers"
+    ]
+  },
+  {
+    "id": "music_0193",
+    "category_id": "music",
+    "subcategory_id": "composers",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من كتب سيمفونية يخرج عازفوها واحدًا بعد الآخر من المسرح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "موتسارت"
+      },
+      {
+        "id": "b",
+        "text": "هايدن"
+      },
+      {
+        "id": "c",
+        "text": "شوبان"
+      },
+      {
+        "id": "d",
+        "text": "بيتهوفن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«الوداعية» من تأليف جوزيف هايدن، ويخرج فيها العازفون تدريجيًا من المسرح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "composers"
+    ]
+  },
+  {
+    "id": "music_0194",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم وترًا لآلة التشيلو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ستة"
+      },
+      {
+        "id": "b",
+        "text": "خمسة"
+      },
+      {
+        "id": "c",
+        "text": "ثلاثة"
+      },
+      {
+        "id": "d",
+        "text": "أربعة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التشيلو له أربعة أوتار مثل الكمان والفيولا لكن بحجم أكبر وصوت أعمق.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0195",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الآلة التي تتكون من صفوف ألواح معدنية تُقرع بمطارق وتُصدر رنينًا حادًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغلوكينشبيل"
+      },
+      {
+        "id": "b",
+        "text": "الفيبرافون"
+      },
+      {
+        "id": "c",
+        "text": "التيمباني"
+      },
+      {
+        "id": "d",
+        "text": "الزايلوفون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الغلوكينشبيل ألواح معدنية تُقرع بمطارق وتُصدر رنينًا حادًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0196",
+    "category_id": "music",
+    "subcategory_id": "voices",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الطبقة الصوتية النسائية بين السوبرانو والألتو؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كونترالتو"
+      },
+      {
+        "id": "b",
+        "text": "باريتون"
+      },
+      {
+        "id": "c",
+        "text": "ميزو سوبرانو"
+      },
+      {
+        "id": "d",
+        "text": "تينور"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الميزو سوبرانو طبقة نسائية تقع بين السوبرانو والألتو.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "voices"
+    ]
+  },
+  {
+    "id": "music_0197",
+    "category_id": "music",
+    "subcategory_id": "voices",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم أعمق طبقة صوتية عند الرجال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الباس"
+      },
+      {
+        "id": "b",
+        "text": "الألتو"
+      },
+      {
+        "id": "c",
+        "text": "الباريتون"
+      },
+      {
+        "id": "d",
+        "text": "التينور"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الباس أعمق طبقة رجالية، وتحت الباريتون مباشرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "voices"
+    ]
+  },
+  {
+    "id": "music_0198",
+    "category_id": "music",
+    "subcategory_id": "arab-music",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما المقام الذي يُبنى على مسافة الحجاز ويكثر في الأذان والموشحات؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مقام العجم"
+      },
+      {
+        "id": "b",
+        "text": "مقام الحجاز"
+      },
+      {
+        "id": "c",
+        "text": "مقام البياتي"
+      },
+      {
+        "id": "d",
+        "text": "مقام النهاوند"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "مقام الحجاز يتميز بمسافة الحجاز المميزة ويكثر في الأذان والغناء الشرقي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-music"
+    ]
+  },
+  {
+    "id": "music_0199",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الآلة الإيطالية الصغيرة بأوتار مزدوجة التي تُعزف بريشة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الماندولين"
+      },
+      {
+        "id": "b",
+        "text": "البانجو"
+      },
+      {
+        "id": "c",
+        "text": "العود"
+      },
+      {
+        "id": "d",
+        "text": "القانون"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الماندولين آلة إيطالية بأوتار مزدوجة تُعزف بالريشة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0200",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي بلد تشتهر فيه آلة الكوتو التقليدية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصين"
+      },
+      {
+        "id": "b",
+        "text": "تايلاند"
+      },
+      {
+        "id": "c",
+        "text": "اليابان"
+      },
+      {
+        "id": "d",
+        "text": "كوريا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الكوتو آلة وترية يابانية تقليدية تُوضع على الأرض وتُعزف بريشة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0201",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من أي منطقة إفريقية جاءت آلة الكورا الوترية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "غرب إفريقيا"
+      },
+      {
+        "id": "b",
+        "text": "شرق إفريقيا"
+      },
+      {
+        "id": "c",
+        "text": "جنوب إفريقيا"
+      },
+      {
+        "id": "d",
+        "text": "شمال إفريقيا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكورا آلة من غرب إفريقيا، تصنع من قرع كبير وجلد وتُعزف بأوتار كثيرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0202",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الفكرة اللحنية القصيرة التي تتكرر وتُبنى عليها المقطوعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجملة"
+      },
+      {
+        "id": "b",
+        "text": "الكوبليه"
+      },
+      {
+        "id": "c",
+        "text": "الكورس"
+      },
+      {
+        "id": "d",
+        "text": "الموتيف"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الموتيف وحدة لحنية قصيرة تُعاد وتُطوّر لبناء العمل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0203",
+    "category_id": "music",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي مدينة إيطالية نشأت الأوبرا في نهاية القرن السادس عشر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فلورنسا"
+      },
+      {
+        "id": "b",
+        "text": "روما"
+      },
+      {
+        "id": "c",
+        "text": "ميلانو"
+      },
+      {
+        "id": "d",
+        "text": "البندقية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الأوبرا نشأت في فلورنسا على يد مجموعة من الموسيقيين والشعراء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "music_0204",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "أي نوع من الغناء الجماعي الديني نشأ في الكنائس الأمريكية الإفريقية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الجوسبل"
+      },
+      {
+        "id": "b",
+        "text": "الجاز"
+      },
+      {
+        "id": "c",
+        "text": "السول"
+      },
+      {
+        "id": "d",
+        "text": "البلوز"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الجوسبل غناء ديني جماعي نشأ في الكنائس الإفريقية الأمريكية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0205",
+    "category_id": "music",
+    "subcategory_id": "composers",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من كتب «تريستان وإيزولده» التي عُرضت عام 1865؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "فيردي"
+      },
+      {
+        "id": "b",
+        "text": "بيزيه"
+      },
+      {
+        "id": "c",
+        "text": "فاغنر"
+      },
+      {
+        "id": "d",
+        "text": "بوتشيني"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«تريستان وإيزولده» من تأليف ريتشارد فاغنر وعُرضت عام 1865.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "composers"
+    ]
+  },
+  {
+    "id": "music_0206",
+    "category_id": "music",
+    "subcategory_id": "composers",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف باليه «طقوس الربيع»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تشايكوفسكي"
+      },
+      {
+        "id": "b",
+        "text": "رافيل"
+      },
+      {
+        "id": "c",
+        "text": "سترافينسكي"
+      },
+      {
+        "id": "d",
+        "text": "دبوسي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«طقوس الربيع» من تأليف إيغور سترافينسكي وأثارت جدلًا عند عرضها عام 1913.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "composers"
+    ]
+  },
+  {
+    "id": "music_0207",
+    "category_id": "music",
+    "subcategory_id": "composers",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف المقطوعة الموسيقية «صور من معرض»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ليست"
+      },
+      {
+        "id": "b",
+        "text": "شوبان"
+      },
+      {
+        "id": "c",
+        "text": "موسورغسكي"
+      },
+      {
+        "id": "d",
+        "text": "تشايكوفسكي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«صور من معرض» من تأليف مودست موسورغسكي، كتبها للبيانو ثم وزّعها رافيل للأوركسترا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "composers"
+    ]
+  },
+  {
+    "id": "music_0208",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم نظام التأليف الموسيقي الذي ابتكره أرنولد شونبرغ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المقامية"
+      },
+      {
+        "id": "b",
+        "text": "البنتاتونيك"
+      },
+      {
+        "id": "c",
+        "text": "الاثنا عشرية"
+      },
+      {
+        "id": "d",
+        "text": "البوليفونية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "شونبرغ ابتكر التأليف بالاثنتي عشرة نغمة، حيث تتساوى النغمات ولا مركز للنغمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0209",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم النغمة التي يُنهى بها المقام ويستقر عليها اللحن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغمة"
+      },
+      {
+        "id": "b",
+        "text": "القرار"
+      },
+      {
+        "id": "c",
+        "text": "العرضة"
+      },
+      {
+        "id": "d",
+        "text": "الجواب"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "القرار هو النغمة الأساسية التي يستقر عليها المقام وينتهي إليها اللحن.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "id": "music_0210",
+    "category_id": "music",
+    "subcategory_id": "arab-music",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "إلى كم درجة ربع تونية يُقسم السلم الموسيقي العربي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "24"
+      },
+      {
+        "id": "b",
+        "text": "12"
+      },
+      {
+        "id": "c",
+        "text": "36"
+      },
+      {
+        "id": "d",
+        "text": "16"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "السلم العربي يُقسم إلى 24 درجة ربع تونية في الأوكتاف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "arab-music"
+    ]
+  },
+  {
+    "id": "music_0211",
+    "category_id": "music",
+    "subcategory_id": "history",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من الخديوي الذي أمر ببناء دار الأوبرا المصرية القديمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "سعيد"
+      },
+      {
+        "id": "b",
+        "text": "توفيق"
+      },
+      {
+        "id": "c",
+        "text": "إسماعيل"
+      },
+      {
+        "id": "d",
+        "text": "عباس حلمي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الخديوي إسماعيل أمر ببناء دار الأوبرا القديمة في سياق احتفالات قناة السويس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "music_0212",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من صاحب ألبوم The Dark Side of the Moon الصادر عام 1973؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيتلز"
+      },
+      {
+        "id": "b",
+        "text": "بينك فلويد"
+      },
+      {
+        "id": "c",
+        "text": "لد زبلين"
+      },
+      {
+        "id": "d",
+        "text": "كوين"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الألبوم صدر عام 1973 لفرقة بينك فلويد وبقي على قوائم المبيعات عقودًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0213",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من أصدر ألبوم Nevermind عام 1991 وأشعل موجة الغرانج؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ذا إيغلز"
+      },
+      {
+        "id": "b",
+        "text": "ريد هوت تشيلي بيبرز"
+      },
+      {
+        "id": "c",
+        "text": "ميتاليكا"
+      },
+      {
+        "id": "d",
+        "text": "نيرفانا"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "نيرفانا أصدرت Nevermind عام 1991، وأشعلت أغنيتها Smells Like Teen Spirit موجة الغرانج.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0214",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف موسيقى أفلام «سيد الخواتم»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "داني إلفمان"
+      },
+      {
+        "id": "b",
+        "text": "هانز زيمر"
+      },
+      {
+        "id": "c",
+        "text": "جون ويليامز"
+      },
+      {
+        "id": "d",
+        "text": "هوارد شور"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "هوارد شور كتب موسيقى ثلاثية «سيد الخواتم» وفاز عنها بأوسكارات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0215",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من مؤلف موسيقى فيلم «إنترستيلار»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "جون ويليامز"
+      },
+      {
+        "id": "b",
+        "text": "هوارد شور"
+      },
+      {
+        "id": "c",
+        "text": "هانز زيمر"
+      },
+      {
+        "id": "d",
+        "text": "ألكسندر ديسبلا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "هانز زيمر كتب موسيقى «إنترستيلار» عام 2014.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0216",
+    "category_id": "music",
+    "subcategory_id": "world",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من نجم الخمسينيات الأمريكي الذي لُقب بملك الروك أند رول؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تشاك بيري"
+      },
+      {
+        "id": "b",
+        "text": "إلفيس بريسلي"
+      },
+      {
+        "id": "c",
+        "text": "جوني كاش"
+      },
+      {
+        "id": "d",
+        "text": "بوب ديلان"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "إلفيس بريسلي يُلقب بملك الروك أند رول وأشهر نجوم الموسيقى في الخمسينيات.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "world"
+    ]
+  },
+  {
+    "id": "music_0217",
+    "category_id": "music",
+    "subcategory_id": "instruments",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما الآلة اللاتينية التي تتكون من عصوين خشبيتين تُقرع إحداهما بالأخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكلافيس"
+      },
+      {
+        "id": "b",
+        "text": "الماراكاس"
+      },
+      {
+        "id": "c",
+        "text": "الغويرو"
+      },
+      {
+        "id": "d",
+        "text": "الكونجا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكلافيس عصوان خشبيتان تُقرع إحداهما بالأخرى وتضبط إيقاع الموسيقى اللاتينية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "music_0218",
+    "category_id": "music",
+    "subcategory_id": "theory",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم التقنية التي تُعزف بها الآلة الوترية بالنقر بالأصابع بدل القوس؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيتسيكاتو"
+      },
+      {
+        "id": "b",
+        "text": "الغليساندو"
+      },
+      {
+        "id": "c",
+        "text": "الأربيجيو"
+      },
+      {
+        "id": "d",
+        "text": "التريمولو"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البيتسيكاتو عزف بالنقر على الأوتار بالأصابع، ويُرمز له بنقطة فوق النغمة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "theory"
+    ]
   }
 ]
