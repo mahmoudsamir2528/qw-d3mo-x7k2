@@ -27598,5 +27598,605 @@
    "d": "Ali Jassim"
   },
   "explanation": "Saif Nabeel's Ala Eih topped Iraqi charts after its release."
+ },
+ {
+  "id": "math_0121",
+  "language": "en",
+  "question": "Compute 11 x 11",
+  "options": {
+   "a": "121",
+   "b": "101",
+   "c": "111",
+   "d": "131"
+  },
+  "explanation": "11 x 11 = 121, the square of 11."
+ },
+ {
+  "id": "math_0122",
+  "language": "en",
+  "question": "What is 137 plus 65?",
+  "options": {
+   "a": "202",
+   "b": "192",
+   "c": "212",
+   "d": "182"
+  },
+  "explanation": "137 + 65 = 202."
+ },
+ {
+  "id": "math_0123",
+  "language": "en",
+  "question": "What is 300 - 123?",
+  "options": {
+   "a": "167",
+   "b": "187",
+   "c": "223",
+   "d": "177"
+  },
+  "explanation": "300 - 123 = 177."
+ },
+ {
+  "id": "math_0124",
+  "language": "en",
+  "question": "What is 126 divided by 9?",
+  "options": {
+   "a": "16",
+   "b": "14",
+   "c": "13",
+   "d": "12"
+  },
+  "explanation": "126 / 9 = 14."
+ },
+ {
+  "id": "math_0125",
+  "language": "en",
+  "question": "Multiplying 14 by 14 gives...?",
+  "options": {
+   "a": "186",
+   "b": "169",
+   "c": "176",
+   "d": "196"
+  },
+  "explanation": "14 x 14 = 196."
+ },
+ {
+  "id": "math_0126",
+  "language": "en",
+  "question": "What is double sixty-five?",
+  "options": {
+   "a": "120",
+   "b": "125",
+   "c": "140",
+   "d": "130"
+  },
+  "explanation": "Double 65 is 65 + 65 = 130."
+ },
+ {
+  "id": "math_0127",
+  "language": "en",
+  "question": "What is half of 640?",
+  "options": {
+   "a": "310",
+   "b": "320",
+   "c": "340",
+   "d": "330"
+  },
+  "explanation": "Half of 640 is 320."
+ },
+ {
+  "id": "math_0128",
+  "language": "en",
+  "question": "What is 125 + 375?",
+  "options": {
+   "a": "400",
+   "b": "500",
+   "c": "550",
+   "d": "450"
+  },
+  "explanation": "125 + 375 = 500."
+ },
+ {
+  "id": "math_0129",
+  "language": "en",
+  "question": "What is a polygon with seven sides called?",
+  "options": {
+   "a": "Octagon",
+   "b": "Nonagon",
+   "c": "Heptagon",
+   "d": "Hexagon"
+  },
+  "explanation": "A seven-sided polygon is a heptagon."
+ },
+ {
+  "id": "math_0130",
+  "language": "en",
+  "question": "Four right angles of 90 degrees each; what is their total?",
+  "options": {
+   "a": "270 degrees",
+   "b": "400 degrees",
+   "c": "180 degrees",
+   "d": "360 degrees"
+  },
+  "explanation": "4 x 90 = 360 degrees."
+ },
+ {
+  "id": "math_0131",
+  "language": "en",
+  "question": "How many faces does a square pyramid have?",
+  "options": {
+   "a": "8",
+   "b": "6",
+   "c": "5",
+   "d": "4"
+  },
+  "explanation": "A square pyramid has 5 faces: a square base and four triangular faces."
+ },
+ {
+  "id": "math_0132",
+  "language": "en",
+  "question": "Nine times nine equals what?",
+  "options": {
+   "a": "79",
+   "b": "81",
+   "c": "91",
+   "d": "72"
+  },
+  "explanation": "9 x 9 = 81."
+ },
+ {
+  "id": "math_0133",
+  "language": "en",
+  "question": "Multiply 24 by 5; what do you get?",
+  "options": {
+   "a": "100",
+   "b": "125",
+   "c": "110",
+   "d": "120"
+  },
+  "explanation": "24 x 5 = 120."
+ },
+ {
+  "id": "math_0134",
+  "language": "en",
+  "question": "What is three-quarters of 100?",
+  "options": {
+   "a": "25",
+   "b": "80",
+   "c": "70",
+   "d": "75"
+  },
+  "explanation": "3/4 of 100 = 75."
+ },
+ {
+  "id": "math_0135",
+  "language": "en",
+  "question": "What is 50% of 300?",
+  "options": {
+   "a": "250",
+   "b": "150",
+   "c": "100",
+   "d": "200"
+  },
+  "explanation": "50% means half, and half of 300 is 150."
+ },
+ {
+  "id": "math_0136",
+  "language": "en",
+  "question": "How many minutes are in two hours?",
+  "options": {
+   "a": "60",
+   "b": "100",
+   "c": "90",
+   "d": "120"
+  },
+  "explanation": "Two hours = 2 x 60 = 120 minutes."
+ },
+ {
+  "id": "math_0137",
+  "language": "en",
+  "question": "What is x in the equation x - 9 = 11?",
+  "options": {
+   "a": "19",
+   "b": "2",
+   "c": "20",
+   "d": "21"
+  },
+  "explanation": "x = 11 + 9 = 20."
+ },
+ {
+  "id": "math_0138",
+  "language": "en",
+  "question": "Complete the pattern: 5, 10, 15, 20, ...?",
+  "options": {
+   "a": "24",
+   "b": "30",
+   "c": "22",
+   "d": "25"
+  },
+  "explanation": "The pattern adds 5 each time: 20 + 5 = 25."
+ },
+ {
+  "id": "math_0139",
+  "language": "en",
+  "question": "Pick the even number from: 21, 48, 37, 43.",
+  "options": {
+   "a": "21",
+   "b": "37",
+   "c": "48",
+   "d": "43"
+  },
+  "explanation": "48 divides by 2, so it is even."
+ },
+ {
+  "id": "math_0140",
+  "language": "en",
+  "question": "Eleven times twelve equals...?",
+  "options": {
+   "a": "122",
+   "b": "121",
+   "c": "132",
+   "d": "142"
+  },
+  "explanation": "11 x 12 = 132."
+ },
+ {
+  "id": "math_0141",
+  "language": "en",
+  "question": "Multiply 16 by 6",
+  "options": {
+   "a": "106",
+   "b": "96",
+   "c": "86",
+   "d": "92"
+  },
+  "explanation": "16 x 6 = 96."
+ },
+ {
+  "id": "math_0142",
+  "language": "en",
+  "question": "Seventeen multiplied by six gives what?",
+  "options": {
+   "a": "102",
+   "b": "96",
+   "c": "112",
+   "d": "98"
+  },
+  "explanation": "17 x 6 = 102."
+ },
+ {
+  "id": "math_0143",
+  "language": "en",
+  "question": "Compute 2 to the power of 6",
+  "options": {
+   "a": "64",
+   "b": "32",
+   "c": "36",
+   "d": "128"
+  },
+  "explanation": "2^6 = 64."
+ },
+ {
+  "id": "math_0144",
+  "language": "en",
+  "question": "Which number multiplied by itself gives 400?",
+  "options": {
+   "a": "20",
+   "b": "40",
+   "c": "200",
+   "d": "25"
+  },
+  "explanation": "20 x 20 = 400."
+ },
+ {
+  "id": "math_0145",
+  "language": "en",
+  "question": "What is 30% of 250?",
+  "options": {
+   "a": "80",
+   "b": "75",
+   "c": "70",
+   "d": "65"
+  },
+  "explanation": "30% of 250 = 0.3 x 250 = 75."
+ },
+ {
+  "id": "math_0146",
+  "language": "en",
+  "question": "Add the fractions two-thirds and one-sixth; what is the total?",
+  "options": {
+   "a": "1/2",
+   "b": "3/9",
+   "c": "4/6",
+   "d": "5/6"
+  },
+  "explanation": "2/3 = 4/6, and 4/6 + 1/6 = 5/6."
+ },
+ {
+  "id": "math_0147",
+  "language": "en",
+  "question": "A room is 12 meters long and 4 meters wide; what is its area?",
+  "options": {
+   "a": "48",
+   "b": "96",
+   "c": "24",
+   "d": "32"
+  },
+  "explanation": "Area = length x width = 12 x 4 = 48 square meters."
+ },
+ {
+  "id": "math_0148",
+  "language": "en",
+  "question": "What is the perimeter of a rectangle with sides 9 cm and 6 cm?",
+  "options": {
+   "a": "54 cm",
+   "b": "30 cm",
+   "c": "27 cm",
+   "d": "24 cm"
+  },
+  "explanation": "Perimeter = 2 x (9 + 6) = 30 cm."
+ },
+ {
+  "id": "math_0149",
+  "language": "en",
+  "question": "A small circle has radius 13 cm; what is its diameter in centimeters?",
+  "options": {
+   "a": "39 cm",
+   "b": "6.5 cm",
+   "c": "13 cm",
+   "d": "26 cm"
+  },
+  "explanation": "Diameter = 2 x radius = 26 cm."
+ },
+ {
+  "id": "math_0150",
+  "language": "en",
+  "question": "What is the missing number in the pattern: 4, 9, 14, ?, 24?",
+  "options": {
+   "a": "17",
+   "b": "20",
+   "c": "19",
+   "d": "18"
+  },
+  "explanation": "The pattern adds 5: 14 + 5 = 19."
+ },
+ {
+  "id": "math_0151",
+  "language": "en",
+  "question": "Solve: 4x + 2 = 18",
+  "options": {
+   "a": "x = 5",
+   "b": "x = 6",
+   "c": "x = 4",
+   "d": "x = 3"
+  },
+  "explanation": "4x = 16, so x = 4."
+ },
+ {
+  "id": "math_0152",
+  "language": "en",
+  "question": "What is the average of 5, 10, 15, 20 and 30?",
+  "options": {
+   "a": "20",
+   "b": "15",
+   "c": "18",
+   "d": "16"
+  },
+  "explanation": "The sum 80 divided by 5 numbers is 16."
+ },
+ {
+  "id": "math_0153",
+  "language": "en",
+  "question": "Khaled bought 3 notebooks for 45 pounds; what does one notebook cost?",
+  "options": {
+   "a": "12 pounds",
+   "b": "15 pounds",
+   "c": "18 pounds",
+   "d": "10 pounds"
+  },
+  "explanation": "45 / 3 = 15 pounds each."
+ },
+ {
+  "id": "math_0154",
+  "language": "en",
+  "question": "An item's price rose from 200 to 240 pounds; what is the percentage increase?",
+  "options": {
+   "a": "40%",
+   "b": "15%",
+   "c": "25%",
+   "d": "20%"
+  },
+  "explanation": "The increase is 40 out of 200, which is 40/200 = 20%."
+ },
+ {
+  "id": "math_0155",
+  "language": "en",
+  "question": "The number 12 multiplied by itself equals what?",
+  "options": {
+   "a": "154",
+   "b": "124",
+   "c": "134",
+   "d": "144"
+  },
+  "explanation": "12 x 12 = 144."
+ },
+ {
+  "id": "math_0156",
+  "language": "en",
+  "question": "How many grams are in one kilogram?",
+  "options": {
+   "a": "10000",
+   "b": "1000",
+   "c": "500",
+   "d": "100"
+  },
+  "explanation": "One kilogram equals a thousand grams."
+ },
+ {
+  "id": "math_0157",
+  "language": "en",
+  "question": "What is the product of the numbers from 1 to 6?",
+  "options": {
+   "a": "7200",
+   "b": "720",
+   "c": "120",
+   "d": "360"
+  },
+  "explanation": "1 x 2 x 3 x 4 x 5 x 6 = 720."
+ },
+ {
+  "id": "math_0158",
+  "language": "en",
+  "question": "Add all odd numbers between 1 and 99; what is the result?",
+  "options": {
+   "a": "2000",
+   "b": "2500",
+   "c": "2550",
+   "d": "2450"
+  },
+  "explanation": "There are fifty odd numbers from 1 to 99, and their sum is 50 x 50 = 2500."
+ },
+ {
+  "id": "math_0159",
+  "language": "en",
+  "question": "What is the smallest number divisible by 4, 6 and 8?",
+  "options": {
+   "a": "24",
+   "b": "12",
+   "c": "48",
+   "d": "36"
+  },
+  "explanation": "The least common multiple of 4, 6 and 8 is 24."
+ },
+ {
+  "id": "math_0160",
+  "language": "en",
+  "question": "Find the value of twenty-five to the power of two",
+  "options": {
+   "a": "675",
+   "b": "525",
+   "c": "575",
+   "d": "625"
+  },
+  "explanation": "25 x 25 = 625."
+ },
+ {
+  "id": "math_0161",
+  "language": "en",
+  "question": "A right triangle has legs 3 and 4; what is the hypotenuse?",
+  "options": {
+   "a": "6",
+   "b": "5",
+   "c": "7",
+   "d": "12"
+  },
+  "explanation": "By Pythagoras: the square root of (9 + 16) = 5."
+ },
+ {
+  "id": "math_0162",
+  "language": "en",
+  "question": "What is the area of a rhombus with diagonals 10 cm and 8 cm?",
+  "options": {
+   "a": "36 cm2",
+   "b": "80 cm2",
+   "c": "40 cm2",
+   "d": "45 cm2"
+  },
+  "explanation": "Rhombus area = half the product of the diagonals = (10 x 8) / 2 = 40."
+ },
+ {
+  "id": "math_0163",
+  "language": "en",
+  "question": "What is the sum of the first ten positive even numbers?",
+  "options": {
+   "a": "100",
+   "b": "120",
+   "c": "110",
+   "d": "90"
+  },
+  "explanation": "2 + 4 + ... + 20 = 2 x 55 = 110."
+ },
+ {
+  "id": "math_0164",
+  "language": "en",
+  "question": "How many times do the hour and minute hands coincide in 12 hours?",
+  "options": {
+   "a": "12",
+   "b": "11",
+   "c": "24",
+   "d": "10"
+  },
+  "explanation": "The hands coincide 11 times every 12 hours, most famously at twelve o'clock."
+ },
+ {
+  "id": "math_0165",
+  "language": "en",
+  "question": "How many prime numbers are there between 20 and 40?",
+  "options": {
+   "a": "5",
+   "b": "6",
+   "c": "3",
+   "d": "4"
+  },
+  "explanation": "The primes between 20 and 40 are 23, 29, 31 and 37."
+ },
+ {
+  "id": "math_0166",
+  "language": "en",
+  "question": "Multiply two-thirds by three-quarters; what is the result?",
+  "options": {
+   "a": "1/2",
+   "b": "5/7",
+   "c": "6/12",
+   "d": "2/4"
+  },
+  "explanation": "2/3 x 3/4 = 6/12 = 1/2."
+ },
+ {
+  "id": "math_0167",
+  "language": "en",
+  "question": "What is the cube root of 343?",
+  "options": {
+   "a": "9",
+   "b": "13",
+   "c": "7",
+   "d": "17"
+  },
+  "explanation": "7 x 7 x 7 = 343."
+ },
+ {
+  "id": "math_0168",
+  "language": "en",
+  "question": "If x squared = 121, what is the positive value of x?",
+  "options": {
+   "a": "13",
+   "b": "21",
+   "c": "12",
+   "d": "11"
+  },
+  "explanation": "The positive square root of 121 is 11."
+ },
+ {
+  "id": "math_0169",
+  "language": "en",
+  "question": "The square of seventeen equals what?",
+  "options": {
+   "a": "299",
+   "b": "269",
+   "c": "279",
+   "d": "289"
+  },
+  "explanation": "17 x 17 = 289."
+ },
+ {
+  "id": "math_0170",
+  "language": "en",
+  "question": "Which prime number comes directly before fifty?",
+  "options": {
+   "a": "47",
+   "b": "43",
+   "c": "41",
+   "d": "49"
+  },
+  "explanation": "49 is not prime (7 x 7), while 47 is prime."
  }
 ]
