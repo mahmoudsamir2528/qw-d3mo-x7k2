@@ -106041,5 +106041,1755 @@
     "tags": [
       "systems"
     ]
+  },
+  {
+    "id": "literature_0182",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الشطر الأول من البيت الشعري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصدر"
+      },
+      {
+        "id": "b",
+        "text": "الروي"
+      },
+      {
+        "id": "c",
+        "text": "القافية"
+      },
+      {
+        "id": "d",
+        "text": "العجز"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "البيت الشعري شطران: الصدر أولهما والعجز ثانيهما.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0183",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الشطر الثاني من البيت الشعري؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوزن"
+      },
+      {
+        "id": "b",
+        "text": "الصدر"
+      },
+      {
+        "id": "c",
+        "text": "البحر"
+      },
+      {
+        "id": "d",
+        "text": "العجز"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العجز هو الشطر الثاني من البيت، ويأتي بعد الصدر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0184",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم العلم الذي يضبط أوزان الشعر العربي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الصرف"
+      },
+      {
+        "id": "b",
+        "text": "النحو"
+      },
+      {
+        "id": "c",
+        "text": "البلاغة"
+      },
+      {
+        "id": "d",
+        "text": "العروض"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "علم العروض يحدد بحور الشعر ومقاييس أبياته.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0185",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الشعر الذي لا يلتزم بقافية واحدة ولا بوزن موحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المعلقات"
+      },
+      {
+        "id": "b",
+        "text": "الشعر العمودي"
+      },
+      {
+        "id": "c",
+        "text": "الشعر الحر"
+      },
+      {
+        "id": "d",
+        "text": "الموشحات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الشعر الحر تحرر من وحدة القافية والوزن التقليدي في منتصف القرن العشرين.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0186",
+    "category_id": "literature",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي كتابًا يكتب فيه الأديب قصة حياته بنفسه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المذكرات الرسمية"
+      },
+      {
+        "id": "b",
+        "text": "الرواية"
+      },
+      {
+        "id": "c",
+        "text": "السيرة الذاتية"
+      },
+      {
+        "id": "d",
+        "text": "المقال"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "السيرة الذاتية يحكي فيها الكاتب حياته بضمير المتكلم.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "literature_0187",
+    "category_id": "literature",
+    "subcategory_id": "reference",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الكتاب الذي يجمع كلمات اللغة ويشرح معانيها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الموسوعة"
+      },
+      {
+        "id": "b",
+        "text": "الأطلس"
+      },
+      {
+        "id": "c",
+        "text": "المعجم"
+      },
+      {
+        "id": "d",
+        "text": "الديوان"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المعجم يرتب مفردات اللغة ويشرح معانيها واشتقاقها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "reference"
+    ]
+  },
+  {
+    "id": "literature_0188",
+    "category_id": "literature",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما نوع النص القصير الذي يعرض لحظة واحدة وشخصية قليلة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المسرحية"
+      },
+      {
+        "id": "b",
+        "text": "السيرة"
+      },
+      {
+        "id": "c",
+        "text": "الملحمة"
+      },
+      {
+        "id": "d",
+        "text": "القصة القصيرة"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "القصة القصيرة تركز على لحظة أو موقف واحد وتُنهى غالبًا بنهاية مفتوحة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "literature_0189",
+    "category_id": "literature",
+    "subcategory_id": "genres",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الحكاية المتوارثة التي ترويها الأجيال للأطفال؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرواية البوليسية"
+      },
+      {
+        "id": "b",
+        "text": "الحكاية الشعبية"
+      },
+      {
+        "id": "c",
+        "text": "المقالة"
+      },
+      {
+        "id": "d",
+        "text": "القصيدة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الحكاية الشعبية تُنقل شفويًا وتتضمن عناصر خارقة أحيانًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "literature_0190",
+    "category_id": "literature",
+    "subcategory_id": "characters",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من المحقق المساعد الذي يرافق شرلوك هولمز في قضاياه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكابتن أهاب"
+      },
+      {
+        "id": "b",
+        "text": "الفتى نيمو"
+      },
+      {
+        "id": "c",
+        "text": "السيد دارسي"
+      },
+      {
+        "id": "d",
+        "text": "الدكتور واطسون"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الدكتور جون واطسون يروي معظم قضايا هولمز ويعاونه فيها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "characters"
+    ]
+  },
+  {
+    "id": "literature_0191",
+    "category_id": "literature",
+    "subcategory_id": "characters",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم مدرسة السحر التي يدرس فيها هاري بوتر؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "بيوباتون"
+      },
+      {
+        "id": "b",
+        "text": "نارنيا"
+      },
+      {
+        "id": "c",
+        "text": "هوجورتس"
+      },
+      {
+        "id": "d",
+        "text": "دورمسترانغ"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "هوجورتس مدرسة السحر في سلسلة هاري بوتر وتقع في اسكتلندا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "characters"
+    ]
+  },
+  {
+    "id": "literature_0192",
+    "category_id": "literature",
+    "subcategory_id": "classics",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "شهرزاد كانت تحكي حكاية كل ليلة؛ فكم ليلة بلغ عدد حكاياتها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "100"
+      },
+      {
+        "id": "b",
+        "text": "365"
+      },
+      {
+        "id": "c",
+        "text": "1001"
+      },
+      {
+        "id": "d",
+        "text": "700"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "العنوان يشير إلى ألف ليلة وليلة، أي 1001 ليلة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "classics"
+    ]
+  },
+  {
+    "id": "literature_0193",
+    "category_id": "literature",
+    "subcategory_id": "books",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الكتاب الذي يحكي سيرة طه حسين الذاتية؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "البيان والتبيين"
+      },
+      {
+        "id": "b",
+        "text": "الأغاني"
+      },
+      {
+        "id": "c",
+        "text": "الأيام"
+      },
+      {
+        "id": "d",
+        "text": "حديث الأربعاء"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«الأيام» سيرة طه حسين الذاتية في ثلاثة أجزاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "literature_0194",
+    "category_id": "literature",
+    "subcategory_id": "drama",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي المسرحية التي تنتهي نهاية حزينة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المأساة"
+      },
+      {
+        "id": "b",
+        "text": "الأوبريت"
+      },
+      {
+        "id": "c",
+        "text": "الملهاة"
+      },
+      {
+        "id": "d",
+        "text": "الكوميديا"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "المأساة (التراجيديا) تنتهي غالبًا بكارثة أو موت البطل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drama"
+    ]
+  },
+  {
+    "id": "literature_0195",
+    "category_id": "literature",
+    "subcategory_id": "drama",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي المسرحية الساخرة التي تنتهي نهاية سعيدة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكوميديا"
+      },
+      {
+        "id": "b",
+        "text": "المرثية"
+      },
+      {
+        "id": "c",
+        "text": "الملحمة"
+      },
+      {
+        "id": "d",
+        "text": "المأساة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الكوميديا تعتمد الفكاهة وتنتهي عادة نهاية سعيدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drama"
+    ]
+  },
+  {
+    "id": "literature_0196",
+    "category_id": "literature",
+    "subcategory_id": "rhetoric",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الصورة التي تشبه شيئًا بشيء باستخدام أداة مثل «كـ»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المجاز المرسل"
+      },
+      {
+        "id": "b",
+        "text": "الكناية"
+      },
+      {
+        "id": "c",
+        "text": "الاستعارة"
+      },
+      {
+        "id": "d",
+        "text": "التشبيه"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "التشبيه يذكر أداة تشبيه مثل الكاف أو «مثل».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rhetoric"
+    ]
+  },
+  {
+    "id": "literature_0197",
+    "category_id": "literature",
+    "subcategory_id": "rhetoric",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي الصورة التي تشبه شيئًا بشيء دون أداة تشبيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "التشبيه"
+      },
+      {
+        "id": "b",
+        "text": "الاستعارة"
+      },
+      {
+        "id": "c",
+        "text": "الجناس"
+      },
+      {
+        "id": "d",
+        "text": "الكناية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الاستعارة تشبيه حُذفت منه أداة التشبيه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "rhetoric"
+    ]
+  },
+  {
+    "id": "literature_0198",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم الكتاب الذي يجمع قصائد شاعر واحد؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "المختارات"
+      },
+      {
+        "id": "b",
+        "text": "المجلة"
+      },
+      {
+        "id": "c",
+        "text": "المعجم"
+      },
+      {
+        "id": "d",
+        "text": "الديوان"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الديوان يجمع شعر شاعر واحد مرتبًا غالبًا بالحروف.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0199",
+    "category_id": "literature",
+    "subcategory_id": "criticism",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ماذا نسمي استخدام عنصر يحمل معنى آخر غير ظاهره في النص الأدبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "السجع"
+      },
+      {
+        "id": "b",
+        "text": "الرمز"
+      },
+      {
+        "id": "c",
+        "text": "الإطناب"
+      },
+      {
+        "id": "d",
+        "text": "الوزن"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرمز عنصر يحمل دلالة أعمق من معناه المباشر، مثل الحمامة للسلام.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "criticism"
+    ]
+  },
+  {
+    "id": "literature_0200",
+    "category_id": "literature",
+    "subcategory_id": "folklore",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "من جمع الحكايات الشعبية الألمانية الشهيرة التي تحمل اسمه مع أخيه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "هانس أندرسن"
+      },
+      {
+        "id": "b",
+        "text": "الأخوان رايت"
+      },
+      {
+        "id": "c",
+        "text": "الأخوان غريم"
+      },
+      {
+        "id": "d",
+        "text": "شارل بيرو"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الأخوان غريم جمعا حكايات شعبية ألمانية مثل «هانسل وغريتل».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "folklore"
+    ]
+  },
+  {
+    "id": "literature_0201",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "easy",
+    "language": "ar",
+    "question": "ما اسم من يُلقي الشعر بصوت مرتفع أمام جمهور؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الراوي"
+      },
+      {
+        "id": "b",
+        "text": "المترجم"
+      },
+      {
+        "id": "c",
+        "text": "الناقد"
+      },
+      {
+        "id": "d",
+        "text": "المنشد"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "المنشد يلقي القصيدة أمام الناس بصوت وإيقاع.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0202",
+    "category_id": "literature",
+    "subcategory_id": "history",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي عصر عاش الشاعر أبو الطيب المتنبي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "العصر الأموي"
+      },
+      {
+        "id": "b",
+        "text": "العصر الجاهلي"
+      },
+      {
+        "id": "c",
+        "text": "العصر العباسي"
+      },
+      {
+        "id": "d",
+        "text": "العصر الأندلسي"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "عاش المتنبي في القرن الرابع الهجري في العصر العباسي.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "literature_0203",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "كم عدد القصائد التي تُعرف بالمعلقات في الشعر الجاهلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "ثلاث"
+      },
+      {
+        "id": "b",
+        "text": "عشر"
+      },
+      {
+        "id": "c",
+        "text": "سبع"
+      },
+      {
+        "id": "d",
+        "text": "خمس"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المعلقات السبع أشهر قصائد الشعر الجاهلي، وبعض الروايات تزيدها إلى عشر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0204",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يُقال في رثاء ميت والبكاء عليه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرثاء"
+      },
+      {
+        "id": "b",
+        "text": "الهجاء"
+      },
+      {
+        "id": "c",
+        "text": "الفخر"
+      },
+      {
+        "id": "d",
+        "text": "المديح"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الرثاء شعر يُقال في الميت ويمدح خلاله ويبكي عليه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0205",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يُقال لمدح شخص وطلب عطائه؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرثاء"
+      },
+      {
+        "id": "b",
+        "text": "الهجاء"
+      },
+      {
+        "id": "c",
+        "text": "المديح"
+      },
+      {
+        "id": "d",
+        "text": "الغزل"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المديح يمدح الممدوح بصفاته ويُطلب به العطاء غالبًا.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0206",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يفتخر فيه الشاعر بقومه وبطولته؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفخر"
+      },
+      {
+        "id": "b",
+        "text": "العتاب"
+      },
+      {
+        "id": "c",
+        "text": "الوصف"
+      },
+      {
+        "id": "d",
+        "text": "الحكمة"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الفخر شعر يعدد فيه الشاعر مآثر قومه ونسبه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0207",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي ينتقد به الشاعر شخصًا بألفاظ لاذعة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الغزل"
+      },
+      {
+        "id": "b",
+        "text": "الرثاء"
+      },
+      {
+        "id": "c",
+        "text": "المديح"
+      },
+      {
+        "id": "d",
+        "text": "الهجاء"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الهجاء شعر يذم الشخص ويعد مساوئه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0208",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يقدم عبرة أو نصيحة موجزة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الحكمة"
+      },
+      {
+        "id": "b",
+        "text": "الوصف"
+      },
+      {
+        "id": "c",
+        "text": "الهجاء"
+      },
+      {
+        "id": "d",
+        "text": "الرثاء"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "شعر الحكمة يجمع عبارات موجزة تحمل عبرة وتجربة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0209",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يرسم تفاصيل الطبيعة أو الأماكن؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الفخر"
+      },
+      {
+        "id": "b",
+        "text": "العتاب"
+      },
+      {
+        "id": "c",
+        "text": "الوصف"
+      },
+      {
+        "id": "d",
+        "text": "المديح"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "الوصف يرسم تفاصيل المكان والطبيعة والأشياء بدقة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0210",
+    "category_id": "literature",
+    "subcategory_id": "poetry",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الغرض الشعري الذي يعاتب فيه الشاعر صديقًا أو حبيبًا؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الهجاء"
+      },
+      {
+        "id": "b",
+        "text": "الرثاء"
+      },
+      {
+        "id": "c",
+        "text": "الحكمة"
+      },
+      {
+        "id": "d",
+        "text": "العتاب"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "العتاب شعر يلوم فيه الشاعر من يحب على جفائه دون قسوة الهجاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "poetry"
+    ]
+  },
+  {
+    "id": "literature_0211",
+    "category_id": "literature",
+    "subcategory_id": "genres",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الجنس الأدبي الذي يُكتب ليؤدى على خشبة أمام جمهور؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرواية"
+      },
+      {
+        "id": "b",
+        "text": "القصة القصيرة"
+      },
+      {
+        "id": "c",
+        "text": "المسرحية"
+      },
+      {
+        "id": "d",
+        "text": "المقالة"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "المسرحية نص حوار يُؤدى على المسرح أمام الجمهور.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "literature_0212",
+    "category_id": "literature",
+    "subcategory_id": "genres",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما الفن الأدبي الذي يسجل فيه الكاتب مشاهدات رحلته إلى بلاد أخرى؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرحلة"
+      },
+      {
+        "id": "b",
+        "text": "المقامة"
+      },
+      {
+        "id": "c",
+        "text": "الرسالة"
+      },
+      {
+        "id": "d",
+        "text": "المسرحية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "فن الرحلة يسجل انطباعات المسافر عن البلاد والناس.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "literature_0213",
+    "category_id": "literature",
+    "subcategory_id": "books",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "ما اسم الكتاب الذي أفرده الجاحظ للحديث عن الحيوان؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "عالم الطبيعة"
+      },
+      {
+        "id": "b",
+        "text": "كتاب الحيوان"
+      },
+      {
+        "id": "c",
+        "text": "الحيوانات"
+      },
+      {
+        "id": "d",
+        "text": "البخلاء"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«كتاب الحيوان» للجاحظ موسوعة أدبية علمية عن الحيوان.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "literature_0214",
+    "category_id": "literature",
+    "subcategory_id": "books",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "من الكاتب المصري صاحب رواية «أرض النفاق» الساخرة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "يوسف السباعي"
+      },
+      {
+        "id": "b",
+        "text": "إحسان عبد القدوس"
+      },
+      {
+        "id": "c",
+        "text": "توفيق الحكيم"
+      },
+      {
+        "id": "d",
+        "text": "يوسف إدريس"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«أرض النفاق» ليوسف السباعي وتحولت إلى فيلم شهير.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "literature_0215",
+    "category_id": "literature",
+    "subcategory_id": "biography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي مدينة وُلد الأديب نجيب محفوظ؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الإسكندرية"
+      },
+      {
+        "id": "b",
+        "text": "أسيوط"
+      },
+      {
+        "id": "c",
+        "text": "القاهرة"
+      },
+      {
+        "id": "d",
+        "text": "طنطا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "وُلد نجيب محفوظ في حي الجمالية بالقاهرة عام 1911.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biography"
+    ]
+  },
+  {
+    "id": "literature_0216",
+    "category_id": "literature",
+    "subcategory_id": "biography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي بلد وُلد جبران خليل جبران؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الولايات المتحدة"
+      },
+      {
+        "id": "b",
+        "text": "سوريا"
+      },
+      {
+        "id": "c",
+        "text": "لبنان"
+      },
+      {
+        "id": "d",
+        "text": "مصر"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "وُلد جبران في بشري بلبنان ثم هاجر إلى الولايات المتحدة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biography"
+    ]
+  },
+  {
+    "id": "literature_0217",
+    "category_id": "literature",
+    "subcategory_id": "biography",
+    "difficulty": "medium",
+    "language": "ar",
+    "question": "في أي بلد وُلد الأديب الطيب صالح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "مصر"
+      },
+      {
+        "id": "b",
+        "text": "اليمن"
+      },
+      {
+        "id": "c",
+        "text": "السودان"
+      },
+      {
+        "id": "d",
+        "text": "السعودية"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "وُلد الطيب صالح في شمال السودان قرب الدبة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "biography"
+    ]
+  },
+  {
+    "id": "literature_0218",
+    "category_id": "literature",
+    "subcategory_id": "criticism",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الكتاب النقدي الذي أثار جدلًا لطه حسين عن الشعر الجاهلي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حديث الأربعاء"
+      },
+      {
+        "id": "b",
+        "text": "في الشعر الجاهلي"
+      },
+      {
+        "id": "c",
+        "text": "الأيام"
+      },
+      {
+        "id": "d",
+        "text": "مستقبل الثقافة"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«في الشعر الجاهلي» صدر عام 1926 وأثار جدلًا واسعًا في مصر.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "criticism"
+    ]
+  },
+  {
+    "id": "literature_0219",
+    "category_id": "literature",
+    "subcategory_id": "schools",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما المذهب الأدبي الذي يصوّر الحياة كما هي دون تزيين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرومانسية"
+      },
+      {
+        "id": "b",
+        "text": "الواقعية"
+      },
+      {
+        "id": "c",
+        "text": "الكلاسيكية"
+      },
+      {
+        "id": "d",
+        "text": "الرمزية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الواقعية تصور الحياة اليومية والطبقات كما هي، ومن روادها بلزاك.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "schools"
+    ]
+  },
+  {
+    "id": "literature_0220",
+    "category_id": "literature",
+    "subcategory_id": "schools",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما المذهب الأدبي الذي يعلي العاطفة والخيال على العقل؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الكلاسيكية"
+      },
+      {
+        "id": "b",
+        "text": "الرومانسية"
+      },
+      {
+        "id": "c",
+        "text": "الرمزية"
+      },
+      {
+        "id": "d",
+        "text": "الواقعية"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "الرومانسية تُعلي المشاعر والخيال والفردية على قواعد العقل.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "schools"
+    ]
+  },
+  {
+    "id": "literature_0221",
+    "category_id": "literature",
+    "subcategory_id": "schools",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما المذهب الأدبي الذي يعتمد على إيحاء الرمز بدل التصريح؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرمزية"
+      },
+      {
+        "id": "b",
+        "text": "الكلاسيكية"
+      },
+      {
+        "id": "c",
+        "text": "الواقعية"
+      },
+      {
+        "id": "d",
+        "text": "الرومانسية"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "الرمزية تستخدم صورًا وإيحاءات تحمل معاني غير مباشرة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "schools"
+    ]
+  },
+  {
+    "id": "literature_0222",
+    "category_id": "literature",
+    "subcategory_id": "schools",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما الأسلوب السردي الذي ينقل أفكار الشخصية وتدفقها الداخلي دون ترتيب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الوصف الخارجي"
+      },
+      {
+        "id": "b",
+        "text": "الرسائل"
+      },
+      {
+        "id": "c",
+        "text": "تيار الوعي"
+      },
+      {
+        "id": "d",
+        "text": "المذكرات"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "تيار الوعي ينقل تدفق الأفكار والخواطر في ذهن الشخصية.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "schools"
+    ]
+  },
+  {
+    "id": "literature_0223",
+    "category_id": "literature",
+    "subcategory_id": "books",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الديوان الذي يجمع قصائد أحمد شوقي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الأرواح المتمردة"
+      },
+      {
+        "id": "b",
+        "text": "الشوقيات"
+      },
+      {
+        "id": "c",
+        "text": "أغاني الحياة"
+      },
+      {
+        "id": "d",
+        "text": "الأطلال"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«الشوقيات» تجمع شعر أحمد شوقي في أربعة أجزاء.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "literature_0224",
+    "category_id": "literature",
+    "subcategory_id": "books",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم السلسلة التي كتبها عباس العقاد عن شخصيات عظيمة مثل صلاح الدين؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حديث الأربعاء"
+      },
+      {
+        "id": "b",
+        "text": "وحي الأربعين"
+      },
+      {
+        "id": "c",
+        "text": "الأيام"
+      },
+      {
+        "id": "d",
+        "text": "العبقريات"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "سلسلة «العبقريات» للعقاد تعرض شخصيات إسلامية وعربية بارزة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "books"
+    ]
+  },
+  {
+    "id": "literature_0225",
+    "category_id": "literature",
+    "subcategory_id": "drama",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "من كتب المسرحية الشعرية «مصرع كليوباترا»؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "أحمد شوقي"
+      },
+      {
+        "id": "b",
+        "text": "توفيق الحكيم"
+      },
+      {
+        "id": "c",
+        "text": "صلاح عبد الصبور"
+      },
+      {
+        "id": "d",
+        "text": "ألفريد فرج"
+      }
+    ],
+    "correct_option_id": "a",
+    "explanation": "«مصرع كليوباترا» مسرحية شعرية لأحمد شوقي صدرت عام 1929.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "drama"
+    ]
+  },
+  {
+    "id": "literature_0226",
+    "category_id": "literature",
+    "subcategory_id": "history-books",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الكتاب التاريخي الكبير الذي كتبه ابن خلدون غير المقدمة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "تحفة النظار"
+      },
+      {
+        "id": "b",
+        "text": "الخطط"
+      },
+      {
+        "id": "c",
+        "text": "الأغاني"
+      },
+      {
+        "id": "d",
+        "text": "كتاب العبر"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "«كتاب العبر» تاريخ ابن خلدون، ومقدمته جزء منه.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history-books"
+    ]
+  },
+  {
+    "id": "literature_0227",
+    "category_id": "literature",
+    "subcategory_id": "travel",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم كتاب رحلة ابن بطوطة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الرحلة الحجازية"
+      },
+      {
+        "id": "b",
+        "text": "تحفة النظار في غرائب الأمصار"
+      },
+      {
+        "id": "c",
+        "text": "الخطط"
+      },
+      {
+        "id": "d",
+        "text": "رحلة الشام"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "ابن بطوطة أملى رحلته في «تحفة النظار في غرائب الأمصار».",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "literature_0228",
+    "category_id": "literature",
+    "subcategory_id": "history-books",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم الكتاب الذي وصف فيه المقريزي خطط مصر وآثارها؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "كتاب العبر"
+      },
+      {
+        "id": "b",
+        "text": "تحفة النظار"
+      },
+      {
+        "id": "c",
+        "text": "الخطط المقريزية"
+      },
+      {
+        "id": "d",
+        "text": "البيان والتبيين"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«الخطط» للمقريزي مرجع في تاريخ القاهرة وعمارتها.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "history-books"
+    ]
+  },
+  {
+    "id": "literature_0229",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما اسم خماسية عبد الرحمن منيف عن النفط والمجتمع الخليجي؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "شرق المتوسط"
+      },
+      {
+        "id": "b",
+        "text": "حدائق الرئيس"
+      },
+      {
+        "id": "c",
+        "text": "مدن الملح"
+      },
+      {
+        "id": "d",
+        "text": "الآن هنا"
+      }
+    ],
+    "correct_option_id": "c",
+    "explanation": "«مدن الملح» خمس روايات لعبد الرحمن منيف عن تحول الخليج بالنفط.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0230",
+    "category_id": "literature",
+    "subcategory_id": "novels",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "أي رواية عربية يُعد نشرها عام 1913 بداية الرواية المصرية الحديثة؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "حديث عيسى بن هشام"
+      },
+      {
+        "id": "b",
+        "text": "زينب"
+      },
+      {
+        "id": "c",
+        "text": "الأيام"
+      },
+      {
+        "id": "d",
+        "text": "عودة الروح"
+      }
+    ],
+    "correct_option_id": "b",
+    "explanation": "«زينب» لمحمد حسين هيكل نُشرت عام 1913 وتُعد أول رواية مصرية حديثة.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "novels"
+    ]
+  },
+  {
+    "id": "literature_0231",
+    "category_id": "literature",
+    "subcategory_id": "schools",
+    "difficulty": "hard",
+    "language": "ar",
+    "question": "ما المذهب الأدبي الذي يلتزم قواعد النماذج القديمة ويقدّر الوضوح والتناسب؟",
+    "options": [
+      {
+        "id": "a",
+        "text": "الواقعية"
+      },
+      {
+        "id": "b",
+        "text": "الرمزية"
+      },
+      {
+        "id": "c",
+        "text": "الرومانسية"
+      },
+      {
+        "id": "d",
+        "text": "الكلاسيكية"
+      }
+    ],
+    "correct_option_id": "d",
+    "explanation": "الكلاسيكية تحاكي نماذج الإغريق والرومان وتقدّر النظام والوضوح.",
+    "source": "موسوعة بريتانيكا",
+    "verification_status": "reviewed",
+    "created_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-03",
+    "tags": [
+      "schools"
+    ]
   }
 ]

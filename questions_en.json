@@ -37198,5 +37198,605 @@
       "d": "The root folder"
     },
     "explanation": "The swap file on disk acts as extra memory when RAM is exhausted."
+  },
+  {
+    "id": "literature_0182",
+    "language": "en",
+    "question": "What is the first half of a line of Arabic poetry called?",
+    "options": {
+      "a": "The sadr",
+      "b": "The rawi",
+      "c": "The rhyme",
+      "d": "The ajuz"
+    },
+    "explanation": "A line has two halves: the sadr first and the ajuz second."
+  },
+  {
+    "id": "literature_0183",
+    "language": "en",
+    "question": "What is the second half of a line of Arabic poetry called?",
+    "options": {
+      "a": "The metre",
+      "b": "The sadr",
+      "c": "The metre family",
+      "d": "The ajuz"
+    },
+    "explanation": "The ajuz is the second half, following the sadr."
+  },
+  {
+    "id": "literature_0184",
+    "language": "en",
+    "question": "Which discipline sets the metres of Arabic poetry?",
+    "options": {
+      "a": "Morphology",
+      "b": "Grammar",
+      "c": "Rhetoric",
+      "d": "Prosody"
+    },
+    "explanation": "Prosody fixes the metres and measures of poetic lines."
+  },
+  {
+    "id": "literature_0185",
+    "language": "en",
+    "question": "What is poetry free of one rhyme and one fixed metre called?",
+    "options": {
+      "a": "The muallaqat",
+      "b": "Columnar poetry",
+      "c": "Free verse",
+      "d": "Muwashshah"
+    },
+    "explanation": "Free verse broke from a single rhyme and metre in the mid-20th century."
+  },
+  {
+    "id": "literature_0186",
+    "language": "en",
+    "question": "What is a book where a writer tells their own life story?",
+    "options": {
+      "a": "Official memos",
+      "b": "A novel",
+      "c": "An autobiography",
+      "d": "An essay"
+    },
+    "explanation": "An autobiography tells the writer's life in the first person."
+  },
+  {
+    "id": "literature_0187",
+    "language": "en",
+    "question": "What is the book that lists a language's words with their meanings?",
+    "options": {
+      "a": "An encyclopaedia",
+      "b": "An atlas",
+      "c": "A dictionary",
+      "d": "A poetry collection"
+    },
+    "explanation": "A dictionary orders words and explains their meanings."
+  },
+  {
+    "id": "literature_0188",
+    "language": "en",
+    "question": "Which short text focuses on one moment and few characters?",
+    "options": {
+      "a": "The play",
+      "b": "The biography",
+      "c": "The epic",
+      "d": "The short story"
+    },
+    "explanation": "A short story centres on one moment and ends often openly."
+  },
+  {
+    "id": "literature_0189",
+    "language": "en",
+    "question": "What is a tale passed down through generations for children called?",
+    "options": {
+      "a": "A detective novel",
+      "b": "A folk tale",
+      "c": "An essay",
+      "d": "An ode"
+    },
+    "explanation": "A folk tale travels orally and may include magical elements."
+  },
+  {
+    "id": "literature_0190",
+    "language": "en",
+    "question": "Which assistant accompanies Sherlock Holmes on his cases?",
+    "options": {
+      "a": "Captain Ahab",
+      "b": "Nemo",
+      "c": "Mr Darcy",
+      "d": "Dr Watson"
+    },
+    "explanation": "Dr John Watson narrates and assists most of Holmes's cases."
+  },
+  {
+    "id": "literature_0191",
+    "language": "en",
+    "question": "What is the wizarding school Harry Potter attends?",
+    "options": {
+      "a": "Beauxbatons",
+      "b": "Narnia",
+      "c": "Hogwarts",
+      "d": "Durmstrang"
+    },
+    "explanation": "Hogwarts is the school in the Harry Potter series, set in Scotland."
+  },
+  {
+    "id": "literature_0192",
+    "language": "en",
+    "question": "Scheherazade told one tale a night. How many nights did her tales span?",
+    "options": {
+      "a": "100",
+      "b": "365",
+      "c": "1001",
+      "d": "700"
+    },
+    "explanation": "The title says a thousand and one nights."
+  },
+  {
+    "id": "literature_0193",
+    "language": "en",
+    "question": "Which book is Taha Hussein's autobiography?",
+    "options": {
+      "a": "Al-Bayan wa al-Tabyin",
+      "b": "Al-Aghani",
+      "c": "Al-Ayyam",
+      "d": "Hadith al-Arbaa"
+    },
+    "explanation": "Al-Ayyam is Taha Hussein's autobiography in three parts."
+  },
+  {
+    "id": "literature_0194",
+    "language": "en",
+    "question": "What is a play that ends unhappily called?",
+    "options": {
+      "a": "A tragedy",
+      "b": "An operetta",
+      "c": "A farce",
+      "d": "A comedy"
+    },
+    "explanation": "A tragedy usually ends in disaster or the hero's death."
+  },
+  {
+    "id": "literature_0195",
+    "language": "en",
+    "question": "What is a humorous play with a happy ending called?",
+    "options": {
+      "a": "A comedy",
+      "b": "An elegy",
+      "c": "An epic",
+      "d": "A tragedy"
+    },
+    "explanation": "A comedy relies on humour and usually ends happily."
+  },
+  {
+    "id": "literature_0196",
+    "language": "en",
+    "question": "What figure likens one thing to another using a word like 'like'?",
+    "options": {
+      "a": "Metonymy",
+      "b": "An allusion",
+      "c": "A metaphor",
+      "d": "A simile"
+    },
+    "explanation": "A simile uses a comparison word such as 'like'."
+  },
+  {
+    "id": "literature_0197",
+    "language": "en",
+    "question": "What figure likens things without a comparison word?",
+    "options": {
+      "a": "A simile",
+      "b": "A metaphor",
+      "c": "Pun",
+      "d": "An allusion"
+    },
+    "explanation": "A metaphor is a simile with the comparison word dropped."
+  },
+  {
+    "id": "literature_0198",
+    "language": "en",
+    "question": "What is a book collecting one poet's poems called?",
+    "options": {
+      "a": "An anthology of many poets",
+      "b": "A magazine",
+      "c": "A dictionary",
+      "d": "A diwan"
+    },
+    "explanation": "A diwan gathers one poet's verse, usually alphabetically."
+  },
+  {
+    "id": "literature_0199",
+    "language": "en",
+    "question": "What is an element carrying a meaning beyond its literal sense called?",
+    "options": {
+      "a": "Rhymed prose",
+      "b": "A symbol",
+      "c": "Amplification",
+      "d": "A metre"
+    },
+    "explanation": "A symbol points to a deeper meaning, like a dove for peace."
+  },
+  {
+    "id": "literature_0200",
+    "language": "en",
+    "question": "Which brothers collected the famous German folk tales named after them?",
+    "options": {
+      "a": "Hans Andersen",
+      "b": "The Wright brothers",
+      "c": "The Brothers Grimm",
+      "d": "Charles Perrault"
+    },
+    "explanation": "The Brothers Grimm gathered German tales such as Hansel and Gretel."
+  },
+  {
+    "id": "literature_0201",
+    "language": "en",
+    "question": "What is someone who recites poetry aloud to an audience called?",
+    "options": {
+      "a": "A narrator",
+      "b": "A translator",
+      "c": "A critic",
+      "d": "A reciter"
+    },
+    "explanation": "A reciter performs verse aloud to an audience."
+  },
+  {
+    "id": "literature_0202",
+    "language": "en",
+    "question": "In which era did the poet al-Mutanabbi live?",
+    "options": {
+      "a": "The Umayyad era",
+      "b": "The pre-Islamic era",
+      "c": "The Abbasid era",
+      "d": "The Andalusian era"
+    },
+    "explanation": "Al-Mutanabbi lived in the fourth Hijri century, under the Abbasids."
+  },
+  {
+    "id": "literature_0203",
+    "language": "en",
+    "question": "How many poems are known as the muallaqat in pre-Islamic poetry?",
+    "options": {
+      "a": "Three",
+      "b": "Ten",
+      "c": "Seven",
+      "d": "Five"
+    },
+    "explanation": "The seven muallaqat are the most famous pre-Islamic odes; some lists give ten."
+  },
+  {
+    "id": "literature_0204",
+    "language": "en",
+    "question": "Which poetic purpose laments and mourns a dead person?",
+    "options": {
+      "a": "Elegy",
+      "b": "Satire",
+      "c": "Boasting",
+      "d": "Panegyric"
+    },
+    "explanation": "An elegy mourns and praises the deceased."
+  },
+  {
+    "id": "literature_0205",
+    "language": "en",
+    "question": "Which poetic purpose praises a person and seeks their favour?",
+    "options": {
+      "a": "Elegy",
+      "b": "Satire",
+      "c": "Panegyric",
+      "d": "Love poetry"
+    },
+    "explanation": "Panegyric praises the subject, often seeking reward."
+  },
+  {
+    "id": "literature_0206",
+    "language": "en",
+    "question": "Which poetic purpose boasts of one's tribe and valour?",
+    "options": {
+      "a": "Boasting",
+      "b": "Reproach",
+      "c": "Description",
+      "d": "Wisdom verse"
+    },
+    "explanation": "Boasting counts the tribe's deeds and lineage."
+  },
+  {
+    "id": "literature_0207",
+    "language": "en",
+    "question": "Which poetic purpose attacks a person with biting words?",
+    "options": {
+      "a": "Love verse",
+      "b": "Elegy",
+      "c": "Panegyric",
+      "d": "Satire"
+    },
+    "explanation": "Satire blames a person and lists their faults."
+  },
+  {
+    "id": "literature_0208",
+    "language": "en",
+    "question": "Which poetic purpose offers a short lesson or advice?",
+    "options": {
+      "a": "Wisdom verse",
+      "b": "Description",
+      "c": "Satire",
+      "d": "Elegy"
+    },
+    "explanation": "Wisdom verse packs lessons into short lines."
+  },
+  {
+    "id": "literature_0209",
+    "language": "en",
+    "question": "Which poetic purpose paints the details of nature or places?",
+    "options": {
+      "a": "Boasting",
+      "b": "Reproach",
+      "c": "Description",
+      "d": "Panegyric"
+    },
+    "explanation": "Description paints places, nature and objects in detail."
+  },
+  {
+    "id": "literature_0210",
+    "language": "en",
+    "question": "Which poetic purpose reproaches a friend or beloved?",
+    "options": {
+      "a": "Satire",
+      "b": "Elegy",
+      "c": "Wisdom verse",
+      "d": "Reproach"
+    },
+    "explanation": "Reproach blames a loved one for coldness, softer than satire."
+  },
+  {
+    "id": "literature_0211",
+    "language": "en",
+    "question": "Which literary genre is written to be performed on stage?",
+    "options": {
+      "a": "The novel",
+      "b": "The short story",
+      "c": "The play",
+      "d": "The essay"
+    },
+    "explanation": "A play is a dialogue text performed before an audience."
+  },
+  {
+    "id": "literature_0212",
+    "language": "en",
+    "question": "Which literary form records a writer's observations of travels abroad?",
+    "options": {
+      "a": "The travelogue",
+      "b": "The maqama",
+      "c": "The epistle",
+      "d": "The play"
+    },
+    "explanation": "A travelogue records a traveller's impressions of lands and people."
+  },
+  {
+    "id": "literature_0213",
+    "language": "en",
+    "question": "Which book did al-Jahiz devote to animals?",
+    "options": {
+      "a": "The Natural World",
+      "b": "Kitab al-Hayawan",
+      "c": "Al-Hayawanat",
+      "d": "Al-Bukhala"
+    },
+    "explanation": "Kitab al-Hayawan is al-Jahiz's literary encyclopaedia of animals."
+  },
+  {
+    "id": "literature_0214",
+    "language": "en",
+    "question": "Which Egyptian writer wrote the satirical novel 'The Land of Hypocrisy'?",
+    "options": {
+      "a": "Yusuf al-Sibai",
+      "b": "Ihsan Abdel Quddous",
+      "c": "Tawfiq al-Hakim",
+      "d": "Yusuf Idris"
+    },
+    "explanation": "The Land of Hypocrisy is by Yusuf al-Sibai and became a famous film."
+  },
+  {
+    "id": "literature_0215",
+    "language": "en",
+    "question": "In which city was the writer Naguib Mahfouz born?",
+    "options": {
+      "a": "Alexandria",
+      "b": "Asyut",
+      "c": "Cairo",
+      "d": "Tanta"
+    },
+    "explanation": "Mahfouz was born in Cairo's Gamaliya district in 1911."
+  },
+  {
+    "id": "literature_0216",
+    "language": "en",
+    "question": "In which country was Gibran Khalil Gibran born?",
+    "options": {
+      "a": "United States",
+      "b": "Syria",
+      "c": "Lebanon",
+      "d": "Egypt"
+    },
+    "explanation": "Gibran was born in Bsharri, Lebanon, then emigrated to the US."
+  },
+  {
+    "id": "literature_0217",
+    "language": "en",
+    "question": "In which country was the writer Tayeb Salih born?",
+    "options": {
+      "a": "Egypt",
+      "b": "Yemen",
+      "c": "Sudan",
+      "d": "Saudi Arabia"
+    },
+    "explanation": "Tayeb Salih was born in northern Sudan near Al Dabbah."
+  },
+  {
+    "id": "literature_0218",
+    "language": "en",
+    "question": "Which controversial critical book on pre-Islamic poetry did Taha Hussein write?",
+    "options": {
+      "a": "Hadith al-Arbaa",
+      "b": "Fi al-Shir al-Jahili",
+      "c": "Al-Ayyam",
+      "d": "The Future of Culture"
+    },
+    "explanation": "Fi al-Shir al-Jahili appeared in 1926 and stirred wide debate."
+  },
+  {
+    "id": "literature_0219",
+    "language": "en",
+    "question": "Which literary school portrays life as it is without embellishment?",
+    "options": {
+      "a": "Romanticism",
+      "b": "Realism",
+      "c": "Classicism",
+      "d": "Symbolism"
+    },
+    "explanation": "Realism depicts everyday life plainly, with Balzac among its pioneers."
+  },
+  {
+    "id": "literature_0220",
+    "language": "en",
+    "question": "Which literary school puts emotion and imagination above reason?",
+    "options": {
+      "a": "Classicism",
+      "b": "Romanticism",
+      "c": "Symbolism",
+      "d": "Realism"
+    },
+    "explanation": "Romanticism prizes feeling, imagination and the individual."
+  },
+  {
+    "id": "literature_0221",
+    "language": "en",
+    "question": "Which literary school relies on symbolic suggestion rather than statement?",
+    "options": {
+      "a": "Symbolism",
+      "b": "Classicism",
+      "c": "Realism",
+      "d": "Romanticism"
+    },
+    "explanation": "Symbolism uses suggestive images instead of direct statement."
+  },
+  {
+    "id": "literature_0222",
+    "language": "en",
+    "question": "Which narrative technique follows a character's unbroken flow of thought?",
+    "options": {
+      "a": "External description",
+      "b": "Epistolary form",
+      "c": "Stream of consciousness",
+      "d": "Memoir"
+    },
+    "explanation": "Stream of consciousness tracks the mind's unbroken flow of thought."
+  },
+  {
+    "id": "literature_0223",
+    "language": "en",
+    "question": "Which collection gathers Ahmed Shawqi's poems?",
+    "options": {
+      "a": "The Rebel Spirits",
+      "b": "Al-Shawqiyyat",
+      "c": "Songs of Life",
+      "d": "Al-Atlal"
+    },
+    "explanation": "Al-Shawqiyyat collects Shawqi's verse in four volumes."
+  },
+  {
+    "id": "literature_0224",
+    "language": "en",
+    "question": "What is Abbas al-Aqqad's series on great figures such as Saladin?",
+    "options": {
+      "a": "Hadith al-Arbaa",
+      "b": "Wahy al-Arbaeen",
+      "c": "Al-Ayyam",
+      "d": "Al-Abqariyyat"
+    },
+    "explanation": "Al-Abqariyyat profiles major Islamic and Arab figures."
+  },
+  {
+    "id": "literature_0225",
+    "language": "en",
+    "question": "Who wrote the verse play 'The Death of Cleopatra'?",
+    "options": {
+      "a": "Ahmed Shawqi",
+      "b": "Tawfiq al-Hakim",
+      "c": "Salah Abdel Sabour",
+      "d": "Alfred Farag"
+    },
+    "explanation": "The Death of Cleopatra is Ahmed Shawqi's verse play from 1929."
+  },
+  {
+    "id": "literature_0226",
+    "language": "en",
+    "question": "What is Ibn Khaldun's large historical work besides the Muqaddimah?",
+    "options": {
+      "a": "Tuhfat al-Nuzzar",
+      "b": "Al-Khitat",
+      "c": "Al-Aghani",
+      "d": "Kitab al-Ibar"
+    },
+    "explanation": "Kitab al-Ibar is Ibn Khaldun's history, with the Muqaddimah as its introduction."
+  },
+  {
+    "id": "literature_0227",
+    "language": "en",
+    "question": "What is Ibn Battuta's travel book called?",
+    "options": {
+      "a": "The Hijazi Journey",
+      "b": "Tuhfat al-Nuzzar fi Gharaib al-Amsar",
+      "c": "Al-Khitat",
+      "d": "The Levant Journey"
+    },
+    "explanation": "Ibn Battuta dictated his travels as Tuhfat al-Nuzzar."
+  },
+  {
+    "id": "literature_0228",
+    "language": "en",
+    "question": "Which book by al-Maqrizi describes Egypt's districts and monuments?",
+    "options": {
+      "a": "Kitab al-Ibar",
+      "b": "Tuhfat al-Nuzzar",
+      "c": "Al-Khitat al-Maqriziyya",
+      "d": "Al-Bayan wa al-Tabyin"
+    },
+    "explanation": "Al-Maqrizi's Khitat documents Cairo's history and buildings."
+  },
+  {
+    "id": "literature_0229",
+    "language": "en",
+    "question": "What is Abdelrahman Munif's quintet about oil and Gulf society?",
+    "options": {
+      "a": "East of the Mediterranean",
+      "b": "The President's Gardens",
+      "c": "Cities of Salt",
+      "d": "Here and Now"
+    },
+    "explanation": "Cities of Salt is Munif's five-novel cycle on the Gulf's oil transformation."
+  },
+  {
+    "id": "literature_0230",
+    "language": "en",
+    "question": "Which Arabic novel, published in 1913, marks the start of the modern Egyptian novel?",
+    "options": {
+      "a": "Hadith Isa ibn Hisham",
+      "b": "Zaynab",
+      "c": "Al-Ayyam",
+      "d": "The Return of the Spirit"
+    },
+    "explanation": "Zaynab by Muhammad Hussein Haykal (1913) is seen as the first modern Egyptian novel."
+  },
+  {
+    "id": "literature_0231",
+    "language": "en",
+    "question": "Which literary school follows ancient models and prizes clarity and proportion?",
+    "options": {
+      "a": "Realism",
+      "b": "Symbolism",
+      "c": "Romanticism",
+      "d": "Classicism"
+    },
+    "explanation": "Classicism imitates Greek and Roman models, valuing order and clarity."
   }
 ]
